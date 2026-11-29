@@ -4,16 +4,16 @@
   },
   "macos": {
     "status": "released",
-    "version": "1.6.8",
+    "version": "1.6.9",
     "minimumOs": "13.0",
     "distribution": "architecture_specific",
-    "downloadPageUrl": "https://github.com/sdlckdrl/mouselink-web/releases/tag/mac-v1.6.8",
+    "downloadPageUrl": "https://github.com/sdlckdrl/mouselink-web/releases/tag/mac-v1.6.9",
     "assets": [
       {
         "arch": "arm64",
-        "url": "https://github.com/sdlckdrl/mouselink-web/releases/download/mac-v1.6.8/OneMouse-macOS-1.6.8-Apple-Silicon.dmg",
-        "filename": "OneMouse-macOS-1.6.8-Apple-Silicon.dmg",
-        "sha256": "b4841b118aa6fcb4ef9077702505504233c430998def6be1ca9919836105a72f"
+        "url": "https://github.com/sdlckdrl/mouselink-web/releases/download/mac-v1.6.9/OneMouse-macOS-1.6.9-Apple-Silicon.dmg",
+        "filename": "OneMouse-macOS-1.6.9-Apple-Silicon.dmg",
+        "sha256": "a9c553a959b9be8b914db73f928f4e738c7338c933347578154fe9bbc455d380"
       }
     ]
   }
