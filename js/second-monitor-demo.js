@@ -36,12 +36,15 @@
       const side=document.elementFromPoint(x,y)?.closest('[data-extend-screen]')?.dataset.extendScreen;
       return side && (side==='pc' || enabled) ? side : null;
     }
-    function point(x,y) {
+    function point(x,y,touch=false) {
       const r=rect(stage), side=sideAt(x,y);
+      // Keep the simulated pointer on the same display, but above the finger
+      // when there is room. Use the true contact point for hit-testing.
+      const offset=touch&&side&&sideAt(x-13,y-22)===side;
       cursor.hidden=!side;
       if(!side)return;
-      cursor.style.left=x-r.left+'px';
-      cursor.style.top=y-r.top+'px';
+      cursor.style.left=x-r.left-(offset?13:0)+'px';
+      cursor.style.top=y-r.top-(offset?22:0)+'px';
       cursor.dataset.side=side;
       if(cursorSide!==side){
         cursorSide=side;
@@ -123,6 +126,16 @@
       move.textContent=side==='tablet'?copy.toPc:copy.toTablet;
       if(announceChange)announce();
     }
+    function parkCursor(side) {
+      const r=rect(screens[side]), bounds=rect(stage);
+      if(!r.width||!r.height)return;
+      // Idle pointers should appear even when the demo initializes offscreen.
+      cursorSide=side;
+      cursor.dataset.side=side;
+      cursor.style.left=(r.left-bounds.left+r.width*.77)+'px';
+      cursor.style.top=(r.top-bounds.top+r.height*.67)+'px';
+      cursor.hidden=false;
+    }
     function setMode(on) {
       enabled=on;
       root.dataset.enabled=String(on);
@@ -132,7 +145,8 @@
       win.hidden=!on;
       tabDoc.hidden=!on;
       move.disabled=!on;
-      if(!on){drag=null;cursorSide='pc';cursor.hidden=true;park('pc');settle('pc',false);}
+      if(!on){drag=null;park('pc');settle('pc',false);}
+      parkCursor('pc');
       note(on?copy.connected:copy.initial);
     }
     toggle.addEventListener('click',()=>setMode(!enabled));
@@ -140,7 +154,7 @@
       if(!enabled)return;
       const side=docSide==='tablet'?'pc':'tablet';
       park(side);settle(side);
-      const r=rect(screens[side]);cursorSide=side;point(r.left+r.width*.73,r.top+r.height*.62);
+      parkCursor(side);
     });
     function follow(e) {
       const r=rect(stage);
@@ -152,44 +166,49 @@
       if(!drag&&e.pointerType==='touch'&&!enabled)return;
       root.dataset.tracking=String(e.pointerType==='mouse');
       if(drag)follow(e);
-      point(e.clientX,e.clientY);
+      point(e.clientX,e.clientY,e.pointerType==='touch');
     });
     stage.addEventListener('pointerdown',(e)=>{
       if(!enabled||e.target.closest('button'))return;
-      point(e.clientX,e.clientY);
+      point(e.clientX,e.clientY,e.pointerType==='touch');
       if(e.pointerType!=='mouse')stage.setPointerCapture(e.pointerId);
     });
-    stage.addEventListener('pointerleave',()=>{
-      if(!drag){cursor.hidden=true;root.dataset.tracking='false';}
+    stage.addEventListener('pointerleave',(e)=>{
+      if(!drag&&e.pointerType==='mouse'){cursor.hidden=true;root.dataset.tracking='false';}
     });
     for(const [side,title] of Object.entries(titles)){
       title.addEventListener('pointerdown',(e)=>{
         if(!e.isPrimary||e.button!==0||drag||(!enabled&&side==='tablet'))return;
         drag={id:e.pointerId,previous:{...position},startX:e.clientX,startY:e.clientY};
         title.setPointerCapture(e.pointerId);
+        point(e.clientX,e.clientY,e.pointerType==='touch');
       });
       const end=(e)=>{
         if(!drag||e.pointerId!==drag.id)return;
         const previous=drag.previous;
-        if(e.type==='pointerup')follow(e);
+        if(e.type==='pointerup'){
+          follow(e);
+          point(e.clientX,e.clientY,e.pointerType==='touch');
+        }
         drag=null;
         const n=visibleTitle();
         if(e.type!=='pointerup'||Math.max(n.pc,n.tablet)<5){position=previous;draw();}
         else settle(n.pc>0&&n.tablet>0?'split':n.tablet?'tablet':'pc',enabled);
-        if(e.pointerType!=='mouse')cursor.hidden=true;
+        if(e.type!=='pointerup')parkCursor(owner);
       };
       for(const type of ['pointerup','pointercancel','lostpointercapture'])title.addEventListener(type,end);
       title.addEventListener('keydown',(e)=>{
         if(!enabled||!['ArrowLeft','ArrowRight'].includes(e.key))return;
         e.preventDefault();
         const to=e.key==='ArrowLeft'?'pc':'tablet';
-        park(to);settle(to);
+        park(to);settle(to);parkCursor(to);
       });
     }
     new ResizeObserver(()=>{
       if(drag)return;
       if(docSide==='split')draw();
       else park(docSide);
+      if(!cursor.hidden&&root.dataset.tracking!=='true')parkCursor(owner);
     }).observe(stage);
     setMode(false);
   }
