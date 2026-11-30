@@ -35,6 +35,10 @@ async function run(){
   const rect=async(s)=>await ev('(()=>{const r='+q(s)+'.getBoundingClientRect();return {x:Math.round(r.x+r.width*.5),y:Math.round(r.y+r.height*.55),left:r.left,right:r.right,top:r.top,bottom:r.bottom}})()');
   const mode=q('[data-extend-demo]');
   const tablet='[data-extend-screen=tablet]', pc='[data-extend-screen=pc]', doc='.om-extend-doc', title='.om-extend-titlebar', toggle='.om-extend-toggle', move='.om-extend-move', cursor='.om-extend-cursor';
+  const cursorVisible=()=>ev(`(()=>{
+   const el=${q(cursor)}, svg=el.querySelector('svg'), r=svg.getBoundingClientRect();
+   return !el.hasAttribute('hidden') && getComputedStyle(el).display!=='none' && r.width>=20 && r.height>=24;
+  })()`);
   await c('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile});
   await c('Emulation.setTouchEmulationEnabled',{enabled:mobile});
   await c('Page.navigate',{url:'http://127.0.0.1:'+server.address().port+p+'#tablet-display'});
@@ -49,7 +53,7 @@ async function run(){
    fs.writeFileSync(path.join(process.env.OM_EXTEND_QA_DIR,`om-plane-${width}-${state}.png`),Buffer.from(data,'base64'));
   };
   await capture('initial');
-  assert.equal(await ev(q(cursor)+'.hidden'),false,'cursor is visible before the first interaction');
+  assert.equal(await cursorVisible(),true,'cursor is visible before the first interaction');
   assert.equal(await ev(q(cursor)+'.dataset.side'),'pc');
   let T=await rect(tablet), P=await rect(pc);
   assert.ok(T.left>=P.right&&T.right<=width,lang+' both screens visible');
@@ -72,7 +76,7 @@ async function run(){
     const id=++touchId;
    for(const [i,{x,y}] of steps.entries()) await c('Input.dispatchTouchEvent',{type:i?'touchMove':'touchStart',touchPoints:[{x,y,id}]});
     await sleep(85);
-    if(expectTouchCursor)assert.equal(await ev(q(cursor)+'.hidden'),false,'cursor visible during touch drag');
+    if(expectTouchCursor)assert.equal(await cursorVisible(),true,'cursor visible during touch drag');
     await c('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
    }else{
     await c('Input.dispatchMouseEvent',{type:'mousePressed',x:a.x,y:a.y,button:'left',buttons:1,clickCount:1});
@@ -84,13 +88,13 @@ async function run(){
   await until(mode+'.dataset.enabled==="true"');
   assert.equal(await ev(q('.om-extend-android')+'.hidden'),true);
   assert.equal(await ev(q('[data-extend-windows]')+'.hidden'),false);
-  assert.equal(await ev(q(cursor)+'.hidden'),false,'cursor is visible after enabling extension');
+  assert.equal(await cursorVisible(),true,'cursor is visible after enabling extension');
   if(!mobile){
    const crossingY=Math.round(T.top+(P.bottom-T.top)*.48);
    await c('Input.dispatchMouseEvent',{type:'mouseMoved',x:P.x,y:crossingY});
    assert.equal(await ev(q(cursor)+'.dataset.side'),'pc');
    await c('Input.dispatchMouseEvent',{type:'mouseMoved',x:Math.floor(P.right+(T.right-T.left)*.06),y:crossingY});
-   assert.equal(await ev(q(cursor)+'.hidden'),true);
+   assert.equal(await cursorVisible(),false);
    await c('Input.dispatchMouseEvent',{type:'mouseMoved',x:T.x,y:T.y});
    assert.equal(await ev(q(cursor)+'.dataset.side'),'tablet');
   }
@@ -123,7 +127,7 @@ async function run(){
   await sleep(110);
   await drag({x:grabVisibleX,y:tabHalf.y},target,true);
   assert.equal(await ev(mode+'.dataset.windowSide'),'tablet',lang+' '+width+' drag remaining part to tablet');
-  assert.equal(await ev(q(cursor)+'.hidden'),false,'cursor stays visible after releasing within the tablet');
+  assert.equal(await cursorVisible(),true,'cursor stays visible after releasing within the tablet');
   assert.equal(await ev(q(cursor)+'.dataset.side'),'tablet');
   const rest=await rect(tablet+' '+title);
   await drag({x:Math.round(Math.min(rest.right-8,T.right-12)),y:rest.y},{x:P.x,y:Math.round(P.bottom-(P.bottom-P.top)*.35)});

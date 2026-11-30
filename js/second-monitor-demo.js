@@ -194,7 +194,7 @@
         const n=visibleTitle();
         if(e.type!=='pointerup'||Math.max(n.pc,n.tablet)<5){position=previous;draw();}
         else settle(n.pc>0&&n.tablet>0?'split':n.tablet?'tablet':'pc',enabled);
-        if(e.type!=='pointerup')parkCursor(owner);
+        if(e.type!=='pointerup'||(e.pointerType==='touch'&&cursor.hidden))parkCursor(owner);
       };
       for(const type of ['pointerup','pointercancel','lostpointercapture'])title.addEventListener(type,end);
       title.addEventListener('keydown',(e)=>{
