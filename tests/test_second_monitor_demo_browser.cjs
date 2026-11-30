@@ -40,11 +40,12 @@ async function run(){
   await c('Page.navigate',{url:'http://127.0.0.1:'+server.address().port+p+'#tablet-display'});
   await until("location.pathname==="+JSON.stringify(p)+" && document.readyState==='complete' && !!"+mode);
   await ev(q('.om-extend-stage')+'.scrollIntoView({block:"center",behavior:"instant"})');
+  await until(q(doc)+'.hasAttribute("data-positioned")');
   let T=await rect(tablet), P=await rect(pc);
   assert.ok(T.left>=P.right&&T.right<=width,lang+' both screens visible');
   assert.equal(await ev(q('.om-extend-android')+'.hidden'),false);
   assert.equal(await ev(q('[data-extend-windows]')+'.hidden'),true);
-  assert.equal(await ev(q(doc)+'.dataset.side'),'pc');
+  assert.equal(await ev(mode+'.dataset.windowSide'),'pc');
   let touchId=0;
   const tap=async({x,y})=>{if(mobile){
    const id=++touchId;
@@ -73,29 +74,40 @@ async function run(){
   assert.equal(await ev(q('.om-extend-android')+'.hidden'),true);
   assert.equal(await ev(q('[data-extend-windows]')+'.hidden'),false);
   if(!mobile){
-   await c('Input.dispatchMouseEvent',{type:'mouseMoved',x:P.x,y:T.y});
+   const crossingY=Math.round(T.top+(P.bottom-T.top)*.48);
+   await c('Input.dispatchMouseEvent',{type:'mouseMoved',x:P.x,y:crossingY});
    assert.equal(await ev(q(cursor)+'.dataset.side'),'pc');
-   await c('Input.dispatchMouseEvent',{type:'mouseMoved',x:Math.floor((P.right+T.left)/2),y:T.y});
+   await c('Input.dispatchMouseEvent',{type:'mouseMoved',x:Math.floor(P.right+(T.right-T.left)*.06),y:crossingY});
    assert.equal(await ev(q(cursor)+'.hidden'),true);
    await c('Input.dispatchMouseEvent',{type:'mouseMoved',x:T.x,y:T.y});
    assert.equal(await ev(q(cursor)+'.dataset.side'),'tablet');
   }
-  await drag(await rect(title),T);
-  assert.equal(await ev(q(doc)+'.dataset.side'),'tablet',lang+' '+width+' drag to tablet');
-  assert.ok((await rect(doc)).left>=T.left && (await rect(doc)).bottom<=T.bottom,lang+' document fits inside tablet');
-  await drag(await rect(title),{x:P.x,y:Math.round(P.bottom-(P.bottom-P.top)*.35)});
-  assert.equal(await ev(q(doc)+'.dataset.side'),'pc',lang+' '+width+' drag back');
-  await ev(q(move)+'.click()'); assert.equal(await ev(q(doc)+'.dataset.side'),'tablet');
+  const splitAt={x:Math.round(T.left+(T.right-T.left)*.04),y:Math.round(T.top+(P.bottom-T.top)*.53)};
+  await drag(await rect(pc+' '+title),splitAt);
+  assert.equal(await ev(mode+'.dataset.windowSide'),'split',lang+' '+width+' drop across both screens');
+  const pcHalf=await rect(pc+' '+title), tabHalf=await rect(tablet+' '+title);
+  assert.ok(Math.abs(pcHalf.left-tabHalf.left)<1 && Math.abs(pcHalf.top-tabHalf.top)<1,
+    'both monitor clips render the same document at the same coordinates');
+  const grabVisibleX=Math.round(splitAt.x +(tabHalf.right-splitAt.x)*.54);
+  assert.equal(await ev('document.elementFromPoint('+grabVisibleX+','+tabHalf.y+')?.closest("[data-extend-screen]")?.dataset.extendScreen'),'tablet');
+  const target={x:Math.round(T.left+(T.right-T.left)*.14+grabVisibleX-tabHalf.left),y:T.y};
+  await sleep(110);
+  await drag({x:grabVisibleX,y:tabHalf.y},target);
+  assert.equal(await ev(mode+'.dataset.windowSide'),'tablet',lang+' '+width+' drag remaining part to tablet');
+  const rest=await rect(tablet+' '+title);
+  await drag({x:Math.round(Math.min(rest.right-8,T.right-12)),y:rest.y},{x:P.x,y:Math.round(P.bottom-(P.bottom-P.top)*.35)});
+  assert.equal(await ev(mode+'.dataset.windowSide'),'pc',lang+' '+width+' drag back');
+  await ev(q(move)+'.click()'); assert.equal(await ev(mode+'.dataset.windowSide'),'tablet');
   const off = await rect(toggle);
   const offHit = await ev('document.elementFromPoint('+off.x+','+off.y+')?.outerHTML.slice(0,260)');
   assert.match(offHit || '', /om-extend-toggle/);
   await sleep(350);
   await tap(off);
   await until(mode+'.dataset.enabled==="false"');
-  assert.equal(await ev(q(doc)+'.dataset.side'),'pc');
+  assert.equal(await ev(mode+'.dataset.windowSide'),'pc');
   assert.equal(await ev(q('.om-extend-android')+'.hidden'),false);
   assert.equal(await ev(q(move)+'.disabled'),true);
-  console.log((lang||'ko')+' '+width+'px: turn on, transfer and return window, reset PASS');
+  console.log((lang||'ko')+' '+width+'px: turn on, transfer and return window, split & reset PASS');
  }
 
 }

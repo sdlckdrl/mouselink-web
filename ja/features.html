@@ -109,7 +109,7 @@ h1,h2,h3{line-height:1.25;letter-spacing:-.04em}h1{font-size:clamp(2rem,4.8vw,3.
 <link rel="stylesheet" href="/css/official-language-picker.css?v=1">
 <script src="/js/official-language-picker.js?v=1" defer></script>
 <link rel="stylesheet" href="/assets/preview/cursor-mode.css?v=1">
-<link rel="stylesheet" href="/css/second-monitor-demo.css?v=1">
+<link rel="stylesheet" href="/css/second-monitor-demo.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -241,23 +241,21 @@ h1,h2,h3{line-height:1.25;letter-spacing:-.04em}h1{font-size:clamp(2rem,4.8vw,3.
     </article>
     <article class="example om-extend-demo" id="tablet-display" aria-labelledby="tablet-display-title">
       <div class="demo-visual">
-        <div class="om-extend" data-extend-demo data-enabled="false" data-start="サブモニターとして使用" data-stop="サブモニターをオフ" data-to-tablet="ウィンドウをタブレットへ" data-to-pc="ウィンドウをPCへ" data-initial="PCアプリでサブモニターをオンにしてください。" data-connected="接続しました。カーソルや文書ウィンドウをタブレットへ移動してみましょう。" data-pc-cursor="カーソル：PC" data-tablet-cursor="カーソル：タブレット" data-pc-window="文書ウィンドウはPCにあります。" data-tablet-window="文書ウィンドウをタブレットに移動しました。">
+        <div class="om-extend" data-extend-demo data-split="文書ウィンドウが両方の画面にまたがっています。" data-enabled="false" data-start="サブモニターとして使用" data-stop="サブモニターをオフ" data-to-tablet="ウィンドウをタブレットへ" data-to-pc="ウィンドウをPCへ" data-initial="PCアプリでサブモニターをオンにしてください。" data-connected="接続しました。カーソルや文書ウィンドウをタブレットへ移動してみましょう。" data-pc-cursor="カーソル：PC" data-tablet-cursor="カーソル：タブレット" data-pc-window="文書ウィンドウはPCにあります。" data-tablet-window="文書ウィンドウをタブレットに移動しました。">
           <div class="om-extend-stage" aria-describedby="tablet-display-how">
             <div class="om-extend-device">
-              <span>Windows PC</span>
               <div class="om-extend-display" data-extend-screen="pc">
                 <div class="om-extend-win" aria-hidden="true"><div class="om-extend-taskbar"><i></i><i></i><i></i><i></i></div></div>
                 <div class="om-extend-app"><span>OneMouse</span><button type="button" class="om-extend-toggle" aria-pressed="false">サブモニターとして使用</button></div>
+                <div class="om-extend-doc"><button type="button" class="om-extend-titlebar">メモ.docx<i aria-hidden="true">− □</i></button><div class="om-extend-paper" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
               </div>
             </div>
             <div class="om-extend-device">
-              <span>Android</span>
               <div class="om-extend-display" data-extend-screen="tablet">
                 <div class="om-extend-android" aria-hidden="true"><small>▮▮▮ ▰</small><strong>10:08</strong><div class="om-extend-dock"><i>G</i><i>●</i><i>✉</i><i>◉</i></div></div>
                 <div class="om-extend-win" data-extend-windows hidden aria-hidden="true"><div class="om-extend-taskbar"><i></i><i></i><i></i><i></i></div></div>
               </div>
             </div>
-            <div class="om-extend-doc" data-side="pc"><button type="button" class="om-extend-titlebar">メモ.docx<i aria-hidden="true">− □</i></button><div class="om-extend-paper" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
             <svg class="om-extend-cursor" viewBox="0 0 24 30" aria-hidden="true" hidden><path d="M1 1L22 19 13 18.4 17 26 13.6 28 9.3 20.3 3 27Z" fill="#fff" stroke="#142a43" stroke-width="2" stroke-linejoin="round"/></svg>
           </div>
           <div class="om-extend-controls"><button type="button" class="om-extend-move" disabled>ウィンドウをタブレットへ</button><p class="om-extend-status" role="status" aria-atomic="true">PCアプリでサブモニターをオンにしてください。</p></div>
@@ -385,6 +383,6 @@ h1,h2,h3{line-height:1.25;letter-spacing:-.04em}h1{font-size:clamp(2rem,4.8vw,3.
 <script src="/js/preview-android-mount.js?v=1" defer></script>
 <script src="/js/preview-tablet-gesture-mount.js?v=1" defer></script>
 <script src="/js/preview-cursor-mode.js?v=move1" defer></script>
-<script src="/js/second-monitor-demo.js?v=1" defer></script>
+<script src="/js/second-monitor-demo.js?v=2" defer></script>
 </body>
 </html>
