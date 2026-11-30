@@ -41,6 +41,14 @@ async function run(){
   await until("location.pathname==="+JSON.stringify(p)+" && document.readyState==='complete' && !!"+mode);
   await ev(q('.om-extend-stage')+'.scrollIntoView({block:"center",behavior:"instant"})');
   await until(q(doc)+'.hasAttribute("data-positioned")');
+  const capture=async state=>{
+   if(lang||!process.env.OM_EXTEND_QA_DIR)return;
+   const clip=await ev(`(()=>{const r=${q('.om-extend-stage')}.getBoundingClientRect();
+     return {x:r.x+scrollX,y:r.y+scrollY,width:r.width,height:r.height,scale:1}})()`);
+   const {data}=await c('Page.captureScreenshot',{format:'png',clip,captureBeyondViewport:false});
+   fs.writeFileSync(path.join(process.env.OM_EXTEND_QA_DIR,`om-plane-${width}-${state}.png`),Buffer.from(data,'base64'));
+  };
+  await capture('initial');
   let T=await rect(tablet), P=await rect(pc);
   assert.ok(T.left>=P.right&&T.right<=width,lang+' both screens visible');
   assert.equal(await ev(q('.om-extend-android')+'.hidden'),false);
@@ -85,12 +93,26 @@ async function run(){
   const splitAt={x:Math.round(T.left+(T.right-T.left)*.04),y:Math.round(T.top+(P.bottom-T.top)*.53)};
   await drag(await rect(pc+' '+title),splitAt);
   assert.equal(await ev(mode+'.dataset.windowSide'),'split',lang+' '+width+' drop across both screens');
-  const pcHalf=await rect(pc+' '+title), tabHalf=await rect(tablet+' '+title);
-  assert.ok(Math.abs(pcHalf.left-tabHalf.left)<1,
-    'both monitor clips render the same document at the same horizontal coordinate');
-  const slopes=await ev('[...document.querySelectorAll("#tablet-display .om-extend-doc")].map(el=>new DOMMatrix(getComputedStyle(el).transform).b)');
-  assert.ok(Math.abs(slopes[0])>.003 && Math.abs(slopes[1]-slopes[0])>.01,
-    'each window fragment follows the angle of its photographed display');
+  await capture('split');
+  T=await rect(tablet); P=await rect(pc);
+  const tabHalf=await rect(tablet+' '+title);
+  for(const side of [pc,tablet]){
+   const aligned=await ev(`(()=>{
+    const screen=${q(side)}, scene=screen.querySelector('.om-extend-scene');
+    const m=new DOMMatrix(getComputedStyle(scene).transform);
+    const corners=getComputedStyle(screen).clipPath.match(/[-.0-9]+%/g).map(parseFloat);
+    const w=screen.getBoundingClientRect().width,h=screen.getBoundingClientRect().height;
+    const projected=[[0,0],[w,0],[w,h],[0,h]].every(([x,y],i)=>{
+     const p=m.transformPoint({x,y});
+     return Math.hypot(p.x/p.w-w*corners[2*i]/100,p.y/p.w-h*corners[2*i+1]/100)<.2;
+    });
+    return projected && !!scene.querySelector('.om-extend-doc .om-extend-titlebar')
+     && !!scene.querySelector('.om-extend-taskbar i')
+     && !!scene.querySelector(screen.dataset.extendScreen==='pc'?'.om-extend-app button':'.om-extend-android .om-extend-dock i')
+     && ['.om-extend-doc','.om-extend-taskbar'].every(s=>getComputedStyle(scene.querySelector(s)).transform==='none');
+   })()`);
+   assert.ok(aligned,'document, app and icons share the projection of all four glass corners');
+  }
   const grabVisibleX=Math.round(splitAt.x +(tabHalf.right-splitAt.x)*.54);
   assert.equal(await ev('document.elementFromPoint('+grabVisibleX+','+tabHalf.y+')?.closest("[data-extend-screen]")?.dataset.extendScreen'),'tablet');
   const target={x:Math.round(T.left+(T.right-T.left)*.14+grabVisibleX-tabHalf.left),y:T.y};

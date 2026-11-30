@@ -2,12 +2,12 @@
 .om-extend{display:grid;gap:.55rem;padding:0 0 .6rem;border:1px solid #cddedc;border-radius:.8rem;color:#183f49;background:#f2f8f6;min-width:0;overflow:hidden}
 .om-extend-stage{position:relative;aspect-ratio:3/2;touch-action:pan-y;isolation:isolate;overflow:hidden;user-select:none;background:#b68e6c url('/assets/preview/android-tablet-gesture-desk.webp') center/100% 100% no-repeat}
 .om-extend-display{position:absolute;overflow:hidden;text-align:left}
-[data-extend-screen=pc]{inset:9.68% 44.73% 41.8% 8.76%;clip-path:polygon(.45% 9.5%,100% 0,99.2% 100%,0 93.8%)}
-[data-extend-screen=tablet]{inset:36.14% 3.65% 22.94% 55.72%;clip-path:polygon(8.6% .4%,100% 0,92.8% 100%,0 88.2%);background:#173661}
+/* Only the glass is clipped. All UI layers share one projection inside it. */
+.om-extend-scene{position:absolute;inset:0;overflow:hidden;transform-origin:0 0}
 .om-extend-win,.om-extend-android{position:absolute;inset:0;overflow:hidden}
-[data-extend-windows]{background:#1669ca url('/assets/preview/android-tablet-gesture-desk.webp') 17.3% 25.1%/221% 255% no-repeat}
-.om-extend-taskbar{position:absolute;inset:auto 0 0;display:flex;justify-content:center;gap:4px;align-items:center;height:11%;min-height:8px;background:#d9edffee;transform-origin:right bottom;transform:skewY(2.25deg)}
-[data-extend-screen=tablet] .om-extend-taskbar{transform:skewY(4.8deg);height:12%;padding-right:7%}
+.om-extend-win{background:radial-gradient(ellipse at 74% 63%,#0a95fe 1%,transparent 53%),radial-gradient(ellipse at 86% 87%,#0849ad 24%,transparent 25%),radial-gradient(ellipse at 85% 93%,#0659cd 37%,transparent 38%),linear-gradient(140deg,#17427c,#147ee6 66%,#08316d)}
+.om-extend-taskbar{position:absolute;inset:auto 0 0;display:flex;justify-content:center;gap:4px;align-items:center;height:11%;min-height:8px;background:#d9edffee}
+[data-extend-screen=tablet] .om-extend-taskbar{height:12%}
 .om-extend-taskbar i{width:6px;height:6px;border-radius:1px;background:#3676d5}
 .om-extend-taskbar i:first-child{border-radius:0;background:conic-gradient(#23a3ec 25%,#126bd0 0 50%,#289fee 0 75%,#1578d6 0)}
 .om-extend-taskbar i:nth-child(2){background:#e4a43f}.om-extend-taskbar i:nth-child(3){background:#258f9a}
@@ -20,7 +20,7 @@
 .om-extend-dock i:nth-child(3){color:#bd515e;background:#fff0f2}.om-extend-dock i:nth-child(4){color:#275e4c;background:#ccf4df}
 .om-extend-android::before{content:"G";position:absolute;inset:auto 24% 11% 19%;height:11%;border-radius:20px;background:#f8f7f1;color:#346cb4;text-indent:9%;font:700 clamp(6px,1.4vw,10px)/1.4 system-ui,sans-serif}
 .om-extend-android::after{content:"";position:absolute;bottom:4%;left:39%;right:44%;height:2px;border-radius:5px;background:#28354f}
-.om-extend-app{position:absolute;left:10%;right:9%;top:13%;z-index:2;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px;align-items:center;background:#102239f5;border:1px solid #769eb3a8;border-radius:5px;padding:3px 4px 3px 6px;box-shadow:0 2px 8px #03132252;transform:skewY(-2.6deg)}
+.om-extend-app{position:absolute;left:10%;right:9%;top:13%;z-index:2;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px;align-items:center;background:#102239f5;border:1px solid #769eb3a8;border-radius:5px;padding:3px 4px 3px 6px;box-shadow:0 2px 8px #03132252}
 .om-extend-app span{white-space:nowrap;color:#e9f5ff;font:700 clamp(7px,1.8vw,12px)/1.1 system-ui,sans-serif}
 .om-extend-toggle,.om-extend-move{border:1px solid #67b1a4;border-radius:5px;background:#b7f5e4;color:#102c29;font:700 .72rem/1.18 system-ui,sans-serif;cursor:pointer;touch-action:manipulation}
 .om-extend-toggle{min-height:26px;padding:2px 3px;text-wrap:balance;font-size:clamp(7.5px,1.5vw,11px)}

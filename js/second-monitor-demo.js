@@ -8,6 +8,25 @@
     const move = q('.om-extend-move'), status = q('.om-extend-status'), cursor = q('.om-extend-cursor'), copy = root.dataset;
     tablet.append(tabDoc);
     const screens = {pc,tablet}, docs = {pc:pcDoc,tablet:tabDoc};
+    // Four corners of the active glass, as fractions of the desk photo.
+    const glass = {
+      pc:[[.0897,.1429],[.5527,.0968],[.5490,.5820],[.0876,.5519]],
+      tablet:[[.5922,.3630],[.9635,.3614],[.9342,.7706],[.5572,.7222]]
+    };
+    const scenes = {};
+    for(const [side,screen] of Object.entries(screens)){
+      const corners=glass[side];
+      const xs=corners.map(p=>p[0]), ys=corners.map(p=>p[1]);
+      const x=Math.min(...xs),y=Math.min(...ys),w=Math.max(...xs)-x,h=Math.max(...ys)-y;
+      const local=corners.map(([a,b])=>[(a-x)/w,(b-y)/h]);
+      Object.assign(screen.style,{left:x*100+'%',top:y*100+'%',width:w*100+'%',height:h*100+'%',
+        clipPath:'polygon('+local.map(([a,b])=>a*100+'% '+b*100+'%').join(',')+')'});
+      const scene=document.createElement('div');
+      scene.className='om-extend-scene';
+      scene.append(...screen.children);
+      screen.append(scene);
+      scenes[side]={scene,local};
+    }
     const titles = Object.fromEntries(Object.entries(docs).map(([side,doc])=>[side,doc.querySelector('.om-extend-titlebar')]));
     let enabled=false, cursorSide='pc', docSide='pc', owner='pc', drag=null, position=null, width=0;
     const activeSides=()=>enabled?['pc','tablet']:['pc'];
@@ -29,49 +48,64 @@
         if(!drag)note(side==='pc'?copy.pcCursor:copy.tabletCursor);
       }
     }
-    const planes={pc:.037,tablet:.069};
     const projection={};
     const clamp=(value,min,max)=>Math.min(max,Math.max(min,value));
+    function calibrate(side){
+      const s=rect(screens[side]), {scene,local}=scenes[side], {width:w,height:h}=s;
+      const [[x0,y0],[x1,y1],[x2,y2],[x3,y3]]=local;
+      const dx1=x1-x2,dx2=x3-x2,dy1=y1-y2,dy2=y3-y2,
+        dx3=x0-x1+x2-x3,dy3=y0-y1+y2-y3,det=dx1*dy2-dx2*dy1;
+      const g=(dx3*dy2-dx2*dy3)/det,k=(dx1*dy3-dx3*dy1)/det;
+      const a=x1-x0+g*x1,b=x3-x0+k*x3,c=y1-y0+g*y1,d=y3-y0+k*y3;
+      const m=new DOMMatrix([a,c*h/w,0,g/w,b*w/h,d,0,k/h,0,0,1,0,x0*w,y0*h,0,1]);
+      const inv=m.inverse();
+      const map=(matrix,x,y)=>{
+        const p=matrix.transformPoint({x,y});
+        return [p.x/p.w,p.y/p.w];
+      };
+      scene.style.transform=m.toString();
+      return {
+        toScreen:(x,y)=>{const [u,v]=map(m,x,y);return [u+s.left,v+s.top];},
+        fromScreen:(x,y)=>map(inv,x-s.left,y-s.top)
+      };
+    }
+    const docWidth=()=>Math.round(Math.min(rect(pc).width*.65,rect(tablet).width*.77));
     function draw() {
       const r=rect(stage);
       if(!r.width||!r.height||!position)return;
-      width=Math.round(Math.min(rect(pc).width*.65,rect(tablet).width*.77));
+      width=docWidth();
       const left=r.left+position.x*r.width, top=r.top+position.y*r.height;
       const seam=(rect(pc).right+rect(tablet).left)/2;
-      // Align each fragment with its photographed screen, sharing a reference
-      // point at the bezel so the two copies are still recognizably one window.
+      // Anchor both copies at the same point along the titlebar. Only the
+      // photographed glass on each side can show its portion of the window.
       const pivot=clamp(seam-left,0,width);
-      for(const [side,doc] of Object.entries(docs)) {
-        const s=rect(screens[side]);
-        const slope=planes[side];
-        projection[side]={pivot,slope};
+      for(const [side,doc] of Object.entries(docs)){
+        const p=calibrate(side);
+        const [x,y]=p.fromScreen(left+pivot,top);
+        projection[side]={...p,x:x-pivot,y};
         doc.style.width=width+'px';
-        doc.style.left=(left-s.left)+'px';
-        doc.style.top=(top-s.top)+'px';
-        doc.style.transformOrigin=pivot+'px 0';
-        doc.style.transform='matrix(1,'+slope+',0,1,0,0)';
+        doc.style.left=(x-pivot)+'px';
+        doc.style.top=y+'px';
         doc.dataset.positioned='';
       }
     }
     function park(side){
       const s=rect(screens[side]), r=rect(stage);
       if(!r.width||!r.height)return;
+      calibrate('pc');
       const a=rect(q('.om-extend-app'));
-      const w=Math.round(Math.min(rect(pc).width*.65,rect(tablet).width*.77));
       const top=side==='pc'?Math.max(a.bottom+3,s.top+s.height*.46):s.top+s.height*.25;
-      position={x:(s.left+s.width*.49-w*.5-r.left)/r.width,y:(top-r.top)/r.height};
+      position={x:(s.left+s.width*.49-docWidth()*.5-r.left)/r.width,y:(top-r.top)/r.height};
       draw();
     }
     function visibleTitle() {
-      const r=rect(stage);
-      const x=r.left+position.x*r.width, y=r.top+position.y*r.height+titles.pc.offsetHeight*.55;
       const n={pc:0,tablet:0};
-      // Sample across the shared titlebar against the true polygon-shaped screens.
-      for(let i=0;i<32;i++){
-        const local=width*(i+.5)/32;
-        for(const s of activeSides()){
-          const p=projection[s];
-          if(p&&sideAt(x+local,y+(local-p.pivot)*p.slope)===s)n[s]++;
+      for(const side of activeSides()){
+        const p=projection[side];
+        if(!p)continue;
+        for(let i=0;i<32;i++){
+          const [x,y]=p.toScreen(p.x+width*(i+.5)/32,p.y+titles[side].offsetHeight*.55);
+          if(sideAt(x,y)===side)n[side]++;
         }
       }
       return n;
@@ -110,7 +144,7 @@
     });
     function follow(e) {
       const r=rect(stage);
-      position={x:(e.clientX-r.left-drag.fx*width)/r.width,y:(e.clientY-r.top-drag.dy)/r.height};
+      position={x:drag.previous.x+(e.clientX-drag.startX)/r.width,y:drag.previous.y+(e.clientY-drag.startY)/r.height};
       draw();
     }
     stage.addEventListener('pointermove',(e)=>{
@@ -131,8 +165,7 @@
     for(const [side,title] of Object.entries(titles)){
       title.addEventListener('pointerdown',(e)=>{
         if(!e.isPrimary||e.button!==0||drag||(!enabled&&side==='tablet'))return;
-        const d=rect(docs[side]);
-        drag={id:e.pointerId,previous:{...position},fx:(e.clientX-d.left)/d.width,dy:e.clientY-rect(stage).top-position.y*rect(stage).height};
+        drag={id:e.pointerId,previous:{...position},startX:e.clientX,startY:e.clientY};
         title.setPointerCapture(e.pointerId);
       });
       const end=(e)=>{
