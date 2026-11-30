@@ -1,0 +1,47 @@
+/* Auxiliary-display demo: both desktops are local illustrations, not remote sessions. */
+.om-extend{--night:#111b2b;--screen-border:#101828;--aqua:#93fce3;display:grid;gap:.55rem;padding:clamp(8px,2.2vw,16px);border-radius:15px;color:#e9f5ff;background:linear-gradient(156deg,#263b54,#131d2c 60%,#202b3c);min-width:0}
+.om-extend-stage{display:grid;grid-template-columns:1.55fr 1fr;align-items:end;gap:clamp(5px,1.6vw,12px);position:relative;touch-action:pan-y;padding:4px 0 12px;isolation:isolate}
+.om-extend-device{display:grid;gap:5px;min-width:0;align-self:end;text-align:center}
+.om-extend-device>span{font:650 .7rem/1.3 system-ui,sans-serif;color:#e2ebf4}
+.om-extend-display{position:relative;border:clamp(3px,.8vw,6px) solid var(--screen-border);overflow:hidden;aspect-ratio:1.54;border-radius:8px;box-shadow:0 4px 12px #060e19a8;background:#153661}
+.om-extend-device:first-child .om-extend-display{aspect-ratio:1.47}
+.om-extend-device:first-child::after{content:"";width:27%;height:3px;border-radius:50%;background:#627a94;margin:auto;box-shadow:0 -4px 0 -1px #65788e;position:absolute;bottom:5px;left:17%}
+.om-extend-win,.om-extend-android{position:absolute;inset:0;overflow:hidden}
+.om-extend-win{background:radial-gradient(ellipse at 88% 21%,#a077f7 0%,transparent 42%),radial-gradient(ellipse at 42% 105%,#3498f9 0%,transparent 60%),linear-gradient(145deg,#142e63 8%,#245dcc 64%,#182853)}
+.om-extend-win::before{content:"";position:absolute;width:86%;height:89%;top:3%;left:12%;border-radius:59% 32% 46% 48%;border:6px solid #a8dcff71;transform:rotate(-23deg) skew(-12deg);box-shadow:inset 0 -12px 28px #050f5355,0 0 22px #9ee6fa50}
+.om-extend-taskbar{position:absolute;inset:auto 0 0;display:flex;justify-content:center;gap:4px;align-items:center;height:12%;min-height:8px;background:#d9edffeb}
+.om-extend-taskbar i{width:6px;height:6px;border-radius:1px;background:#3676d5}
+.om-extend-taskbar i:first-child{border-radius:0;background:conic-gradient(#23a3ec 25%,#126bd0 0 50%,#289fee 0 75%,#1578d6 0)}
+.om-extend-taskbar i:nth-child(2){background:#e4a43f}.om-extend-taskbar i:nth-child(3){background:#3bafa4}
+.om-extend-android{color:#19283e;background:radial-gradient(ellipse at 65% 70%,#fa9e80 5%,#f5d2a5 39%,transparent 40%),radial-gradient(ellipse at 13% 23%,#bde1e4 0 33%,transparent 34%),linear-gradient(145deg,#dcebd5,#d2d8fb 80%)}
+.om-extend-android small{position:absolute;top:4%;right:5%;font:700 clamp(6px,1.45vw,11px)/1 system-ui,sans-serif}
+.om-extend-android strong{position:absolute;top:19%;left:10%;font:650 clamp(12px,4vw,32px)/1 system-ui,sans-serif;letter-spacing:-.06em}
+.om-extend-dock{position:absolute;inset:auto 10% 15%;display:flex;justify-content:center;gap:8%;align-items:center}
+.om-extend-dock i{display:grid;place-items:center;width:16%;aspect-ratio:1;background:#fff;border-radius:34%;font:700 clamp(5px,1.55vw,12px)/1 system-ui,sans-serif;box-shadow:0 1px 2px #3827594d;color:#2566d0}
+.om-extend-dock i:nth-child(2){color:#fff;background:conic-gradient(#e84b4b 33%,#f7c447 0 67%,#279968 0);text-shadow:0 0 4px #073e85}
+.om-extend-dock i:nth-child(3){color:#bd515e;background:#fff0f2}.om-extend-dock i:nth-child(4){color:#275e4c;background:#ccf4df}
+.om-extend-android::after{content:"";position:absolute;bottom:4%;left:40%;right:40%;height:2px;border-radius:5px;background:#28354f}
+.om-extend-app{position:absolute;left:5%;right:5%;top:7%;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px;align-items:center;text-align:left;background:#102239ee;border:1px solid #769eb388;border-radius:5px;padding:3px 4px 3px 6px}
+.om-extend-app span{color:#e9f5ff;font:700 clamp(8px,1.55vw,12px)/1.1 system-ui,sans-serif}
+.om-extend-toggle,.om-extend-move{border:1px solid #7bd3bf;border-radius:5px;background:#a2f6df;color:#102c29;font:700 .72rem/1.18 system-ui,sans-serif;cursor:pointer;touch-action:manipulation}
+.om-extend-toggle{min-height:29px;max-width:100%;font-size:clamp(8px,1.75vw,11px);padding:2px 5px;text-wrap:balance}
+.om-extend-toggle[aria-pressed=true]{background:#203a50;color:#defaf4}
+.om-extend-move{background:#243c51;color:#e5fff9;min-height:44px;padding:5px 8px}
+.om-extend :is(button,[tabindex]):focus-visible{outline:2px solid #fff;outline-offset:2px}
+.om-extend-doc{position:absolute;z-index:3;display:grid;background:#f6f9fe;color:#23324d;border:1px solid #31486b;border-radius:5px;box-shadow:0 4px 12px #0c152e73;overflow:hidden;box-sizing:border-box;text-align:left;user-select:none}
+.om-extend-titlebar{display:flex;align-items:center;justify-content:space-between;gap:4px;min-height:22px;color:#182e58;background:#dbe9fd;border:0;border-bottom:1px solid #c1d2e8;padding:2px 5px;font:700 clamp(7px,1.5vw,11px)/1.16 system-ui,sans-serif;text-align:left;cursor:grab;touch-action:none}
+.om-extend-titlebar:active{cursor:grabbing}
+.om-extend-titlebar i{font-style:normal;letter-spacing:.1em}
+.om-extend-paper{display:grid;gap:3px;padding:5px 8px 7px}
+.om-extend-paper i{height:2px;border-radius:2px;background:#a8b9d4}
+.om-extend-paper i:first-child{width:50%;height:3px;background:#3b71d1}.om-extend-paper i:nth-child(3){width:78%}.om-extend-paper i:last-child{width:58%}
+.om-extend-cursor{position:absolute;width:16px;height:21px;z-index:4;pointer-events:none;transform:translate(-1px,-1px);filter:drop-shadow(0 1px 1px #0008)}
+.om-extend [hidden]{display:none!important}
+.om-extend[data-enabled=true] .om-extend-device:nth-child(2) .om-extend-display{border-color:#4a948d}
+.om-extend-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .6rem}
+.om-extend-status{flex:1 1 135px;margin:0;color:#d5e8f6;font-size:.76rem;line-height:1.4}
+.om-extend .om-extend-move:disabled{opacity:.55;cursor:default}
+.om-extend-demo .demo-how{margin:.5rem 0 0}
+@media(pointer:coarse){.om-extend-titlebar{min-height:28px}.om-extend-toggle{min-height:33px}}
+@media(pointer:fine){.om-extend[data-tracking=true] .om-extend-stage,.om-extend[data-tracking=true] .om-extend-titlebar{cursor:none}}
+@media(max-width:390px){.om-extend-app{left:3%;right:3%;padding-left:3px}.om-extend-paper{gap:2px;padding:4px 6px}.om-extend-device>span{font-size:.62rem}}

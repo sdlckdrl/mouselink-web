@@ -91,6 +91,7 @@ h1,h2,h3{line-height:1.25;letter-spacing:-.04em}h1{font-size:clamp(2rem,4.8vw,3.
 <link rel="stylesheet" href="/assets/preview/tablet-gesture-demo.css?v=cursor2">
 <link rel="stylesheet" href="/assets/preview/layout-demo.css?v=native1">
 <link rel="stylesheet" href="/assets/preview/cursor-mode.css?v=1">
+<link rel="stylesheet" href="/css/second-monitor-demo.css?v=1">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 이동</a>
@@ -218,6 +219,38 @@ h1,h2,h3{line-height:1.25;letter-spacing:-.04em}h1{font-size:clamp(2rem,4.8vw,3.
         <div class="example-actions"><a href="#mouse-gestures">제스처 사용법</a></div>
       </div>
     </article>
+    <article class="example om-extend-demo" id="tablet-display" aria-labelledby="tablet-display-title">
+      <div class="demo-visual">
+        <div class="om-extend" data-extend-demo data-enabled="false" data-start="보조 모니터 사용" data-stop="보조 모니터 끄기" data-to-tablet="창을 태블릿으로" data-to-pc="창을 PC로" data-initial="PC 앱에서 보조 모니터를 켜 보세요." data-connected="연결됐어요. 커서나 문서 창을 태블릿 쪽으로 옮겨 보세요." data-pc-cursor="커서: PC" data-tablet-cursor="커서: 태블릿" data-pc-window="문서 창이 PC에 있어요." data-tablet-window="문서 창이 태블릿으로 옮겨졌어요.">
+          <div class="om-extend-stage" aria-describedby="tablet-display-how">
+            <div class="om-extend-device">
+              <span>Windows PC</span>
+              <div class="om-extend-display" data-extend-screen="pc">
+                <div class="om-extend-win" aria-hidden="true"><div class="om-extend-taskbar"><i></i><i></i><i></i><i></i></div></div>
+                <div class="om-extend-app"><span>OneMouse</span><button type="button" class="om-extend-toggle" aria-pressed="false">보조 모니터 사용</button></div>
+              </div>
+            </div>
+            <div class="om-extend-device">
+              <span>Android</span>
+              <div class="om-extend-display" data-extend-screen="tablet">
+                <div class="om-extend-android" aria-hidden="true"><small>▮▮▮ ▰</small><strong>10:08</strong><div class="om-extend-dock"><i>G</i><i>●</i><i>✉</i><i>◉</i></div></div>
+                <div class="om-extend-win" data-extend-windows hidden aria-hidden="true"><div class="om-extend-taskbar"><i></i><i></i><i></i><i></i></div></div>
+              </div>
+            </div>
+            <div class="om-extend-doc" data-side="pc"><button type="button" class="om-extend-titlebar">문서.docx<i aria-hidden="true">− □</i></button><div class="om-extend-paper" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+            <svg class="om-extend-cursor" viewBox="0 0 24 30" aria-hidden="true" hidden><path d="M1 1L22 19 13 18.4 17 26 13.6 28 9.3 20.3 3 27Z" fill="#fff" stroke="#142a43" stroke-width="2" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="om-extend-controls"><button type="button" class="om-extend-move" disabled>창을 태블릿으로</button><p class="om-extend-status" role="status" aria-atomic="true">PC 앱에서 보조 모니터를 켜 보세요.</p></div>
+        </div>
+        <p class="demo-how" id="tablet-display-how">PC 화면에서 버튼을 누르고 문서 창의 제목줄을 옆 화면으로 끌어 보세요.</p>
+      </div>
+      <div class="example-copy">
+        <p class="demo-app-tag">브라우저 체험 · Windows → Android</p>
+        <h3 id="tablet-display-title">놀고 있는 태블릿, 두 번째 모니터로</h3>
+        <p>컴퓨터에서는 문서를 편집하고, 태블릿에는 참고 자료를 띄워 보세요. 같은 화면을 복제하는 대신 창을 놓을 자리가 하나 더 생겨요.</p>
+        <div class="example-actions"><a href="/guide#auxiliary-monitor">보조 모니터 연결 방법</a></div>
+      </div>
+    </article>
   </div>
 </section>
 <section class="layout overview" aria-labelledby="feature-jump">
@@ -337,5 +370,6 @@ h1,h2,h3{line-height:1.25;letter-spacing:-.04em}h1{font-size:clamp(2rem,4.8vw,3.
 <script src="/js/preview-tablet-gesture-mount.js?v=1" defer></script>
 <script src="/js/preview-layout-demo.js?v=magnet2" defer></script>
 <script src="/js/preview-cursor-mode.js?v=move1" defer></script>
+<script src="/js/second-monitor-demo.js?v=1" defer></script>
 </body>
 </html>

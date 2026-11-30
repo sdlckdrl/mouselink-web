@@ -1,0 +1,102 @@
+'use strict';
+// Run with Node 22+ and Chrome; covers the actual localized feature pages.
+const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),os=require('node:os'),assert=require('node:assert/strict'),{spawn}=require('node:child_process');
+const root=path.resolve(__dirname,'..');
+const profile=fs.mkdtempSync(path.join(os.tmpdir(),'om-extend-qa-')),sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css','.webp':'image/webp','.svg':'image/svg+xml','.png':'image/png','.json':'application/json'};
+const server=http.createServer((req,res)=>{
+ try{
+  let pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
+  let file=path.resolve(root,'.'+pathname);if(!file.startsWith(root+path.sep))throw Error('invalid path');
+  const b=fs.readFileSync(file);res.writeHead(200,{'content-type':types[path.extname(file)]||'application/octet-stream'}).end(b);
+ }catch{res.writeHead(404).end();}
+});
+let chrome,ws;
+function pipe(ws){
+ let serial=0;const outstanding=new Map();ws.onmessage=e=>{const m=JSON.parse(e.data);if(m.id&&outstanding.has(m.id)){const [resolve,reject]=outstanding.get(m.id);outstanding.delete(m.id);m.error?reject(Error(m.error.message)):resolve(m.result);}};
+ return (method,params={})=>new Promise((resolve,reject)=>{const id=++serial;outstanding.set(id,[resolve,reject]);ws.send(JSON.stringify({id,method,params}));});
+}
+async function run(){
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ const executable=process.env.CHROME_PATH||(process.platform==='win32'?'C:/Program Files/Google/Chrome/Application/chrome.exe':'google-chrome');
+ chrome=spawn(executable,['--headless=new','--disable-gpu','--no-first-run','--disable-background-networking','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore',windowsHide:true});chrome.on('error',e=>console.error(e.message));
+ let port;for(let i=0;i<100&&!port;i++){await sleep(90);try{port=fs.readFileSync(path.join(profile,'DevToolsActivePort'),'utf8').split(/\s/)[0]}catch{}}
+ assert.ok(port,'Chrome failed to start');const tabs=await(await fetch('http://127.0.0.1:'+port+'/json/list')).json();
+ ws=new WebSocket(tabs.find(t=>t.type==='page').webSocketDebuggerUrl);await new Promise((r,j)=>{ws.onopen=r;ws.onerror=j});
+ const c=pipe(ws);await c('Page.enable');await c('Network.enable');await c('Network.setBlockedURLs',{urls:['https://*']});
+ const ev=async expression=>{const o=await c('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(o.exceptionDetails)throw Error(o.exceptionDetails.exception?.description||o.exceptionDetails.text);return o.result.value};
+ const until=async(s)=>{for(let i=0;i<95;i++){if(await ev(s))return;await sleep(65)}throw Error('Timed out waiting for '+s+' at '+await ev('location.href'))};
+
+ const locales=['','en','ja','zh','zh-tw','es','pt-br','de','fr','id'];
+ for(const lang of locales)for (const width of [320,1280]) {
+  const mobile=width===320;
+  const p=(lang?'/'+lang:'')+'/features.html';
+  const q=s=>'document.querySelector('+JSON.stringify('#tablet-display '+s)+')';
+  const rect=async(s)=>await ev('(()=>{const r='+q(s)+'.getBoundingClientRect();return {x:Math.round(r.x+r.width*.5),y:Math.round(r.y+r.height*.55),left:r.left,right:r.right,top:r.top,bottom:r.bottom}})()');
+  const mode=q('[data-extend-demo]');
+  const tablet='[data-extend-screen=tablet]', pc='[data-extend-screen=pc]', doc='.om-extend-doc', title='.om-extend-titlebar', toggle='.om-extend-toggle', move='.om-extend-move', cursor='.om-extend-cursor';
+  await c('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile});
+  await c('Emulation.setTouchEmulationEnabled',{enabled:mobile});
+  await c('Page.navigate',{url:'http://127.0.0.1:'+server.address().port+p+'#tablet-display'});
+  await until("location.pathname==="+JSON.stringify(p)+" && document.readyState==='complete' && !!"+mode);
+  await ev(q('.om-extend-stage')+'.scrollIntoView({block:"center",behavior:"instant"})');
+  let T=await rect(tablet), P=await rect(pc);
+  assert.ok(T.left>=P.right&&T.right<=width,lang+' both screens visible');
+  assert.equal(await ev(q('.om-extend-android')+'.hidden'),false);
+  assert.equal(await ev(q('[data-extend-windows]')+'.hidden'),true);
+  assert.equal(await ev(q(doc)+'.dataset.side'),'pc');
+  let touchId=0;
+  const tap=async({x,y})=>{if(mobile){
+   const id=++touchId;
+   await c('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y,id}]});
+   await sleep(85);
+   await c('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+  }else{
+   await c('Input.dispatchMouseEvent',{type:'mousePressed',x,y,button:'left',buttons:1,clickCount:1});
+   await c('Input.dispatchMouseEvent',{type:'mouseReleased',x,y,button:'left',buttons:0,clickCount:1});
+  }};
+  const drag=async(a,b)=>{
+   const steps=[a,...Array.from({length:7},(_,i)=>({x:Math.round(a.x+(b.x-a.x)*(i+1)/8),y:Math.round(a.y+(b.y-a.y)*(i+1)/8)})),b];
+   if(mobile){
+    const id=++touchId;
+   for(const [i,{x,y}] of steps.entries()) await c('Input.dispatchTouchEvent',{type:i?'touchMove':'touchStart',touchPoints:[{x,y,id}]});
+    await sleep(85);
+   await c('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+   }else{
+    await c('Input.dispatchMouseEvent',{type:'mousePressed',x:a.x,y:a.y,button:'left',buttons:1,clickCount:1});
+    for(const {x,y} of steps.slice(1)) await c('Input.dispatchMouseEvent',{type:'mouseMoved',x,y,button:'left',buttons:1});
+    await c('Input.dispatchMouseEvent',{type:'mouseReleased',x:b.x,y:b.y,button:'left',buttons:0,clickCount:1});
+   }
+  };
+  await tap(await rect(toggle));
+  await until(mode+'.dataset.enabled==="true"');
+  assert.equal(await ev(q('.om-extend-android')+'.hidden'),true);
+  assert.equal(await ev(q('[data-extend-windows]')+'.hidden'),false);
+  if(!mobile){
+   await c('Input.dispatchMouseEvent',{type:'mouseMoved',x:P.x,y:T.y});
+   assert.equal(await ev(q(cursor)+'.dataset.side'),'pc');
+   await c('Input.dispatchMouseEvent',{type:'mouseMoved',x:Math.floor((P.right+T.left)/2),y:T.y});
+   assert.equal(await ev(q(cursor)+'.hidden'),true);
+   await c('Input.dispatchMouseEvent',{type:'mouseMoved',x:T.x,y:T.y});
+   assert.equal(await ev(q(cursor)+'.dataset.side'),'tablet');
+  }
+  await drag(await rect(title),T);
+  assert.equal(await ev(q(doc)+'.dataset.side'),'tablet',lang+' '+width+' drag to tablet');
+  assert.ok((await rect(doc)).left>=T.left && (await rect(doc)).bottom<=T.bottom,lang+' document fits inside tablet');
+  await drag(await rect(title),{x:P.x,y:Math.round(P.bottom-(P.bottom-P.top)*.35)});
+  assert.equal(await ev(q(doc)+'.dataset.side'),'pc',lang+' '+width+' drag back');
+  await ev(q(move)+'.click()'); assert.equal(await ev(q(doc)+'.dataset.side'),'tablet');
+  const off = await rect(toggle);
+  const offHit = await ev('document.elementFromPoint('+off.x+','+off.y+')?.outerHTML.slice(0,260)');
+  assert.match(offHit || '', /om-extend-toggle/);
+  await sleep(350);
+  await tap(off);
+  await until(mode+'.dataset.enabled==="false"');
+  assert.equal(await ev(q(doc)+'.dataset.side'),'pc');
+  assert.equal(await ev(q('.om-extend-android')+'.hidden'),false);
+  assert.equal(await ev(q(move)+'.disabled'),true);
+  console.log((lang||'ko')+' '+width+'px: turn on, transfer and return window, reset PASS');
+ }
+
+}
+run().catch(e=>{console.error(e);process.exitCode=1}).finally(async()=>{ws?.close();chrome?.kill();server.closeAllConnections();server.close();await sleep(300);if(profile.startsWith(path.join(os.tmpdir(),'om-extend-qa-')))try{fs.rmSync(profile,{recursive:true,force:true,maxRetries:2})}catch{}});
