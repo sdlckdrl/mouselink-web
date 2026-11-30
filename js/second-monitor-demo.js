@@ -29,15 +29,27 @@
         if(!drag)note(side==='pc'?copy.pcCursor:copy.tabletCursor);
       }
     }
+    const planes={pc:.037,tablet:.069};
+    const projection={};
+    const clamp=(value,min,max)=>Math.min(max,Math.max(min,value));
     function draw() {
       const r=rect(stage);
       if(!r.width||!r.height||!position)return;
       width=Math.round(Math.min(rect(pc).width*.65,rect(tablet).width*.77));
+      const left=r.left+position.x*r.width, top=r.top+position.y*r.height;
+      const seam=(rect(pc).right+rect(tablet).left)/2;
+      // Align each fragment with its photographed screen, sharing a reference
+      // point at the bezel so the two copies are still recognizably one window.
+      const pivot=clamp(seam-left,0,width);
       for(const [side,doc] of Object.entries(docs)) {
         const s=rect(screens[side]);
+        const slope=planes[side];
+        projection[side]={pivot,slope};
         doc.style.width=width+'px';
-        doc.style.left=(r.left+position.x*r.width-s.left)+'px';
-        doc.style.top=(r.top+position.y*r.height-s.top)+'px';
+        doc.style.left=(left-s.left)+'px';
+        doc.style.top=(top-s.top)+'px';
+        doc.style.transformOrigin=pivot+'px 0';
+        doc.style.transform='matrix(1,'+slope+',0,1,0,0)';
         doc.dataset.positioned='';
       }
     }
@@ -55,7 +67,13 @@
       const x=r.left+position.x*r.width, y=r.top+position.y*r.height+titles.pc.offsetHeight*.55;
       const n={pc:0,tablet:0};
       // Sample across the shared titlebar against the true polygon-shaped screens.
-      for(let i=0;i<32;i++){const s=sideAt(x+width*(i+.5)/32,y);if(s)n[s]++;}
+      for(let i=0;i<32;i++){
+        const local=width*(i+.5)/32;
+        for(const s of activeSides()){
+          const p=projection[s];
+          if(p&&sideAt(x+local,y+(local-p.pivot)*p.slope)===s)n[s]++;
+        }
+      }
       return n;
     }
     function announce() {note(docSide==='split'?copy.split:docSide==='pc'?copy.pcWindow:copy.tabletWindow);}
@@ -114,7 +132,7 @@
       title.addEventListener('pointerdown',(e)=>{
         if(!e.isPrimary||e.button!==0||drag||(!enabled&&side==='tablet'))return;
         const d=rect(docs[side]);
-        drag={id:e.pointerId,previous:{...position},fx:(e.clientX-d.left)/d.width,dy:e.clientY-d.top};
+        drag={id:e.pointerId,previous:{...position},fx:(e.clientX-d.left)/d.width,dy:e.clientY-rect(stage).top-position.y*rect(stage).height};
         title.setPointerCapture(e.pointerId);
       });
       const end=(e)=>{

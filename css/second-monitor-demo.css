@@ -20,7 +20,7 @@
 .om-extend-dock i:nth-child(3){color:#bd515e;background:#fff0f2}.om-extend-dock i:nth-child(4){color:#275e4c;background:#ccf4df}
 .om-extend-android::before{content:"G";position:absolute;inset:auto 24% 11% 19%;height:11%;border-radius:20px;background:#f8f7f1;color:#346cb4;text-indent:9%;font:700 clamp(6px,1.4vw,10px)/1.4 system-ui,sans-serif}
 .om-extend-android::after{content:"";position:absolute;bottom:4%;left:39%;right:44%;height:2px;border-radius:5px;background:#28354f}
-.om-extend-app{position:absolute;left:10%;right:9%;top:13%;z-index:2;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px;align-items:center;background:#102239f5;border:1px solid #769eb3a8;border-radius:5px;padding:3px 4px 3px 6px;box-shadow:0 2px 8px #03132252}
+.om-extend-app{position:absolute;left:10%;right:9%;top:13%;z-index:2;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px;align-items:center;background:#102239f5;border:1px solid #769eb3a8;border-radius:5px;padding:3px 4px 3px 6px;box-shadow:0 2px 8px #03132252;transform:skewY(-2.6deg)}
 .om-extend-app span{white-space:nowrap;color:#e9f5ff;font:700 clamp(7px,1.8vw,12px)/1.1 system-ui,sans-serif}
 .om-extend-toggle,.om-extend-move{border:1px solid #67b1a4;border-radius:5px;background:#b7f5e4;color:#102c29;font:700 .72rem/1.18 system-ui,sans-serif;cursor:pointer;touch-action:manipulation}
 .om-extend-toggle{min-height:26px;padding:2px 3px;text-wrap:balance;font-size:clamp(7.5px,1.5vw,11px)}

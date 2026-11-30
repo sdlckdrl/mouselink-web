@@ -86,8 +86,11 @@ async function run(){
   await drag(await rect(pc+' '+title),splitAt);
   assert.equal(await ev(mode+'.dataset.windowSide'),'split',lang+' '+width+' drop across both screens');
   const pcHalf=await rect(pc+' '+title), tabHalf=await rect(tablet+' '+title);
-  assert.ok(Math.abs(pcHalf.left-tabHalf.left)<1 && Math.abs(pcHalf.top-tabHalf.top)<1,
-    'both monitor clips render the same document at the same coordinates');
+  assert.ok(Math.abs(pcHalf.left-tabHalf.left)<1,
+    'both monitor clips render the same document at the same horizontal coordinate');
+  const slopes=await ev('[...document.querySelectorAll("#tablet-display .om-extend-doc")].map(el=>new DOMMatrix(getComputedStyle(el).transform).b)');
+  assert.ok(Math.abs(slopes[0])>.003 && Math.abs(slopes[1]-slopes[0])>.01,
+    'each window fragment follows the angle of its photographed display');
   const grabVisibleX=Math.round(splitAt.x +(tabHalf.right-splitAt.x)*.54);
   assert.equal(await ev('document.elementFromPoint('+grabVisibleX+','+tabHalf.y+')?.closest("[data-extend-screen]")?.dataset.extendScreen'),'tablet');
   const target={x:Math.round(T.left+(T.right-T.left)*.14+grabVisibleX-tabHalf.left),y:T.y};
@@ -107,6 +110,9 @@ async function run(){
   assert.equal(await ev(mode+'.dataset.windowSide'),'pc');
   assert.equal(await ev(q('.om-extend-android')+'.hidden'),false);
   assert.equal(await ev(q(move)+'.disabled'),true);
+  await ev(q('.example-actions a')+'.click()');
+  await until('location.hash==="#second-monitor-setup" && document.querySelector("#second-monitor-setup").open');
+  assert.equal(await ev('document.querySelectorAll("#second-monitor-setup>.panel>ol>li").length'),3);
   console.log((lang||'ko')+' '+width+'px: turn on, transfer and return window, split & reset PASS');
  }
 
