@@ -207,6 +207,7 @@
   for (const [selector, options] of [
     ['[data-layout-board]', {marker:'[data-layout-cursor]', drag:'[data-layout-device]:not([data-layout-device="pc"])'}],
     ['.om-capture-stage', {start:[.5,.36], mobile:'.om-capture-phone', drag:'.om-capture-source'}],
+    ['.om-extend-stage', {marker:'.om-extend-cursor', start:[.445,.422], drag:'.om-extend-titlebar'}],
     ['.om-file-stage', {start:[.31,.37], drag:'.om-file-file-grid,.om-file-received'}],
     ['.om-android-stage', {start:[.5,.37], mobile:'.om-android-screen-phone'}],
     ['.tg-scene', {marker:'.tg-cursor', start:[.75,.56], direct:'[data-right-button]', arm:'[data-right-button]', eager:'.tg-surface.tg-armed'}],

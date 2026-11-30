@@ -36,15 +36,12 @@
       const side=document.elementFromPoint(x,y)?.closest('[data-extend-screen]')?.dataset.extendScreen;
       return side && (side==='pc' || enabled) ? side : null;
     }
-    function point(x,y,touch=false) {
+    function point(x,y) {
       const r=rect(stage), side=sideAt(x,y);
-      // Keep the simulated pointer on the same display, but above the finger
-      // when there is room. Use the true contact point for hit-testing.
-      const offset=touch&&side&&sideAt(x-13,y-22)===side;
       cursor.hidden=!side;
       if(!side)return;
-      cursor.style.left=x-r.left-(offset?13:0)+'px';
-      cursor.style.top=y-r.top-(offset?22:0)+'px';
+      cursor.style.left=(100*(x-r.left)/r.width)+'%';
+      cursor.style.top=(100*(y-r.top)/r.height)+'%';
       cursor.dataset.side=side;
       if(cursorSide!==side){
         cursorSide=side;
@@ -132,8 +129,8 @@
       // Idle pointers should appear even when the demo initializes offscreen.
       cursorSide=side;
       cursor.dataset.side=side;
-      cursor.style.left=(r.left-bounds.left+r.width*.77)+'px';
-      cursor.style.top=(r.top-bounds.top+r.height*.67)+'px';
+      cursor.style.left=(100*(r.left-bounds.left+r.width*.77)/bounds.width)+'%';
+      cursor.style.top=(100*(r.top-bounds.top+r.height*.67)/bounds.height)+'%';
       cursor.hidden=false;
     }
     function setMode(on) {
@@ -164,14 +161,14 @@
     stage.addEventListener('pointermove',(e)=>{
       if(drag&&e.pointerId!==drag.id)return;
       if(!drag&&e.pointerType==='touch'&&!enabled)return;
-      root.dataset.tracking=String(e.pointerType==='mouse');
+      root.dataset.tracking=String(e.isTrusted&&e.pointerType==='mouse');
       if(drag)follow(e);
-      point(e.clientX,e.clientY,e.pointerType==='touch');
+      point(e.clientX,e.clientY);
     });
     stage.addEventListener('pointerdown',(e)=>{
       if(!enabled||e.target.closest('button'))return;
-      point(e.clientX,e.clientY,e.pointerType==='touch');
-      if(e.pointerType!=='mouse')stage.setPointerCapture(e.pointerId);
+      point(e.clientX,e.clientY);
+      if(e.isTrusted&&e.pointerType!=='mouse')stage.setPointerCapture(e.pointerId);
     });
     stage.addEventListener('pointerleave',(e)=>{
       if(!drag&&e.pointerType==='mouse'){cursor.hidden=true;root.dataset.tracking='false';}
@@ -180,21 +177,21 @@
       title.addEventListener('pointerdown',(e)=>{
         if(!e.isPrimary||e.button!==0||drag||(!enabled&&side==='tablet'))return;
         drag={id:e.pointerId,previous:{...position},startX:e.clientX,startY:e.clientY};
-        title.setPointerCapture(e.pointerId);
-        point(e.clientX,e.clientY,e.pointerType==='touch');
+        if(e.isTrusted)title.setPointerCapture(e.pointerId);
+        point(e.clientX,e.clientY);
       });
       const end=(e)=>{
         if(!drag||e.pointerId!==drag.id)return;
         const previous=drag.previous;
         if(e.type==='pointerup'){
           follow(e);
-          point(e.clientX,e.clientY,e.pointerType==='touch');
+          point(e.clientX,e.clientY);
         }
         drag=null;
         const n=visibleTitle();
         if(e.type!=='pointerup'||Math.max(n.pc,n.tablet)<5){position=previous;draw();}
         else settle(n.pc>0&&n.tablet>0?'split':n.tablet?'tablet':'pc',enabled);
-        if(e.type!=='pointerup'||(e.pointerType==='touch'&&cursor.hidden))parkCursor(owner);
+        if(e.type!=='pointerup'||((!e.isTrusted||e.pointerType==='touch')&&cursor.hidden))parkCursor(owner);
       };
       for(const type of ['pointerup','pointercancel','lostpointercapture'])title.addEventListener(type,end);
       title.addEventListener('keydown',(e)=>{

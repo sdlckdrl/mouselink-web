@@ -61,29 +61,53 @@ async function run(){
   assert.equal(await ev(q('[data-extend-windows]')+'.hidden'),true);
   assert.equal(await ev(mode+'.dataset.windowSide'),'pc');
   let touchId=0;
-  const tap=async({x,y})=>{if(mobile){
-   const id=++touchId;
+  const stageBounds=async()=>await ev(`(()=>{const r=${q('.om-extend-stage')}.getBoundingClientRect();return {left:r.left,top:r.top,width:r.width,height:r.height};})()`);
+  const cursorPoint=async()=>await ev(`(()=>{
+   const el=${q(cursor)},r=el.parentElement.getBoundingClientRect();
+   return {x:r.left+parseFloat(el.style.left)*r.width/100,y:r.top+parseFloat(el.style.top)*r.height/100};
+  })()`);
+  const touchSwipe=async(a,b,hold=false,expectTouchCursor=false)=>{
+   const r=await stageBounds();
+   const dx=(b.x-a.x)/1.25,dy=(b.y-a.y)/1.25;
+   const x=r.left+r.width*.5-dx*.5,y=r.top+r.height*.5-dy*.5,id=++touchId;
    await c('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y,id}]});
-   await sleep(85);
+   if(hold)await sleep(310);
+   for(let i=1;i<=8;i++)await c('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:x+dx*i/8,y:y+dy*i/8,id}]});
+   if(expectTouchCursor)assert.equal(await cursorVisible(),true,'cursor visible during touch drag');
+   await c('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+  };
+  const steer=async target=>{
+   const from=await cursorPoint();
+   if(Math.hypot(target.x-from.x,target.y-from.y)>6.5)await touchSwipe(from,target);
+  };
+  const tap=async({x,y})=>{if(mobile){
+   await steer({x,y});
+   const r=await stageBounds();
+   // Tap away from the button: the virtual pointer, not the contact, clicks it.
+   await c('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:r.left+r.width*.9,y:r.top+r.height*.83,id:++touchId}]});
    await c('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
   }else{
    await c('Input.dispatchMouseEvent',{type:'mousePressed',x,y,button:'left',buttons:1,clickCount:1});
    await c('Input.dispatchMouseEvent',{type:'mouseReleased',x,y,button:'left',buttons:0,clickCount:1});
   }};
   const drag=async(a,b,expectTouchCursor)=>{
-   const steps=[a,...Array.from({length:7},(_,i)=>({x:Math.round(a.x+(b.x-a.x)*(i+1)/8),y:Math.round(a.y+(b.y-a.y)*(i+1)/8)})),b];
    if(mobile){
-    const id=++touchId;
-   for(const [i,{x,y}] of steps.entries()) await c('Input.dispatchTouchEvent',{type:i?'touchMove':'touchStart',touchPoints:[{x,y,id}]});
-    await sleep(85);
-    if(expectTouchCursor)assert.equal(await cursorVisible(),true,'cursor visible during touch drag');
-    await c('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+    await steer(a);
+    await touchSwipe(await cursorPoint(),b,true,expectTouchCursor);
    }else{
+    const steps=[a,...Array.from({length:7},(_,i)=>({x:Math.round(a.x+(b.x-a.x)*(i+1)/8),y:Math.round(a.y+(b.y-a.y)*(i+1)/8)})),b];
     await c('Input.dispatchMouseEvent',{type:'mousePressed',x:a.x,y:a.y,button:'left',buttons:1,clickCount:1});
     for(const {x,y} of steps.slice(1)) await c('Input.dispatchMouseEvent',{type:'mouseMoved',x,y,button:'left',buttons:1});
     await c('Input.dispatchMouseEvent',{type:'mouseReleased',x:b.x,y:b.y,button:'left',buttons:0,clickCount:1});
    }
   };
+  if(mobile){
+   assert.equal(await ev(q('.om-extend-stage')+'.hasAttribute("data-om-trackpad")'),true);
+   const before=await rect(pc+' '+title);
+   await steer({x:before.x,y:before.y});
+   await touchSwipe(await cursorPoint(),{x:before.x+15,y:before.y-10});
+   assert.deepEqual(await rect(pc+' '+title),before,'short gesture over a title moves only the cursor');
+  }
   await tap(await rect(toggle));
   await until(mode+'.dataset.enabled==="true"');
   assert.equal(await ev(q('.om-extend-android')+'.hidden'),true);
