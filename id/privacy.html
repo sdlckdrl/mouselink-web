@@ -76,7 +76,7 @@ html:lang(ko) body{word-break:keep-all}
         <p class="lead">
           OneMouse menghubungkan Windows dengan Android, PC Windows lain, dan Mac. Kebijakan ini mencakup pemasangan melalui LAN/Bluetooth dan penautan akun Google secara opsional, termasuk penanganan data dan izin.
         </p>
-        <p class="policy-date">Tanggal berlaku: 1 September 2026 · Terakhir diperbarui: 10 November 2026</p>
+        <p class="policy-date">Tanggal berlaku: 1 September 2026 · Terakhir diperbarui: 4 Desember 2026</p>
         <p><a class="text-link" href="#google-account">Data akun Google</a> · <a class="text-link" href="#account-deletion">Meminta penghapusan akun dan data</a> · <a class="text-link" href="#standby-weather">Cuaca pada jam siaga</a></p>
       </section>
 
@@ -197,13 +197,16 @@ html:lang(ko) body{word-break:keep-all}
                 Kami menggunakan pengenal akun yang diverifikasi Google (sub) dan alamat email terverifikasi, jika diberikan, untuk mengidentifikasi dan menampilkan akun Anda. Kami tidak menerima kata sandi Google Anda maupun mengakses kontak, pesan email, atau file Google Drive Anda.
               </p>
               <p>
-                Layanan akun menyimpan kunci publik perangkat terdaftar, ID yang berasal dari kunci tersebut, nama dan jenis perangkat, ID perangkat LAN opsional, peran PC (utama/sekunder), waktu pendaftaran dan terakhir terlihat, waktu kedaluwarsa sesi, serta status koneksi. Data ini digunakan untuk menemukan perangkat dalam akun yang sama, memvalidasi koneksi, dan menjaga keamanan. Kunci privat perangkat dan token akses atau token ID Google tidak disimpan di server. Token sesi aplikasi disimpan di server dalam bentuk nilai hash.
+                Untuk menemukan perangkat, memverifikasi koneksi, dan menjaga keamanan, OneMouse menggunakan kunci publik dan ID turunannya, nama dan jenis perangkat, ID LAN opsional, peran PC, waktu pendaftaran dan koneksi terakhir, waktu kedaluwarsa sesi, status daring, serta persetujuan koneksi. Kunci privat tetap berada di perangkat. Layanan lama menyimpan hash token sesi aplikasi.
               </p>
               <p>
-                Google memverifikasi identitas saat login. Cloudflare Workers dan SQLite Durable Objects menyimpan metadata akun dan perangkat serta meneruskan sinyal koneksi. Sinyal SDP/ICE dapat berisi alamat IP dan informasi jaringan lainnya; sinyal diteruskan ke perangkat lain tetapi tidak disimpan dalam basis data akun OneMouse. Penyedia seperti Google dan Cloudflare dapat memproses alamat IP dan metadata jaringan lainnya saat melayani permintaan.
+                Versi aplikasi sebelumnya menggunakan Cloudflare Workers dan SQLite Durable Objects untuk mengelola data akun, perangkat, dan sinyal koneksi. Layanan baru menggunakan Firebase Authentication, Hosting, Cloud Functions, dan Realtime Database dari Google untuk login, pendaftaran perangkat, status daring, dan sinyal koneksi. Firebase Authentication dapat menyimpan profil login yang diberikan Google dan pengenal autentikasi perangkat tertaut. Google dan Cloudflare dapat memproses alamat IP dan data jaringan untuk menyediakan dan melindungi layanan mereka. Permintaan SDK Firebase dapat mencakup pengenal aplikasi dan SDK, data agen pengguna, serta ID pengguna Firebase saat pengguna login. Data akun dikirim ke layanan melalui HTTPS atau WebSocket aman.
               </p>
               <p>
-                Catatan pendaftaran akun dan perangkat dapat tetap tersimpan sampai perangkat dibatalkan pendaftarannya atau akun OneMouse dihapus. Sesi aplikasi berlaku hingga 7 hari, alur login sementara hingga 10 menit, dan tiket koneksi sekali pakai selama 30 detik. Catatan sementara yang kedaluwarsa dapat dibersihkan secara berkala di server; catatan pencegahan penggunaan ulang dan pembatasan laju permintaan juga kedaluwarsa. Menutup aplikasi, memutus koneksi, atau menghapus instalasinya tidak dengan sendirinya menghapus pendaftaran di server.
+                Sinyal koneksi SDP/ICE dapat memuat alamat IP dan informasi jaringan lainnya. Layanan lama meneruskan sinyal tanpa menyimpan isinya di basis data akun. Layanan Firebase menyimpan sinyal sementara di Realtime Database untuk mengirimkannya ke perangkat tujuan. Sinyal berlaku hingga 60 detik. Sinyal dihapus setelah penerimaan dikonfirmasi atau pada pembersihan berikutnya; kedaluwarsa tidak berarti data yang tersimpan langsung dihapus.
+              </p>
+              <p>
+                Catatan akun dan pendaftaran perangkat dapat disimpan sampai pendaftaran perangkat dibatalkan atau akun OneMouse dihapus. Sesi aplikasi berlaku hingga tujuh hari dan alur login sementara hingga sepuluh menit. Tiket koneksi sekali pakai dari layanan lama berlaku selama 30 detik. Catatan login, keamanan, dan pembatasan permintaan yang kedaluwarsa akan dibersihkan. Menutup aplikasi, memutus koneksi, atau menghapus instalasi tidak menghapus pendaftaran di server.
               </p>
               <p>
                 Login saja tidak memulai berbagi layar. Aplikasi memvalidasi perangkat saat ini, sesi, dan tanda tangan untuk permintaan koneksi dari akun yang sama. Koneksi langsung dapat gagal di jaringan tertentu.
@@ -216,10 +219,19 @@ html:lang(ko) body{word-break:keep-all}
                 Di aplikasi Android, pilih <b>Akun Google → Pengelolaan akun → Hapus tautan akun</b> untuk menghapus akun OneMouse, perangkat terdaftar, dan sesi Anda di server. Jika autentikasi ulang diperlukan, logout, login kembali, lalu coba lagi dalam lima menit. Tindakan ini tidak menghapus akun Google ataupun pemasangan LAN/Bluetooth yang sudah ada.
               </p>
               <p>
+                Aplikasi mengirim permintaan penghapusan ke layanan akun yang digunakannya. Untuk meminta penghapusan pada layanan lama dan layanan Firebase, atau menanyakan catatan pemasangan sebelumnya, gunakan alamat email di bawah ini.
+              </p>
+              <p>
                 Jika Anda tidak dapat mengakses aplikasi atau sudah menghapus instalasinya, <a href="mailto:sdlckdrl@gmail.com?subject=OneMouse%20account%20deletion">kirim email ke sdlckdrl@gmail.com untuk meminta penghapusan akun</a>. Sebutkan alamat email Google yang digunakan dengan OneMouse dan nyatakan bahwa Anda meminta penghapusan akun. Kepemilikan akun mungkin perlu diverifikasi. Jangan kirim kata sandi Google atau token login.
               </p>
               <p>
+                Catatan Firebase Authentication yang dapat ditautkan ke akun OneMouse yang dihapus akan dibuang dalam proses penghapusan. Kami dapat menyimpan catatan minimal berisi pengenal akun OneMouse dan waktu penghapusan agar permintaan lama tidak memulihkan akun. Kami juga dapat menyimpan catatan terbatas yang diperlukan untuk menuntaskan penghapusan, mencegah penyalahgunaan, atau memenuhi kewajiban hukum.
+              </p>
+              <p>
                 Logout membatalkan pendaftaran perangkat saat ini dan sesi akunnya; ini berbeda dengan menghapus seluruh akun OneMouse. Jika server tidak dapat dijangkau, mungkin hanya logout lokal yang berhasil dan pendaftaran di server tetap ada. Hapus file yang ditransfer serta riwayat notifikasi lokal secara terpisah di setiap perangkat.
+              </p>
+              <p>
+                Kami mengumumkan perubahan penting terkait privasi di aplikasi atau catatan rilis toko dan memperbarui tanggal revisi pada halaman ini.
               </p>
             </article>
             <article class="lcard" id="standby-weather">

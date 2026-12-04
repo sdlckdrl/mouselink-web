@@ -76,7 +76,7 @@ html:lang(ko) body{word-break:keep-all}
         <p class="lead">
           OneMouse verbindet Windows mit Android, weiteren Windows-PCs und Macs. Diese Erklärung umfasst die bestehende LAN-/Bluetooth-Kopplung und die optionale Verknüpfung eines Google-Kontos einschließlich Datenverarbeitung und Berechtigungen.
         </p>
-        <p class="policy-date">Gültig ab: 1. September 2026 · Zuletzt aktualisiert: 10. November 2026</p>
+        <p class="policy-date">Gültig ab: 1. September 2026 · Zuletzt aktualisiert: 4. Dezember 2026</p>
         <p><a class="text-link" href="#google-account">Google-Kontodaten</a> · <a class="text-link" href="#account-deletion">Konto- und Datenlöschung beantragen</a> · <a class="text-link" href="#standby-weather">Wetteranzeige der Standby-Uhr</a></p>
       </section>
 
@@ -197,13 +197,16 @@ html:lang(ko) body{word-break:keep-all}
                 Zur Identifizierung und Anzeige Ihres Kontos verwenden wir die von Google bestätigte Kontokennung (sub) und, sofern bereitgestellt, die bestätigte E-Mail-Adresse. Wir erhalten weder Ihr Google-Passwort noch Zugriff auf Ihre Kontakte, E-Mails oder Google-Drive-Dateien.
               </p>
               <p>
-                Der Kontodienst speichert für registrierte Geräte öffentliche Schlüssel, daraus abgeleitete IDs, Namen und Typen, optionale LAN-Geräte-IDs, PC-Rollen (Haupt-/Neben-PC), Registrierungszeit und Zeitpunkt der letzten Aktivität, Sitzungsablauf und Verbindungsstatus. Diese Angaben dienen der Geräteerkennung innerhalb desselben Kontos, der Verbindungsprüfung und der Sicherheit. Private Geräteschlüssel sowie Zugriffs- und ID-Tokens von Google werden nicht auf dem Server gespeichert. Sitzungstokens der App werden dort als Hashwerte gespeichert.
+                Zur Geräteerkennung, Verbindungsprüfung und Sicherheit verwendet OneMouse die öffentlichen Schlüssel registrierter Geräte und daraus abgeleitete IDs, ihre Namen und Typen, optionale LAN-IDs, PC-Rollen, Registrierungszeit und Zeitpunkt der letzten Verbindung, Sitzungsablauf, Online-Status und Verbindungsfreigaben. Private Schlüssel bleiben auf den Geräten. Der frühere Dienst speichert Hashwerte der Sitzungstokens der App.
               </p>
               <p>
-                Google prüft die Identität bei der Anmeldung. Cloudflare Workers und SQLite Durable Objects speichern Konto- und Gerätemetadaten und leiten Verbindungssignale weiter. SDP-/ICE-Signale können IP-Adressen und andere Netzwerkinformationen enthalten. Sie werden an das andere Gerät weitergeleitet, aber nicht in der OneMouse-Kontodatenbank gespeichert. Anbieter wie Google und Cloudflare können bei der Bearbeitung von Anfragen IP-Adressen und andere Netzwerkmetadaten verarbeiten.
+                Frühere App-Versionen nutzen Cloudflare Workers und SQLite Durable Objects für Konto- und Gerätedaten sowie die Verbindungssignalisierung. Der neue Dienst nutzt Firebase Authentication, Hosting, Cloud Functions und Realtime Database von Google für Anmeldung, Geräteregistrierung, Online-Status und Signalisierung. Firebase Authentication kann das von Google übermittelte Anmeldeprofil und Authentifizierungskennungen verknüpfter Geräte speichern. Google und Cloudflare können IP-Adressen und Netzwerkdaten verarbeiten, um ihre Dienste bereitzustellen und zu schützen. Anfragen des Firebase SDK können App- und SDK-Kennungen, User-Agent-Daten und bei einer Anmeldung die Firebase-Benutzerkennung enthalten. Kontodaten werden über HTTPS oder sichere WebSockets an den Dienst übertragen.
               </p>
               <p>
-                Konto- und Geräteregistrierungen können erhalten bleiben, bis das Gerät abgemeldet oder das OneMouse-Konto gelöscht wird. App-Sitzungen dauern bis zu 7 Tage, vorübergehende Anmeldevorgänge bis zu 10 Minuten und einmal verwendbare Verbindungstickets 30 Sekunden. Abgelaufene temporäre Einträge können bei der regelmäßigen Serverbereinigung entfernt werden; auch Datensätze zum Schutz vor wiederholter Verwendung und zur Anfragenbegrenzung laufen ab. Das Schließen der App, das Trennen der Verbindung oder die Deinstallation löscht die Registrierungen auf dem Server nicht automatisch.
+                SDP-/ICE-Verbindungssignale können IP-Adressen und weitere Netzwerkdaten enthalten. Der frühere Dienst leitet die Signale weiter, ohne ihren Inhalt in der Kontodatenbank zu speichern. Der Firebase-Dienst legt sie vorübergehend in der Realtime Database ab, um sie dem Zielgerät zuzustellen. Die Signale sind bis zu 60 Sekunden gültig. Sie werden nach Empfangsbestätigung oder bei einer späteren Bereinigung gelöscht; Ablauf bedeutet keine sofortige physische Löschung.
+              </p>
+              <p>
+                Konto- und Geräteregistrierungen können bis zur Abmeldung des Geräts oder zur Löschung des OneMouse-Kontos gespeichert bleiben. App-Sitzungen sind bis zu sieben Tage und vorübergehende Anmeldevorgänge bis zu zehn Minuten gültig. Die Einmal-Verbindungstickets des früheren Dienstes sind 30 Sekunden gültig. Abgelaufene Anmelde-, Sicherheits- und Anfragenbegrenzungsdaten werden zur Bereinigung vorgesehen. Das Schließen, Trennen oder Deinstallieren der App entfernt keine Serverregistrierungen.
               </p>
               <p>
                 Die Anmeldung allein startet keine Bildschirmfreigabe. Bei Verbindungsanfragen innerhalb desselben Kontos prüfen die Apps das aktuelle Gerät, die Sitzung und die Signatur. Direkte Verbindungen können in manchen Netzwerken fehlschlagen.
@@ -216,10 +219,19 @@ html:lang(ko) body{word-break:keep-all}
                 Verwenden Sie in der Android-App <b>Google-Konto → Kontoverwaltung → Kontoverknüpfung löschen</b> um Ihr OneMouse-Konto, die registrierten Geräte und Sitzungen auf dem Server zu löschen. Ist eine erneute Authentifizierung erforderlich, melden Sie sich ab und wieder an und versuchen Sie es innerhalb von fünf Minuten erneut. Dadurch werden weder Ihr Google-Konto noch bestehende LAN-/Bluetooth-Kopplungen gelöscht.
               </p>
               <p>
+                Die App sendet den Löschantrag an den jeweils verwendeten Kontodienst. Wenn Sie die Löschung beim früheren Dienst und bei Firebase beantragen oder Daten aus einer früheren Installation erfragen möchten, verwenden Sie die unten genannte E-Mail-Adresse.
+              </p>
+              <p>
                 Falls Sie keinen Zugriff auf die App haben oder sie deinstalliert haben, <a href="mailto:sdlckdrl@gmail.com?subject=OneMouse%20account%20deletion">beantragen Sie die Kontolöschung per E-Mail an sdlckdrl@gmail.com</a>. Geben Sie die mit OneMouse verwendete Google-E-Mail-Adresse an und erklären Sie, dass Sie die Kontolöschung beantragen. Möglicherweise muss die Kontoinhaberschaft geprüft werden. Senden Sie weder Ihr Google-Passwort noch Anmeldetokens.
               </p>
               <p>
+                Firebase-Authentication-Einträge, die sich dem gelöschten OneMouse-Konto zuordnen lassen, werden im Zuge der Löschung entfernt. Ein minimaler Eintrag aus OneMouse-Kontokennung und Löschzeitpunkt kann zurückbehalten werden, damit alte Anfragen das gelöschte Konto nicht wiederherstellen. Begrenzte Daten können außerdem so lange aufbewahrt werden, wie sie zum Abschluss der Löschung, zur Missbrauchsabwehr oder zur Erfüllung gesetzlicher Pflichten erforderlich sind.
+              </p>
+              <p>
                 Beim Abmelden werden die Registrierung des aktuellen Geräts und dessen Kontositzungen aufgehoben; das ist nicht gleichbedeutend mit dem Löschen des gesamten OneMouse-Kontos. Ist der Server nicht erreichbar, kann möglicherweise nur die lokale Abmeldung abgeschlossen werden und die Serverregistrierung bestehen bleiben. Übertragene Dateien und den lokalen Benachrichtigungsverlauf müssen Sie auf jedem Gerät separat löschen.
+              </p>
+              <p>
+                Wesentliche Änderungen zum Datenschutz teilen wir in der App oder in den Aktualisierungshinweisen des Stores mit und aktualisieren das Datum auf dieser Seite.
               </p>
             </article>
             <article class="lcard" id="standby-weather">

@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://onemouse.pages.dev/privacy</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -80,7 +80,7 @@
   </url>
   <url>
     <loc>https://onemouse.pages.dev/en/privacy</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://onemouse.pages.dev/es/privacy</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -176,7 +176,7 @@
   </url>
   <url>
     <loc>https://onemouse.pages.dev/ja/privacy</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -224,7 +224,7 @@
   </url>
   <url>
     <loc>https://onemouse.pages.dev/zh/privacy</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -339,7 +339,7 @@
   <url><loc>https://onemouse.pages.dev/pt-br/compatibility</loc></url>
   <url><loc>https://onemouse.pages.dev/pt-br/compare</loc></url>
   <url><loc>https://onemouse.pages.dev/pt-br/technical</loc></url>
-  <url><loc>https://onemouse.pages.dev/pt-br/privacy</loc></url>
+  <url><loc>https://onemouse.pages.dev/pt-br/privacy</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onemouse.pages.dev/pt-br/terms</loc></url>
   <url><loc>https://onemouse.pages.dev/pt-br/licenses</loc></url>
   <url><loc>https://onemouse.pages.dev/pt-br/pricing</loc></url>
@@ -351,7 +351,7 @@
   <url><loc>https://onemouse.pages.dev/de/compatibility</loc></url>
   <url><loc>https://onemouse.pages.dev/de/compare</loc></url>
   <url><loc>https://onemouse.pages.dev/de/technical</loc></url>
-  <url><loc>https://onemouse.pages.dev/de/privacy</loc></url>
+  <url><loc>https://onemouse.pages.dev/de/privacy</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onemouse.pages.dev/de/terms</loc></url>
   <url><loc>https://onemouse.pages.dev/de/licenses</loc></url>
   <url><loc>https://onemouse.pages.dev/de/pricing</loc></url>
@@ -363,7 +363,7 @@
   <url><loc>https://onemouse.pages.dev/zh-tw/compatibility</loc></url>
   <url><loc>https://onemouse.pages.dev/zh-tw/compare</loc></url>
   <url><loc>https://onemouse.pages.dev/zh-tw/technical</loc></url>
-  <url><loc>https://onemouse.pages.dev/zh-tw/privacy</loc></url>
+  <url><loc>https://onemouse.pages.dev/zh-tw/privacy</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onemouse.pages.dev/zh-tw/terms</loc></url>
   <url><loc>https://onemouse.pages.dev/zh-tw/licenses</loc></url>
   <url><loc>https://onemouse.pages.dev/zh-tw/pricing</loc></url>
@@ -375,7 +375,7 @@
   <url><loc>https://onemouse.pages.dev/fr/compatibility</loc></url>
   <url><loc>https://onemouse.pages.dev/fr/compare</loc></url>
   <url><loc>https://onemouse.pages.dev/fr/technical</loc></url>
-  <url><loc>https://onemouse.pages.dev/fr/privacy</loc></url>
+  <url><loc>https://onemouse.pages.dev/fr/privacy</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onemouse.pages.dev/fr/terms</loc></url>
   <url><loc>https://onemouse.pages.dev/fr/licenses</loc></url>
   <url><loc>https://onemouse.pages.dev/fr/pricing</loc></url>
@@ -387,7 +387,7 @@
   <url><loc>https://onemouse.pages.dev/id/compatibility</loc></url>
   <url><loc>https://onemouse.pages.dev/id/compare</loc></url>
   <url><loc>https://onemouse.pages.dev/id/technical</loc></url>
-  <url><loc>https://onemouse.pages.dev/id/privacy</loc></url>
+  <url><loc>https://onemouse.pages.dev/id/privacy</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://onemouse.pages.dev/id/terms</loc></url>
   <url><loc>https://onemouse.pages.dev/id/licenses</loc></url>
   <url><loc>https://onemouse.pages.dev/id/pricing</loc></url>
