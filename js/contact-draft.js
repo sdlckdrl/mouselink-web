@@ -9,16 +9,16 @@
   const subject = form.dataset.subject;
   const recipient = 'sdlckdrl@gmail.com';
   const encode = value => encodeURIComponent(value.toWellFormed ? value.toWellFormed() : value.replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]|[\uD800-\uDFFF]/g, match => match.length === 2 ? match : '\uFFFD'));
-  const fields = [...form.querySelectorAll('[data-draft-field]')];
+  const bodyHeading = message.defaultValue.trimEnd().split('\n').at(-1);
   function draftBody() {
-    const lines = fields.flatMap(field => {
-      const value = field.value.trim();
-      return value ? [field.labels[0].textContent.trim() + '\r\n' + value.replace(/\r\n|\r|\n/g, '\r\n')] : [];
-    });
-    return lines.join('\r\n\r\n');
+    return message.value;
   }
   function valid() {
-    message.setCustomValidity(message.value.trim() ? '' : form.dataset.empty);
+    const body = draftBody();
+    const lines = body.split('\n');
+    const headingIndex = lines.findIndex(line => line.trim() === bodyHeading);
+    const hasMessage = headingIndex < 0 ? body.trim() : lines.slice(headingIndex + 1).join('\n').trim();
+    message.setCustomValidity(hasMessage ? '' : form.dataset.empty);
     return form.reportValidity();
   }
   function provideText(body, hint) {
@@ -38,7 +38,7 @@
     event.preventDefault();
     if (!valid()) return;
     const body = draftBody();
-    const url = 'mailto:' + recipient + '?subject=' + encode(subject) + '&body=' + encode(body);
+    const url = 'mailto:' + recipient + '?subject=' + encode(subject) + '&body=' + encode(body.replace(/\r\n|\r|\n/g, '\r\n'));
     if (url.length > 1800) { provideText(body, form.dataset.long); return; }
     location.assign(url);
   });

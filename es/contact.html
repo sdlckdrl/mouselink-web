@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="/css/official-language-picker.css?v=1">
   <link rel="stylesheet" href="/css/contact.css">
   <script src="/js/official-language-picker.js?v=1" defer></script>
-  <script src="/js/contact-draft.js" defer></script>
+  <script src="/js/contact-draft.js?v=body-template" defer></script>
 </head>
 <body>
 <header class="preview-header"><div class="preview-frame">
@@ -39,11 +39,11 @@
   <div class="contact-grid">
     <section class="contact-panel" aria-label="Contactar con soporte">
       <form id="contact-draft" hidden data-subject="[OneMouse] Contactar con soporte" data-copied="Mensaje copiado." data-manual="El contenido está seleccionado abajo. Cópialo manualmente." data-long="El mensaje es demasiado largo para el enlace de correo. Cópialo y pégalo en tu correo." data-empty="Escribe un mensaje.">
-        <div class="contact-fields">
-          <label class="contact-field">Dispositivo y sistema operativo (opcional)<input id="contact-device" data-draft-field type="text" maxlength="120" placeholder="Windows 11 + Galaxy Z Fold7"></label>
-          <label class="contact-field">Versión de OneMouse (opcional)<input id="contact-version" data-draft-field type="text" maxlength="80" placeholder="1.7.7 / 1.2.55"></label>
-        </div>
-        <label class="contact-field">Mensaje (obligatorio)<textarea id="contact-message" data-draft-field rows="6" maxlength="4000" required aria-describedby="contact-sensitive"></textarea></label>
+        <label class="contact-field">Mensaje (obligatorio)<textarea id="contact-message" rows="9" maxlength="4000" required aria-describedby="contact-sensitive">Dispositivo y sistema operativo (opcional):
+Versión de OneMouse (opcional):
+
+Mensaje:
+</textarea></label>
         <p class="note" id="contact-sensitive">No incluyas contraseñas ni códigos de verificación.</p>
         <div class="contact-actions">
           <button type="submit">Abrir borrador de correo</button>

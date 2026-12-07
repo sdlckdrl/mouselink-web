@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="/css/official-language-picker.css?v=1">
   <link rel="stylesheet" href="/css/contact.css">
   <script src="/js/official-language-picker.js?v=1" defer></script>
-  <script src="/js/contact-draft.js" defer></script>
+  <script src="/js/contact-draft.js?v=body-template" defer></script>
 </head>
 <body>
 <header class="preview-header"><div class="preview-frame">
@@ -39,11 +39,11 @@
   <div class="contact-grid">
     <section class="contact-panel" aria-label="Hubungi dukungan">
       <form id="contact-draft" hidden data-subject="[OneMouse] Hubungi dukungan" data-copied="Pesan disalin." data-manual="Pesan di bawah telah dipilih. Salin secara manual." data-long="Pesan terlalu panjang untuk tautan email. Salin dan tempel ke email Anda." data-empty="Masukkan pesan.">
-        <div class="contact-fields">
-          <label class="contact-field">Perangkat dan sistem operasi (opsional)<input id="contact-device" data-draft-field type="text" maxlength="120" placeholder="Windows 11 + Galaxy Z Fold7"></label>
-          <label class="contact-field">Versi OneMouse (opsional)<input id="contact-version" data-draft-field type="text" maxlength="80" placeholder="1.7.7 / 1.2.55"></label>
-        </div>
-        <label class="contact-field">Pesan (wajib)<textarea id="contact-message" data-draft-field rows="6" maxlength="4000" required aria-describedby="contact-sensitive"></textarea></label>
+        <label class="contact-field">Pesan (wajib)<textarea id="contact-message" rows="9" maxlength="4000" required aria-describedby="contact-sensitive">Perangkat dan sistem operasi (opsional):
+Versi OneMouse (opsional):
+
+Pesan:
+</textarea></label>
         <p class="note" id="contact-sensitive">Jangan cantumkan kata sandi atau kode verifikasi.</p>
         <div class="contact-actions">
           <button type="submit">Buka draf email</button>

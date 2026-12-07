@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="/css/official-language-picker.css?v=1">
   <link rel="stylesheet" href="/css/contact.css">
   <script src="/js/official-language-picker.js?v=1" defer></script>
-  <script src="/js/contact-draft.js" defer></script>
+  <script src="/js/contact-draft.js?v=body-template" defer></script>
 </head>
 <body>
 <header class="preview-header"><div class="preview-frame">
@@ -39,11 +39,11 @@
   <div class="contact-grid">
     <section class="contact-panel" aria-label="お問い合わせ">
       <form id="contact-draft" hidden data-subject="[OneMouse] お問い合わせ" data-copied="内容をコピーしました。" data-manual="下の内容を選択しました。手動でコピーしてください。" data-long="内容が長すぎます。コピーしてメールに貼り付けてください。" data-empty="お問い合わせ内容を入力してください。">
-        <div class="contact-fields">
-          <label class="contact-field">端末・OS（任意）<input id="contact-device" data-draft-field type="text" maxlength="120" placeholder="Windows 11 + Galaxy Z Fold7"></label>
-          <label class="contact-field">OneMouseのバージョン（任意）<input id="contact-version" data-draft-field type="text" maxlength="80" placeholder="1.7.7 / 1.2.55"></label>
-        </div>
-        <label class="contact-field">お問い合わせ内容（必須）<textarea id="contact-message" data-draft-field rows="6" maxlength="4000" required aria-describedby="contact-sensitive"></textarea></label>
+        <label class="contact-field">お問い合わせ内容（必須）<textarea id="contact-message" rows="9" maxlength="4000" required aria-describedby="contact-sensitive">端末・OS（任意）:
+OneMouseのバージョン（任意）:
+
+お問い合わせ内容:
+</textarea></label>
         <p class="note" id="contact-sensitive">パスワードや認証コードは記入しないでください。</p>
         <div class="contact-actions">
           <button type="submit">メールの下書きを開く</button>
