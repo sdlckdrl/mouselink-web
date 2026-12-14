@@ -1141,5 +1141,208 @@
   "zh-TW": "連接兩台 Windows 電腦 · 藍牙（測試版）",
   "fr": "Connecter deux PC Windows · Bluetooth (bêta)",
   "id": "Hubungkan dua PC Windows · Bluetooth (beta)"
+ },
+ "Contact support": {
+  "pt-BR": "Fale com o suporte",
+  "de": "Kontakt",
+  "zh-TW": "聯絡客服",
+  "fr": "Contacter le support",
+  "id": "Hubungi dukungan"
+ },
+ "Use as second monitor": {
+  "pt-BR": "Usar como segundo monitor",
+  "de": "Als zweiten Monitor nutzen",
+  "zh-TW": "用作第二螢幕",
+  "fr": "Utiliser comme second écran",
+  "id": "Gunakan sebagai monitor kedua"
+ },
+ "Notes.docx": {
+  "pt-BR": "Notas.docx",
+  "de": "Notizen.docx",
+  "zh-TW": "筆記.docx",
+  "fr": "Notes.docx",
+  "id": "Catatan.docx"
+ },
+ "G": {
+  "pt-BR": "G",
+  "de": "G",
+  "zh-TW": "G",
+  "fr": "G",
+  "id": "G"
+ },
+ "Move window to tablet": {
+  "pt-BR": "Mover janela para o tablet",
+  "de": "Fenster aufs Tablet",
+  "zh-TW": "將視窗移到平板",
+  "fr": "Déplacer vers la tablette",
+  "id": "Pindahkan jendela ke tablet"
+ },
+ "Turn on the second monitor in the PC app.": {
+  "pt-BR": "Ative o segundo monitor no app do PC.",
+  "de": "Aktiviere den zweiten Monitor in der PC-App.",
+  "zh-TW": "在電腦應用程式中開啟第二螢幕。",
+  "fr": "Activez le second écran dans l’application sur le PC.",
+  "id": "Aktifkan monitor kedua di aplikasi PC."
+ },
+ "Click the button on the PC screen, then drag the document by its title bar to the other screen.": {
+  "pt-BR": "Clique no botão na tela do PC e arraste a janela do documento pela barra de título até a outra tela.",
+  "de": "Klicke auf die Schaltfläche am PC und ziehe das Dokument an der Titelleiste auf den anderen Bildschirm.",
+  "zh-TW": "按下電腦畫面中的按鈕，再拖曳文件視窗的標題列，把視窗移到旁邊的螢幕。",
+  "fr": "Cliquez sur le bouton sur le PC, puis faites glisser le document par sa barre de titre vers l’autre écran.",
+  "id": "Tekan tombol di layar PC, lalu seret bilah judul jendela dokumen ke layar sebelah."
+ },
+ "Interactive demo · Windows → Android": {
+  "pt-BR": "Demonstração interativa · Windows → Android",
+  "de": "Interaktive Demo · Windows → Android",
+  "zh-TW": "網頁體驗 · Windows → Android",
+  "fr": "Démo interactive · Windows → Android",
+  "id": "Demo interaktif · Windows → Android"
+ },
+ "Turn an unused tablet into a second monitor": {
+  "pt-BR": "Transforme um tablet sem uso em um segundo monitor",
+  "de": "Ein ungenutztes Tablet als Zweitmonitor",
+  "zh-TW": "把閒置平板變成第二個螢幕",
+  "fr": "Transformez une tablette inutilisée en deuxième écran",
+  "id": "Jadikan tablet yang jarang dipakai sebagai monitor kedua"
+ },
+ "Edit a document on your computer and keep reference material open on your tablet. You get extra space for windows instead of a copy of the same screen.": {
+  "pt-BR": "Edite um documento no computador e deixe o material de consulta aberto no tablet. Assim você ganha espaço para outras janelas sem duplicar a tela.",
+  "de": "Bearbeiten Sie ein Dokument am Computer und öffnen Sie das Referenzmaterial auf dem Tablet. So gewinnen Sie Platz für weitere Fenster, ohne den Bildschirm zu spiegeln.",
+  "zh-TW": "在電腦編輯文件，把參考資料放在平板上。這會擴充桌面空間，而不是顯示相同畫面。",
+  "fr": "Modifiez un document sur l’ordinateur et gardez vos références ouvertes sur la tablette. Vous gagnez de la place pour vos fenêtres, sans dupliquer l’écran.",
+  "id": "Edit dokumen di komputer dan buka bahan referensi di tablet. Ruang untuk jendela aplikasi bertambah tanpa menampilkan layar yang sama."
+ },
+ "See how to connect a second monitor": {
+  "pt-BR": "Como conectar um segundo monitor",
+  "de": "So verbinden Sie einen Zweitmonitor",
+  "zh-TW": "查看第二螢幕的連線方式",
+  "fr": "Connecter un deuxième écran",
+  "id": "Cara menyambungkan monitor kedua"
+ },
+ "Use a second monitor": {
+  "pt-BR": "Usar um segundo monitor",
+  "de": "Einen zweiten Monitor verwenden",
+  "zh-TW": "使用第二螢幕",
+  "fr": "Utiliser un second écran",
+  "id": "Menggunakan monitor kedua"
+ },
+ "Windows · Mac · Android": {
+  "pt-BR": "Windows · Mac · Android",
+  "de": "Windows · Mac · Android",
+  "zh-TW": "Windows · Mac · Android",
+  "fr": "Windows · Mac · Android",
+  "id": "Windows · Mac · Android"
+ },
+ "Connect a second display from Windows or Mac": {
+  "pt-BR": "Conecte uma segunda tela pelo Windows ou Mac",
+  "de": "Einen Zweitmonitor mit Windows oder Mac verbinden",
+  "zh-TW": "從 Windows 或 Mac 延伸螢幕",
+  "fr": "Connectez un deuxième écran depuis Windows ou Mac",
+  "id": "Sambungkan layar kedua dari Windows atau Mac"
+ },
+ "Supported devices: Send from Windows or Mac to Android, another Windows PC, or Mac. Both devices need versions of OneMouse that support this feature.": {
+  "pt-BR": "Dispositivos compatíveis: envie do Windows ou Mac para Android, outro PC com Windows ou um Mac. Os dois dispositivos precisam de versões do OneMouse compatíveis com esse recurso.",
+  "de": "Unterstützte Geräte: Windows oder Mac kann an Android, einen anderen Windows-PC oder Mac senden. Auf beiden Geräten ist eine OneMouse-Version mit dieser Funktion nötig.",
+  "zh-TW": "支援組合：可從 Windows 或 Mac 傳送到 Android、另一部 Windows 電腦或 Mac。兩部裝置都需要支援此功能的 OneMouse 版本。",
+  "fr": "Appareils compatibles : envoyez l’image depuis Windows ou Mac vers Android, un autre PC Windows ou un Mac. Les deux appareils doivent disposer d’une version de OneMouse compatible avec cette fonction.",
+  "id": "Perangkat yang didukung: kirim dari Windows atau Mac ke Android, PC Windows lain, atau Mac. Kedua perangkat memerlukan versi OneMouse yang mendukung fitur ini."
+ },
+ "Open OneMouse on both devices and connect them on the same network.": {
+  "pt-BR": "Abra o OneMouse nos dois dispositivos e conecte-os na mesma rede.",
+  "de": "Öffnen Sie OneMouse auf beiden Geräten und verbinden Sie sie im selben Netzwerk.",
+  "zh-TW": "在兩部裝置開啟 OneMouse，並在同一個網路上連線。",
+  "fr": "Ouvrez OneMouse sur les deux appareils et connectez-les au même réseau.",
+  "id": "Buka OneMouse di kedua perangkat dan hubungkan melalui jaringan yang sama."
+ },
+ "On the computer sharing its display, open Device Management and click the monitor icon next to the other device.": {
+  "pt-BR": "No computador que envia a imagem, abra o gerenciamento de dispositivos e clique no ícone de monitor ao lado do outro dispositivo.",
+  "de": "Öffnen Sie auf dem sendenden Computer die Geräteverwaltung und klicken Sie auf das Monitorsymbol neben dem anderen Gerät.",
+  "zh-TW": "在傳送畫面的電腦上開啟裝置管理，點選接收裝置旁的螢幕圖示。",
+  "fr": "Sur l’ordinateur qui envoie l’image, ouvrez la gestion des appareils et cliquez sur l’icône d’écran à côté de l’autre appareil.",
+  "id": "Di komputer pengirim, buka pengelolaan perangkat dan klik ikon monitor di sebelah perangkat penerima."
+ },
+ "When the second display opens, drag a document or browser window onto it.": {
+  "pt-BR": "Quando a segunda tela abrir, arraste uma janela de documento ou do navegador para ela.",
+  "de": "Ziehen Sie ein Dokument- oder Browserfenster auf den zweiten Bildschirm, sobald dieser geöffnet ist.",
+  "zh-TW": "延伸螢幕開啟後，將文件或瀏覽器視窗拖過去。",
+  "fr": "Quand le deuxième écran s’ouvre, faites-y glisser une fenêtre de document ou de navigateur.",
+  "id": "Saat layar kedua terbuka, seret jendela dokumen atau browser ke sana."
+ },
+ "Before your first connection": {
+  "pt-BR": "Antes da primeira conexão",
+  "de": "Vor der ersten Verbindung",
+  "zh-TW": "第一次連線前",
+  "fr": "Avant la première connexion",
+  "id": "Sebelum pertama kali menyambungkan"
+ },
+ "If you’re sharing from Windows, the main PC needs a virtual display driver. Follow the app’s instructions: some editions install the driver in the app, while others require separate setup.": {
+  "pt-BR": "Para enviar pelo Windows, o PC principal precisa de um driver de vídeo virtual. Siga as instruções do app: algumas versões instalam o driver pelo app, enquanto outras exigem uma configuração separada.",
+  "de": "Beim Senden unter Windows benötigt der Haupt-PC einen virtuellen Bildschirmtreiber. Folgen Sie der Anleitung in der App: Einige Versionen installieren den Treiber direkt, bei anderen ist eine separate Einrichtung nötig.",
+  "zh-TW": "從 Windows 傳送畫面時，主電腦需要虛擬顯示器驅動程式。請依應用程式的提示操作：部分版本可直接安裝，其他版本需另外準備。",
+  "fr": "Pour envoyer l’image depuis Windows, le PC principal a besoin d’un pilote d’affichage virtuel. Suivez les indications de l’application : certaines versions installent le pilote directement, d’autres demandent une configuration séparée.",
+  "id": "Jika mengirim layar dari Windows, PC utama memerlukan driver layar virtual. Ikuti petunjuk aplikasi: beberapa versi memasangnya langsung dari aplikasi, sementara versi lain perlu dipasang terpisah."
+ },
+ "If you’re sharing from a Mac, grant OneMouse screen recording permission when macOS asks. If Android is receiving the display, unlock it and leave OneMouse open.": {
+  "pt-BR": "Para enviar pelo Mac, permita a gravação de tela para o OneMouse quando o macOS solicitar. Para receber no Android, desbloqueie o dispositivo e mantenha o OneMouse aberto.",
+  "de": "Erlauben Sie OneMouse auf dem sendenden Mac die Bildschirmaufnahme, wenn macOS danach fragt. Für den Empfang auf Android entsperren Sie das Gerät und lassen OneMouse geöffnet.",
+  "zh-TW": "從 Mac 傳送畫面時，若 macOS 要求權限，請允許 OneMouse 錄製螢幕。若用 Android 接收，請解鎖裝置並保持 OneMouse 開啟。",
+  "fr": "Si vous envoyez l’image depuis un Mac, autorisez l’enregistrement d’écran pour OneMouse si macOS le demande. Pour la recevoir sur Android, déverrouillez l’appareil et laissez OneMouse ouvert.",
+  "id": "Jika mengirim layar dari Mac, izinkan OneMouse merekam layar saat diminta macOS. Jika menerima layar di Android, buka kunci perangkat dan biarkan OneMouse terbuka."
+ },
+ "The document window spans both screens.": {
+  "pt-BR": "A janela do documento está nas duas telas.",
+  "de": "Das Dokumentfenster liegt auf beiden Bildschirmen.",
+  "zh-TW": "文件視窗橫跨兩個螢幕。",
+  "fr": "La fenêtre du document est à cheval sur les deux écrans.",
+  "id": "Jendela dokumen membentang di kedua layar."
+ },
+ "Turn off second monitor": {
+  "pt-BR": "Desativar segundo monitor",
+  "de": "Zweiten Monitor trennen",
+  "zh-TW": "關閉第二螢幕",
+  "fr": "Désactiver le second écran",
+  "id": "Nonaktifkan monitor kedua"
+ },
+ "Move window to PC": {
+  "pt-BR": "Mover janela para o PC",
+  "de": "Fenster zurück zum PC",
+  "zh-TW": "將視窗移回電腦",
+  "fr": "Déplacer vers le PC",
+  "id": "Pindahkan jendela ke PC"
+ },
+ "Connected. Move your cursor or the document window to the tablet.": {
+  "pt-BR": "Conectado. Mova o cursor ou a janela do documento para o tablet.",
+  "de": "Verbunden. Bewege den Mauszeiger oder das Dokumentfenster auf das Tablet.",
+  "zh-TW": "已連線。試著將游標或文件視窗移到平板。",
+  "fr": "Connecté. Déplacez le curseur ou la fenêtre du document vers la tablette.",
+  "id": "Terhubung. Pindahkan kursor atau jendela dokumen ke tablet."
+ },
+ "Cursor: PC": {
+  "pt-BR": "Cursor: PC",
+  "de": "Mauszeiger: PC",
+  "zh-TW": "游標：電腦",
+  "fr": "Curseur : PC",
+  "id": "Kursor: PC"
+ },
+ "Cursor: tablet": {
+  "pt-BR": "Cursor: tablet",
+  "de": "Mauszeiger: Tablet",
+  "zh-TW": "游標：平板",
+  "fr": "Curseur : tablette",
+  "id": "Kursor: tablet"
+ },
+ "The document window is on the PC.": {
+  "pt-BR": "A janela do documento está no PC.",
+  "de": "Das Dokumentfenster ist auf dem PC.",
+  "zh-TW": "文件視窗在電腦上。",
+  "fr": "La fenêtre du document est sur le PC.",
+  "id": "Jendela dokumen ada di PC."
+ },
+ "The document window moved to the tablet.": {
+  "pt-BR": "A janela do documento foi movida para o tablet.",
+  "de": "Das Dokumentfenster wurde aufs Tablet verschoben.",
+  "zh-TW": "文件視窗已移到平板。",
+  "fr": "La fenêtre du document a été déplacée vers la tablette.",
+  "id": "Jendela dokumen dipindahkan ke tablet."
  }
 }

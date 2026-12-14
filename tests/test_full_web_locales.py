@@ -5,9 +5,14 @@ from urllib.parse import urlparse
 from xml.etree import ElementTree
 from collections import Counter
 from html.parser import HTMLParser
+from unittest.mock import patch
 
 from test_web_locales import Page, resolve
-from scripts.generate_full_web_locales import HOST, LANGS, NEW, INDEXABLE, REFERENCE, ROUTES, ROOT, PICK, addr, ids
+from scripts import generate_full_web_locales as generator
+from scripts.generate_full_web_locales import (
+    HOST, LANGS, NEW, INDEXABLE, STATIC_INDEXABLE, REFERENCE, ROUTES, ROOT, PICK,
+    addr, collect, ids, localized_sitemap, render,
+)
 
 class Neat(HTMLParser):
     def __init__(self,text):
@@ -53,7 +58,7 @@ class FullLocaleTests(unittest.TestCase):
         loc=[e.text for e in ElementTree.parse(ROOT/'sitemap.xml').iter() if e.tag.endswith('}loc')]
         self.assertEqual(len(loc),len(set(loc)))
         headers=(ROOT/'_headers').read_text(encoding='utf8')
-        for page in ROUTES:
+        for page in ROUTES+STATIC_INDEXABLE:
             expected={l:HOST+addr(l,page) for l in LANGS}|{'x-default':HOST+addr('ko',page)}
             for lang in LANGS:
                 with self.subTest(page=page,lang=lang):
@@ -71,6 +76,61 @@ class FullLocaleTests(unittest.TestCase):
                         robots = [a.get('content', '') for a in p.tags['meta'] if a.get('name') == 'robots']
                         self.assertTrue(any('noindex' in content.lower() for content in robots))
                         self.assertNotIn(HOST+addr(lang,page),loc)
-                    if page in INDEXABLE:
+                    if page in INDEXABLE+STATIC_INDEXABLE:
                         self.assertIn(HOST+addr(lang,page),loc)
-        self.assertEqual(set(loc), {HOST+addr(lang,page) for lang in LANGS for page in INDEXABLE})
+        self.assertEqual(set(loc), {HOST+addr(lang,page) for lang in LANGS for page in INDEXABLE+STATIC_INDEXABLE})
+
+    def test_generated_pages_link_to_local_contact(self):
+        catalog={k:{lang:k for lang in NEW} for k in collect('privacy')}
+        for lang in NEW:
+            links=[a.get('href') for a in Page(render(lang,'privacy',catalog)).tags['a']]
+            self.assertIn(addr(lang,'contact'),links)
+            self.assertNotIn('/en/contact',links)
+
+    def test_sitemap_refresh_preserves_dates_and_standalone_pages(self):
+        original=(ROOT/'sitemap.xml').read_text(encoding='utf8')
+        self.assertEqual(localized_sitemap(original),original)
+        partial=re.sub(r'<url>\s*<loc>'+re.escape(HOST+'/de/features')+r'</loc>.*?</url>','',original,flags=re.S)
+        self.assertNotEqual(partial,original)
+        refreshed=localized_sitemap(partial)
+        self.assertIn(f'<loc>{HOST}/de/features</loc>',refreshed)
+        self.assertEqual(localized_sitemap(refreshed),refreshed)
+
+    def test_website_advertising_and_privacy_links(self):
+        home=Page(generator.source('ko','index'))
+        accounts=[m['content'] for m in home.tags['meta'] if m.get('name')=='google-adsense-account']
+        self.assertEqual(len(accounts),1)
+        self.assertRegex(accounts[0],r'^ca-pub-\d{16}$')
+        rows=[tuple(field.strip() for field in line.split(',')) for line in
+              (ROOT/'ads.txt').read_text(encoding='utf8').splitlines() if line.strip()]
+        self.assertIn(('google.com',accounts[0].removeprefix('ca-'),'DIRECT','f08c47fec0942fa0'),rows)
+        for lang in LANGS:
+            with self.subTest(lang=lang):
+                html=generator.source(lang,'privacy')
+                self.assertEqual(html.count('id="website-advertising"'),1)
+                self.assertIn('href="#website-advertising"',html)
+                self.assertTrue(all('website-advertising' in opt['data-fragments'].split()
+                                    for opt in Page(html).tags['option'] if 'data-language-route' in opt))
+                notice=html.split('id="website-advertising">',1)[1].split('</article>',1)[0]
+                self.assertIn('AdSense',notice)
+                links={link.get('href') for link in Page(notice).tags['a']}
+                self.assertLessEqual({'https://adssettings.google.com/partnerads',
+                                      'https://optout.aboutads.info/',
+                                      'https://policies.google.com/technologies/partner-sites'},links)
+                self.assertNotIn('Firebase Authentication',html)
+                self.assertIn('Cloudflare Workers',html)
+
+    def test_catalog_rebuild_preserves_privacy_and_interactive_labels(self):
+        # Exercise the actual catalog and generator, keeping the checkout read-only.
+        outputs={}
+        with patch.object(generator,'write',side_effect=outputs.__setitem__), \
+             patch.object(generator,'MISSING',Counter()),patch('sys.argv',['generate_full_web_locales.py']):
+            generator.main()
+        for lang in LANGS:
+            with self.subTest(lang=lang):
+                path=generator.pagefile(lang,'privacy')
+                self.assertEqual(outputs[path],path.read_text(encoding='utf8'))
+                path=generator.pagefile(lang,'features')
+                def labels(html):
+                    return next(tag for tag in Page(html).tags['div'] if 'data-extend-demo' in tag)
+                self.assertEqual(labels(outputs[path]),labels(path.read_text(encoding='utf8')))
