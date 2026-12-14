@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "release": "OneMouse PC 1.8.1 MSIX 1.8.1.0",
+  "kind": "original unsigned application object code, split for download only",
+  "filename": "MouseLinkBackend.exe",
+  "bytes": 28725736,
+  "sha256": "f9162ad98314d9b3e9e2951f652c4521342fc78660445972021a8919f8aa75a2",
+  "python": "CPython 3.11.9 x64",
+  "parts": [
+    {
+      "filename": "MouseLinkBackend-1.8.1.exe.part01",
+      "bytes": 15728640,
+      "sha256": "d0fc31c1d720b18944f04ae75e9083fd4413042f4e5120685c24c42d7b11a41b"
+    },
+    {
+      "filename": "MouseLinkBackend-1.8.1.exe.part02",
+      "bytes": 12997096,
+      "sha256": "a0b51ae50bbd573c28074c7f938cc5d9fb95146d5ebfc4b80576244100a2bf4d"
+    }
+  ],
+  "zeroconf": {
+    "version": "0.151.3",
+    "license": "LGPL-2.1-or-later",
+    "modified_by_onemouse": false,
+    "source_file": "source/zeroconf-0.151.3.tar.gz",
+    "source_sha256": "ce6c548e665759b6150cef4db9ab9d7bdd89857e90c513abd6b7340bdd7dbd6a",
+    "source_url": "https://files.pythonhosted.org/packages/2b/7f/bb22975bbbc04765920b766e433410422794568053bff0ab5b3f0bf0197c/zeroconf-0.151.3.tar.gz"
+  },
+  "package": {
+    "filename": "OneMouse-1.8.1.0-x64.msix",
+    "sha256": "9c8a5923dce76f4440c733986ae007e759eb6e846eb4e74327a1505859914f58",
+    "bytes": 202611782,
+    "channel": "Windows MSIX 1.8.1.0 submission build, Store-signed backend not compared"
+  }
+}

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "updated": "2026-12-14",
   "releaseScope": {
-    "windows": "Windows Web Setup 1.7.5 and archived local MSIX 1.8.0.0",
-    "android": "Google Play and Galaxy Store 1.2.57 (93) release runtime dependency graphs",
+    "windows": "Windows Web Setup 1.7.5 and MSIX 1.8.1.0 before Store signing",
+    "android": "Google Play and Galaxy Store 1.2.58 (94) release runtime dependency graphs",
     "macos": "1.6.10 source pins at f7bf49d4c0b27eb048dcfca10194132a0758c184",
-    "windowsLgplRecombination": "zeroconf 0.151.3 for PC 1.6.2, 1.6.4, 1.6.5, 1.6.8, 1.6.9, 1.7.0, 1.7.1, 1.7.2, 1.7.5 and 1.8.0 (local MSIX 1.8.0.0 only)"
+    "windowsLgplRecombination": "zeroconf 0.151.3 for PC 1.6.2, 1.6.4, 1.6.5, 1.6.8, 1.6.9, 1.7.0, 1.7.1, 1.7.2, 1.7.5, 1.8.0 (MSIX 1.8.0.0) and 1.8.1 (MSIX 1.8.1.0)"
   },
   "licenseTextPolicy": "Publisher license/copyright bodies are preserved. Generated notices clearly mark provenance and file boundaries.",
   "limitations": [
     "Mac WebRTC transitive third-party notice completeness was not independently certified; exact binary LICENSE, pinned upstream LICENSE/PATENTS and source evidence are provided.",
     "The Android native-code commit is not asserted from Maven metadata; its exact distributor-tag notice is provided.",
     "A source URL or license notice is not a general patent clearance or legal certification.",
-    "Use the backend SHA-256 to select a kit. The local MSIX 1.8.0.0 backend has not been compared with the Microsoft Store signed backend. The Web 1.8.0 backend differs.",
+    "Use the backend SHA-256 to select a kit. The MSIX 1.8.0.0 and 1.8.1.0 backend hashes were checked before Store signing only. The Web 1.8.0 backend differs.",
     "Android inventories describe resolved dependencies before shrinking. The macOS 1.6.10 check covers source pins only."
   ],
   "assets": [
@@ -40,6 +40,22 @@
       "licenseExpression": "Multiple",
       "scope": [
         "android-1.2.57"
+      ],
+      "sourceUrl": "https://repo.maven.apache.org/maven2/",
+      "contentHandling": "The resolved module versions and channels match 1.2.43. Original notice sections and source attribution are preserved with an updated inventory header.",
+      "sourceEncodingNote": "56 original U+FFFD characters in publisher SDK notices are retained; UTF-8 decoding errors zero.",
+      "noticeBundleIncluded": true
+    },
+    {
+      "file": "Android-1.2.58-THIRD-PARTY-NOTICES.txt",
+      "url": "/assets/licenses/Android-1.2.58-THIRD-PARTY-NOTICES.txt",
+      "bytes": 4637064,
+      "sha256": "eb2382a8a9fa56f72aff4ec36ea929b5ef2d98ebb5e977c5f15cc1606bcc6f0a",
+      "component": "Android release runtime copyright and license notices",
+      "version": "1.2.58 (94)",
+      "licenseExpression": "Multiple",
+      "scope": [
+        "android-1.2.58"
       ],
       "sourceUrl": "https://repo.maven.apache.org/maven2/",
       "contentHandling": "The resolved module versions and channels match 1.2.43. Original notice sections and source attribution are preserved with an updated inventory header.",
@@ -166,8 +182,8 @@
     {
       "file": "README.md",
       "url": "/assets/licenses/README.md",
-      "bytes": 2959,
-      "sha256": "e314a9381db2ca3b34dff8f0a91a30d3e1521a25744d0e2755b8ba1c3e320268",
+      "bytes": 3001,
+      "sha256": "e28d3a351413faf25961ae3e3a987169e8801143ac99da383accfebd3e80ae66",
       "component": "OneMouse notice bundle guide",
       "version": "2026-12-14",
       "licenseExpression": null,
@@ -205,7 +221,8 @@
       "scope": [
         "windows-web-setup-1.7.1",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://github.com/nefarius/ViGEmClient",
       "archiveMember": "resources/backend/ViGEmClient.LICENSE.txt",
@@ -243,6 +260,22 @@
       "noticeBundleIncluded": false
     },
     {
+      "file": "android-1.2.58-runtime-components.json",
+      "url": "/assets/licenses/android-1.2.58-runtime-components.json",
+      "bytes": 45679,
+      "sha256": "f2579477e83e8d0984bb2f208bcd535aa6a059718c41cda1c68dbd72b9fef09f",
+      "component": "Android resolved runtime dependency inventory",
+      "version": "1.2.58 (94)",
+      "licenseExpression": null,
+      "scope": [
+        "inventory",
+        "android-1.2.58"
+      ],
+      "sourceUrl": "https://repo.maven.apache.org/maven2/",
+      "contentHandling": "Compared with the Play and Galaxy release runtime dependency graphs. Includes per-component source and metadata references.",
+      "noticeBundleIncluded": false
+    },
+    {
       "file": "android-ndk-28.2.13676358-llvm-NOTICE.txt",
       "url": "/assets/licenses/android-ndk-28.2.13676358-llvm-NOTICE.txt",
       "bytes": 130424,
@@ -252,7 +285,8 @@
       "licenseExpression": "Apache-2.0 WITH LLVM-exception and third-party terms",
       "scope": [
         "android-1.2.43",
-        "android-1.2.57"
+        "android-1.2.57",
+        "android-1.2.58"
       ],
       "sourceUrl": "https://dl.google.com/android/repository/android-ndk-r28c-windows.zip",
       "archiveMember": "android-ndk-r28c/toolchains/llvm/prebuilt/windows-x86_64/NOTICE",
@@ -268,7 +302,8 @@
       "licenseExpression": "Apache-2.0",
       "scope": [
         "android-1.2.43",
-        "android-1.2.57"
+        "android-1.2.57",
+        "android-1.2.58"
       ],
       "sourceUrl": "https://android.googlesource.com/platform/packages/inputmethods/OpenWnn/+/5067ec8ec5a80ab12218c961f9b083fbccc71b93/",
       "contentHandling": "OneMouse source provenance and modification record"
@@ -283,7 +318,8 @@
       "licenseExpression": "Apache-2.0",
       "scope": [
         "android-1.2.43",
-        "android-1.2.57"
+        "android-1.2.57",
+        "android-1.2.58"
       ],
       "sourceUrl": "https://android.googlesource.com/platform/packages/inputmethods/OpenWnn/+/5067ec8ec5a80ab12218c961f9b083fbccc71b93/",
       "contentHandling": "OneMouse source provenance and modification record"
@@ -298,7 +334,8 @@
       "licenseExpression": "Apache-2.0",
       "scope": [
         "android-1.2.43",
-        "android-1.2.57"
+        "android-1.2.57",
+        "android-1.2.58"
       ],
       "sourceUrl": "https://android.googlesource.com/platform/packages/inputmethods/OpenWnn/+/5067ec8ec5a80ab12218c961f9b083fbccc71b93/",
       "contentHandling": "Bundled original NOTICE"
@@ -313,7 +350,8 @@
       "licenseExpression": "Apache-2.0",
       "scope": [
         "android-1.2.43",
-        "android-1.2.57"
+        "android-1.2.57",
+        "android-1.2.58"
       ],
       "sourceUrl": "https://android.googlesource.com/platform/packages/inputmethods/PinyinIME/+/49aebad1c1cfbbcaa9288ffed5161e79e57c3679/",
       "contentHandling": "Bundled original NOTICE"
@@ -328,7 +366,8 @@
       "licenseExpression": "Apache-2.0",
       "scope": [
         "android-1.2.43",
-        "android-1.2.57"
+        "android-1.2.57",
+        "android-1.2.58"
       ],
       "sourceUrl": "https://android.googlesource.com/platform/packages/inputmethods/PinyinIME/+/49aebad1c1cfbbcaa9288ffed5161e79e57c3679/",
       "contentHandling": "OneMouse source provenance and modification record"
@@ -344,7 +383,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://files.pythonhosted.org/packages/eb/56/b1ba7935a17738ae8453301356628e8147c79dbb825bcbc73dc7401f9846/cffi-2.0.0.tar.gz",
       "sourceArchiveSha256": "44d1b5909021139fe36001ae048dbdde8214afa20200eda0f64c068cac5d5529",
@@ -362,7 +402,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://files.pythonhosted.org/packages/eb/56/b1ba7935a17738ae8453301356628e8147c79dbb825bcbc73dc7401f9846/cffi-2.0.0.tar.gz",
       "sourceArchiveSha256": "44d1b5909021139fe36001ae048dbdde8214afa20200eda0f64c068cac5d5529",
@@ -379,7 +420,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://files.pythonhosted.org/packages/bb/ad/5d6702db60b1e40b41ef513b6967ff5848f307d50f8449baf1634f5908f1/cryptography-50.0.1.tar.gz",
       "sourceArchiveSha256": "5dd9bda1c12b4162f6ff568eeb5e0ff956c28d14406e875cfe8a63a2d414ff20",
@@ -397,7 +439,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://files.pythonhosted.org/packages/bb/ad/5d6702db60b1e40b41ef513b6967ff5848f307d50f8449baf1634f5908f1/cryptography-50.0.1.tar.gz",
       "sourceArchiveSha256": "5dd9bda1c12b4162f6ff568eeb5e0ff956c28d14406e875cfe8a63a2d414ff20",
@@ -415,7 +458,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://files.pythonhosted.org/packages/bb/ad/5d6702db60b1e40b41ef513b6967ff5848f307d50f8449baf1634f5908f1/cryptography-50.0.1.tar.gz",
       "sourceArchiveSha256": "5dd9bda1c12b4162f6ff568eeb5e0ff956c28d14406e875cfe8a63a2d414ff20",
@@ -447,7 +491,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://github.com/electron/electron/releases/download/v45.2.3/electron-v45.2.3-win32-x64.zip",
       "archiveMember": "LICENSE",
@@ -464,7 +509,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://github.com/electron/electron/releases/download/v45.2.3/electron-v45.2.3-win32-x64.zip",
       "archiveMember": "LICENSES.chromium.html",
@@ -481,7 +527,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://files.pythonhosted.org/packages/e8/ac/fb4c578f4a3256561548cd825646680edcadb9440f3f68add95ade1eb791/ifaddr-0.2.0.tar.gz",
       "sourceArchiveSha256": "cc0cbfcaabf765d44595825fb96a99bb12c79716b73b44330ea38ee2b0c4aed4",
@@ -498,7 +545,8 @@
       "licenseExpression": "MPL-2.0",
       "scope": [
         "android-1.2.43",
-        "android-1.2.57"
+        "android-1.2.57",
+        "android-1.2.58"
       ],
       "sourceUrl": "https://raw.githubusercontent.com/terl/lazysodium-android/d8b1885cff127a47b5a3bd9bcf0a53d36c372855/LICENSE.md"
     },
@@ -542,7 +590,8 @@
       "licenseExpression": "ISC",
       "scope": [
         "android-1.2.43",
-        "android-1.2.57"
+        "android-1.2.57",
+        "android-1.2.58"
       ],
       "sourceUrl": "https://raw.githubusercontent.com/jedisct1/libsodium/1.0.20-RELEASE/LICENSE",
       "contentHandling": "Unmodified publisher bytes"
@@ -565,8 +614,8 @@
     {
       "file": "onemouse-license-notices.zip",
       "url": "/assets/licenses/onemouse-license-notices.zip",
-      "bytes": 1875887,
-      "sha256": "47c3bb2a5f161e387007a43bf93486749c1832ef75457658cbdcc80d1124a740",
+      "bytes": 2373046,
+      "sha256": "4dcfd254281baf03aab8cbbb7e0e765b2f92e8a0e63004ca41d7f5ece0ddcdc0",
       "component": "OneMouse license/notice text bundle",
       "version": "2026-12-14",
       "licenseExpression": null,
@@ -587,7 +636,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.0.13/AUTHORS.md",
       "usedBy": "CPython ssl",
@@ -604,7 +654,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.0.13/LICENSE.txt",
       "usedBy": "CPython ssl",
@@ -621,7 +672,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://raw.githubusercontent.com/openssl/openssl/openssl-4.0.2/AUTHORS.md",
       "usedBy": "cryptography 50.0.1",
@@ -638,7 +690,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://raw.githubusercontent.com/openssl/openssl/openssl-4.0.2/LICENSE.txt",
       "usedBy": "cryptography 50.0.1",
@@ -2112,6 +2165,159 @@
       "contentHandling": "Separate download; excluded from notice-only ZIP. Original application code is not relicensed as LGPL merely by this download."
     },
     {
+      "file": "pc-1.8.1/MouseLinkBackend-1.8.1.exe.part01",
+      "url": "/assets/licenses/pc-1.8.1/MouseLinkBackend-1.8.1.exe.part01",
+      "bytes": 15728640,
+      "sha256": "d0fc31c1d720b18944f04ae75e9083fd4413042f4e5120685c24c42d7b11a41b",
+      "component": "OneMouse application object code for LGPL recombination",
+      "version": "PC 1.8.1 (local MSIX 1.8.1.0) / zeroconf 0.151.3",
+      "licenseExpression": "LicenseRef-OneMouse-application-and-third-party-notices",
+      "scope": [
+        "application-object-for-recombination",
+        "windows-local-msix-1.8.1.0"
+      ],
+      "sourceUrl": "https://onemouse.pages.dev/assets/licenses/pc-1.8.1/MouseLinkBackend-1.8.1.exe.part01",
+      "upstreamSourceUrl": "https://files.pythonhosted.org/packages/2b/7f/bb22975bbbc04765920b766e433410422794568053bff0ab5b3f0bf0197c/zeroconf-0.151.3.tar.gz",
+      "noticeBundleIncluded": false,
+      "contentHandling": "Separate download; excluded from notice-only ZIP. Original application code is not relicensed as LGPL merely by this download."
+    },
+    {
+      "file": "pc-1.8.1/MouseLinkBackend-1.8.1.exe.part02",
+      "url": "/assets/licenses/pc-1.8.1/MouseLinkBackend-1.8.1.exe.part02",
+      "bytes": 12997096,
+      "sha256": "a0b51ae50bbd573c28074c7f938cc5d9fb95146d5ebfc4b80576244100a2bf4d",
+      "component": "OneMouse application object code for LGPL recombination",
+      "version": "PC 1.8.1 (local MSIX 1.8.1.0) / zeroconf 0.151.3",
+      "licenseExpression": "LicenseRef-OneMouse-application-and-third-party-notices",
+      "scope": [
+        "application-object-for-recombination",
+        "windows-local-msix-1.8.1.0"
+      ],
+      "sourceUrl": "https://onemouse.pages.dev/assets/licenses/pc-1.8.1/MouseLinkBackend-1.8.1.exe.part02",
+      "upstreamSourceUrl": "https://files.pythonhosted.org/packages/2b/7f/bb22975bbbc04765920b766e433410422794568053bff0ab5b3f0bf0197c/zeroconf-0.151.3.tar.gz",
+      "noticeBundleIncluded": false,
+      "contentHandling": "Separate download; excluded from notice-only ZIP. Original application code is not relicensed as LGPL merely by this download."
+    },
+    {
+      "file": "pc-1.8.1/OneMouse-1.8.1-LGPL-kit.zip",
+      "url": "/assets/licenses/pc-1.8.1/OneMouse-1.8.1-LGPL-kit.zip",
+      "bytes": 306195,
+      "sha256": "99f5c77131a46172f4613f3877a4dfd7d9075936bc0b7e6d3dd244af52e7575a",
+      "component": "OneMouse zeroconf source and recombination kit",
+      "version": "PC 1.8.1 (local MSIX 1.8.1.0) / zeroconf 0.151.3",
+      "licenseExpression": "LGPL-2.1-or-later and included third-party notices",
+      "scope": [
+        "source-availability-and-recombination",
+        "windows-local-msix-1.8.1.0"
+      ],
+      "sourceUrl": "https://onemouse.pages.dev/assets/licenses/pc-1.8.1/OneMouse-1.8.1-LGPL-kit.zip",
+      "upstreamSourceUrl": "https://files.pythonhosted.org/packages/2b/7f/bb22975bbbc04765920b766e433410422794568053bff0ab5b3f0bf0197c/zeroconf-0.151.3.tar.gz",
+      "noticeBundleIncluded": false,
+      "contentHandling": "Separate download; excluded from notice-only ZIP. Original application code is not relicensed as LGPL merely by this download."
+    },
+    {
+      "file": "pc-1.8.1/PUBLIC-NOTICES.txt",
+      "url": "/assets/licenses/pc-1.8.1/PUBLIC-NOTICES.txt",
+      "bytes": 877,
+      "sha256": "76575be334d4bcbebb967f2d120f7ff53a8f96d2c8fdbdb765f150f86143c83e",
+      "component": "OneMouse zeroconf source and recombination kit",
+      "version": "PC 1.8.1 (local MSIX 1.8.1.0) / zeroconf 0.151.3",
+      "licenseExpression": "LGPL-2.1-or-later and included third-party notices",
+      "scope": [
+        "source-availability-and-recombination",
+        "windows-local-msix-1.8.1.0"
+      ],
+      "sourceUrl": "https://onemouse.pages.dev/assets/licenses/pc-1.8.1/PUBLIC-NOTICES.txt",
+      "upstreamSourceUrl": "https://files.pythonhosted.org/packages/2b/7f/bb22975bbbc04765920b766e433410422794568053bff0ab5b3f0bf0197c/zeroconf-0.151.3.tar.gz",
+      "noticeBundleIncluded": false,
+      "contentHandling": "Separate download; excluded from notice-only ZIP. Original application code is not relicensed as LGPL merely by this download."
+    },
+    {
+      "file": "pc-1.8.1/README.en.md",
+      "url": "/assets/licenses/pc-1.8.1/README.en.md",
+      "bytes": 6835,
+      "sha256": "f81256bdfb0079a9f0c3a4e01ef0575c938a48aa11a465949d18f6c19c91658e",
+      "component": "OneMouse zeroconf source and recombination kit",
+      "version": "PC 1.8.1 (local MSIX 1.8.1.0) / zeroconf 0.151.3",
+      "licenseExpression": "LGPL-2.1-or-later and included third-party notices",
+      "scope": [
+        "source-availability-and-recombination",
+        "windows-local-msix-1.8.1.0"
+      ],
+      "sourceUrl": "https://onemouse.pages.dev/assets/licenses/pc-1.8.1/README.en.md",
+      "upstreamSourceUrl": "https://files.pythonhosted.org/packages/2b/7f/bb22975bbbc04765920b766e433410422794568053bff0ab5b3f0bf0197c/zeroconf-0.151.3.tar.gz",
+      "noticeBundleIncluded": false,
+      "contentHandling": "Separate download; excluded from notice-only ZIP. Original application code is not relicensed as LGPL merely by this download."
+    },
+    {
+      "file": "pc-1.8.1/README.ko.md",
+      "url": "/assets/licenses/pc-1.8.1/README.ko.md",
+      "bytes": 7414,
+      "sha256": "b85b19017eb403a2bc090899108f2ec3b88d062ffb625c2e8826e2d6a5aef30a",
+      "component": "OneMouse zeroconf source and recombination kit",
+      "version": "PC 1.8.1 (local MSIX 1.8.1.0) / zeroconf 0.151.3",
+      "licenseExpression": "LGPL-2.1-or-later and included third-party notices",
+      "scope": [
+        "source-availability-and-recombination",
+        "windows-local-msix-1.8.1.0"
+      ],
+      "sourceUrl": "https://onemouse.pages.dev/assets/licenses/pc-1.8.1/README.ko.md",
+      "upstreamSourceUrl": "https://files.pythonhosted.org/packages/2b/7f/bb22975bbbc04765920b766e433410422794568053bff0ab5b3f0bf0197c/zeroconf-0.151.3.tar.gz",
+      "noticeBundleIncluded": false,
+      "contentHandling": "Separate download; excluded from notice-only ZIP. Original application code is not relicensed as LGPL merely by this download."
+    },
+    {
+      "file": "pc-1.8.1/SHA256SUMS.txt",
+      "url": "/assets/licenses/pc-1.8.1/SHA256SUMS.txt",
+      "bytes": 800,
+      "sha256": "bdc7734f82ab839efed5699780c822d0d6f6dc4788983eede2b56fdcb1deef64",
+      "component": "OneMouse zeroconf source and recombination kit",
+      "version": "PC 1.8.1 (local MSIX 1.8.1.0) / zeroconf 0.151.3",
+      "licenseExpression": "LGPL-2.1-or-later and included third-party notices",
+      "scope": [
+        "source-availability-and-recombination",
+        "windows-local-msix-1.8.1.0"
+      ],
+      "sourceUrl": "https://onemouse.pages.dev/assets/licenses/pc-1.8.1/SHA256SUMS.txt",
+      "upstreamSourceUrl": "https://files.pythonhosted.org/packages/2b/7f/bb22975bbbc04765920b766e433410422794568053bff0ab5b3f0bf0197c/zeroconf-0.151.3.tar.gz",
+      "noticeBundleIncluded": false,
+      "contentHandling": "Separate download; excluded from notice-only ZIP. Original application code is not relicensed as LGPL merely by this download."
+    },
+    {
+      "file": "pc-1.8.1/object-manifest.json",
+      "url": "/assets/licenses/pc-1.8.1/object-manifest.json",
+      "bytes": 1359,
+      "sha256": "3cbcc6760b2de51c4b80520d47e51f92ca1660966c08329e4044ba46283cac9d",
+      "component": "OneMouse zeroconf source and recombination kit",
+      "version": "PC 1.8.1 (local MSIX 1.8.1.0) / zeroconf 0.151.3",
+      "licenseExpression": "LGPL-2.1-or-later and included third-party notices",
+      "scope": [
+        "source-availability-and-recombination",
+        "windows-local-msix-1.8.1.0"
+      ],
+      "sourceUrl": "https://onemouse.pages.dev/assets/licenses/pc-1.8.1/object-manifest.json",
+      "upstreamSourceUrl": "https://files.pythonhosted.org/packages/2b/7f/bb22975bbbc04765920b766e433410422794568053bff0ab5b3f0bf0197c/zeroconf-0.151.3.tar.gz",
+      "noticeBundleIncluded": false,
+      "contentHandling": "Separate download; excluded from notice-only ZIP. Original application code is not relicensed as LGPL merely by this download."
+    },
+    {
+      "file": "pc-1.8.1/recomposition-verification.json",
+      "url": "/assets/licenses/pc-1.8.1/recomposition-verification.json",
+      "bytes": 1824,
+      "sha256": "e345bd67651feb5a74d0a3744a5c44f24d76845bfe25842397fd0108ec51c4aa",
+      "component": "OneMouse zeroconf source and recombination kit",
+      "version": "PC 1.8.1 (local MSIX 1.8.1.0) / zeroconf 0.151.3",
+      "licenseExpression": "LGPL-2.1-or-later and included third-party notices",
+      "scope": [
+        "source-availability-and-recombination",
+        "windows-local-msix-1.8.1.0"
+      ],
+      "sourceUrl": "https://onemouse.pages.dev/assets/licenses/pc-1.8.1/recomposition-verification.json",
+      "upstreamSourceUrl": "https://files.pythonhosted.org/packages/2b/7f/bb22975bbbc04765920b766e433410422794568053bff0ab5b3f0bf0197c/zeroconf-0.151.3.tar.gz",
+      "noticeBundleIncluded": false,
+      "contentHandling": "Separate download; excluded from notice-only ZIP. Original application code is not relicensed as LGPL merely by this download."
+    },
+    {
       "file": "publisher-file-verification.json",
       "url": "/assets/licenses/publisher-file-verification.json",
       "bytes": 2961,
@@ -2166,7 +2372,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://files.pythonhosted.org/packages/d9/9a/4019b524b03a13438637b11538c82781a5eda427394380381af8f04f467a/pynacl-1.6.2.tar.gz",
       "sourceArchiveSha256": "018494d6d696ae03c7e656e5e74cdfd8ea1326962cc401bcf018f1ed8436811c",
@@ -2185,7 +2392,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://files.pythonhosted.org/packages/d9/9a/4019b524b03a13438637b11538c82781a5eda427394380381af8f04f467a/pynacl-1.6.2.tar.gz",
       "sourceArchiveSha256": "018494d6d696ae03c7e656e5e74cdfd8ea1326962cc401bcf018f1ed8436811c",
@@ -2204,7 +2412,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://files.pythonhosted.org/packages/1e/7d/ae3f0a63f41e4d2f6cb66a5b57197850f919f59e558159a4dd3a818f5082/pyserial-3.5.tar.gz",
       "sourceArchiveSha256": "3c77e014170dfffbd816e6ffc205e9842efb10be9f58ec16d3e8675b4925cddb",
@@ -2222,7 +2431,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://raw.githubusercontent.com/python/cpython/v3.11.9/LICENSE",
       "contentHandling": "Unmodified publisher bytes"
@@ -2252,7 +2462,8 @@
       "licenseExpression": "BSD-3-Clause",
       "scope": [
         "android-1.2.43",
-        "android-1.2.57"
+        "android-1.2.57",
+        "android-1.2.58"
       ],
       "sourceUrl": "https://raw.githubusercontent.com/webrtc-sdk/webrtc/597a7f4fb2c252c8d3c1d8d8144bfb730fbacaf2/LICENSE",
       "contentHandling": "Unmodified upstream reference bytes",
@@ -2268,7 +2479,8 @@
       "licenseExpression": "Additional IP Rights Grant",
       "scope": [
         "android-1.2.43",
-        "android-1.2.57"
+        "android-1.2.57",
+        "android-1.2.58"
       ],
       "sourceUrl": "https://raw.githubusercontent.com/webrtc-sdk/webrtc/597a7f4fb2c252c8d3c1d8d8144bfb730fbacaf2/PATENTS",
       "contentHandling": "Unmodified upstream reference bytes",
@@ -2284,7 +2496,8 @@
       "licenseExpression": "Multiple",
       "scope": [
         "android-1.2.43",
-        "android-1.2.57"
+        "android-1.2.57",
+        "android-1.2.58"
       ],
       "sourceUrl": "https://raw.githubusercontent.com/webrtc-sdk/android/v144.7559.05/Licenses/WEBRTC.md",
       "contentHandling": "Unmodified publisher bytes"
@@ -2399,7 +2612,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://files.pythonhosted.org/packages/f5/01/005772332e79947013aa33c7cb20431e3efd6ac46eb54aed3472c14afe50/winsdk-1.0.0b10.tar.gz",
       "sourceArchiveSha256": "8f39ea759626797449371f857c9085b84bb9f3b6d493dc6525e2cedcb3d15ea2",
@@ -2417,7 +2631,8 @@
       "scope": [
         "windows-msix-1.6.2.0",
         "windows-web-setup-1.7.5",
-        "windows-local-msix-1.8.0.0"
+        "windows-local-msix-1.8.0.0",
+        "windows-local-msix-1.8.1.0"
       ],
       "sourceUrl": "https://files.pythonhosted.org/packages/2b/7f/bb22975bbbc04765920b766e433410422794568053bff0ab5b3f0bf0197c/zeroconf-0.151.3.tar.gz",
       "sourceArchiveSha256": "ce6c548e665759b6150cef4db9ab9d7bdd89857e90c513abd6b7340bdd7dbd6a",
@@ -2437,7 +2652,8 @@
       "/assets/licenses/pc-1.7.1/README.html",
       "/assets/licenses/pc-1.7.2/README.html",
       "/assets/licenses/pc-1.7.5/README.html",
-      "/assets/licenses/pc-1.8.0/README.html"
+      "/assets/licenses/pc-1.8.0/README.html",
+      "/assets/licenses/pc-1.8.1/README.html"
     ],
     "note": "Presentation pages generated from the SHA-256-verified README.en.md and README.ko.md downloads for each release. The host may inject analytics into rendered HTML. Use the Markdown downloads and compliance-kit ZIP to verify unchanged instructions."
   }

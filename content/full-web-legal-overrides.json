@@ -342,19 +342,19 @@
     "fr": "Inventaire détaillé des composants",
     "id": "Daftar komponen terperinci"
   },
-  "This inventory covers OneMouse for Windows 1.7.5 from the website and the locally built MSIX 1.8.0.0. We have not verified a Microsoft Store–signed package for this build.": {
-    "pt-BR": "Para Windows, este inventário abrange o OneMouse 1.7.5 disponível no site e o pacote MSIX 1.8.0.0 compilado localmente. Não verificamos o pacote dessa compilação assinado pela Microsoft Store.",
-    "de": "Für Windows erfasst dieses Verzeichnis die auf der Website angebotene OneMouse-Version 1.7.5 und das lokal erstellte MSIX-Paket 1.8.0.0. Ein vom Microsoft Store signiertes Paket dieses Builds haben wir nicht geprüft.",
-    "zh-TW": "Windows 部分涵蓋官網提供的 OneMouse 1.7.5 和在本機建置的 MSIX 1.8.0.0。我們尚未核對此版本經 Microsoft Store 簽署的套件。",
-    "fr": "Pour Windows, cet inventaire couvre OneMouse 1.7.5 disponible sur le site et le paquet MSIX 1.8.0.0 compilé localement. Nous n’avons pas vérifié le paquet de cette version signé par le Microsoft Store.",
-    "id": "Untuk Windows, daftar ini mencakup OneMouse 1.7.5 yang tersedia di situs web dan paket MSIX 1.8.0.0 yang dibuat secara lokal. Kami belum memverifikasi paket versi ini yang ditandatangani oleh Microsoft Store."
+  "This inventory covers OneMouse for Windows 1.7.5 from the website and the locally built MSIX 1.8.1.0. We have not verified a Microsoft Store–signed package for this build.": {
+    "pt-BR": "Para Windows, este inventário abrange o OneMouse 1.7.5 disponível no site e o pacote MSIX 1.8.1.0 compilado localmente. Não verificamos o pacote dessa compilação assinado pela Microsoft Store.",
+    "de": "Für Windows erfasst dieses Verzeichnis die auf der Website angebotene OneMouse-Version 1.7.5 und das lokal erstellte MSIX-Paket 1.8.1.0. Ein vom Microsoft Store signiertes Paket dieses Builds haben wir nicht geprüft.",
+    "zh-TW": "Windows 部分涵蓋官網提供的 OneMouse 1.7.5 和在本機建置的 MSIX 1.8.1.0。我們尚未核對此版本經 Microsoft Store 簽署的套件。",
+    "fr": "Pour Windows, cet inventaire couvre OneMouse 1.7.5 disponible sur le site et le paquet MSIX 1.8.1.0 compilé localement. Nous n’avons pas vérifié le paquet de cette version signé par le Microsoft Store.",
+    "id": "Untuk Windows, daftar ini mencakup OneMouse 1.7.5 yang tersedia di situs web dan paket MSIX 1.8.1.0 yang dibuat secara lokal. Kami belum memverifikasi paket versi ini yang ditandatangani oleh Microsoft Store."
   },
-  "For Android 1.2.57 (93), the inventory lists the dependencies resolved for the Google Play and Galaxy Store release builds. For macOS 1.6.10, it lists the versions pinned in the source tree. Earlier releases may use different components.": {
-    "pt-BR": "Para Android 1.2.57 (93), a lista mostra as dependências resolvidas na compilação das versões de distribuição para o Google Play e a Galaxy Store. Para macOS 1.6.10, mostra as versões fixadas no código-fonte. Versões anteriores podem incluir outros componentes.",
-    "de": "Für Android 1.2.57 (93) sind die beim Erstellen der Release-Versionen für Google Play und den Galaxy Store aufgelösten Abhängigkeiten aufgeführt. Für macOS 1.6.10 gelten die im Quellcode festgelegten Versionen. Ältere Versionen können andere Komponenten enthalten.",
-    "zh-TW": "Android 1.2.57（93）部分列出建置 Google Play 及 Galaxy Store 發行版本時解析出的相依項目。macOS 1.6.10 部分則列出原始碼中鎖定的元件版本。舊版應用程式使用的元件可能有所不同。",
-    "fr": "Pour Android 1.2.57 (93), la liste indique les dépendances résolues lors de la compilation des versions destinées à Google Play et au Galaxy Store. Pour macOS 1.6.10, elle indique les versions fixées dans le code source. Les anciennes versions peuvent utiliser d’autres composants.",
-    "id": "Untuk Android 1.2.57 (93), daftar ini mencantumkan dependensi yang ditentukan saat membangun versi rilis untuk Google Play dan Galaxy Store. Untuk macOS 1.6.10, daftar ini mencantumkan versi yang dikunci dalam kode sumber. Versi terdahulu mungkin menggunakan komponen lain."
+  "For Android 1.2.58 (94), the inventory lists the dependencies resolved for the Google Play and Galaxy Store release builds. For macOS 1.6.10, it lists the versions pinned in the source tree. Earlier releases may use different components.": {
+    "pt-BR": "Para Android 1.2.58 (94), a lista mostra as dependências resolvidas na compilação das versões de distribuição para o Google Play e a Galaxy Store. Para macOS 1.6.10, mostra as versões fixadas no código-fonte. Versões anteriores podem incluir outros componentes.",
+    "de": "Für Android 1.2.58 (94) sind die beim Erstellen der Release-Versionen für Google Play und den Galaxy Store aufgelösten Abhängigkeiten aufgeführt. Für macOS 1.6.10 gelten die im Quellcode festgelegten Versionen. Ältere Versionen können andere Komponenten enthalten.",
+    "zh-TW": "Android 1.2.58（94）部分列出建置 Google Play 及 Galaxy Store 發行版本時解析出的相依項目。macOS 1.6.10 部分則列出原始碼中鎖定的元件版本。舊版應用程式使用的元件可能有所不同。",
+    "fr": "Pour Android 1.2.58 (94), la liste indique les dépendances résolues lors de la compilation des versions destinées à Google Play et au Galaxy Store. Pour macOS 1.6.10, elle indique les versions fixées dans le code source. Les anciennes versions peuvent utiliser d’autres composants.",
+    "id": "Untuk Android 1.2.58 (94), daftar ini mencantumkan dependensi yang ditentukan saat membangun versi rilis untuk Google Play dan Galaxy Store. Untuk macOS 1.6.10, daftar ini mencantumkan versi yang dikunci dalam kode sumber. Versi terdahulu mungkin menggunakan komponen lain."
   },
   "Only the Google Play build includes the Google Play SDKs and the Firebase Encoders libraries they use to encode data. OneMouse handles account sign-in through a separate service.": {
     "pt-BR": "Apenas a versão do Google Play inclui os SDKs do Google Play e as bibliotecas Firebase Encoders usadas por esses SDKs para codificar dados. O login na conta do OneMouse usa um serviço separado.",
@@ -384,12 +384,26 @@
     "fr": "Pilote d’écran virtuel inclus uniquement dans le programme d’installation du site web. Le pilote comprend des exemples de code de Microsoft.",
     "id": "Driver layar virtual yang hanya disertakan dalam penginstal dari situs web. Driver ini menyertakan kode contoh Microsoft."
   },
+  "Windows MSIX 1.8.1.0 recombination instructions and files (local build)": {
+    "pt-BR": "Instruções e arquivos de recombinação do Windows MSIX 1.8.1.0 (compilação local)",
+    "de": "Windows MSIX 1.8.1.0 – Anleitung und Dateien zur Neukombination (lokaler Build)",
+    "zh-TW": "Windows MSIX 1.8.1.0 重新組合說明及檔案（本機建置）",
+    "fr": "Instructions et fichiers de recombinaison pour Windows MSIX 1.8.1.0 (compilation locale)",
+    "id": "Petunjuk dan berkas penggabungan ulang untuk Windows MSIX 1.8.1.0 (build lokal)"
+  },
   "Windows MSIX 1.8.0.0 recombination instructions and files (local build)": {
     "pt-BR": "Instruções e arquivos de recombinação do Windows MSIX 1.8.0.0 (compilação local)",
     "de": "Windows MSIX 1.8.0.0 – Anleitung und Dateien zur Neukombination (lokaler Build)",
     "zh-TW": "Windows MSIX 1.8.0.0 重新組合說明及檔案（本機建置）",
     "fr": "Instructions et fichiers de recombinaison pour Windows MSIX 1.8.0.0 (compilation locale)",
     "id": "Petunjuk dan berkas penggabungan ulang untuk Windows MSIX 1.8.0.0 (build lokal)"
+  },
+  "Android 1.2.57 (93) archive ·": {
+    "pt-BR": "Arquivo do Android 1.2.57 (93) ·",
+    "de": "Archiv für Android 1.2.57 (93) ·",
+    "zh-TW": "Android 1.2.57（93）封存資料 ·",
+    "fr": "Archives d’Android 1.2.57 (93) ·",
+    "id": "Arsip Android 1.2.57 (93) ·"
   },
   "Android 1.2.43 (79) archive ·": {
     "pt-BR": "Arquivo do Android 1.2.43 (79) ·",
@@ -587,19 +601,19 @@
     "fr": "MttVDD · Microsoft Indirect Display Driver Sample — MS-PL",
     "id": "MttVDD · Microsoft Indirect Display Driver Sample — MS-PL"
   },
-  "Android 1.2.57 ·": {
-    "pt-BR": "Android 1.2.57 ·",
-    "de": "Android 1.2.57 ·",
-    "zh-TW": "Android 1.2.57 ·",
-    "fr": "Android 1.2.57 ·",
-    "id": "Android 1.2.57 ·"
+  "Android 1.2.58 ·": {
+    "pt-BR": "Android 1.2.58 ·",
+    "de": "Android 1.2.58 ·",
+    "zh-TW": "Android 1.2.58 ·",
+    "fr": "Android 1.2.58 ·",
+    "id": "Android 1.2.58 ·"
   },
-  "Android 1.2.57 — Third-party notices": {
-    "pt-BR": "Android 1.2.57: avisos de terceiros",
-    "de": "Android 1.2.57: Hinweise von Drittanbietern",
-    "zh-TW": "Android 1.2.57：第三方聲明",
-    "fr": "Android 1.2.57 : mentions de tiers",
-    "id": "Android 1.2.57: pemberitahuan pihak ketiga"
+  "Android 1.2.58 — Third-party notices": {
+    "pt-BR": "Android 1.2.58: avisos de terceiros",
+    "de": "Android 1.2.58: Hinweise von Drittanbietern",
+    "zh-TW": "Android 1.2.58：第三方聲明",
+    "fr": "Android 1.2.58 : mentions de tiers",
+    "id": "Android 1.2.58: pemberitahuan pihak ketiga"
   },
   "Original licenses and copyright notices": {
     "pt-BR": "Licenças e avisos de direitos autorais originais",

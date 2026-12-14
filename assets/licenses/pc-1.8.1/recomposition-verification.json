@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-14",
+  "package": {
+    "filename": "OneMouse-1.8.1.0-x64.msix",
+    "sha256": "9c8a5923dce76f4440c733986ae007e759eb6e846eb4e74327a1505859914f58",
+    "bytes": 202611782,
+    "channel": "Windows MSIX 1.8.1.0 submission build, Store-signed backend not compared"
+  },
+  "original_backend_sha256": "f9162ad98314d9b3e9e2951f652c4521342fc78660445972021a8919f8aa75a2",
+  "extracted_from_setup": false,
+  "normal_reconstructed_sha256": "1a8700434c9bcb73160135f1645e47fe0995d0a32c5ff170cb1189c9c1f99465",
+  "original_library_probe": {
+    "version": "0.151.3",
+    "marker": null,
+    "cache_marker": null,
+    "service_port": 5000,
+    "empty_cache": true,
+    "library_file": "zeroconf/__init__.py",
+    "cache_file": "zeroconf/_cache.cp311-win_amd64.pyd"
+  },
+  "unmodified_source_probe": {
+    "version": "0.151.3",
+    "marker": null,
+    "cache_marker": null,
+    "service_port": 5000,
+    "empty_cache": true,
+    "library_file": "zeroconf/__init__.py",
+    "cache_file": "zeroconf/_cache.py"
+  },
+  "modified_library_probe": {
+    "version": "0.151.3",
+    "marker": "modified-zeroconf-1.8.1",
+    "cache_marker": "modified-zeroconf-1.8.1",
+    "service_port": 5000,
+    "empty_cache": true,
+    "library_file": "zeroconf/__init__.py",
+    "cache_file": "zeroconf/_cache.py"
+  },
+  "unchanged_carchive_payloads": 726,
+  "removed_zeroconf_cython_extensions": 18,
+  "replacement_python_modules": 33,
+  "unchanged_bootloader": true,
+  "source_sha256": "ce6c548e665759b6150cef4db9ab9d7bdd89857e90c513abd6b7340bdd7dbd6a",
+  "application_started": false,
+  "scope": "Isolated imports and data-only APIs. No GUI, discovery, pairing or input tests. Module paths are relative to the temporary extraction directory.",
+  "original_msix_sha256": "9c8a5923dce76f4440c733986ae007e759eb6e846eb4e74327a1505859914f58"
+}
