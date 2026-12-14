@@ -132,13 +132,6 @@
     "fr": "Politique de confidentialité",
     "id": "Kebijakan privasi"
   },
-  "Effective date: September 1, 2026 · Last updated: December 4, 2026": {
-    "pt-BR": "Vigência: 1º de setembro de 2026 · Última atualização: 4 de dezembro de 2026",
-    "de": "Gültig ab: 1. September 2026 · Zuletzt aktualisiert: 4. Dezember 2026",
-    "zh-TW": "生效日期：2026 年 9 月 1 日 · 最近更新：2026 年 12 月 4 日",
-    "fr": "Date d’entrée en vigueur : 1er septembre 2026 · Dernière mise à jour : 4 décembre 2026",
-    "id": "Tanggal berlaku: 1 September 2026 · Terakhir diperbarui: 4 Desember 2026"
-  },
   "Existing LAN/Bluetooth pairing works without sign-in. In supported app versions, optional Google account linking finds your own account devices and attempts direct connections across networks. The OneMouse account server processes connection metadata and signals; it does not store or relay files, clipboard content, input, or video.": {
     "pt-BR": "O pareamento por LAN/Bluetooth funciona sem login. Nas versões compatíveis do app, a vinculação opcional de uma conta do Google encontra os dispositivos da sua própria conta e tenta estabelecer conexões diretas entre redes. O servidor de contas do OneMouse processa metadados e sinais de conexão; não armazena nem retransmite arquivos, conteúdo da área de transferência, entradas ou vídeo.",
     "de": "Die bestehende LAN-/Bluetooth-Kopplung funktioniert ohne Anmeldung. In unterstützten App-Versionen sucht die optionale Verknüpfung eines Google-Kontos nach Geräten des eigenen Kontos und versucht, über Netzwerkgrenzen hinweg direkte Verbindungen herzustellen. Der OneMouse-Kontoserver verarbeitet Verbindungsmetadaten und -signale; er speichert oder übermittelt weder Dateien noch Zwischenablageinhalte, Eingaben oder Videos.",
@@ -195,34 +188,6 @@
     "fr": "Nous utilisons l’identifiant de compte vérifié par Google (sub) et l’adresse e-mail vérifiée, lorsqu’elle est fournie, pour identifier et afficher votre compte. Nous ne recevons pas votre mot de passe Google et n’accédons ni à vos contacts, ni à vos e-mails, ni à vos fichiers Google Drive.",
     "id": "Kami menggunakan pengenal akun yang diverifikasi Google (sub) dan alamat email terverifikasi, jika diberikan, untuk mengidentifikasi dan menampilkan akun Anda. Kami tidak menerima kata sandi Google Anda maupun mengakses kontak, pesan email, atau file Google Drive Anda."
   },
-  "For device discovery, connection verification and security, OneMouse uses registered devices’ public keys and derived IDs, names and types, optional LAN IDs, PC roles, registration and last-seen times, session expiry, online status and connection approvals. Device private keys stay on the devices. The legacy service stores hashes of app session tokens.": {
-    "pt-BR": "Para encontrar dispositivos, verificar conexões e manter a segurança, o OneMouse usa as chaves públicas e os IDs delas derivados, os nomes e os tipos dos dispositivos registrados, os IDs opcionais da rede local, as funções dos PCs, a data de registro e a última atividade, o vencimento das sessões, o estado on-line e as aprovações de conexão. As chaves privadas ficam nos dispositivos. O serviço anterior armazena os hashes dos tokens de sessão do app.",
-    "de": "Zur Geräteerkennung, Verbindungsprüfung und Sicherheit verwendet OneMouse die öffentlichen Schlüssel registrierter Geräte und daraus abgeleitete IDs, ihre Namen und Typen, optionale LAN-IDs, PC-Rollen, Registrierungszeit und Zeitpunkt der letzten Verbindung, Sitzungsablauf, Online-Status und Verbindungsfreigaben. Private Schlüssel bleiben auf den Geräten. Der frühere Dienst speichert Hashwerte der Sitzungstokens der App.",
-    "zh-TW": "OneMouse 使用已註冊裝置的公開金鑰及其衍生識別碼、名稱和類型、選用的區域網路識別碼、電腦角色、註冊與最近連線時間、工作階段到期時間、線上狀態及連線核准資訊，以搜尋裝置、驗證連線並維護安全。裝置的私密金鑰保留在裝置上。舊服務儲存應用程式工作階段權杖的雜湊值。",
-    "fr": "Pour découvrir les appareils, vérifier les connexions et assurer la sécurité, OneMouse utilise les clés publiques des appareils enregistrés et les identifiants qui en sont dérivés, leurs noms et types, les identifiants de réseau local facultatifs, les rôles des ordinateurs, les dates d’enregistrement et de dernière activité, l’expiration des sessions, l’état en ligne et les autorisations de connexion. Les clés privées restent sur les appareils. L’ancien service conserve les jetons de session de l’application sous forme de valeurs de hachage.",
-    "id": "Untuk menemukan perangkat, memverifikasi koneksi, dan menjaga keamanan, OneMouse menggunakan kunci publik dan ID turunannya, nama dan jenis perangkat, ID LAN opsional, peran PC, waktu pendaftaran dan koneksi terakhir, waktu kedaluwarsa sesi, status daring, serta persetujuan koneksi. Kunci privat tetap berada di perangkat. Layanan lama menyimpan hash token sesi aplikasi."
-  },
-  "Older app versions use Cloudflare Workers and SQLite Durable Objects for account and device records and signaling. The new service uses Google Firebase Authentication, Hosting, Cloud Functions and Realtime Database for sign-in, device registration, activity status and signaling. Firebase Authentication may hold the profile supplied by Google and authentication identifiers for linked devices. Google and Cloudflare may process IP addresses and network metadata to provide and protect their services. Firebase SDK requests can include app and SDK identifiers, user-agent data and, when signed in, the Firebase user identifier. Account data is sent to the service over HTTPS or secure WebSockets.": {
-    "pt-BR": "As versões anteriores usam Cloudflare Workers e SQLite Durable Objects para os dados de conta e dispositivos e os sinais de conexão. O novo serviço usa Firebase Authentication, Hosting, Cloud Functions e Realtime Database do Google para autenticação, cadastro de dispositivos, estado on-line e sinalização. O Firebase Authentication pode manter o perfil de login fornecido pelo Google e os identificadores de autenticação dos dispositivos vinculados. O Google e a Cloudflare podem processar endereços IP e dados de rede para fornecer e proteger seus serviços. As solicitações do SDK do Firebase podem conter identificadores do app e do SDK, dados do agente de usuário e, quando há uma sessão ativa, o identificador de usuário do Firebase. Os dados da conta são enviados ao serviço por HTTPS ou WebSockets seguros.",
-    "de": "Frühere App-Versionen nutzen Cloudflare Workers und SQLite Durable Objects für Konto- und Gerätedaten sowie die Verbindungssignalisierung. Der neue Dienst nutzt Firebase Authentication, Hosting, Cloud Functions und Realtime Database von Google für Anmeldung, Geräteregistrierung, Online-Status und Signalisierung. Firebase Authentication kann das von Google übermittelte Anmeldeprofil und Authentifizierungskennungen verknüpfter Geräte speichern. Google und Cloudflare können IP-Adressen und Netzwerkdaten verarbeiten, um ihre Dienste bereitzustellen und zu schützen. Anfragen des Firebase SDK können App- und SDK-Kennungen, User-Agent-Daten und bei einer Anmeldung die Firebase-Benutzerkennung enthalten. Kontodaten werden über HTTPS oder sichere WebSockets an den Dienst übertragen.",
-    "zh-TW": "較早的應用程式版本使用 Cloudflare Workers 和 SQLite Durable Objects 處理帳戶、裝置及連線訊號。新服務使用 Google 的 Firebase Authentication、Hosting、Cloud Functions 和 Realtime Database 處理登入、裝置註冊、線上狀態及連線訊號。Firebase Authentication 可能保留 Google 提供的登入個人資料與已連結裝置的驗證識別碼。Google 和 Cloudflare 可能處理 IP 位址及網路中繼資料，以提供並保護服務。Firebase SDK 要求可能包含應用程式和 SDK 的識別碼、使用者代理程式資訊，以及登入後的 Firebase 使用者識別碼。 帳戶資料透過 HTTPS 或安全的 WebSocket 傳送到服務。",
-    "fr": "Les anciennes versions utilisent Cloudflare Workers et SQLite Durable Objects pour les données de compte et d’appareils et la signalisation. Le nouveau service utilise Firebase Authentication, Hosting, Cloud Functions et Realtime Database de Google pour l’authentification, l’enregistrement des appareils, leur état en ligne et la signalisation. Firebase Authentication peut conserver le profil de connexion fourni par Google et les identifiants d’authentification des appareils associés. Google et Cloudflare peuvent traiter les adresses IP et des données réseau pour fournir et protéger leurs services. Les requêtes du SDK Firebase peuvent inclure des identifiants d’application et de SDK, des données d’agent utilisateur et, lorsque vous êtes connecté, l’identifiant utilisateur Firebase. Les données de compte sont envoyées au service par HTTPS ou par WebSocket sécurisé.",
-    "id": "Versi aplikasi sebelumnya menggunakan Cloudflare Workers dan SQLite Durable Objects untuk mengelola data akun, perangkat, dan sinyal koneksi. Layanan baru menggunakan Firebase Authentication, Hosting, Cloud Functions, dan Realtime Database dari Google untuk login, pendaftaran perangkat, status daring, dan sinyal koneksi. Firebase Authentication dapat menyimpan profil login yang diberikan Google dan pengenal autentikasi perangkat tertaut. Google dan Cloudflare dapat memproses alamat IP dan data jaringan untuk menyediakan dan melindungi layanan mereka. Permintaan SDK Firebase dapat mencakup pengenal aplikasi dan SDK, data agen pengguna, serta ID pengguna Firebase saat pengguna login. Data akun dikirim ke layanan melalui HTTPS atau WebSocket aman."
-  },
-  "SDP/ICE connection signals can include IP addresses and other network details. The legacy service forwards these signals without storing their contents in its account database. The Firebase service temporarily queues signals in Realtime Database for the intended device. The signals are valid for up to 60 seconds. The service removes them after acknowledgment or during later cleanup; expiry does not mean immediate physical removal.": {
-    "pt-BR": "Os sinais de conexão SDP/ICE podem conter endereços IP e outros dados de rede. O serviço anterior encaminha esses sinais sem guardar o conteúdo na base de contas. O serviço do Firebase guarda os sinais temporariamente no Realtime Database para entregá-los ao dispositivo destinatário. Os sinais são válidos por até 60 segundos. São excluídos após a confirmação do recebimento ou em uma limpeza posterior; o vencimento não implica remoção física imediata.",
-    "de": "SDP-/ICE-Verbindungssignale können IP-Adressen und weitere Netzwerkdaten enthalten. Der frühere Dienst leitet die Signale weiter, ohne ihren Inhalt in der Kontodatenbank zu speichern. Der Firebase-Dienst legt sie vorübergehend in der Realtime Database ab, um sie dem Zielgerät zuzustellen. Die Signale sind bis zu 60 Sekunden gültig. Sie werden nach Empfangsbestätigung oder bei einer späteren Bereinigung gelöscht; Ablauf bedeutet keine sofortige physische Löschung.",
-    "zh-TW": "SDP/ICE 連線訊號可能包含 IP 位址及其他網路資訊。舊服務會轉送訊號，但不會將其內容儲存在帳戶資料庫。Firebase 服務會將訊號暫存在 Realtime Database，以傳送至指定裝置。訊號的有效期限最長為 60 秒。收到接收確認或在後續清理時會移除訊號；有效期限屆滿不代表已儲存資料會立即刪除。",
-    "fr": "Les signaux de connexion SDP/ICE peuvent contenir des adresses IP et d’autres informations réseau. L’ancien service transfère les signaux sans stocker leur contenu dans la base de données des comptes. Le service Firebase conserve temporairement les signaux dans Realtime Database pour les transmettre à l’appareil destinataire. Les signaux sont valides pendant 60 secondes au maximum. Ils sont supprimés après confirmation de réception ou lors d’un nettoyage ultérieur ; leur expiration n’implique pas leur suppression physique immédiate.",
-    "id": "Sinyal koneksi SDP/ICE dapat memuat alamat IP dan informasi jaringan lainnya. Layanan lama meneruskan sinyal tanpa menyimpan isinya di basis data akun. Layanan Firebase menyimpan sinyal sementara di Realtime Database untuk mengirimkannya ke perangkat tujuan. Sinyal berlaku hingga 60 detik. Sinyal dihapus setelah penerimaan dikonfirmasi atau pada pembersihan berikutnya; kedaluwarsa tidak berarti data yang tersimpan langsung dihapus."
-  },
-  "Account and device registration records can remain until the device is unregistered or the OneMouse account is deleted. App sessions last up to seven days and temporary sign-in flows up to ten minutes. The legacy service’s one-use connection tickets are valid for 30 seconds. Expired sign-in, security and rate-limit records are subject to cleanup. Closing, disconnecting or uninstalling the app does not delete server registrations.": {
-    "pt-BR": "Os registros de conta e de dispositivos podem ficar armazenados até que o cadastro do dispositivo seja removido ou a conta OneMouse seja excluída. As sessões duram até sete dias e os fluxos temporários de login até dez minutos. Os tíquetes de conexão de uso único do serviço anterior são válidos por 30 segundos. Os registros vencidos de login, segurança e limitação de solicitações estão sujeitos a limpeza. Fechar, desconectar ou desinstalar o app não exclui os registros no servidor.",
-    "de": "Konto- und Geräteregistrierungen können bis zur Abmeldung des Geräts oder zur Löschung des OneMouse-Kontos gespeichert bleiben. App-Sitzungen sind bis zu sieben Tage und vorübergehende Anmeldevorgänge bis zu zehn Minuten gültig. Die Einmal-Verbindungstickets des früheren Dienstes sind 30 Sekunden gültig. Abgelaufene Anmelde-, Sicherheits- und Anfragenbegrenzungsdaten werden zur Bereinigung vorgesehen. Das Schließen, Trennen oder Deinstallieren der App entfernt keine Serverregistrierungen.",
-    "zh-TW": "帳戶及裝置註冊記錄可能保留至裝置取消註冊或 OneMouse 帳戶刪除為止。應用程式工作階段最長有效七天，暫時的登入流程最長有效十分鐘。舊服務的單次連線票證有效期限為 30 秒。過期的登入、安全及要求頻率限制記錄會納入清理。關閉應用程式、中斷連線或解除安裝不會刪除伺服器上的註冊記錄。",
-    "fr": "Les enregistrements des comptes et des appareils peuvent être conservés jusqu’à la désinscription de l’appareil ou à la suppression du compte OneMouse. Les sessions durent jusqu’à sept jours et les procédures de connexion temporaires jusqu’à dix minutes. Les tickets de connexion à usage unique de l’ancien service sont valides pendant 30 secondes. Les entrées expirées de connexion, de sécurité et de limitation de requêtes font l’objet d’un nettoyage. Fermer, déconnecter ou désinstaller l’application ne supprime pas les enregistrements du serveur.",
-    "id": "Catatan akun dan pendaftaran perangkat dapat disimpan sampai pendaftaran perangkat dibatalkan atau akun OneMouse dihapus. Sesi aplikasi berlaku hingga tujuh hari dan alur login sementara hingga sepuluh menit. Tiket koneksi sekali pakai dari layanan lama berlaku selama 30 detik. Catatan login, keamanan, dan pembatasan permintaan yang kedaluwarsa akan dibersihkan. Menutup aplikasi, memutus koneksi, atau menghapus instalasi tidak menghapus pendaftaran di server."
-  },
   "Signing in alone does not start screen sharing. Apps validate the current device, session, and signature for same-account connection requests. Direct connections can fail on some networks.": {
     "pt-BR": "O login por si só não inicia o compartilhamento de tela. Os apps validam o dispositivo atual, a sessão e a assinatura para solicitações de conexão da mesma conta. Conexões diretas podem falhar em algumas redes.",
     "de": "Die Anmeldung allein startet keine Bildschirmfreigabe. Bei Verbindungsanfragen innerhalb desselben Kontos prüfen die Apps das aktuelle Gerät, die Sitzung und die Signatur. Direkte Verbindungen können in manchen Netzwerken fehlschlagen.",
@@ -236,27 +201,6 @@
     "zh-TW": "要求刪除 OneMouse 帳戶及資料",
     "fr": "Demander la suppression du compte OneMouse et des données",
     "id": "Meminta penghapusan akun dan data OneMouse"
-  },
-  "In the Android app, use": {
-    "pt-BR": "No app Android, acesse",
-    "de": "Verwenden Sie in der Android-App",
-    "zh-TW": "在 Android 應用程式中，請前往",
-    "fr": "Dans l’application Android, utilisez",
-    "id": "Di aplikasi Android, pilih"
-  },
-  "Google account → Account management → Delete account link": {
-    "pt-BR": "Conta do Google → Gerenciamento da conta → Excluir vínculo da conta",
-    "de": "Google-Konto → Kontoverwaltung → Kontoverknüpfung löschen",
-    "zh-TW": "Google 帳戶 → 帳戶管理 → 刪除帳戶連結",
-    "fr": "Compte Google → Gestion du compte → Supprimer l’association du compte",
-    "id": "Akun Google → Pengelolaan akun → Hapus tautan akun"
-  },
-  "to delete your server-side OneMouse account, registered devices, and sessions. If reauthentication is required, sign out, sign in again, and retry within five minutes. This does not delete your Google account or existing LAN/Bluetooth pairings.": {
-    "pt-BR": "para excluir do servidor a conta OneMouse, os dispositivos registrados e as sessões. Se for necessário autenticar-se novamente, saia da conta, faça login de novo e tente outra vez em até cinco minutos. Isso não exclui a conta do Google nem os pareamentos LAN/Bluetooth existentes.",
-    "de": "um Ihr OneMouse-Konto, die registrierten Geräte und Sitzungen auf dem Server zu löschen. Ist eine erneute Authentifizierung erforderlich, melden Sie sich ab und wieder an und versuchen Sie es innerhalb von fünf Minuten erneut. Dadurch werden weder Ihr Google-Konto noch bestehende LAN-/Bluetooth-Kopplungen gelöscht.",
-    "zh-TW": "，以刪除伺服器上的 OneMouse 帳戶、已註冊裝置及工作階段。如需重新驗證身分，請登出後再次登入，並在五分鐘內重試。此操作不會刪除您的 Google 帳戶或既有的區域網路／藍牙配對。",
-    "fr": "pour supprimer du serveur votre compte OneMouse, vos appareils enregistrés et vos sessions. Si une nouvelle authentification est requise, déconnectez-vous, reconnectez-vous et réessayez dans les cinq minutes. Cela ne supprime ni votre compte Google ni vos jumelages existants par réseau local ou Bluetooth.",
-    "id": "untuk menghapus akun OneMouse, perangkat terdaftar, dan sesi Anda di server. Jika autentikasi ulang diperlukan, logout, login kembali, lalu coba lagi dalam lima menit. Tindakan ini tidak menghapus akun Google ataupun pemasangan LAN/Bluetooth yang sudah ada."
   },
   "If you cannot access the app or have uninstalled it,": {
     "pt-BR": "Se você não conseguir acessar o app ou já o tiver desinstalado,",
@@ -285,20 +229,6 @@
     "zh-TW": "登出會取消目前裝置的註冊及該裝置的帳戶工作階段，並不等於刪除整個 OneMouse 帳戶。如果連不到伺服器，可能只會完成本機登出，伺服器上的註冊資料仍會保留。已傳送的檔案及本機通知歷程記錄須在各裝置上分別刪除。",
     "fr": "Se déconnecter désinscrit l’appareil actuel et ses sessions de compte ; cela ne supprime pas l’ensemble du compte OneMouse. Si le serveur est inaccessible, seule la déconnexion locale peut aboutir et l’enregistrement sur le serveur peut subsister. Supprimez séparément les fichiers transférés et l’historique local des notifications sur chaque appareil.",
     "id": "Logout membatalkan pendaftaran perangkat saat ini dan sesi akunnya; ini berbeda dengan menghapus seluruh akun OneMouse. Jika server tidak dapat dijangkau, mungkin hanya logout lokal yang berhasil dan pendaftaran di server tetap ada. Hapus file yang ditransfer serta riwayat notifikasi lokal secara terpisah di setiap perangkat."
-  },
-  "The app sends the deletion request to the account service it uses. To request deletion on both the legacy and Firebase services, or to ask about records from an older installation, use the email address below.": {
-    "pt-BR": "O app envia a solicitação de exclusão ao serviço de contas que está usando. Para solicitar a exclusão no serviço anterior e no Firebase, ou consultar registros de uma instalação anterior, escreva para o endereço de e-mail abaixo.",
-    "de": "Die App sendet den Löschantrag an den jeweils verwendeten Kontodienst. Wenn Sie die Löschung beim früheren Dienst und bei Firebase beantragen oder Daten aus einer früheren Installation erfragen möchten, verwenden Sie die unten genannte E-Mail-Adresse.",
-    "zh-TW": "應用程式會向目前使用的帳戶服務提出刪除要求。如果希望同時刪除舊服務和 Firebase 服務的資料，或想查詢先前安裝版本的記錄，請透過下方的電子郵件地址聯絡我們。",
-    "fr": "L’application transmet la demande au service de comptes utilisé. Pour demander la suppression auprès de l’ancien service et de Firebase, ou pour poser une question sur les enregistrements d’une ancienne installation, utilisez l’adresse e-mail ci-dessous.",
-    "id": "Aplikasi mengirim permintaan penghapusan ke layanan akun yang digunakannya. Untuk meminta penghapusan pada layanan lama dan layanan Firebase, atau menanyakan catatan pemasangan sebelumnya, gunakan alamat email di bawah ini."
-  },
-  "Firebase Authentication records that can be linked to the deleted OneMouse account are removed as part of the deletion process. We may retain a minimal record of the OneMouse account identifier and deletion time to block old requests from restoring the account, plus limited records necessary to complete deletion, prevent abuse or meet legal obligations.": {
-    "pt-BR": "Os registros do Firebase Authentication que podem ser vinculados à conta OneMouse excluída são removidos no processo de exclusão. Podemos manter um registro mínimo do identificador da conta OneMouse e do horário da exclusão para impedir que solicitações antigas recuperem a conta, além de registros limitados necessários para concluir a exclusão, evitar abusos ou cumprir obrigações legais.",
-    "de": "Firebase-Authentication-Einträge, die sich dem gelöschten OneMouse-Konto zuordnen lassen, werden im Zuge der Löschung entfernt. Ein minimaler Eintrag aus OneMouse-Kontokennung und Löschzeitpunkt kann zurückbehalten werden, damit alte Anfragen das gelöschte Konto nicht wiederherstellen. Begrenzte Daten können außerdem so lange aufbewahrt werden, wie sie zum Abschluss der Löschung, zur Missbrauchsabwehr oder zur Erfüllung gesetzlicher Pflichten erforderlich sind.",
-    "zh-TW": "刪除 OneMouse 帳戶時，我們會清除可連結到該帳戶的 Firebase Authentication 記錄。我們可能保留最少的 OneMouse 帳戶識別碼和刪除時間，以防止舊要求恢復已刪除的帳戶，也可能保留完成刪除、防止濫用或履行法定義務所需的有限記錄。",
-    "fr": "Les entrées de Firebase Authentication qui peuvent être associées au compte OneMouse supprimé sont retirées au cours de la procédure de suppression. Nous pouvons conserver un enregistrement minimal de l’identifiant du compte et de l’heure de suppression pour empêcher des requêtes anciennes de rétablir le compte, ainsi que les enregistrements strictement nécessaires pour terminer la suppression, prévenir les abus ou respecter des obligations légales.",
-    "id": "Catatan Firebase Authentication yang dapat ditautkan ke akun OneMouse yang dihapus akan dibuang dalam proses penghapusan. Kami dapat menyimpan catatan minimal berisi pengenal akun OneMouse dan waktu penghapusan agar permintaan lama tidak memulihkan akun. Kami juga dapat menyimpan catatan terbatas yang diperlukan untuk menuntaskan penghapusan, mencegah penyalahgunaan, atau memenuhi kewajiban hukum."
   },
   "We announce material privacy changes in the app or its store release notes and update the revision date on this page.": {
     "pt-BR": "Informamos alterações importantes de privacidade no app ou nas notas de atualização da loja e atualizamos a data de revisão desta página.",
@@ -944,13 +874,6 @@
     "fr": "La position arrondie, le nom de la région et la prévision sont mis en cache sur votre appareil. Si vous désactivez la météo de l’horloge de veille ou révoquez l’autorisation de localisation Android, les nouvelles requêtes de prévision cessent. Pour supprimer le cache local, effacez les données de l’application dans les paramètres Android ou désinstallez l’application.",
     "id": "Lokasi yang telah dibulatkan, nama wilayah, dan prakiraan cuaca disimpan dalam cache perangkat Anda. Menonaktifkan cuaca pada jam siaga atau mencabut izin lokasi Android akan menghentikan permintaan prakiraan baru. Anda dapat menghapus cache lokal dengan menghapus data aplikasi di setelan Android atau mencopot pemasangan aplikasi."
   },
-  "This revision adds information about standby clock weather and Google Play services.": {
-    "pt-BR": "Esta revisão acrescenta informações sobre a previsão do tempo no relógio de espera e o Google Play Services.",
-    "de": "Diese Überarbeitung ergänzt Informationen zur Wetteranzeige der Standby-Uhr und zu den Google Play-Diensten.",
-    "zh-TW": "本次修訂新增有關待機時鐘天氣功能與 Google Play 服務的資訊。",
-    "fr": "Cette révision ajoute des informations sur la météo de l’horloge de veille et les services Google Play.",
-    "id": "Revisi ini menambahkan informasi tentang cuaca pada jam siaga dan layanan Google Play."
-  },
   "Android app": {
     "pt-BR": "Aplicativo Android",
     "de": "Android-App",
@@ -1251,5 +1174,124 @@
     "zh-TW": "和",
     "fr": "et",
     "id": "dan"
+  },
+  ". This deletes your OneMouse account, device registrations and sessions from the server. If reauthentication is required, sign out, sign in again, and retry within five minutes. This does not delete your Google account or existing LAN/Bluetooth pairings.": {
+    "pt-BR": ". Essa ação exclui do servidor a conta do OneMouse, os registros dos dispositivos e as sessões. Se for necessário autenticar-se novamente, saia da conta, faça login de novo e tente outra vez em até cinco minutos. Isso não exclui a conta do Google nem os pareamentos LAN/Bluetooth existentes.",
+    "de": ". Damit löschen Sie Ihr OneMouse-Konto, die Geräteregistrierungen und die Sitzungen auf dem Server. Ist eine erneute Authentifizierung erforderlich, melden Sie sich ab und wieder an und versuchen Sie es innerhalb von fünf Minuten erneut. Dadurch werden weder Ihr Google-Konto noch bestehende LAN-/Bluetooth-Kopplungen gelöscht.",
+    "zh-TW": "。這會刪除伺服器上的 OneMouse 帳戶、裝置註冊資料和工作階段。如需重新驗證身分，請登出後再次登入，並在五分鐘內重試。此操作不會刪除您的 Google 帳戶或既有的區域網路／藍牙配對。",
+    "fr": ". Cette action supprime du serveur votre compte OneMouse, les enregistrements de vos appareils et vos sessions. Si une nouvelle authentification est requise, déconnectez-vous, reconnectez-vous et réessayez dans les cinq minutes. Cela ne supprime ni votre compte Google ni vos jumelages existants par réseau local ou Bluetooth.",
+    "id": ". Tindakan ini menghapus akun OneMouse, data pendaftaran perangkat, dan sesi Anda dari server. Jika autentikasi ulang diperlukan, logout, login kembali, lalu coba lagi dalam lima menit. Tindakan ini tidak menghapus akun Google ataupun pemasangan LAN/Bluetooth yang sudah ada."
+  },
+  "Account and device registration records can remain until the device is unregistered or the OneMouse account is deleted. App sessions last up to seven days and temporary sign-in flows up to ten minutes. Single-use connection tickets are valid for 30 seconds. Expired sign-in, security and rate-limit records are subject to cleanup. Closing, disconnecting or uninstalling the app does not delete server registrations.": {
+    "pt-BR": "Os registros de conta e de dispositivos podem ficar armazenados até que o cadastro do dispositivo seja removido ou a conta OneMouse seja excluída. As sessões duram até sete dias e os fluxos temporários de login até dez minutos. Os tíquetes de conexão de uso único são válidos por 30 segundos. Os registros vencidos de login, segurança e limitação de solicitações estão sujeitos a limpeza. Fechar, desconectar ou desinstalar o app não exclui os registros no servidor.",
+    "de": "Konto- und Geräteregistrierungen können bis zur Abmeldung des Geräts oder zur Löschung des OneMouse-Kontos gespeichert bleiben. App-Sitzungen sind bis zu sieben Tage und vorübergehende Anmeldevorgänge bis zu zehn Minuten gültig. Einmalig verwendbare Verbindungstickets sind 30 Sekunden gültig. Abgelaufene Anmelde-, Sicherheits- und Anfragenbegrenzungsdaten werden zur Bereinigung vorgesehen. Das Schließen, Trennen oder Deinstallieren der App entfernt keine Serverregistrierungen.",
+    "zh-TW": "帳戶及裝置註冊記錄可能保留至裝置取消註冊或 OneMouse 帳戶刪除為止。應用程式工作階段最長有效七天，暫時的登入流程最長有效十分鐘。單次連線票證有效期限為 30 秒。過期的登入、安全及要求頻率限制記錄會納入清理。關閉應用程式、中斷連線或解除安裝不會刪除伺服器上的註冊記錄。",
+    "fr": "Les enregistrements des comptes et des appareils peuvent être conservés jusqu’à la désinscription de l’appareil ou à la suppression du compte OneMouse. Les sessions durent jusqu’à sept jours et les procédures de connexion temporaires jusqu’à dix minutes. Les tickets de connexion à usage unique sont valides pendant 30 secondes. Les entrées expirées de connexion, de sécurité et de limitation de requêtes font l’objet d’un nettoyage. Fermer, déconnecter ou désinstaller l’application ne supprime pas les enregistrements du serveur.",
+    "id": "Catatan akun dan pendaftaran perangkat dapat disimpan sampai pendaftaran perangkat dibatalkan atau akun OneMouse dihapus. Sesi aplikasi berlaku hingga tujuh hari dan alur login sementara hingga sepuluh menit. Tiket koneksi sekali pakai berlaku selama 30 detik. Catatan login, keamanan, dan pembatasan permintaan yang kedaluwarsa akan dibersihkan. Menutup aplikasi, memutus koneksi, atau menghapus instalasi tidak menghapus pendaftaran di server."
+  },
+  "After deletion, we retain a SHA-256 hash of the account identifier and a server number to route future sign-ins to the correct server. This record contains no email address or device keys, but it can link a return visit to the same account. A separate record blocks sign-in attempts started before deletion for up to 10 minutes. We remove it during cleanup after it expires.": {
+    "pt-BR": "Após a exclusão, mantemos o hash SHA-256 do identificador da conta e o número do servidor para encaminhar novos logins ao servidor correto. Esse registro não contém seu endereço de e-mail nem as chaves dos dispositivos, mas permite reconhecer um novo acesso da mesma conta. Outro registro bloqueia por até 10 minutos as tentativas de login iniciadas antes da exclusão. Removemos esse registro na limpeza após o vencimento.",
+    "de": "Nach der Löschung speichern wir den SHA-256-Hashwert der Kontokennung und die Servernummer, damit wir künftige Anmeldungen an den richtigen Server weiterleiten können. Dieser Datensatz enthält weder Ihre E-Mail-Adresse noch Geräteschlüssel, ermöglicht aber das Wiedererkennen desselben Kontos. Ein separater Eintrag blockiert vor der Löschung begonnene Anmeldeversuche für bis zu 10 Minuten. Wir entfernen ihn nach Ablauf dieser Frist bei der Datenbereinigung.",
+    "zh-TW": "刪除帳戶後，我們仍會保留帳戶識別碼的 SHA-256 雜湊值和伺服器編號，以便下次登入時連線到正確的伺服器。這筆紀錄不含電子郵件地址或裝置金鑰，但可辨識同一帳戶再次登入。另一筆紀錄會阻擋刪除前已發出的登入要求，效期最長為 10 分鐘，到期後會在清理時刪除。",
+    "fr": "Après la suppression, nous conservons l’empreinte SHA-256 de l’identifiant du compte et le numéro du serveur pour acheminer les connexions ultérieures vers le bon serveur. Ces données ne contiennent ni votre adresse e-mail ni les clés des appareils, mais elles permettent de reconnaître le même compte lors d’une nouvelle connexion. Un enregistrement distinct bloque pendant 10 minutes au maximum les tentatives de connexion lancées avant la suppression. Nous le supprimons lors du nettoyage qui suit son expiration.",
+    "id": "Setelah akun dihapus, kami menyimpan nilai hash SHA-256 dari ID akun dan nomor server agar login berikutnya diarahkan ke server yang tepat. Catatan ini tidak memuat alamat email atau kunci perangkat, tetapi dapat digunakan untuk mengenali akun yang sama saat Anda login kembali. Catatan terpisah memblokir upaya login yang dimulai sebelum penghapusan selama maksimal 10 menit. Kami menghapus catatan tersebut saat pembersihan setelah masa berlakunya berakhir."
+  },
+  "Connection signals (SDP/ICE) may include IP addresses and other network details. OneMouse forwards these signals to the other device without saving their contents in the account database.": {
+    "pt-BR": "Os sinais de conexão (SDP/ICE) podem incluir endereços IP e outros dados de rede. O OneMouse encaminha esses sinais ao outro dispositivo sem salvar o conteúdo no banco de dados de contas.",
+    "de": "Verbindungssignale (SDP/ICE) können IP-Adressen und weitere Netzwerkdaten enthalten. OneMouse leitet die Signale an das andere Gerät weiter, ohne ihren Inhalt in der Kontodatenbank zu speichern.",
+    "zh-TW": "連線訊號（SDP/ICE）可能包含 IP 位址等網路資訊。OneMouse 會將訊號轉送至對方裝置，不會將訊號內容儲存在帳戶資料庫中。",
+    "fr": "Les signaux de connexion (SDP/ICE) peuvent contenir des adresses IP et d’autres données réseau. OneMouse les transmet à l’autre appareil sans enregistrer leur contenu dans la base de données des comptes.",
+    "id": "Sinyal koneksi (SDP/ICE) dapat berisi alamat IP dan informasi jaringan lainnya. OneMouse meneruskan sinyal ke perangkat tujuan tanpa menyimpan isinya di basis data akun."
+  },
+  "Deletion takes effect when the server processes your request. Uninstalling the app or signing out offline leaves your account on the server.": {
+    "pt-BR": "A exclusão é concluída quando o servidor processa a solicitação. Se você desinstalar o app ou sair da conta sem conexão, a conta permanecerá no servidor.",
+    "de": "Die Löschung ist abgeschlossen, sobald der Server Ihre Anfrage verarbeitet hat. Wenn Sie die App deinstallieren oder sich offline abmelden, bleibt Ihr Konto auf dem Server bestehen.",
+    "zh-TW": "伺服器處理您的要求後，帳戶才會刪除。解除安裝應用程式或離線登出後，帳戶仍會保留在伺服器上。",
+    "fr": "La suppression prend effet lorsque le serveur traite votre demande. Si vous désinstallez l’application ou vous déconnectez hors ligne, votre compte reste sur le serveur.",
+    "id": "Penghapusan akun selesai setelah server memproses permintaan Anda. Jika Anda menghapus aplikasi atau logout saat offline, akun Anda tetap tersimpan di server."
+  },
+  "Effective date: September 1, 2026 · Last updated: December 14, 2026": {
+    "pt-BR": "Vigência: 1º de setembro de 2026 · Última atualização: 14 de dezembro de 2026",
+    "de": "Gültig ab: 1. September 2026 · Zuletzt aktualisiert: 14. Dezember 2026",
+    "zh-TW": "生效日期：2026 年 9 月 1 日 · 最近更新：2026 年 12 月 14 日",
+    "fr": "Date d’entrée en vigueur : 1er septembre 2026 · Dernière mise à jour : 14 décembre 2026",
+    "id": "Tanggal berlaku: 1 September 2026 · Terakhir diperbarui: 14 Desember 2026"
+  },
+  "For device discovery, connection verification and security, OneMouse uses registered devices’ public keys and derived IDs, names and types, optional LAN IDs, PC roles, registration and last-seen times, session expiry, online status and connection approvals. Device private keys stay on the devices. OneMouse stores hashes of app session tokens.": {
+    "pt-BR": "Para encontrar dispositivos, verificar conexões e manter a segurança, o OneMouse usa as chaves públicas e os IDs delas derivados, os nomes e os tipos dos dispositivos registrados, os IDs opcionais da rede local, as funções dos PCs, a data de registro e a última atividade, o vencimento das sessões, o estado on-line e as aprovações de conexão. As chaves privadas ficam nos dispositivos. O OneMouse armazena os hashes dos tokens de sessão do app.",
+    "de": "Zur Geräteerkennung, Verbindungsprüfung und Sicherheit verwendet OneMouse die öffentlichen Schlüssel registrierter Geräte und daraus abgeleitete IDs, ihre Namen und Typen, optionale LAN-IDs, PC-Rollen, Registrierungszeit und Zeitpunkt der letzten Verbindung, Sitzungsablauf, Online-Status und Verbindungsfreigaben. Private Schlüssel bleiben auf den Geräten. OneMouse speichert die Hashwerte der Sitzungstokens der App.",
+    "zh-TW": "OneMouse 使用已註冊裝置的公開金鑰及其衍生識別碼、名稱和類型、選用的區域網路識別碼、電腦角色、註冊與最近連線時間、工作階段到期時間、線上狀態及連線核准資訊，以搜尋裝置、驗證連線並維護安全。裝置的私密金鑰保留在裝置上。OneMouse 會儲存應用程式工作階段權杖的雜湊值。",
+    "fr": "Pour découvrir les appareils, vérifier les connexions et assurer la sécurité, OneMouse utilise les clés publiques des appareils enregistrés et les identifiants qui en sont dérivés, leurs noms et types, les identifiants de réseau local facultatifs, les rôles des ordinateurs, les dates d’enregistrement et de dernière activité, l’expiration des sessions, l’état en ligne et les autorisations de connexion. Les clés privées restent sur les appareils. OneMouse conserve les valeurs de hachage des jetons de session de l’application.",
+    "id": "Untuk menemukan perangkat, memverifikasi koneksi, dan menjaga keamanan, OneMouse menggunakan kunci publik dan ID turunannya, nama dan jenis perangkat, ID LAN opsional, peran PC, waktu pendaftaran dan koneksi terakhir, waktu kedaluwarsa sesi, status daring, serta persetujuan koneksi. Kunci privat tetap berada di perangkat. OneMouse menyimpan nilai hash token sesi aplikasi."
+  },
+  "Google Partner Ad Settings": {
+    "pt-BR": "Configurações de anúncios de parceiros do Google",
+    "de": "Google-Einstellungen für Werbung auf Partnerwebsites",
+    "zh-TW": "Google 合作夥伴廣告設定",
+    "fr": "Paramètres des annonces sur les sites partenaires de Google",
+    "id": "Setelan iklan partner Google"
+  },
+  "Google account → Manage → Delete OneMouse account": {
+    "pt-BR": "Conta do Google → Gerenciar → Excluir a conta do OneMouse",
+    "de": "Google-Konto → Verwalten → OneMouse-Konto löschen",
+    "zh-TW": "Google 帳戶 → 管理 → 刪除 OneMouse 帳戶",
+    "fr": "Compte Google → Gérer → Supprimer le compte OneMouse",
+    "id": "Akun Google → Kelola → Hapus akun OneMouse"
+  },
+  "Google verifies your identity when you sign in. OneMouse uses Cloudflare Workers and SQLite-backed Durable Objects to manage account details, registered devices and connection status. Google and Cloudflare may process IP addresses and network information to provide and secure their services. The app sends account data over HTTPS or secure WebSockets.": {
+    "pt-BR": "O Google confirma sua identidade quando você faz login. O OneMouse usa o Cloudflare Workers e o Durable Objects com SQLite para gerenciar dados da conta, dispositivos cadastrados e o status da conexão. O Google e a Cloudflare podem processar endereços IP e dados de rede para prestar seus serviços e mantê-los seguros. O app envia os dados da conta por HTTPS ou conexões WebSocket seguras.",
+    "de": "Google prüft bei der Anmeldung Ihre Identität. OneMouse verwaltet Kontodaten, registrierte Geräte und den Verbindungsstatus mit Cloudflare Workers und SQLite-basierten Durable Objects. Google und Cloudflare können IP-Adressen und Netzwerkdaten verarbeiten, um ihre Dienste bereitzustellen und zu schützen. Die App überträgt Kontodaten über HTTPS oder sichere WebSocket-Verbindungen.",
+    "zh-TW": "登入時，Google 會驗證您的身分。OneMouse 使用 Cloudflare Workers 和以 SQLite 為基礎的 Durable Objects 管理帳戶資料、已註冊的裝置和連線狀態。Google 和 Cloudflare 可能會處理 IP 位址和網路資訊，以提供服務並維護安全。應用程式會透過 HTTPS 或安全的 WebSocket 連線傳送帳戶資料。",
+    "fr": "Google vérifie votre identité lors de la connexion. OneMouse utilise Cloudflare Workers et Durable Objects avec SQLite pour gérer les informations du compte, les appareils enregistrés et l’état de la connexion. Google et Cloudflare peuvent traiter des adresses IP et des données réseau pour fournir et sécuriser leurs services. L’application transmet les données du compte via HTTPS ou des connexions WebSocket sécurisées.",
+    "id": "Google memverifikasi identitas Anda saat login. OneMouse menggunakan Cloudflare Workers dan Durable Objects berbasis SQLite untuk mengelola informasi akun, perangkat terdaftar, dan status koneksi. Google dan Cloudflare dapat memproses alamat IP dan informasi jaringan untuk menyediakan dan mengamankan layanan mereka. Aplikasi mengirimkan data akun melalui HTTPS atau koneksi WebSocket yang aman."
+  },
+  "If we show ads, Google and its advertising partners may use advertising cookies to personalize ads based on your previous visits to this and other sites. You can turn off personalized ads in Google’s Partner Ad Settings. WebChoices lets you opt out of personalized ads from other participating providers.": {
+    "pt-BR": "Se exibirmos anúncios, o Google e seus parceiros de publicidade poderão usar cookies de publicidade para personalizar anúncios com base nas suas visitas anteriores a este e a outros sites. Você pode desativar os anúncios personalizados nas configurações de anúncios de parceiros do Google. No WebChoices, é possível recusar anúncios personalizados de outros provedores participantes.",
+    "de": "Falls wir Anzeigen schalten, können Google und seine Werbepartner mithilfe von Werbecookies Anzeigen anhand Ihrer früheren Besuche auf dieser und anderen Websites personalisieren. In den Google-Einstellungen für Werbung auf Partnerwebsites können Sie personalisierte Werbung deaktivieren. Über WebChoices können Sie personalisierte Werbung weiterer teilnehmender Anbieter ablehnen.",
+    "zh-TW": "日後若刊登廣告，Google 和廣告合作夥伴可能會使用廣告 Cookie，根據您先前造訪本網站和其他網站的紀錄放送個人化廣告。您可以在 Google 合作夥伴廣告設定中關閉個人化廣告，也可以透過 WebChoices 停用其他參與業者提供的個人化廣告。",
+    "fr": "Si nous diffusons des annonces, Google et ses partenaires publicitaires pourront utiliser des cookies publicitaires pour personnaliser les annonces en fonction de vos visites précédentes sur ce site et sur d’autres sites. Vous pouvez désactiver les annonces personnalisées dans les paramètres des annonces sur les sites partenaires de Google. WebChoices vous permet de refuser les annonces personnalisées d’autres prestataires participants.",
+    "id": "Jika kami menayangkan iklan, Google dan mitra iklannya dapat menggunakan cookie iklan untuk mempersonalisasi iklan berdasarkan kunjungan Anda sebelumnya ke situs ini dan situs lain. Anda dapat menonaktifkan iklan yang dipersonalisasi di setelan iklan partner Google. Melalui WebChoices, Anda dapat menolak iklan yang dipersonalisasi dari penyedia lain yang berpartisipasi."
+  },
+  "In the Android app, select": {
+    "pt-BR": "No app para Android, selecione",
+    "de": "Wählen Sie in der Android-App",
+    "zh-TW": "在 Android 應用程式中，請選取",
+    "fr": "Dans l’application Android, sélectionnez",
+    "id": "Di aplikasi Android, pilih"
+  },
+  "WebChoices": {
+    "pt-BR": "WebChoices",
+    "de": "WebChoices",
+    "zh-TW": "WebChoices",
+    "fr": "WebChoices",
+    "id": "WebChoices"
+  },
+  "We’ve clarified how website ads could work and what happens to your data when you link or delete your OneMouse account.": {
+    "pt-BR": "Esclarecemos como os anúncios poderiam funcionar no site e o que acontece com seus dados quando você vincula ou exclui sua conta do OneMouse.",
+    "de": "Wir erläutern jetzt genauer, wie Werbung auf der Website funktionieren würde und was beim Verknüpfen oder Löschen Ihres OneMouse-Kontos mit Ihren Daten geschieht.",
+    "zh-TW": "本次修訂說明網站廣告的運作方式，以及連結或刪除 OneMouse 帳戶時如何處理您的資料。",
+    "fr": "Nous avons précisé le fonctionnement éventuel de la publicité sur le site et le traitement de vos données lorsque vous associez ou supprimez votre compte OneMouse.",
+    "id": "Kami memperjelas cara kerja iklan jika ditayangkan di situs ini dan cara kami menangani data saat Anda menautkan atau menghapus akun OneMouse."
+  },
+  "Website advertising": {
+    "pt-BR": "Publicidade no site",
+    "de": "Werbung auf der Website",
+    "zh-TW": "網站廣告",
+    "fr": "Publicité sur le site web",
+    "id": "Iklan di situs web"
+  },
+  "The OneMouse website does not currently serve Google AdSense ads. If we enable AdSense on this website, Google and other third-party ad providers may set or read cookies in your browser and use web beacons, IP addresses, or other identifiers to collect information for ad delivery and measurement. This notice applies to the website only, not the OneMouse apps.": {
+    "pt-BR": "O site do OneMouse não exibe anúncios do Google AdSense no momento. Se ativarmos o AdSense neste site, o Google e outros provedores de publicidade de terceiros poderão inserir ou ler cookies no navegador e usar web beacons, endereços IP ou outros identificadores para coletar informações para exibir anúncios e medir seu desempenho. Este aviso se aplica apenas ao site, não aos aplicativos OneMouse.",
+    "de": "Auf der OneMouse-Website werden derzeit keine Anzeigen von Google AdSense geschaltet. Falls wir AdSense auf dieser Website aktivieren, können Google und andere Drittanbieter Cookies in Ihrem Browser setzen oder lesen und Web-Beacons, IP-Adressen oder andere Kennungen verwenden, um Daten für die Anzeigenschaltung und Erfolgsmessung zu erheben. Dieser Hinweis gilt nur für die Website, nicht für die OneMouse-Apps.",
+    "zh-TW": "OneMouse 網站目前未刊登 Google AdSense 廣告。日後若在本網站啟用 AdSense，Google 和其他第三方廣告服務商可能會在瀏覽器中設定或讀取 Cookie，並使用網路信標、IP 位址或其他識別碼收集資訊，以放送廣告及衡量成效。本說明僅適用於網站，不適用於 OneMouse 應用程式。",
+    "fr": "Le site web de OneMouse ne diffuse pas actuellement d’annonces Google AdSense. Si nous activons AdSense sur ce site, Google et d’autres prestataires publicitaires tiers pourront déposer ou lire des cookies dans votre navigateur et utiliser des balises web, des adresses IP ou d’autres identifiants pour recueillir des informations à des fins de diffusion et de mesure publicitaire. Cet avis s’applique uniquement au site web, pas aux applications OneMouse.",
+    "id": "Situs web OneMouse saat ini tidak menayangkan iklan Google AdSense. Jika kami mengaktifkan AdSense di situs ini, Google dan penyedia iklan pihak ketiga lainnya dapat memasang atau membaca cookie di browser serta memakai suar web, alamat IP, atau pengenal lain untuk mengumpulkan informasi guna menayangkan iklan dan mengukur kinerjanya. Pemberitahuan ini hanya berlaku untuk situs web, bukan aplikasi OneMouse."
+  },
+  "How Google uses data": {
+    "pt-BR": "Como o Google usa os dados",
+    "de": "Wie Google Daten verwendet",
+    "zh-TW": "Google 如何使用資料",
+    "fr": "Comment Google utilise les données",
+    "id": "Cara Google menggunakan data"
   }
 }
