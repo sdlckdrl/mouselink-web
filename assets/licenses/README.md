@@ -1,32 +1,57 @@
 # OneMouse license notices and source references
 
-Updated: 2026-11-05.
+Last checked on 2026-12-14.
 
-This directory supplies component-specific license/copyright notices, exact
-publisher notice files and separate source archives. License texts copied from
-publishers have not been rewritten. A combined text file may add file-boundary
-headings while preserving each original notice body.
+This directory contains publisher license and copyright notices, source
+references and versioned downloads. Combined files add headings to identify
+the origin of each notice. The underlying publisher texts are preserved.
 
-Release scope:
-- Windows Microsoft Store MSIX 1.6.2.0, Electron45.2.3, CPython3.11.9.
-- Android Play/Galaxy1.2.43(79); Play-only SDKs are identified in the runtime inventory.
-- Public macOS1.6.0 source commit155de5c310868a20301e9a8e7afff32189d83fc4:
-  WebRTC152.0.0 and Swift Sodium0.11.0. This page update does not publish a new Mac app.
+## Which files apply to my app?
 
-Electron's Chromium notice includes its browser/media third-party components.
-The Android WebRTC notice is the publisher's complete notice at tag144.7559.05.
-Mac WebRTC's license was extracted from the SHA256-verified152.0.0xcframework;
-its bytes match the pinned upstream source LICENSE. Its LICENSE/PATENTS and
-upstream source commit are recorded, but the Mac framework's transitive third-party
-notice completeness has not been independently certified here.
+- Windows Web Setup 1.7.5 and the archived local MSIX 1.8.0.0 use Electron
+  45.2.3 and CPython 3.11.9. The two packages include ViGEmClient. Only
+  the Web Setup includes the ViGEmBus and MttVDD driver installers and
+  the associated Microsoft sample notice. The older Web Setup 1.7.1
+  includes ViGEmClient and ViGEmBus.
+- The Android 1.2.57 (93) inventory covers the resolved release runtime
+  dependencies for Google Play (72) and Galaxy Store (56). The component
+  list identifies the channel for each artifact. The module versions and
+  channels match 1.2.43 (79), whose original files remain available.
+  Shrinking can remove unused code from a packaged application.
+- The macOS 1.6.10 source at f7bf49d4c0b27eb048dcfca10194132a0758c184
+  pins WebRTC 152.0.0 and Swift Sodium 0.11.0, as did 1.6.0 at
+  155de5c310868a20301e9a8e7afff32189d83fc4. This comparison covers
+  source references only. The released 1.6.10 DMG was not inspected.
 
-The notice ZIP contains license/NOTICE/provenance texts, not executable object
-code or source archives. LazySodium source archives are separate downloads.
-The separate zeroconf source/recombination kit is maintained alongside these
-assets and is linked by the public license page.
+## Downloads
 
-Publisher repository licenses for Android WebRTC and stasel WebRTC are identified
-separately from the WebRTC engine license. PyInstaller's bootloader exception is
-retained; build/test tooling is not represented as an application runtime library.
+The notice ZIP contains license, NOTICE and provenance texts. Download
+the Android runtime inventories, LazySodium sources and Windows object
+code separately. The index in license-assets.json records file sizes,
+SHA-256 digests, source URLs and the scope of each file.
 
-See license-assets.json for source URLs, file hashes, sizes and exact scope.
+For zeroconf 0.151.3, select the pc-VERSION directory that matches your
+Windows build. Kits are available for 1.6.2, 1.6.4, 1.6.5, 1.6.8, 1.6.9,
+1.7.0, 1.7.1, 1.7.2, 1.7.5 and 1.8.0. Read README.html and compare the
+SHA-256 of resources/backend/MouseLinkBackend.exe with object-manifest.json.
+Download the kit ZIP and both object-code parts from that same directory.
+Use a kit only when its backend digest matches your copy.
+
+The pc-1.8.0 files cover the archived MSIX 1.8.0.0 backend only. The
+Microsoft Store signed backend has not been compared. A separate Windows
+Web build with version 1.8.0 has a different backend.
+
+## Coverage notes
+
+Electron's Chromium notice covers browser and media components. The
+Android WebRTC notice is the distributor's complete notice at tag
+144.7559.05. The repository notices for Android WebRTC and stasel WebRTC
+are separate from the WebRTC engine license.
+
+The archived macOS WebRTC license was extracted from the SHA-256-verified
+152.0.0 xcframework. It matches the pinned upstream LICENSE. The engine
+LICENSE, PATENTS and source commit are recorded. The full set of transitive
+third-party notices for that framework has not been independently verified.
+
+The PyInstaller notice includes its bootloader exception. The inventory
+keeps build and test tooling separate from application runtime libraries.

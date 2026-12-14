@@ -71,7 +71,7 @@ html:lang(ko) body{word-break:keep-all}
       <p class="ey">Open Source</p>
       <h1 class="page">开源许可</h1>
       <p class="lead">本页提供OneMouse所含开源组件的许可证及版权声明，可查阅许可证和NOTICE原文及对应源代码。</p>
-      <p class="policy-date">最后更新: 2026年11月5日</p>
+      <p class="policy-date">更新于 2026 年 12 月 14 日</p>
     </section>
 
     <section>
@@ -79,7 +79,8 @@ html:lang(ko) body{word-break:keep-all}
         <div class="legal one">
         <article class="lcard">
           <h2>详细组件清单</h2>
-          <p>本清单基于已核对的Windows MSIX 1.6.2.0、Android 1.2.43(79)的Play和Galaxy构建及macOS 1.6.0。更新的提供时间取决于各商店的审核和发布状态，旧版应用的组件可能不同。</p>
+          <p>Windows 部分涵盖官网提供的 OneMouse 1.7.5 和本地构建的 MSIX 1.8.0.0。我们尚未核验此构建对应的 Microsoft Store 签名安装包。</p>
+          <p>Android 1.2.57（93）部分列出了为 Google Play 和 Galaxy Store 构建发布版本时解析出的依赖项。macOS 1.6.10 部分列出了源代码中锁定的组件版本。旧版应用使用的组件可能有所不同。</p>
         </article>
 
         <article class="lcard">
@@ -95,10 +96,11 @@ html:lang(ko) body{word-break:keep-all}
             <li><strong>AOSP Pinyin · OpenWnn</strong><br />中文拼音和日文输入<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a> · <a href="#original-notices">第三方NOTICE</a></li>
             <li><strong>Android NDK libc++ / LLVM runtime (28.2.13676358)</strong><br />中文拼音和日文输入<br /><a href="../assets/licenses/android-ndk-28.2.13676358-llvm-NOTICE.txt">Apache 2.0 with LLVM exception</a></li>
             <li><strong>Google Play Billing 8.3.0 · App Update 2.1.0 · In-App Review 2.0.2</strong><br />仅Google Play：付款、更新和评论<br /><a href="https://developer.android.com/studio/terms" target="_blank" rel="noopener">Google SDK条款</a></li>
-            <li><strong>Firebase encoders</strong><br />Play专用SDK的间接依赖<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a></li>
+            <li><strong>Firebase Encoders 17.0.0 · Encoders JSON 18.0.0 · Encoders Proto 16.0.0</strong><br />Play专用SDK的间接依赖<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a></li>
           </ul>
-          <p>Google Play SDK和Firebase encoders仅包含于Play构建，不包含于Galaxy构建。</p>
-          <p><a href="../assets/licenses/android-1.2.43-runtime-components.json">详细组件清单</a> · <a href="../assets/licenses/Android-THIRD-PARTY-NOTICES.txt">第三方NOTICE</a></p>
+          <p>只有 Google Play 版包含 Google Play SDK 及其用于数据编码的 Firebase Encoders 库。OneMouse 使用独立的服务处理账号登录。</p>
+          <p>Android 1.2.57 · <a href="../assets/licenses/android-1.2.57-runtime-components.json">详细组件清单</a> · <a href="../assets/licenses/Android-1.2.57-THIRD-PARTY-NOTICES.txt">第三方NOTICE</a></p>
+          <p>Android 1.2.43（79）存档 · <a href="../assets/licenses/android-1.2.43-runtime-components.json">详细组件清单</a> · <a href="../assets/licenses/Android-THIRD-PARTY-NOTICES.txt">第三方NOTICE</a></p>
         </article>
 
         <article class="lcard">
@@ -111,6 +113,9 @@ html:lang(ko) body{word-break:keep-all}
             <li><strong>zeroconf 0.151.3 · ifaddr 0.2.0</strong><br />局域网设备发现和接口地址查询<br /><a href="../assets/licenses/LGPL-2.1.txt">LGPL 2.1-or-later</a> · MIT · <a href="#library-source">对应源代码</a></li>
             <li><strong>winsdk 1.0.0b10 · pyserial 3.5</strong><br />Windows蓝牙和串口通信<br />MIT · BSD 3-Clause</li>
             <li><strong>cffi 2.0.0</strong><br />Python原生库接口<br /><a href="../assets/licenses/cffi-2.0.0-LICENSE.txt">MIT-0</a></li>
+            <li><strong>ViGEmClient 1.21.231.0</strong><br />虚拟手柄输入<br /><a href="../assets/licenses/ViGEmClient.LICENSE.txt">MIT</a></li>
+            <li><strong>ViGEmBus 1.22.0</strong><br />仅官网安装包包含的虚拟手柄驱动程序<br /><a href="../assets/licenses/ViGEmBus.LICENSE.txt">BSD 3-Clause</a></li>
+            <li><strong>MttVDD 25.7.23</strong><br />仅官网安装包包含的虚拟显示器驱动程序，其中包含 Microsoft 示例代码。<br /><a href="../assets/licenses/MttVDD.LICENSE.txt">MIT</a> · <a href="../assets/licenses/MttVDD.MicrosoftSample.LICENSE.txt">MS-PL</a></li>
           </ul>
         </article>
 
@@ -128,7 +133,7 @@ html:lang(ko) body{word-break:keep-all}
           <ul>
             <li><a href="../assets/licenses/license-assets.json">来源、版本及SHA-256清单</a></li>
             <li><a href="../assets/licenses/onemouse-license-notices.zip">下载许可证和NOTICE合集</a></li>
-            <li><a href="../assets/licenses/Android-THIRD-PARTY-NOTICES.txt">Android — 第三方NOTICE</a></li>
+            <li><a href="../assets/licenses/Android-1.2.57-THIRD-PARTY-NOTICES.txt">Android 1.2.57 — 第三方NOTICE</a></li>
             <li><a href="../assets/licenses/electron-45.2.3-LICENSE.txt">Electron — MIT</a></li>
             <li><a href="../assets/licenses/electron-45.2.3-LICENSES.chromium.html">Chromium / Node.js / FFmpeg — 第三方NOTICE</a></li>
             <li><a href="../assets/licenses/webrtc-android-144.7559.05-LICENSE.txt">WebRTC Android — BSD 3-Clause</a></li>
@@ -147,6 +152,10 @@ html:lang(ko) body{word-break:keep-all}
             <li><a href="../assets/licenses/pynacl-1.6.2-libsodium-LICENSE.txt">PyNaCl bundled libsodium — ISC</a></li>
             <li><a href="../assets/licenses/ifaddr-0.2.0-LICENSE.txt">ifaddr — MIT</a></li>
             <li><a href="../assets/licenses/winsdk-1.0.0b10-LICENSE.txt">winsdk — MIT</a></li>
+            <li><a href="../assets/licenses/ViGEmClient.LICENSE.txt">ViGEmClient — MIT</a></li>
+            <li><a href="../assets/licenses/ViGEmBus.LICENSE.txt">ViGEmBus — BSD 3-Clause</a></li>
+            <li><a href="../assets/licenses/MttVDD.LICENSE.txt">MttVDD — MIT</a></li>
+            <li><a href="../assets/licenses/MttVDD.MicrosoftSample.LICENSE.txt">MttVDD · Microsoft Indirect Display Driver Sample — MS-PL</a></li>
             <li><a href="../assets/licenses/pyserial-3.5-LICENSE.txt">pyserial — BSD</a></li>
             <li><a href="../assets/licenses/cffi-2.0.0-LICENSE.txt">cffi — MIT-0</a></li>
             <li><a href="../assets/licenses/cffi-2.0.0-libffi-x86-x64-NOTICES.txt">cffi bundled libffi — MIT notices</a></li>
@@ -178,9 +187,12 @@ html:lang(ko) body{word-break:keep-all}
           <p><a href="../assets/licenses/lazysodium-android-5.2.0-source.zip">对应源代码 — LazySodium Android 5.2.0</a></p>
           <p><a href="../assets/licenses/lazysodium-android-5.2.0-sources.jar">LazySodium Android 5.2.0 — published sources JAR</a></p>
           <p>下方提供所列Windows版本中zeroconf 0.151.3的对应源代码及重新组合资料。工具保留已发布应用的目标代码，使用修改后的zeroconf源码生成单独的可执行文件，不覆盖原应用，也不假定打包在可执行文件中的模块可自动替换。</p>
-          <p><a href="../assets/licenses/pc-1.6.9/README.html">Windows 1.6.9重新组合说明及文件</a></p>
-          <p><a href="../assets/licenses/pc-1.7.0/README.html">Windows 1.7.0重新组合说明及文件</a></p>
+          <p><a href="../assets/licenses/pc-1.8.0/README.html">Windows MSIX 1.8.0.0 重新组合说明及文件（本地构建）</a></p>
+          <p><a href="../assets/licenses/pc-1.7.5/README.html">Windows 1.7.5重新组合说明及文件</a></p>
           <p><a href="../assets/licenses/pc-1.7.2/README.html">Windows 1.7.2重新组合说明及文件</a></p>
+          <p><a href="../assets/licenses/pc-1.7.1/README.html">Windows 1.7.1重新组合说明及文件</a></p>
+          <p><a href="../assets/licenses/pc-1.7.0/README.html">Windows 1.7.0重新组合说明及文件</a></p>
+          <p><a href="../assets/licenses/pc-1.6.9/README.html">Windows 1.6.9重新组合说明及文件</a></p>
           <p><a href="../assets/licenses/pc-1.6.8/README.html">Windows 1.6.8重新组合说明及文件</a></p>
           <p><a href="../assets/licenses/pc-1.6.5/README.html">Windows 1.6.5重新组合说明及文件</a></p>
           <p><a href="../assets/licenses/pc-1.6.4/README.html">Windows 1.6.4重新组合说明及文件</a></p>

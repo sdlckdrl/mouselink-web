@@ -71,7 +71,7 @@ html:lang(ko) body{word-break:keep-all}
       <p class="ey">Open Source</p>
       <h1 class="page">オープンソースライセンス</h1>
       <p class="lead">OneMouseに含まれるオープンソース構成要素のライセンスと著作権表示です。ライセンス・NOTICEの原文と対応するソースを以下に掲載します。</p>
-      <p class="policy-date">最終更新日: 2026年11月5日</p>
+      <p class="policy-date">2026年12月14日更新</p>
     </section>
 
     <section>
@@ -79,7 +79,8 @@ html:lang(ko) body{word-break:keep-all}
         <div class="legal one">
         <article class="lcard">
           <h2>構成要素の詳細一覧</h2>
-          <p>対象は、構成を確認したWindows MSIX 1.6.2.0、Android 1.2.43(79)のPlay・Galaxyビルド、macOS 1.6.0です。更新の提供時期は各ストアの審査・公開状況によります。以前のバージョンでは構成が異なる場合があります。</p>
+          <p>Windows 版は、公式サイトで配布している OneMouse 1.7.5 と、ローカルでビルドした MSIX 1.8.0.0 を対象としています。このビルドについては、Microsoft Store の署名付きパッケージは確認していません。</p>
+          <p>Android 1.2.57（93）については Google Play 版と Galaxy Store 版のリリースビルドで解決された依存関係を、macOS 1.6.10 についてはソースで固定されたバージョンを記載しています。旧バージョンでは構成が異なる場合があります。</p>
         </article>
 
         <article class="lcard">
@@ -95,10 +96,11 @@ html:lang(ko) body{word-break:keep-all}
             <li><strong>AOSP Pinyin · OpenWnn</strong><br />中国語ピンイン・日本語入力<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a> · <a href="#original-notices">サードパーティーNOTICE</a></li>
             <li><strong>Android NDK libc++ / LLVM runtime (28.2.13676358)</strong><br />中国語ピンイン・日本語入力<br /><a href="../assets/licenses/android-ndk-28.2.13676358-llvm-NOTICE.txt">Apache 2.0 with LLVM exception</a></li>
             <li><strong>Google Play Billing 8.3.0 · App Update 2.1.0 · In-App Review 2.0.2</strong><br />Google Play専用の課金・更新・レビュー<br /><a href="https://developer.android.com/studio/terms" target="_blank" rel="noopener">Google SDK利用規約</a></li>
-            <li><strong>Firebase encoders</strong><br />Play専用SDKの間接依存関係<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a></li>
+            <li><strong>Firebase Encoders 17.0.0 · Encoders JSON 18.0.0 · Encoders Proto 16.0.0</strong><br />Play専用SDKの間接依存関係<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a></li>
           </ul>
-          <p>Google Play SDKとFirebase encodersはPlayビルドにのみ含まれ、Galaxyビルドには含まれません。</p>
-          <p><a href="../assets/licenses/android-1.2.43-runtime-components.json">構成要素の詳細一覧</a> · <a href="../assets/licenses/Android-THIRD-PARTY-NOTICES.txt">サードパーティーNOTICE</a></p>
+          <p>Google Play SDK と、SDK がデータのエンコードに使う Firebase Encoders は Google Play 版にのみ含まれます。OneMouse アカウントへのログインには別のサービスを使います。</p>
+          <p>Android 1.2.57 · <a href="../assets/licenses/android-1.2.57-runtime-components.json">構成要素の詳細一覧</a> · <a href="../assets/licenses/Android-1.2.57-THIRD-PARTY-NOTICES.txt">サードパーティーNOTICE</a></p>
+          <p>Android 1.2.43（79）のアーカイブ · <a href="../assets/licenses/android-1.2.43-runtime-components.json">構成要素の詳細一覧</a> · <a href="../assets/licenses/Android-THIRD-PARTY-NOTICES.txt">サードパーティーNOTICE</a></p>
         </article>
 
         <article class="lcard">
@@ -111,6 +113,9 @@ html:lang(ko) body{word-break:keep-all}
             <li><strong>zeroconf 0.151.3 · ifaddr 0.2.0</strong><br />LAN内の端末検出とインターフェースアドレスの取得<br /><a href="../assets/licenses/LGPL-2.1.txt">LGPL 2.1-or-later</a> · MIT · <a href="#library-source">対応するソース</a></li>
             <li><strong>winsdk 1.0.0b10 · pyserial 3.5</strong><br />WindowsのBluetooth・シリアル通信<br />MIT · BSD 3-Clause</li>
             <li><strong>cffi 2.0.0</strong><br />Pythonからのネイティブライブラリ呼び出し<br /><a href="../assets/licenses/cffi-2.0.0-LICENSE.txt">MIT-0</a></li>
+            <li><strong>ViGEmClient 1.21.231.0</strong><br />仮想ゲームパッドの入力<br /><a href="../assets/licenses/ViGEmClient.LICENSE.txt">MIT</a></li>
+            <li><strong>ViGEmBus 1.22.0</strong><br />公式サイトのインストーラーにのみ含まれる仮想ゲームパッドドライバー<br /><a href="../assets/licenses/ViGEmBus.LICENSE.txt">BSD 3-Clause</a></li>
+            <li><strong>MttVDD 25.7.23</strong><br />公式サイトのインストーラーにのみ含まれる仮想ディスプレイドライバーです。Microsoft のサンプルコードを含みます。<br /><a href="../assets/licenses/MttVDD.LICENSE.txt">MIT</a> · <a href="../assets/licenses/MttVDD.MicrosoftSample.LICENSE.txt">MS-PL</a></li>
           </ul>
         </article>
 
@@ -128,7 +133,7 @@ html:lang(ko) body{word-break:keep-all}
           <ul>
             <li><a href="../assets/licenses/license-assets.json">出典・バージョン・SHA-256一覧</a></li>
             <li><a href="../assets/licenses/onemouse-license-notices.zip">ライセンス・NOTICE一式をダウンロード</a></li>
-            <li><a href="../assets/licenses/Android-THIRD-PARTY-NOTICES.txt">Android — サードパーティーNOTICE</a></li>
+            <li><a href="../assets/licenses/Android-1.2.57-THIRD-PARTY-NOTICES.txt">Android 1.2.57 — サードパーティーNOTICE</a></li>
             <li><a href="../assets/licenses/electron-45.2.3-LICENSE.txt">Electron — MIT</a></li>
             <li><a href="../assets/licenses/electron-45.2.3-LICENSES.chromium.html">Chromium / Node.js / FFmpeg — サードパーティーNOTICE</a></li>
             <li><a href="../assets/licenses/webrtc-android-144.7559.05-LICENSE.txt">WebRTC Android — BSD 3-Clause</a></li>
@@ -147,6 +152,10 @@ html:lang(ko) body{word-break:keep-all}
             <li><a href="../assets/licenses/pynacl-1.6.2-libsodium-LICENSE.txt">PyNaCl bundled libsodium — ISC</a></li>
             <li><a href="../assets/licenses/ifaddr-0.2.0-LICENSE.txt">ifaddr — MIT</a></li>
             <li><a href="../assets/licenses/winsdk-1.0.0b10-LICENSE.txt">winsdk — MIT</a></li>
+            <li><a href="../assets/licenses/ViGEmClient.LICENSE.txt">ViGEmClient — MIT</a></li>
+            <li><a href="../assets/licenses/ViGEmBus.LICENSE.txt">ViGEmBus — BSD 3-Clause</a></li>
+            <li><a href="../assets/licenses/MttVDD.LICENSE.txt">MttVDD — MIT</a></li>
+            <li><a href="../assets/licenses/MttVDD.MicrosoftSample.LICENSE.txt">MttVDD · Microsoft Indirect Display Driver Sample — MS-PL</a></li>
             <li><a href="../assets/licenses/pyserial-3.5-LICENSE.txt">pyserial — BSD</a></li>
             <li><a href="../assets/licenses/cffi-2.0.0-LICENSE.txt">cffi — MIT-0</a></li>
             <li><a href="../assets/licenses/cffi-2.0.0-libffi-x86-x64-NOTICES.txt">cffi bundled libffi — MIT notices</a></li>
@@ -178,9 +187,12 @@ html:lang(ko) body{word-break:keep-all}
           <p><a href="../assets/licenses/lazysodium-android-5.2.0-source.zip">対応するソース — LazySodium Android 5.2.0</a></p>
           <p><a href="../assets/licenses/lazysodium-android-5.2.0-sources.jar">LazySodium Android 5.2.0 — published sources JAR</a></p>
           <p>以下のWindows版に含まれるzeroconf 0.151.3の対応するソースと再構成用資料を提供します。ツールは配布済みアプリのオブジェクトコードを保持し、変更したzeroconfのソースで別の実行ファイルを作成します。元のアプリを上書きせず、同梱モジュールが自動的に交換できると仮定しません。</p>
-          <p><a href="../assets/licenses/pc-1.6.9/README.html">Windows 1.6.9の再構成手順とファイル</a></p>
-          <p><a href="../assets/licenses/pc-1.7.0/README.html">Windows 1.7.0の再構成手順とファイル</a></p>
+          <p><a href="../assets/licenses/pc-1.8.0/README.html">Windows MSIX 1.8.0.0 の再構成手順とファイル（ローカルビルド）</a></p>
+          <p><a href="../assets/licenses/pc-1.7.5/README.html">Windows 1.7.5の再構成手順とファイル</a></p>
           <p><a href="../assets/licenses/pc-1.7.2/README.html">Windows 1.7.2の再構成手順とファイル</a></p>
+          <p><a href="../assets/licenses/pc-1.7.1/README.html">Windows 1.7.1の再構成手順とファイル</a></p>
+          <p><a href="../assets/licenses/pc-1.7.0/README.html">Windows 1.7.0の再構成手順とファイル</a></p>
+          <p><a href="../assets/licenses/pc-1.6.9/README.html">Windows 1.6.9の再構成手順とファイル</a></p>
           <p><a href="../assets/licenses/pc-1.6.8/README.html">Windows 1.6.8の再構成手順とファイル</a></p>
           <p><a href="../assets/licenses/pc-1.6.5/README.html">Windows 1.6.5の再構成手順とファイル</a></p>
           <p><a href="../assets/licenses/pc-1.6.4/README.html">Windows 1.6.4の再構成手順とファイル</a></p>

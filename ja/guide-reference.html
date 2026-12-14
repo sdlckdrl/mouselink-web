@@ -289,18 +289,15 @@
               id="connect-bluetooth"
               data-connection-panel="bluetooth"
             >
-              <h3>ルーターなしでBluetooth接続</h3>
-              <p>Bluetooth はベータ版です。Wi-Fi、Google ログイン、QR コードや認証番号での登録は不要です。</p>
+              <h3>Bluetooth で接続する（ベータ版）</h3>
+              <p>Wi-Fi、Google へのログイン、OneMouse の認証番号は不要です。標準モードの設定は次の 3 ステップで完了します。</p>
               <ol class="connection-steps">
-                <li>両方の端末で Bluetooth をオンにし、Android 版 OneMouse の設定で <strong>Bluetooth モードを開始</strong>します。Android 12 以降で「付近のデバイス」の権限を求められたら許可してください。クリックや文字入力には OneMouse のユーザー補助もオンにします。</li>
-                <li>Windows の Bluetooth 設定でスマートフォンを一度ペアリングします。</li>
-                <li>Windows 版 OneMouse の <strong>デバイス管理 → その他の接続方法 → Bluetooth</strong> を開き、スマートフォンの接続スイッチをオンにします。接続後、端末の配置を合わせてカーソルを移動します。</li>
+                <li>両方の端末で Bluetooth をオンにし、Android 版 OneMouse のホームでも Bluetooth をオンにします。Android 12 以降で「付近のデバイス」の権限を求められたら許可し、ユーザー補助の設定で OneMouse を有効にしてください。</li>
+                <li>Windows の Bluetooth 設定でスマートフォンとペアリングします。すでにペアリング済みの場合は、この手順を省略できます。</li>
+                <li>Windows 版 OneMouse の「デバイス管理 → ほかの接続方法 → Bluetooth」で「更新」を押します。スマートフォン名の横にあるスイッチをオンにし、端末の配置に合わせて画面の端からカーソルを移動します。</li>
               </ol>
-              <p class="connection-note">
-                Windows ↔
-                Androidの手順です。Bluetoothではリモート画面の映像を転送しません。スマホでPC画面を見るには、Wi-Fi/LANまたは対応するアカウント接続を使ってください。
-              </p>
-              <a class="text-link" href="#bluetooth">Bluetoothの設定画面と詳しい手順 →</a>
+              <p class="connection-note">Bluetooth 接続ではリモート画面を表示できません。</p>
+              <a class="text-link" href="#bluetooth">Bluetooth の詳しい設定手順 →</a>
             </section>
           </div>
           <p class="connection-followup">
@@ -356,7 +353,7 @@
                 <h3>Androidウィンドウでの操作</h3>
                 <ul>
                   <li>左クリック・ドラッグ・ホイールがそのまま伝わります。</li>
-                  <li><b>右クリック = 戻る</b>、<b>ホイールクリック = ホーム</b>。</li>
+                  <li>マウスホイールを押すとホーム画面に戻ります。</li>
                   <li>PCキーボード（日本語入力を含む）は、スマホの現在の入力欄へ送られます。</li>
                   <li>
                     画面が空白に見えるときは、キャプチャの承認ポップアップを確認し、リモート操作をオフにしてから再度オンにしてください。
@@ -973,11 +970,9 @@
         <div class="wrap">
           <div class="sec-head">
             <p class="ey">Bluetooth</p>
-            <h2 class="sec">Wi-Fiルーターがなくても、Bluetoothで接続できます。</h2>
-            <p class="sec-lead">
-              Bluetooth はベータ版です。Wi-Fi、Google ログイン、QR コードや認証番号での登録は不要です。<br>
-              Windows↔Android、Windows↔WindowsをBluetoothで直接つなぎ、入力・クリップボード・ファイルをやり取りします。
-            </p>
+            <h2 class="sec">Bluetooth で接続する（ベータ版）</h2>
+            <p class="sec-lead">同じ Wi-Fi に接続したり、Google にログインしたりせずに、近くの端末同士を接続できます。<br>
+              Windows と Android 間、または Windows PC 2 台の間で、マウスとキーボードの共有、クリップボードの同期、ファイル転送ができます。</p>
           </div>
           <div class="split lead-left">
             <div>
@@ -1002,44 +997,43 @@
             </div>
             <div>
               <div class="panel">
-                <h3>接続の手順</h3>
+                <h3>接続手順</h3>
                 <div class="timeline" style="margin-top: 8px">
                   <div class="tstep">
                     <div class="rail"><span class="num">1</span><span class="line"></span></div>
                     <div class="body" style="padding-bottom: 14px">
-                      <h4>両方の端末で Bluetooth をオンにし、Android 版 OneMouse の設定で Bluetooth モードを開始します。Android 12 以降で「付近のデバイス」の権限を求められたら許可してください。クリックや文字入力には OneMouse のユーザー補助もオンにします。</h4>
+                      <h4>両方の端末で Bluetooth をオンにし、Android 版 OneMouse のホームでも Bluetooth をオンにします。Android 12 以降で「付近のデバイス」の権限を求められたら許可し、ユーザー補助の設定で OneMouse を有効にしてください。</h4>
                     </div>
                   </div>
                   <div class="tstep">
                     <div class="rail"><span class="num">2</span><span class="line"></span></div>
                     <div class="body" style="padding-bottom: 14px">
-                      <h4>Windows の Bluetooth 設定でスマートフォンを一度ペアリングします。</h4>
+                      <h4>Windows の Bluetooth 設定でスマートフォンとペアリングします。すでにペアリング済みの場合は、この手順を省略できます。</h4>
                     </div>
                   </div>
                   <div class="tstep">
                     <div class="rail"><span class="num">3</span><span class="line"></span></div>
                     <div class="body" style="padding-bottom: 14px">
-                      <h4>Windows 版 OneMouse の デバイス管理 → その他の接続方法 → Bluetooth を開き、スマートフォンの接続スイッチをオンにします。接続後、端末の配置を合わせてカーソルを移動します。</h4>
+                      <h4>Windows 版 OneMouse の「デバイス管理 → ほかの接続方法 → Bluetooth」で「更新」を押します。スマートフォン名の横にあるスイッチをオンにし、端末の配置に合わせて画面の端からカーソルを移動します。</h4>
                     </div>
                   </div>
                   <div class="tstep">
                     <div class="rail"><span class="num">4</span></div>
                     <div class="body" style="padding-bottom: 0">
-                      <h4>Bluetooth ではリモート画面の映像を転送できません。</h4>
+                      <h4>Bluetooth 接続ではリモート画面を表示できません。</h4>
                     </div>
                   </div>
                 </div>
               </div>
-              <details class="fold">
-                <summary><span>Bluetoothのサブデバイス画面</span></summary>
+              <details class="fold bt-hid-setup">
+                <summary><span>Bluetooth マウス（HID）・Windows → Android テスト版限定</span></summary>
                 <div class="fold-body">
-                  <a href="../assets/guide_bt_sub_devices.png" target="_blank" rel="noopener"
-                    ><img
-                      src="../assets/guide_bt_sub_devices.png"
-                      alt="Bluetoothのサブデバイス一覧"
-                      loading="lazy"
-                      style="border-radius: 12px"
-                  /></a>
+                  <p>Windows の HID テスト版と Android 版 OneMouse Test が必要です。Android は実際の Bluetooth マウスと同じように入力を処理します。クリックやドラッグの動作はアプリによって異なり、一部の端末では HID を利用できません。</p>
+                  <ol>
+                    <li>初回のみ、PC の Bluetooth 欄で「HID の接続方法 → 2 分間 PC を検出可能にする」を選びます。スマートフォンの Bluetooth 設定でこの PC を選び、両方の端末で番号が一致したら承認します。</li>
+                    <li>スマートフォンで PC 名の横にある設定を開き、「入力デバイス」をオンにします。通話とオーディオしか表示されない場合は、同じ名前のもう一方の項目を確認してください。</li>
+                    <li>スマートフォンの OneMouse で Bluetooth をオンにし、PC で一覧を更新して接続します。登録済みのスマートフォンの Bluetooth 項目で「⋯ → マウスモード → Bluetooth マウス（HID）」を選び、「HID 準備完了」と表示されたらカーソルを移動してください。</li>
+                  </ol>
                 </div>
               </details>
             </div>

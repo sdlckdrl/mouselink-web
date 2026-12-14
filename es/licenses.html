@@ -71,7 +71,7 @@ html:lang(ko) body{word-break:keep-all}
       <p class="ey">Código abierto</p>
       <h1 class="page">Licencias de código abierto</h1>
       <p class="lead">Licencias y avisos de derechos de autor de los componentes de código abierto incluidos en OneMouse. A continuación se ofrecen los textos originales, los archivos NOTICE y el código fuente correspondiente.</p>
-      <p class="policy-date">Última actualización: 5 de noviembre de 2026</p>
+      <p class="policy-date">Actualizado el 14 de diciembre de 2026</p>
     </section>
 
     <section>
@@ -79,7 +79,8 @@ html:lang(ko) body{word-break:keep-all}
         <div class="legal one">
         <article class="lcard">
           <h2>Inventario detallado de componentes</h2>
-          <p>Este inventario corresponde a los componentes verificados de Windows MSIX 1.6.2.0, Android 1.2.43(79) para Play y Galaxy, y macOS 1.6.0. La disponibilidad de las actualizaciones depende de la revisión y publicación de cada tienda. Las versiones anteriores pueden contener otros componentes.</p>
+          <p>Este inventario abarca la versión 1.7.5 de OneMouse para Windows disponible en el sitio web y el paquete MSIX 1.8.0.0 compilado localmente. No hemos verificado el paquete de esta compilación firmado por Microsoft Store.</p>
+          <p>Para Android 1.2.57 (93) se indican las dependencias resueltas al compilar las versiones de distribución para Google Play y Galaxy Store. Para macOS 1.6.10 se indican las versiones fijadas en el código fuente. Los componentes de versiones anteriores pueden variar.</p>
         </article>
 
         <article class="lcard">
@@ -95,10 +96,11 @@ html:lang(ko) body{word-break:keep-all}
             <li><strong>AOSP Pinyin · OpenWnn</strong><br />Entrada de pinyin chino y japonés<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a> · <a href="#original-notices">Avisos de terceros</a></li>
             <li><strong>Android NDK libc++ / LLVM runtime (28.2.13676358)</strong><br />Entrada de pinyin chino y japonés<br /><a href="../assets/licenses/android-ndk-28.2.13676358-llvm-NOTICE.txt">Apache 2.0 with LLVM exception</a></li>
             <li><strong>Google Play Billing 8.3.0 · App Update 2.1.0 · In-App Review 2.0.2</strong><br />Solo Google Play: compras, actualizaciones y reseñas<br /><a href="https://developer.android.com/studio/terms" target="_blank" rel="noopener">Condiciones de los SDK de Google</a></li>
-            <li><strong>Firebase encoders</strong><br />Dependencias transitivas de los SDK exclusivos de Play<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a></li>
+            <li><strong>Firebase Encoders 17.0.0 · Encoders JSON 18.0.0 · Encoders Proto 16.0.0</strong><br />Dependencias transitivas de los SDK exclusivos de Play<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a></li>
           </ul>
-          <p>Los SDK de Google Play y Firebase encoders solo se incluyen en la versión Play, no en Galaxy.</p>
-          <p><a href="../assets/licenses/android-1.2.43-runtime-components.json">Inventario detallado de componentes</a> · <a href="../assets/licenses/Android-THIRD-PARTY-NOTICES.txt">Avisos de terceros</a></p>
+          <p>Solo la versión de Google Play incluye los SDK de Google Play y las bibliotecas Firebase Encoders que utilizan para codificar datos. OneMouse usa un servicio independiente para iniciar sesión.</p>
+          <p>Android 1.2.57 · <a href="../assets/licenses/android-1.2.57-runtime-components.json">Inventario detallado de componentes</a> · <a href="../assets/licenses/Android-1.2.57-THIRD-PARTY-NOTICES.txt">Avisos de terceros</a></p>
+          <p>Archivo de Android 1.2.43 (79) · <a href="../assets/licenses/android-1.2.43-runtime-components.json">Inventario detallado de componentes</a> · <a href="../assets/licenses/Android-THIRD-PARTY-NOTICES.txt">Avisos de terceros</a></p>
         </article>
 
         <article class="lcard">
@@ -111,6 +113,9 @@ html:lang(ko) body{word-break:keep-all}
             <li><strong>zeroconf 0.151.3 · ifaddr 0.2.0</strong><br />Detección de dispositivos en la red local y consulta de direcciones de interfaces<br /><a href="../assets/licenses/LGPL-2.1.txt">LGPL 2.1-or-later</a> · MIT · <a href="#library-source">Código fuente correspondiente</a></li>
             <li><strong>winsdk 1.0.0b10 · pyserial 3.5</strong><br />Comunicación Bluetooth y serie en Windows<br />MIT · BSD 3-Clause</li>
             <li><strong>cffi 2.0.0</strong><br />Interfaces de bibliotecas nativas de Python<br /><a href="../assets/licenses/cffi-2.0.0-LICENSE.txt">MIT-0</a></li>
+            <li><strong>ViGEmClient 1.21.231.0</strong><br />Entrada de mando virtual<br /><a href="../assets/licenses/ViGEmClient.LICENSE.txt">MIT</a></li>
+            <li><strong>ViGEmBus 1.22.0</strong><br />Controlador de mando virtual incluido únicamente en el instalador del sitio web<br /><a href="../assets/licenses/ViGEmBus.LICENSE.txt">BSD 3-Clause</a></li>
+            <li><strong>MttVDD 25.7.23</strong><br />Controlador de pantalla virtual incluido únicamente en el instalador del sitio web. Incluye código de ejemplo de Microsoft.<br /><a href="../assets/licenses/MttVDD.LICENSE.txt">MIT</a> · <a href="../assets/licenses/MttVDD.MicrosoftSample.LICENSE.txt">MS-PL</a></li>
           </ul>
         </article>
 
@@ -128,7 +133,7 @@ html:lang(ko) body{word-break:keep-all}
           <ul>
             <li><a href="../assets/licenses/license-assets.json">Fuentes, versiones e inventario SHA-256</a></li>
             <li><a href="../assets/licenses/onemouse-license-notices.zip">Descargar licencias y avisos</a></li>
-            <li><a href="../assets/licenses/Android-THIRD-PARTY-NOTICES.txt">Android — Avisos de terceros</a></li>
+            <li><a href="../assets/licenses/Android-1.2.57-THIRD-PARTY-NOTICES.txt">Android 1.2.57 — Avisos de terceros</a></li>
             <li><a href="../assets/licenses/electron-45.2.3-LICENSE.txt">Electron — MIT</a></li>
             <li><a href="../assets/licenses/electron-45.2.3-LICENSES.chromium.html">Chromium / Node.js / FFmpeg — Avisos de terceros</a></li>
             <li><a href="../assets/licenses/webrtc-android-144.7559.05-LICENSE.txt">WebRTC Android — BSD 3-Clause</a></li>
@@ -147,6 +152,10 @@ html:lang(ko) body{word-break:keep-all}
             <li><a href="../assets/licenses/pynacl-1.6.2-libsodium-LICENSE.txt">PyNaCl bundled libsodium — ISC</a></li>
             <li><a href="../assets/licenses/ifaddr-0.2.0-LICENSE.txt">ifaddr — MIT</a></li>
             <li><a href="../assets/licenses/winsdk-1.0.0b10-LICENSE.txt">winsdk — MIT</a></li>
+            <li><a href="../assets/licenses/ViGEmClient.LICENSE.txt">ViGEmClient — MIT</a></li>
+            <li><a href="../assets/licenses/ViGEmBus.LICENSE.txt">ViGEmBus — BSD 3-Clause</a></li>
+            <li><a href="../assets/licenses/MttVDD.LICENSE.txt">MttVDD — MIT</a></li>
+            <li><a href="../assets/licenses/MttVDD.MicrosoftSample.LICENSE.txt">MttVDD · Microsoft Indirect Display Driver Sample — MS-PL</a></li>
             <li><a href="../assets/licenses/pyserial-3.5-LICENSE.txt">pyserial — BSD</a></li>
             <li><a href="../assets/licenses/cffi-2.0.0-LICENSE.txt">cffi — MIT-0</a></li>
             <li><a href="../assets/licenses/cffi-2.0.0-libffi-x86-x64-NOTICES.txt">cffi bundled libffi — MIT notices</a></li>
@@ -178,9 +187,12 @@ html:lang(ko) body{word-break:keep-all}
           <p><a href="../assets/licenses/lazysodium-android-5.2.0-source.zip">Código fuente correspondiente — LazySodium Android 5.2.0</a></p>
           <p><a href="../assets/licenses/lazysodium-android-5.2.0-sources.jar">LazySodium Android 5.2.0 — published sources JAR</a></p>
           <p>El código fuente correspondiente y los materiales de recombinación de zeroconf 0.151.3 están disponibles para las versiones de Windows indicadas abajo. La herramienta conserva el código objeto de la aplicación distribuida y genera otro ejecutable con el código modificado de zeroconf. No sobrescribe la aplicación original ni presupone que los módulos empaquetados puedan sustituirse automáticamente.</p>
-          <p><a href="../assets/licenses/pc-1.6.9/README.html">Instrucciones y archivos de recombinación para Windows 1.6.9</a></p>
-          <p><a href="../assets/licenses/pc-1.7.0/README.html">Instrucciones y archivos de recombinación para Windows 1.7.0</a></p>
+          <p><a href="../assets/licenses/pc-1.8.0/README.html">Instrucciones y archivos de recombinación para Windows MSIX 1.8.0.0 (compilación local)</a></p>
+          <p><a href="../assets/licenses/pc-1.7.5/README.html">Instrucciones y archivos de recombinación para Windows 1.7.5</a></p>
           <p><a href="../assets/licenses/pc-1.7.2/README.html">Instrucciones y archivos de recombinación para Windows 1.7.2</a></p>
+          <p><a href="../assets/licenses/pc-1.7.1/README.html">Instrucciones y archivos de recombinación para Windows 1.7.1</a></p>
+          <p><a href="../assets/licenses/pc-1.7.0/README.html">Instrucciones y archivos de recombinación para Windows 1.7.0</a></p>
+          <p><a href="../assets/licenses/pc-1.6.9/README.html">Instrucciones y archivos de recombinación para Windows 1.6.9</a></p>
           <p><a href="../assets/licenses/pc-1.6.8/README.html">Instrucciones y archivos de recombinación para Windows 1.6.8</a></p>
           <p><a href="../assets/licenses/pc-1.6.5/README.html">Instrucciones y archivos de recombinación para Windows 1.6.5</a></p>
           <p><a href="../assets/licenses/pc-1.6.4/README.html">Instrucciones y archivos de recombinación para Windows 1.6.4</a></p>

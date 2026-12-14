@@ -328,12 +328,12 @@
     "fr": "Licences et avis de droits d’auteur des composants open source inclus dans OneMouse. Les textes originaux des licences, les fichiers NOTICE et le code source correspondant sont disponibles ci-dessous.",
     "id": "Lisensi dan pemberitahuan hak cipta untuk komponen sumber terbuka yang disertakan dalam OneMouse. Teks lisensi asli, file NOTICE, dan kode sumber terkait tersedia di bawah."
   },
-  "Last updated: November 5, 2026": {
-    "pt-BR": "Última atualização: 5 de novembro de 2026",
-    "de": "Zuletzt aktualisiert: 5. November 2026",
-    "zh-TW": "最近更新：2026 年 11 月 5 日",
-    "fr": "Dernière mise à jour : 5 novembre 2026",
-    "id": "Terakhir diperbarui: 5 November 2026"
+  "Last updated December 14, 2026": {
+    "pt-BR": "Atualizado em 14 de dezembro de 2026",
+    "de": "Stand vom 14. Dezember 2026",
+    "zh-TW": "更新於 2026 年 12 月 14 日",
+    "fr": "Mise à jour du 14 décembre 2026",
+    "id": "Diperbarui pada 14 Desember 2026"
   },
   "Detailed component inventory": {
     "pt-BR": "Inventário detalhado dos componentes",
@@ -342,19 +342,264 @@
     "fr": "Inventaire détaillé des composants",
     "id": "Daftar komponen terperinci"
   },
-  "This inventory covers verified components in Windows MSIX 1.6.2.0, Android 1.2.43 (79) Play and Galaxy builds, and macOS 1.6.0. Store update availability depends on each store’s review and publication status. Earlier app versions may contain different components.": {
-    "pt-BR": "Este inventário abrange os componentes verificados no Windows MSIX 1.6.2.0, nas versões Play e Galaxy do Android 1.2.43 (79) e no macOS 1.6.0. A disponibilidade das atualizações depende da análise e publicação de cada loja. Versões anteriores do app podem conter componentes diferentes.",
-    "de": "Dieses Verzeichnis umfasst die überprüften Komponenten von Windows MSIX 1.6.2.0, der Android-Version 1.2.43 (79) für Play und Galaxy sowie der macOS-Version 1.6.0. Wann Updates in den Stores verfügbar sind, hängt von der Prüfung und Veröffentlichung im jeweiligen Store ab. Frühere App-Versionen können andere Komponenten enthalten.",
-    "zh-TW": "本清單列出已驗證的 Windows MSIX 1.6.2.0、Android 1.2.43（79）Play 與 Galaxy 發行版本，以及 macOS 1.6.0 所含元件。商店更新是否可用取決於各商店的審查與發布狀態。舊版應用程式可能包含不同元件。",
-    "fr": "Cet inventaire recense les composants vérifiés dans la version Windows MSIX 1.6.2.0, les éditions Play et Galaxy d’Android 1.2.43 (79) et la version macOS 1.6.0. La disponibilité des mises à jour dépend de leur examen et de leur publication par chaque boutique. Les versions antérieures de l’application peuvent contenir d’autres composants.",
-    "id": "Daftar ini mencakup komponen yang telah diverifikasi dalam Windows MSIX 1.6.2.0, Android 1.2.43 (79) edisi Play dan Galaxy, serta macOS 1.6.0. Ketersediaan pembaruan bergantung pada peninjauan dan publikasi oleh masing-masing toko. Versi aplikasi sebelumnya mungkin memiliki komponen yang berbeda."
+  "This inventory covers OneMouse for Windows 1.7.5 from the website and the locally built MSIX 1.8.0.0. We have not verified a Microsoft Store–signed package for this build.": {
+    "pt-BR": "Para Windows, este inventário abrange o OneMouse 1.7.5 disponível no site e o pacote MSIX 1.8.0.0 compilado localmente. Não verificamos o pacote dessa compilação assinado pela Microsoft Store.",
+    "de": "Für Windows erfasst dieses Verzeichnis die auf der Website angebotene OneMouse-Version 1.7.5 und das lokal erstellte MSIX-Paket 1.8.0.0. Ein vom Microsoft Store signiertes Paket dieses Builds haben wir nicht geprüft.",
+    "zh-TW": "Windows 部分涵蓋官網提供的 OneMouse 1.7.5 和在本機建置的 MSIX 1.8.0.0。我們尚未核對此版本經 Microsoft Store 簽署的套件。",
+    "fr": "Pour Windows, cet inventaire couvre OneMouse 1.7.5 disponible sur le site et le paquet MSIX 1.8.0.0 compilé localement. Nous n’avons pas vérifié le paquet de cette version signé par le Microsoft Store.",
+    "id": "Untuk Windows, daftar ini mencakup OneMouse 1.7.5 yang tersedia di situs web dan paket MSIX 1.8.0.0 yang dibuat secara lokal. Kami belum memverifikasi paket versi ini yang ditandatangani oleh Microsoft Store."
   },
-  "Google Play SDKs and Firebase encoders are included only in the Play build, not the Galaxy build.": {
-    "pt-BR": "Os SDKs do Google Play e os codificadores Firebase estão incluídos apenas na versão Play, não na versão Galaxy.",
-    "de": "Die Google-Play-SDKs und Firebase-Encoder sind nur in der Play-Version enthalten, nicht in der Galaxy-Version.",
-    "zh-TW": "只有 Play 版本包含 Google Play SDK 和 Firebase 編碼器，Galaxy 版本不包含這些元件。",
-    "fr": "Les SDK Google Play et les encodeurs Firebase ne sont inclus que dans la version Play, et non dans la version Galaxy.",
-    "id": "SDK Google Play dan enkoder Firebase hanya disertakan dalam edisi Play, bukan edisi Galaxy."
+  "For Android 1.2.57 (93), the inventory lists the dependencies resolved for the Google Play and Galaxy Store release builds. For macOS 1.6.10, it lists the versions pinned in the source tree. Earlier releases may use different components.": {
+    "pt-BR": "Para Android 1.2.57 (93), a lista mostra as dependências resolvidas na compilação das versões de distribuição para o Google Play e a Galaxy Store. Para macOS 1.6.10, mostra as versões fixadas no código-fonte. Versões anteriores podem incluir outros componentes.",
+    "de": "Für Android 1.2.57 (93) sind die beim Erstellen der Release-Versionen für Google Play und den Galaxy Store aufgelösten Abhängigkeiten aufgeführt. Für macOS 1.6.10 gelten die im Quellcode festgelegten Versionen. Ältere Versionen können andere Komponenten enthalten.",
+    "zh-TW": "Android 1.2.57（93）部分列出建置 Google Play 及 Galaxy Store 發行版本時解析出的相依項目。macOS 1.6.10 部分則列出原始碼中鎖定的元件版本。舊版應用程式使用的元件可能有所不同。",
+    "fr": "Pour Android 1.2.57 (93), la liste indique les dépendances résolues lors de la compilation des versions destinées à Google Play et au Galaxy Store. Pour macOS 1.6.10, elle indique les versions fixées dans le code source. Les anciennes versions peuvent utiliser d’autres composants.",
+    "id": "Untuk Android 1.2.57 (93), daftar ini mencantumkan dependensi yang ditentukan saat membangun versi rilis untuk Google Play dan Galaxy Store. Untuk macOS 1.6.10, daftar ini mencantumkan versi yang dikunci dalam kode sumber. Versi terdahulu mungkin menggunakan komponen lain."
+  },
+  "Only the Google Play build includes the Google Play SDKs and the Firebase Encoders libraries they use to encode data. OneMouse handles account sign-in through a separate service.": {
+    "pt-BR": "Apenas a versão do Google Play inclui os SDKs do Google Play e as bibliotecas Firebase Encoders usadas por esses SDKs para codificar dados. O login na conta do OneMouse usa um serviço separado.",
+    "de": "Nur die Google-Play-Version enthält die Google Play SDKs und die von ihnen zur Datenkodierung verwendeten Firebase Encoders. Die Anmeldung beim OneMouse-Konto erfolgt über einen separaten Dienst.",
+    "zh-TW": "只有 Google Play 版包含 Google Play SDK 及其用於資料編碼的 Firebase Encoders 程式庫。OneMouse 使用獨立的服務處理帳號登入。",
+    "fr": "Seule la version Google Play inclut les SDK Google Play et les bibliothèques Firebase Encoders qu’ils utilisent pour encoder les données. La connexion au compte OneMouse passe par un service distinct.",
+    "id": "Hanya versi Google Play yang menyertakan Google Play SDK dan pustaka Firebase Encoders yang digunakan SDK tersebut untuk mengodekan data. OneMouse menggunakan layanan terpisah untuk login ke akun."
+  },
+  "Virtual gamepad input": {
+    "pt-BR": "Entrada de controle virtual",
+    "de": "Eingabe über ein virtuelles Gamepad",
+    "zh-TW": "虛擬遊戲控制器輸入",
+    "fr": "Entrée via une manette virtuelle",
+    "id": "Input dari gamepad virtual"
+  },
+  "Virtual gamepad driver, included only in the installer from the website": {
+    "pt-BR": "Driver de controle virtual incluído apenas no instalador disponível no site",
+    "de": "Treiber für virtuelle Gamepads, nur im Installationsprogramm von der Website enthalten",
+    "zh-TW": "僅隨官網安裝程式提供的虛擬遊戲控制器驅動程式",
+    "fr": "Pilote de manette virtuelle inclus uniquement dans le programme d’installation du site web",
+    "id": "Driver gamepad virtual yang hanya disertakan dalam penginstal dari situs web"
+  },
+  "Virtual display driver, included only in the installer from the website. It includes sample code from Microsoft.": {
+    "pt-BR": "Driver de monitor virtual incluído apenas no instalador disponível no site. O driver inclui código de exemplo da Microsoft.",
+    "de": "Treiber für virtuelle Bildschirme, nur im Installationsprogramm von der Website enthalten. Der Treiber enthält Beispielcode von Microsoft.",
+    "zh-TW": "僅隨官網安裝程式提供的虛擬顯示器驅動程式，其中包含 Microsoft 範例程式碼。",
+    "fr": "Pilote d’écran virtuel inclus uniquement dans le programme d’installation du site web. Le pilote comprend des exemples de code de Microsoft.",
+    "id": "Driver layar virtual yang hanya disertakan dalam penginstal dari situs web. Driver ini menyertakan kode contoh Microsoft."
+  },
+  "Windows MSIX 1.8.0.0 recombination instructions and files (local build)": {
+    "pt-BR": "Instruções e arquivos de recombinação do Windows MSIX 1.8.0.0 (compilação local)",
+    "de": "Windows MSIX 1.8.0.0 – Anleitung und Dateien zur Neukombination (lokaler Build)",
+    "zh-TW": "Windows MSIX 1.8.0.0 重新組合說明及檔案（本機建置）",
+    "fr": "Instructions et fichiers de recombinaison pour Windows MSIX 1.8.0.0 (compilation locale)",
+    "id": "Petunjuk dan berkas penggabungan ulang untuk Windows MSIX 1.8.0.0 (build lokal)"
+  },
+  "Android 1.2.43 (79) archive ·": {
+    "pt-BR": "Arquivo do Android 1.2.43 (79) ·",
+    "de": "Archiv für Android 1.2.43 (79) ·",
+    "zh-TW": "Android 1.2.43（79）封存資料 ·",
+    "fr": "Archives d’Android 1.2.43 (79) ·",
+    "id": "Arsip Android 1.2.43 (79) ·"
+  },
+  "Windows 1.7.1 recombination instructions and files": {
+    "pt-BR": "Windows 1.7.1: instruções e arquivos para recombinação",
+    "de": "Windows 1.7.1: Anleitung und Dateien zur Neukombination",
+    "zh-TW": "Windows 1.7.1：重新組合說明及檔案",
+    "fr": "Windows 1.7.1 : instructions et fichiers de recombinaison",
+    "id": "Windows 1.7.1: petunjuk dan berkas untuk penggabungan ulang"
+  },
+  "Windows 1.7.5 recombination instructions and files": {
+    "pt-BR": "Windows 1.7.5: instruções e arquivos para recombinação",
+    "de": "Windows 1.7.5: Anleitung und Dateien zur Neukombination",
+    "zh-TW": "Windows 1.7.5：重新組合說明及檔案",
+    "fr": "Windows 1.7.5 : instructions et fichiers de recombinaison",
+    "id": "Windows 1.7.5: petunjuk dan berkas untuk penggabungan ulang"
+  },
+  "/ BSD 3-Clause · ISC": {
+    "pt-BR": "/ BSD 3-Clause · ISC",
+    "de": "/ BSD 3-Clause · ISC",
+    "zh-TW": "/ BSD 3-Clause · ISC",
+    "fr": "/ BSD 3-Clause · ISC",
+    "id": "/ BSD 3-Clause · ISC"
+  },
+  "BSD 3-Clause": {
+    "pt-BR": "BSD 3-Clause",
+    "de": "BSD 3-Clause",
+    "zh-TW": "BSD 3-Clause",
+    "fr": "BSD 3-Clause",
+    "id": "BSD 3-Clause"
+  },
+  "Chromium / Node.js / FFmpeg": {
+    "pt-BR": "Chromium / Node.js / FFmpeg",
+    "de": "Chromium / Node.js / FFmpeg",
+    "zh-TW": "Chromium / Node.js / FFmpeg",
+    "fr": "Chromium / Node.js / FFmpeg",
+    "id": "Chromium / Node.js / FFmpeg"
+  },
+  "Electron — MIT": {
+    "pt-BR": "Electron — MIT",
+    "de": "Electron — MIT",
+    "zh-TW": "Electron — MIT",
+    "fr": "Electron — MIT",
+    "id": "Electron — MIT"
+  },
+  "MIT · BSD 3-Clause": {
+    "pt-BR": "MIT · BSD 3-Clause",
+    "de": "MIT · BSD 3-Clause",
+    "zh-TW": "MIT · BSD 3-Clause",
+    "fr": "MIT · BSD 3-Clause",
+    "id": "MIT · BSD 3-Clause"
+  },
+  "PSF License": {
+    "pt-BR": "PSF License",
+    "de": "PSF License",
+    "zh-TW": "PSF License",
+    "fr": "PSF License",
+    "id": "PSF License"
+  },
+  "Python — PSF License": {
+    "pt-BR": "Python — PSF License",
+    "de": "Python — PSF License",
+    "zh-TW": "Python — PSF License",
+    "fr": "Python — PSF License",
+    "id": "Python — PSF License"
+  },
+  "Swift Sodium — ISC": {
+    "pt-BR": "Swift Sodium — ISC",
+    "de": "Swift Sodium — ISC",
+    "zh-TW": "Swift Sodium — ISC",
+    "fr": "Swift Sodium — ISC",
+    "id": "Swift Sodium — ISC"
+  },
+  "WebRTC Android — BSD 3-Clause": {
+    "pt-BR": "WebRTC Android — BSD 3-Clause",
+    "de": "WebRTC Android — BSD 3-Clause",
+    "zh-TW": "WebRTC Android — BSD 3-Clause",
+    "fr": "WebRTC Android — BSD 3-Clause",
+    "id": "WebRTC Android — BSD 3-Clause"
+  },
+  "WebRTC macOS — BSD 3-Clause": {
+    "pt-BR": "WebRTC macOS — BSD 3-Clause",
+    "de": "WebRTC macOS — BSD 3-Clause",
+    "zh-TW": "WebRTC macOS — BSD 3-Clause",
+    "fr": "WebRTC macOS — BSD 3-Clause",
+    "id": "WebRTC macOS — BSD 3-Clause"
+  },
+  "cffi — MIT-0": {
+    "pt-BR": "cffi — MIT-0",
+    "de": "cffi — MIT-0",
+    "zh-TW": "cffi — MIT-0",
+    "fr": "cffi — MIT-0",
+    "id": "cffi — MIT-0"
+  },
+  "cryptography — BSD 3-Clause": {
+    "pt-BR": "cryptography — BSD 3-Clause",
+    "de": "cryptography — BSD 3-Clause",
+    "zh-TW": "cryptography — BSD 3-Clause",
+    "fr": "cryptography — BSD 3-Clause",
+    "id": "cryptography — BSD 3-Clause"
+  },
+  "ifaddr — MIT": {
+    "pt-BR": "ifaddr — MIT",
+    "de": "ifaddr — MIT",
+    "zh-TW": "ifaddr — MIT",
+    "fr": "ifaddr — MIT",
+    "id": "ifaddr — MIT"
+  },
+  "pyserial — BSD": {
+    "pt-BR": "pyserial — BSD",
+    "de": "pyserial — BSD",
+    "zh-TW": "pyserial — BSD",
+    "fr": "pyserial — BSD",
+    "id": "pyserial — BSD"
+  },
+  "winsdk — MIT": {
+    "pt-BR": "winsdk — MIT",
+    "de": "winsdk — MIT",
+    "zh-TW": "winsdk — MIT",
+    "fr": "winsdk — MIT",
+    "id": "winsdk — MIT"
+  },
+  "· MIT ·": {
+    "pt-BR": "· MIT ·",
+    "de": "· MIT ·",
+    "zh-TW": "· MIT ·",
+    "fr": "· MIT ·",
+    "id": "· MIT ·"
+  },
+  "Firebase Encoders 17.0.0 · Encoders JSON 18.0.0 · Encoders Proto 16.0.0": {
+    "pt-BR": "Firebase Encoders 17.0.0 · Encoders JSON 18.0.0 · Encoders Proto 16.0.0",
+    "de": "Firebase Encoders 17.0.0 · Encoders JSON 18.0.0 · Encoders Proto 16.0.0",
+    "zh-TW": "Firebase Encoders 17.0.0 · Encoders JSON 18.0.0 · Encoders Proto 16.0.0",
+    "fr": "Firebase Encoders 17.0.0 · Encoders JSON 18.0.0 · Encoders Proto 16.0.0",
+    "id": "Firebase Encoders 17.0.0 · Encoders JSON 18.0.0 · Encoders Proto 16.0.0"
+  },
+  "AOSP Pinyin · OpenWnn": {
+    "pt-BR": "AOSP Pinyin · OpenWnn",
+    "de": "AOSP Pinyin · OpenWnn",
+    "zh-TW": "AOSP Pinyin · OpenWnn",
+    "fr": "AOSP Pinyin · OpenWnn",
+    "id": "AOSP Pinyin · OpenWnn"
+  },
+  "ViGEmClient 1.21.231.0": {
+    "pt-BR": "ViGEmClient 1.21.231.0",
+    "de": "ViGEmClient 1.21.231.0",
+    "zh-TW": "ViGEmClient 1.21.231.0",
+    "fr": "ViGEmClient 1.21.231.0",
+    "id": "ViGEmClient 1.21.231.0"
+  },
+  "ViGEmBus 1.22.0": {
+    "pt-BR": "ViGEmBus 1.22.0",
+    "de": "ViGEmBus 1.22.0",
+    "zh-TW": "ViGEmBus 1.22.0",
+    "fr": "ViGEmBus 1.22.0",
+    "id": "ViGEmBus 1.22.0"
+  },
+  "MttVDD 25.7.23": {
+    "pt-BR": "MttVDD 25.7.23",
+    "de": "MttVDD 25.7.23",
+    "zh-TW": "MttVDD 25.7.23",
+    "fr": "MttVDD 25.7.23",
+    "id": "MttVDD 25.7.23"
+  },
+  "ViGEmClient — MIT": {
+    "pt-BR": "ViGEmClient — MIT",
+    "de": "ViGEmClient — MIT",
+    "zh-TW": "ViGEmClient — MIT",
+    "fr": "ViGEmClient — MIT",
+    "id": "ViGEmClient — MIT"
+  },
+  "ViGEmBus — BSD 3-Clause": {
+    "pt-BR": "ViGEmBus — BSD 3-Clause",
+    "de": "ViGEmBus — BSD 3-Clause",
+    "zh-TW": "ViGEmBus — BSD 3-Clause",
+    "fr": "ViGEmBus — BSD 3-Clause",
+    "id": "ViGEmBus — BSD 3-Clause"
+  },
+  "MttVDD — MIT": {
+    "pt-BR": "MttVDD — MIT",
+    "de": "MttVDD — MIT",
+    "zh-TW": "MttVDD — MIT",
+    "fr": "MttVDD — MIT",
+    "id": "MttVDD — MIT"
+  },
+  "MttVDD · Microsoft Indirect Display Driver Sample — MS-PL": {
+    "pt-BR": "MttVDD · Microsoft Indirect Display Driver Sample — MS-PL",
+    "de": "MttVDD · Microsoft Indirect Display Driver Sample — MS-PL",
+    "zh-TW": "MttVDD · Microsoft Indirect Display Driver Sample — MS-PL",
+    "fr": "MttVDD · Microsoft Indirect Display Driver Sample — MS-PL",
+    "id": "MttVDD · Microsoft Indirect Display Driver Sample — MS-PL"
+  },
+  "Android 1.2.57 ·": {
+    "pt-BR": "Android 1.2.57 ·",
+    "de": "Android 1.2.57 ·",
+    "zh-TW": "Android 1.2.57 ·",
+    "fr": "Android 1.2.57 ·",
+    "id": "Android 1.2.57 ·"
+  },
+  "Android 1.2.57 — Third-party notices": {
+    "pt-BR": "Android 1.2.57: avisos de terceiros",
+    "de": "Android 1.2.57: Hinweise von Drittanbietern",
+    "zh-TW": "Android 1.2.57：第三方聲明",
+    "fr": "Android 1.2.57 : mentions de tiers",
+    "id": "Android 1.2.57: pemberitahuan pihak ketiga"
   },
   "Original licenses and copyright notices": {
     "pt-BR": "Licenças e avisos de direitos autorais originais",
@@ -838,13 +1083,6 @@
     "zh-TW": "macOS 應用程式",
     "fr": "Application macOS",
     "id": "Aplikasi macOS"
-  },
-  "Android — Third-party notices": {
-    "pt-BR": "Android: avisos de terceiros",
-    "de": "Android: Hinweise von Drittanbietern",
-    "zh-TW": "Android：第三方聲明",
-    "fr": "Android : mentions de tiers",
-    "id": "Android: pemberitahuan pihak ketiga"
   },
   "Chromium / Node.js / FFmpeg — Third-party notices": {
     "pt-BR": "Chromium / Node.js / FFmpeg: avisos de terceiros",

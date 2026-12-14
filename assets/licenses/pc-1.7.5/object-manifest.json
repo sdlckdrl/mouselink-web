@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "release": "OneMouse PC 1.7.5 Web Setup",
+  "kind": "original unsigned application object code, split for download only",
+  "filename": "MouseLinkBackend.exe",
+  "bytes": 28437129,
+  "sha256": "cf2f36da7a7e469415bafd41807f2de019a7fdf8c83d4f37967accf22fac53e5",
+  "python": "CPython 3.11.9 x64",
+  "parts": [
+    {
+      "filename": "MouseLinkBackend-1.7.5.exe.part01",
+      "bytes": 15728640,
+      "sha256": "f6e675130e0c2426d1a9680fff0c5ed4c6743d8619964b35d3d11e93a3a72620"
+    },
+    {
+      "filename": "MouseLinkBackend-1.7.5.exe.part02",
+      "bytes": 12708489,
+      "sha256": "fc438475fdf908e301cb5e0c4fb4ae65bc4eb61d5d41502f4c6c1c0077438306"
+    }
+  ],
+  "zeroconf": {
+    "version": "0.151.3",
+    "license": "LGPL-2.1-or-later",
+    "modified_by_onemouse": false,
+    "source_file": "source/zeroconf-0.151.3.tar.gz",
+    "source_sha256": "ce6c548e665759b6150cef4db9ab9d7bdd89857e90c513abd6b7340bdd7dbd6a",
+    "source_url": "https://files.pythonhosted.org/packages/2b/7f/bb22975bbbc04765920b766e433410422794568053bff0ab5b3f0bf0197c/zeroconf-0.151.3.tar.gz"
+  },
+  "package": {
+    "filename": "OneMouse-Setup-1.7.5-x64.exe",
+    "sha256": "47370309e5972f777aa233db6f31df47065ee0e9a809622b84b854979517f393",
+    "bytes": 161044845,
+    "channel": "Public Windows Web Setup",
+    "url": "https://github.com/sdlckdrl/mouselink-web/releases/download/v1.7.5/OneMouse-Setup-1.7.5-x64.exe"
+  }
+}

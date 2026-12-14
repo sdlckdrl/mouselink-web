@@ -47,6 +47,12 @@
 .shot-label{display:inline-block;margin-inline-end:.4rem;padding:.02rem .35rem;background:#e4eef3;color:#345264;border-radius:.25rem;font-size:.72rem;font-weight:760}
 .shot--diagram .shot-label{background:#e2f2ec;color:#196254}
 .panel details>.shot,.panel details #connect-bluetooth .shot{max-width:540px}
+#mac-bluetooth li strong{display:block}
+#alternatives h3{margin:.35rem 0 .65rem;font-size:1rem;text-wrap:balance}
+#alternatives ol,#windows-bluetooth ol,#mac-bluetooth ul{padding-inline-start:1.4rem;line-height:1.65}
+#alternatives li+li,#windows-bluetooth li+li,#mac-bluetooth li+li{margin-top:.65rem}
+#alternatives li::marker,#windows-bluetooth li::marker,#mac-bluetooth li::marker{color:var(--mint);font-weight:700}
+#alternatives:lang(ko),#windows-bluetooth:lang(ko),#mac-bluetooth:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
 @media(max-width:410px){.steps>li{padding:13px 10px 10px 36px}.steps>li::before{left:7px}.shot-label{font-size:.68rem}}
 
 .shot-dialog{padding:0;border:0;background:transparent;color:white;max-width:calc(100vw - 24px);max-height:calc(100dvh - 72px);overflow:visible}
@@ -137,7 +143,7 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
   <div class="hero"><div class="wrap">
     <p class="tag">Panduan pengaturan OneMouse</p>
     <h1>Perangkat mana yang ingin Anda hubungkan?</h1>
-    <p>Mulai pada PC Windows dengan tetikus dan papan ketik yang ingin Anda bagikan. Pilih perangkat di bawah untuk setup jaringan lokal, atau pilih <a href="#connect-account">Akun Google</a> atau <a href="#bluetooth">Bluetooth tanpa Wi- Fi (beta)</a>.</p>
+    <p>Mulai dari PC Windows yang terhubung ke mouse dan keyboard. Pilih perangkat di bawah untuk menggunakan jaringan lokal atau pilih cara koneksi lain. <a href="#connect-account">Akun Google</a> · <a href="#bluetooth">Terhubung lewat Bluetooth tanpa Wi-Fi (beta)</a></p>
     <nav class="device-nav" aria-label="Perangkat yang akan disambung">
       <a href="#android" data-device="android"><span class="number" aria-hidden="true">01</span> Ponsel atau tablet Android</a>
       <a href="#mac" data-device="mac"><span class="number" aria-hidden="true">02</span>Mac</a>
@@ -157,14 +163,14 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
     <section id="files" data-legacy-link aria-label="File dan papan klip"><h2>File dan papan klip</h2><p>Lihat langkah-langkah rinci dalam panduan saat ini.</p><p><a href="/id/guide-reference#files">Baca panduan penuh</a></p></section>
     <section id="screenshots" data-legacy-link aria-label="Tangkap dan kirim cuplikan layar"><h2>Tangkap dan kirim cuplikan layar</h2><p>Lihat langkah-langkah rinci dalam panduan saat ini.</p><p><a href="/id/guide-reference#screenshots">Baca panduan penuh</a></p></section>
     <section id="notifications" data-legacy-link aria-label="Pemberitahuan telepon dan jawaban"><h2>Pemberitahuan telepon dan jawaban</h2><p>Lihat langkah-langkah rinci dalam panduan saat ini.</p><p><a href="/id/guide-reference#notifications">Baca panduan penuh</a></p></section>
-    <section id="bluetooth" data-legacy-link aria-label="Hubungkan via Bluetooth"><h2>Hubungkan via Bluetooth</h2><p>Bluetooth dalam beta. Tidak ada Wi- Fi, Google sign-in, kode QR, atau kode pasangan diperlukan.</p><p><a href="#connect-bluetooth">Android</a> · <a href="#windows-bluetooth">PC Windows</a> · <a href="#mac-bluetooth">Mac</a> · <a href="/id/guide-reference#bluetooth">Baca panduan penuh</a></p></section>
+    <section id="bluetooth" data-legacy-link aria-label="Hubungkan lewat Bluetooth (beta)"><h2>Hubungkan lewat Bluetooth (beta)</h2><p>Hubungkan perangkat di sekitar Anda tanpa jaringan Wi-Fi yang sama atau login Google.</p><p><a href="#connect-bluetooth">Android</a> · <a href="#windows-bluetooth">PC Windows</a> · <a href="#mac-bluetooth">Mac</a> · <a href="/id/guide-reference#bluetooth">Baca panduan penuh</a></p></section>
     <section id="permissions" data-legacy-link aria-label="Hak melalui perangkat"><h2>Hak melalui perangkat</h2><p>Lihat langkah-langkah rinci dalam panduan saat ini.</p><p><a href="/id/guide-reference#permissions">Baca panduan penuh</a></p></section>
     <section class="panel" id="android" data-device-panel aria-labelledby="android-title">
       <p class="pill">Disarankan melalui router yang sama</p>
       <span id="start" aria-hidden="true"></span>
       <span id="connect-wifi" aria-hidden="true"></span>
       <h2 id="android-title" tabindex="-1">Menyambung suatu Android telepon atau tablet</h2>
-      <p>Gunakan kode QR atau kode six-digit. PC kabel dapat menyambung selama ia menggunakan router yang sama. Anda tidak perlu mendaftar ke Google. <a href="#connect-account">Hubungkan dengan akun Google</a> · <a href="#connect-bluetooth">Menyambung via Bluetooth (beta)</a></p>
+      <p>Gunakan kode QR atau kode six-digit. PC kabel dapat menyambung selama ia menggunakan router yang sama. Anda tidak perlu mendaftar ke Google. <a href="#connect-account">Hubungkan dengan akun Google</a> · <a href="#connect-bluetooth">Hubungkan lewat Bluetooth (beta)</a></p>
       <ol class="steps">
         <li id="android-access"><h3>Buka aplikasi dan aktifkan layanan aksesibilitas Android</h3><p>Di Windows dan Android, <a href="/id/#get">instal OneMouse</a> Di telepon Anda, ikuti langkah-langkah ini untuk mengaktifkan OneMouse 's <strong>Aksesibilitas</strong> service. Contoh menggunakan perangkat Galaxy; nama menu mungkin bervariasi oleh perangkat dan versi Android.</p>
           <figure class="shot shot--example shot--access-entry"><a href="/assets/preview/guide/android-access-entry-example.svg" aria-label="Perbesar kartu aksesibilitas yang diperlukan pada Android OneMouse Home"><img src="/assets/preview/guide/android-access-entry-example.svg" width="480" height="161" alt="Aksesibilitas kartu yang dibutuhkan pada Android OneMouse Home" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Gambar layar app</span> Sentuh kartu ini jika muncul. Jika tidak, buka aksesibilitas pada pengaturan telepon Anda.</figcaption></figure>
@@ -179,9 +185,28 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
         <li id="android-handoff" data-handoff="android"><h3>Atur perangkat dan pindahkan kursor ke seluruh</h3><p>Di Beranda Android, periksa <strong>PC terdaftar</strong> Pada Windows, letakkan telepon atau tablet di sisi tempat dia duduk di kehidupan nyata, lalu pindahkan kursor melalui titik masuk di tepi itu.</p>
           <details class="handoff-original"><summary>Lihat contoh tata letak</summary><figure class="shot"><a href="/assets/pairing/pc-position-en.webp" aria-label="Perbesar contoh tata letak perangkat Android"><img src="/assets/pairing/pc-position-en.webp" width="2240" height="1800" alt="Perangkat Android di sebelah kanan PC pada OneMouse untuk Windows" loading="lazy"></a><figcaption><span class="shot-label">Contoh layar aplikasi</span> Pindahkan kursor ke arah perangkat.</figcaption></figure></details></li>
       </ol>
-      <details id="alternatives"><summary>Alternatif: Bluetooth (beta)</summary>
-        <div id="connect-bluetooth"><h3>Menyambung via Bluetooth (beta)</h3><p>Bluetooth dalam beta. Tidak ada Wi- Fi, Google sign-in, kode QR, atau kode pasangan diperlukan.</p><ol><li>Aktifkan Bluetooth pada kedua perangkat. Dalam pengaturan Android OneMouse, tekan <strong>Mode Bluetooth mulai</strong>On Android 12 or later, allow Nearby devices if promitted. Fungsikan OneMouse Aksesibilitas untuk mengklik dan mengetik.</li><li>Pasangkan telepon Anda sekali dalam pengaturan Bluetooth Windows.</li><li>Dalam OneMouse untuk Windows, terbuka <strong>Perangkat ganda cara lain untuk menghubungkan Bluetooth Gibberts</strong> dan nyalakan tombol koneksi bagi ponsel Anda. Setelah tersambung, atur perangkat dan pindahkan kursor ke seberang.</li></ol><p>Bluetooth tidak membawa video remote.</p><p><a href="/id/technical">Fitur menurut jenis koneksi</a></p>
-          <figure class="shot shot--detail"><a href="/assets/preview/guide/android-bluetooth-entry-ko.webp" aria-label="Memperbesar cara Android Lainnya untuk menghubungkan layar yang menampilkan pengaturan Bluetooth"><img src="/assets/preview/guide/android-bluetooth-entry-ko.webp" width="1048" height="303" alt="Android Alther ways to connect screen showing Bluetooth settings" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Aplikasi sebenarnya</span> Memperluas cara lain untuk menyambung pada pengaturan Bluetooth Home dan tekan.</figcaption></figure><figure class="shot shot--example"><a href="/assets/preview/guide/android-bt-start-example.svg" aria-label="Memperbesar tombol mode Bluetooth Android Start"><img src="/assets/preview/guide/android-bt-start-example.svg" width="480" height="281" alt="Pengaturan koneksi OneMouse di Android dan tombol Mulai mode Bluetooth" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Gambar layar app</span> Sentuh Mode Bluetooth Awal dalam Pengaturan.</figcaption></figure></div>
+      <details id="alternatives"><summary>Hubungkan lewat Bluetooth (beta)</summary>
+        <div id="connect-bluetooth">
+          <h3>Mode default OneMouse · Windows → Android</h3>
+          <p>Anda tidak perlu Wi-Fi, login Google, atau kode penyandingan OneMouse. Tiga langkah berikut sudah cukup untuk mode default.</p>
+          <ol>
+            <li>Aktifkan Bluetooth di kedua perangkat, lalu nyalakan sakelar Bluetooth di tab Beranda OneMouse untuk Android. Di Android 12 atau yang lebih baru, izinkan akses ke Perangkat di sekitar jika diminta. Aktifkan OneMouse di setelan aksesibilitas.</li>
+            <li>Sandingkan ponsel dengan PC melalui pengaturan Bluetooth Windows. Cukup lakukan sekali. Lewati langkah ini jika kedua perangkat sudah disandingkan.</li>
+            <li>Di OneMouse untuk Windows, buka Manajemen perangkat → Cara lain untuk terhubung → Bluetooth, lalu pilih Segarkan. Nyalakan sakelar di samping nama ponsel dan gerakkan kursor melewati tepi layar sesuai posisi ponsel.</li>
+          </ol>
+          <p>Layar jarak jauh tidak dapat ditampilkan melalui Bluetooth. <a href="/id/compatibility#support">Kombinasi perangkat yang didukung</a></p>
+        </div>
+        <details class="bt-hid-setup">
+          <summary><span>Mouse Bluetooth (HID) · Khusus versi uji coba Windows → Android</span></summary>
+          <div>
+            <p>Anda memerlukan versi uji HID untuk Windows dan OneMouse Test untuk Android. Android memproses input layaknya mouse Bluetooth fisik. Cara kerja klik dan seret bergantung pada aplikasi. Sebagian perangkat mungkin tidak mendukung HID.</p>
+            <ol>
+              <li>Hanya saat pertama kali menyiapkan HID, buka bagian Bluetooth di PC lalu pilih Panduan koneksi HID → Tampilkan PC selama 2 menit. Pilih PC di setelan Bluetooth ponsel dan setujui penyandingan jika kode di kedua perangkat sama.</li>
+              <li>Di ponsel, buka setelan di samping nama PC dan aktifkan Perangkat input. Jika yang muncul hanya panggilan dan audio, periksa entri lain dengan nama yang sama.</li>
+              <li>Aktifkan Bluetooth di OneMouse pada ponsel, lalu segarkan daftar di PC dan hubungkan ponsel. Pada entri Bluetooth ponsel yang terdaftar, pilih ⋯ → Mode mouse → Mouse Bluetooth (HID). Saat HID siap muncul, gerakkan kursor ke ponsel.</li>
+            </ol>
+          </div>
+        </details>
       </details>
     </section>
     <section class="panel" id="mac" data-device-panel aria-labelledby="mac-title">
@@ -202,16 +227,15 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
       </ol>
       <div class="tip"><strong>Tidak dapat menemukan Mac Anda?</strong> Pastikan perangkat berada pada jaringan yang sama dan memeriksa apakah maCO meminta izin jaringan lokal. <a href="/id/help#connection-symptoms">Troubleshoot Mac koneksi</a></div>
       <details id="mac-bluetooth">
-        <summary>Hubungkan Windows dan Mac melalui Bluetooth (beta)</summary>
-        <p>Hubungkan satu perangkat langsung ke yang lain, tanpa Wi-Fi atau Google sign-in. Pertama, pasangkan kedua perangkat dalam pengaturan Bluetooth sistem operasi mereka.</p>
-        <p>Di OneMouse untuk Mac, buka <span class="path">Perangkat ganda Cara lain untuk menyambung</span> dan, pada <strong>Bluetooth</strong> kartu, pilih <strong>Aktifkan</strong>. Kartu mungkin muncul langsung pada Layar Perangkat saat tersambung.</p>
+        <summary>Hubungkan PC Windows dan Mac · Bluetooth (beta)</summary>
+        <p>Sandingkan kedua perangkat di pengaturan Bluetooth sistem. Di kedua perangkat, buka OneMouse lalu pilih Manajemen perangkat → Cara lain untuk terhubung → Bluetooth.</p>
         <ul>
-          <li><strong>Kontrol Mac dari Windows:</strong> Pada Mac, beralih arah masukan ke <strong>Menerima masukan tetikus dan papan ketik</strong>, kemudian di Windows <strong>Perangkat</strong> aktifkan koneksi Mac dalam daftar Bluetooth.</li>
-          <li><strong>Kontrol Windows dari Mac:</strong> Pada Windows, terbuka <strong>Perangkat ganda cara lain untuk menghubungkan Bluetooth Gibberts</strong> dan menghidupkan <strong>Menerima masukan tetikus dan papan ketik</strong>Di Mac, mengubah arah masukan ke <strong>Kirim masukan tetikus dan papan ketik</strong> dan memilih Windows PC dari daftar.</li>
+          <li><strong>Windows → Mac</strong> Di Mac, aktifkan “Terima input Bluetooth di Mac ini”, lalu pilih Mac di OneMouse pada Windows.</li>
+          <li><strong>Mac → Windows</strong> Di Windows, aktifkan “Terima input Bluetooth di PC ini”. Di Mac, nonaktifkan penerimaan input lalu pilih PC dari daftar.</li>
         </ul>
-        <p>Untuk menerima masukan di Mac, memungkinkan <strong>Aksesibilitas</strong> . Untuk mengirim masukan, juga memungkinkan <strong>Pemantauan Masukan</strong> Bluetooth mendukung masukan tetikus dan papan ketik, berbagi papan klip teks, dan transfer berkas dan folder.</p>
-        <p><strong>Mac layar dan berbagi jendela membutuhkan Wi- Fi atau LAN</strong>Anda tidak dapat melihat layar Mac atau jendela melalui Bluetooth.</p>
-        <figure class="shot shot--example"><a href="/assets/preview/guide/mac-app-bluetooth-ko.svg" aria-label="Memperbesar kontrol Bluetooth dalam Perangkat OneMouse di Mac"><img src="/assets/preview/guide/mac-app-bluetooth-ko.svg" width="800" height="520" alt="Kontrol Bluetooth dalam Perangkat OneMouse di Mac" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Gambar layar app</span> Pilih Aktifkan dalam kartu Bluetooth, kemudian pilih arah masukan.</figcaption></figure>
+        <p>Di Mac, izinkan Aksesibilitas untuk menerima input. Untuk mengirim input, izinkan juga Pemantauan Input. Bluetooth mendukung mouse dan keyboard, sinkronisasi teks papan klip, serta transfer file dan folder.</p>
+        <p>Layar jarak jauh tidak dapat ditampilkan melalui Bluetooth.</p>
+        <figure class="shot shot--example"><a href="/assets/preview/guide/mac-app-bluetooth-ko.svg" aria-label="Hubungkan PC Windows dan Mac · Bluetooth (beta)"><img src="/assets/preview/guide/mac-app-bluetooth-ko.svg" width="800" height="520" alt="Hubungkan PC Windows dan Mac · Bluetooth (beta)" loading="lazy" decoding="async"></a><figcaption>Tampilan versi lama · Di versi saat ini, aktifkan penerimaan input hanya pada perangkat yang ingin dikontrol.</figcaption></figure>
       </details>
       <details id="mac-screen-recording"><summary>Apa aku juga perlu mengijinkan rekaman layar?</summary>
         <p><strong>Tidak, bukan untuk berbagi mouse dan keyboard saja.</strong> Jika Anda ingin melihat layar Mac atau jendela dari Windows, atau mengambil cuplikan layar dengan OneMouse di Mac, biarkan menyala <strong>bahwa Mac</strong>.</p>
@@ -235,14 +259,14 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
           <details class="handoff-original"><summary>Lihat contoh tata letak</summary><figure class="shot"><a href="/assets/pairing/pc-peer-position-en.webp" aria-label="Perbesar contoh pengaturan Windows- to-Windows"><img src="/assets/pairing/pc-peer-position-en.webp" width="2240" height="1800" alt="Mengatur PC Windows lain dalam Perangkat Windows" loading="lazy"></a><figcaption><span class="shot-label">Contoh layar aplikasi</span> Cocok dengan posisi sebenarnya dari perangkat Anda.</figcaption></figure></details></li>
       </ol>
       <details id="windows-bluetooth">
-        <summary>Menyambung dua Windows PC melalui Bluetooth (beta)</summary>
+        <summary>Hubungkan dua PC Windows · Bluetooth (beta)</summary>
         <ol>
-          <li>Pertama, pasangkan PC di pengaturan Bluetooth Windows.</li>
-          <li>Pada PC menerima, buka OneMouse dan pergi ke <span class="path">Perangkat ganda cara lain untuk menghubungkan Bluetooth Gibberts</span>, lalu pilih <strong>Menerima masukan tetikus dan papan ketik</strong>Nyalakan Bluetooth jika sudah mati.</li>
-          <li>Pada komputer pengiriman, gunakan menu yang sama untuk berpindah ke <strong>Kirim masukan tetikus dan papan ketik</strong> jika dibutuhkan. Aktifkan PC penerima dalam daftar dan atur perangkat anda.</li>
+          <li>Sandingkan kedua PC di pengaturan Bluetooth Windows. Di kedua PC, buka OneMouse lalu pilih Manajemen perangkat → Cara lain untuk terhubung → Bluetooth.</li>
+          <li>Di PC yang ingin dikontrol, aktifkan “Terima input Bluetooth di PC ini”.</li>
+          <li>Di PC yang terhubung ke mouse, nonaktifkan penerimaan input, segarkan daftar, aktifkan koneksi ke PC lain, lalu sesuaikan tata letak perangkat.</li>
         </ol>
-        <p>Anda tidak memerlukan akun Google atau router. Untuk melihat layar jarak jauh, gunakan jaringan yang sama.</p>
-        <figure class="shot shot--example"><a href="/assets/preview/guide/windows-bluetooth-setup-en.svg"><img src="/assets/preview/guide/windows-bluetooth-setup-en.svg" width="800" height="460" alt="Satu Mouse pada Windows menunjukkan dimana menyalakan Bluetooth dan beralih untuk menerima masukan" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Ilustrasi antarmuka aplikasi</span>Satu Mouse pada Windows menunjukkan dimana menyalakan Bluetooth dan beralih untuk menerima masukan</figcaption></figure>
+        <p>Layar jarak jauh tidak dapat ditampilkan melalui Bluetooth.</p>
+        <figure class="shot shot--example"><a href="/assets/preview/guide/windows-bluetooth-setup-en.svg"><img src="/assets/preview/guide/windows-bluetooth-setup-en.svg" width="800" height="460" alt="Hubungkan dua PC Windows · Bluetooth (beta)" loading="lazy" decoding="async"></a><figcaption>Tampilan versi lama · Di versi saat ini, aktifkan penerimaan input hanya pada perangkat yang ingin dikontrol.</figcaption></figure>
       </details>
       <div class="tip"><strong>Tidak dapat menemukan PC lain?</strong> Hanya LAN memerlukan baik PC untuk berada di jaringan yang sama. Untuk Bluetooth, periksa pasangan sistem, terima mode pada PC menerima, dan koneksi switch pada PC pengiriman. <a href="/id/help#connection-symptoms">Koneksi Troubleshoot</a></div>
     </section>

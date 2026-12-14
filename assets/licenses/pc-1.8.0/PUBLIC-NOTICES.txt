@@ -1,0 +1,17 @@
+OneMouse PC 1.8.0 backend object-code materials
+
+For the archived MSIX 1.8.0.0 backend only. The Microsoft Store signed backend has not been compared. The Web installer for this version contains a different backend.
+
+OneMouse-1.8.0.0-x64.msix
+SHA-256 8bc6634d30d31fea5d3000d883cf38d81d6278f585d139694171f2fd9459aa9a
+
+These materials preserve the original backend object code and supply a separate
+zeroconf modification/recomposition route. See README.en.md / README.ko.md.
+
+Third-party licenses and original copyright notices are in licenses/.
+The exact zeroconf source is in source/. The application object code is in
+the two separately downloaded part files recorded in object-manifest.json.
+The MIT tool license applies to recompose_backend.py, not to proprietary
+application object code or to third-party libraries. Each retains its license.
+
+Public general notices: https://onemouse.pages.dev/licenses

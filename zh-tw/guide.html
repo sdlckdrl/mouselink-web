@@ -47,6 +47,12 @@
 .shot-label{display:inline-block;margin-inline-end:.4rem;padding:.02rem .35rem;background:#e4eef3;color:#345264;border-radius:.25rem;font-size:.72rem;font-weight:760}
 .shot--diagram .shot-label{background:#e2f2ec;color:#196254}
 .panel details>.shot,.panel details #connect-bluetooth .shot{max-width:540px}
+#mac-bluetooth li strong{display:block}
+#alternatives h3{margin:.35rem 0 .65rem;font-size:1rem;text-wrap:balance}
+#alternatives ol,#windows-bluetooth ol,#mac-bluetooth ul{padding-inline-start:1.4rem;line-height:1.65}
+#alternatives li+li,#windows-bluetooth li+li,#mac-bluetooth li+li{margin-top:.65rem}
+#alternatives li::marker,#windows-bluetooth li::marker,#mac-bluetooth li::marker{color:var(--mint);font-weight:700}
+#alternatives:lang(ko),#windows-bluetooth:lang(ko),#mac-bluetooth:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
 @media(max-width:410px){.steps>li{padding:13px 10px 10px 36px}.steps>li::before{left:7px}.shot-label{font-size:.68rem}}
 
 .shot-dialog{padding:0;border:0;background:transparent;color:white;max-width:calc(100vw - 24px);max-height:calc(100dvh - 72px);overflow:visible}
@@ -137,7 +143,7 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
   <div class="hero"><div class="wrap">
     <p class="tag">OneMouse 設定指南</p>
     <h1>您要連線哪一個裝置 ?</h1>
-    <p>從 Windows PC 啟動, 您要分享滑鼠和鍵盤。 選取以下的裝置來設定本地網路, 或是選擇 <a href="#connect-account">Google 帳戶</a> 或 <a href="#bluetooth">藍芽無 Wi- Fi (β)</a>.</p>
+    <p>從連接滑鼠與鍵盤的 Windows 電腦開始。若要使用區域網路，請在下方選擇裝置。您也可以選擇其他連線方式。 <a href="#connect-account">Google 帳戶</a> · <a href="#bluetooth">不需 Wi-Fi，透過藍牙連線（測試版）</a></p>
     <nav class="device-nav" aria-label="要連線的裝置">
       <a href="#android" data-device="android"><span class="number" aria-hidden="true">01</span> Android手機或平板電腦</a>
       <a href="#mac" data-device="mac"><span class="number" aria-hidden="true">02</span>Mac</a>
@@ -157,14 +163,14 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
     <section id="files" data-legacy-link aria-label="檔案與剪貼簿"><h2>檔案與剪貼簿</h2><p>參考目前指南中的詳細步徑 。</p><p><a href="/zh-tw/guide-reference#files">讀取指南全文</a></p></section>
     <section id="screenshots" data-legacy-link aria-label="抓取並傳送截圖"><h2>抓取並傳送截圖</h2><p>參考目前指南中的詳細步徑 。</p><p><a href="/zh-tw/guide-reference#screenshots">讀取指南全文</a></p></section>
     <section id="notifications" data-legacy-link aria-label="電話通知和答覆"><h2>電話通知和答覆</h2><p>參考目前指南中的詳細步徑 。</p><p><a href="/zh-tw/guide-reference#notifications">讀取指南全文</a></p></section>
-    <section id="bluetooth" data-legacy-link aria-label="透過藍芽連線"><h2>透過藍芽連線</h2><p>Bluetooth 在β。 不需要 Wi- Fi、 Google 簽署、 QR 碼或配對碼 。</p><p><a href="#connect-bluetooth">Android</a> · <a href="#windows-bluetooth">Windows 電腦</a> · <a href="#mac-bluetooth">Mac</a> · <a href="/zh-tw/guide-reference#bluetooth">讀取指南全文</a></p></section>
+    <section id="bluetooth" data-legacy-link aria-label="透過藍牙連線（測試版）"><h2>透過藍牙連線（測試版）</h2><p>不必連上同一個 Wi-Fi 或登入 Google，就能連接附近的裝置。</p><p><a href="#connect-bluetooth">Android</a> · <a href="#windows-bluetooth">Windows 電腦</a> · <a href="#mac-bluetooth">Mac</a> · <a href="/zh-tw/guide-reference#bluetooth">讀取指南全文</a></p></section>
     <section id="permissions" data-legacy-link aria-label="由裝置授權"><h2>由裝置授權</h2><p>參考目前指南中的詳細步徑 。</p><p><a href="/zh-tw/guide-reference#permissions">讀取指南全文</a></p></section>
     <section class="panel" id="android" data-device-panel aria-labelledby="android-title">
       <p class="pill">建議 ~ 透過同一個路由器連線 。</p>
       <span id="start" aria-hidden="true"></span>
       <span id="connect-wifi" aria-hidden="true"></span>
       <h2 id="android-title" tabindex="-1">連線 Android 手機或平板電腦</h2>
-      <p>使用 QR 碼或六位數碼。 有線的 PC 只要使用相同的路由器就可以連線 。 您不需要簽署到 Google 。 <a href="#connect-account">連線 Google 帳戶</a> · <a href="#connect-bluetooth">透過藍芽( β) 連線</a></p>
+      <p>使用 QR 碼或六位數碼。 有線的 PC 只要使用相同的路由器就可以連線 。 您不需要簽署到 Google 。 <a href="#connect-account">連線 Google 帳戶</a> · <a href="#connect-bluetooth">透過藍牙連線（測試版）</a></p>
       <ol class="steps">
         <li id="android-access"><h3>開啟應用程式並啟用 Android 存取</h3><p>在視窗和Android上 <a href="/zh-tw/#get">安裝 OneMouse</a> 並透過同一路由器連線。在您的電話中,跟隨這些步數啟動 OneMouse 的 <strong>輔助使用</strong> 服務。 示例使用 Galaxy 裝置; 選單名稱可能因裝置和 Android 版本而異 。</p>
           <figure class="shot shot--example shot--access-entry"><a href="/assets/preview/guide/android-access-entry-example.svg" aria-label="在Android OneMouse Home上擴大存取需要的卡"><img src="/assets/preview/guide/android-access-entry-example.svg" width="480" height="161" alt="Android OneMouse 之家的存取需要卡片" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">App 螢幕插圖</span> 1 如果出現此卡, 便按下它。 否則, 在您的手機設定中開啟存取功能 。</figcaption></figure>
@@ -179,9 +185,28 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
         <li id="android-handoff" data-handoff="android"><h3>排列裝置, 將遊標移過</h3><p>Android家,檢查一下 <strong>已註冊的電腦</strong> 在 Windows 上,把手機或平板放在它真實生活所在的一側,然後把遊標移到邊緣的切入點。</p>
           <details class="handoff-original"><summary>檢視佈局示例</summary><figure class="shot"><a href="/assets/pairing/pc-position-en.webp" aria-label="放大Android 裝置佈局示例"><img src="/assets/pairing/pc-position-en.webp" width="2240" height="1800" alt="Android 裝置放置在 Windows OneMouse 的 PC 右邊" loading="lazy"></a><figcaption><span class="shot-label">應用程式畫面範例</span> 將遊標移到裝置上 。</figcaption></figure></details></li>
       </ol>
-      <details id="alternatives"><summary>替代品:藍芽(β)</summary>
-        <div id="connect-bluetooth"><h3>透過藍芽( β) 連線</h3><p>Bluetooth 在β。 不需要 Wi- Fi、 Google 簽署、 QR 碼或配對碼 。</p><ol><li>啟動兩套裝置的藍芽。 在 Android OneMouse 設定中, 敲擊 <strong>啟動藍芽模式</strong>。在 Android 12 上或以後, 如果被啟動, 請允許近旁裝置。 開啟 OneMouse 存取功能, 供點選與輸入 。</li><li>在 Windows 藍芽設定中對話一次 。</li><li>在 Windows 的 OneMouse 中,開啟 <strong>裝置 → 連線的其他方式 → 藍芽</strong> 開啟您的手機接線開關。 一旦連線, 便安排裝置, 將遊標移到另一邊 。</li></ol><p>藍芽不帶遠端影片。</p><p><a href="/zh-tw/technical">按連線型態的特徵</a></p>
-          <figure class="shot shot--detail"><a href="/assets/preview/guide/android-bluetooth-entry-ko.webp" aria-label="擴大顯示藍芽設定的螢幕的Android其他連線方式"><img src="/assets/preview/guide/android-bluetooth-entry-ko.webp" width="1048" height="303" alt="Android 顯示藍芽設定的其他連線螢幕方式" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">實際應用程式 ^ 先前版本</span> 拓展其他方式, 以連線 Home 和 Tappe Bluetooth 設定 。</figcaption></figure><figure class="shot shot--example"><a href="/assets/preview/guide/android-bt-start-example.svg" aria-label="放大Android 啟動藍芽模式按鍵"><img src="/assets/preview/guide/android-bt-start-example.svg" width="480" height="281" alt="Android OneMouse 連線設定及啟動藍芽模式按鈕" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">App 螢幕插圖</span> 在設定中啟動藍芽模式 。</figcaption></figure></div>
+      <details id="alternatives"><summary>透過藍牙連線（測試版）</summary>
+        <div id="connect-bluetooth">
+          <h3>OneMouse 預設模式 · Windows → Android</h3>
+          <p>不需要 Wi-Fi、Google 登入或 OneMouse 配對碼。使用預設模式只要三個步驟。</p>
+          <ol>
+            <li>開啟兩台裝置的藍牙，再開啟 Android 版 OneMouse 首頁的藍牙開關。Android 12 以上版本如要求存取「附近的裝置」，請允許，並在無障礙設定中啟用 OneMouse。</li>
+            <li>在 Windows 的藍牙設定中與手機配對。只需配對一次，已配對的裝置可略過此步驟。</li>
+            <li>在 Windows 版 OneMouse 開啟「裝置管理 → 其他連線方式 → Bluetooth」，點選「重新整理」。開啟手機名稱旁的連線開關，再依照裝置位置將游標移過對應的螢幕邊緣。</li>
+          </ol>
+          <p>藍牙連線不支援遠端畫面傳輸。 <a href="/zh-tw/compatibility#support">支援的裝置組合</a></p>
+        </div>
+        <details class="bt-hid-setup">
+          <summary><span>藍牙滑鼠 (HID) · 僅限 Windows → Android 專用測試版</span></summary>
+          <div>
+            <p>這項功能需要 Windows HID 測試版和 Android 版 OneMouse Test。Android 會以與實體藍牙滑鼠相同的方式處理輸入。點按和拖曳的效果依應用程式而異，部分裝置可能不支援 HID。</p>
+            <ol>
+              <li>只有第一次設定時需要在電腦的藍牙區塊選擇「HID 連線指南 → 允許搜尋這台電腦 2 分鐘」。在手機的藍牙設定中選取這台電腦，確認兩邊的配對碼相同後同意配對。</li>
+              <li>在手機上開啟電腦名稱旁的設定，啟用「輸入裝置」。如果只看到通話和音訊選項，請查看另一個同名項目。</li>
+              <li>在手機的 OneMouse 開啟藍牙，再到電腦重新整理清單並連線。在已登錄手機的藍牙項目中選擇「⋯ → 滑鼠模式 → 藍牙滑鼠 (HID)」。看到「HID 已就緒」後，就能將游標移到手機上。</li>
+            </ol>
+          </div>
+        </details>
       </details>
     </section>
     <section class="panel" id="mac" data-device-panel aria-labelledby="mac-title">
@@ -202,16 +227,15 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
       </ol>
       <div class="tip"><strong>找不到你的麥克嗎?</strong> 確保裝置在同一網路上, 並檢查 macOS 是否要求本地端的網路許可權 。 <a href="/zh-tw/help#connection-symptoms">混亂的 Mac 連線</a></div>
       <details id="mac-bluetooth">
-        <summary>透過藍芽連線視窗與 Mac( β)</summary>
-        <p>將一個裝置直接連線到另一個裝置, 沒有 Wi- Fi 或 Google 的簽署。 首先, 兩套裝置都配對於作業系統的藍芽設定 。</p>
-        <p>在 OneMouse 上 Mac, 開啟 <span class="path">裝置 → 其他連線方式</span> 和,在 <strong>Bluetooth</strong> 牌, 選擇 <strong>開啟</strong>。卡片在連線時會直接出現在裝置螢幕上。</p>
+        <summary>連接 Windows 電腦與 Mac · 藍牙（測試版）</summary>
+        <p>在系統的藍牙設定中配對兩台裝置，再分別開啟 OneMouse 的「裝置管理 → 其他連線方式 → Bluetooth」。</p>
         <ul>
-          <li><strong>從視窗控制 Mac :</strong> 在 Mac 上, 切換輸入方向 <strong>接收滑鼠與鍵盤輸入</strong>,然後在視窗中 <strong>裝置</strong> 開啟藍芽清單中的 Mac 連線 。</li>
-          <li><strong>從 Mac 控制視窗 :</strong> 在視窗上, 開啟 <strong>裝置 → 連線的其他方式 → 藍芽</strong> 開啟 <strong>接收滑鼠與鍵盤輸入</strong>。在 Mac 上,把輸入方向變更為 <strong>傳送滑鼠與鍵盤輸入</strong> 從清單中選擇 Windows PC。</li>
+          <li><strong>Windows → Mac</strong> 在 Mac 開啟「在這部 Mac 上接收藍牙輸入」，接著在 Windows 選取這部 Mac 並連線。</li>
+          <li><strong>Mac → Windows</strong> 在 Windows 開啟「在這台電腦上接收藍牙輸入」。在 Mac 關閉接收輸入的開關，再從清單中選取這台電腦。</li>
         </ul>
-        <p>要接收 Mac 的輸入, 請允許 <strong>輔助使用</strong> 。要送出輸入,也允許 <strong>輸入監控</strong> 。藍芽支援滑鼠與鍵盤輸入、文字剪貼簿共享、檔案與資料夾傳輸。</p>
-        <p><strong>Mac 螢幕與視窗共享需要 Wi- Fi 或 LAN</strong>。您不能在藍芽上空檢視 Mac 螢幕或視窗 。</p>
-        <figure class="shot shot--example"><a href="/assets/preview/guide/mac-app-bluetooth-ko.svg" aria-label="放大 Mac 上的 OneMouse 裝置中的藍芽控制"><img src="/assets/preview/guide/mac-app-bluetooth-ko.svg" width="800" height="520" alt="Mac 上的 OneMouse 裝置中的藍芽控制" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">App 螢幕插圖</span> 在藍芽卡中選擇開啟, 然後選擇輸入方向 。</figcaption></figure>
+        <p>在 Mac 上接收輸入時，請允許輔助使用權限。傳送輸入時，還需允許輸入監控。藍牙支援滑鼠與鍵盤操作、剪貼簿文字同步，以及檔案與檔案夾傳輸。</p>
+        <p>藍牙連線不支援遠端畫面傳輸。</p>
+        <figure class="shot shot--example"><a href="/assets/preview/guide/mac-app-bluetooth-ko.svg" aria-label="連接 Windows 電腦與 Mac · 藍牙（測試版）"><img src="/assets/preview/guide/mac-app-bluetooth-ko.svg" width="800" height="520" alt="連接 Windows 電腦與 Mac · 藍牙（測試版）" loading="lazy" decoding="async"></a><figcaption>舊版畫面。現行版本只需在被控制的裝置開啟接收輸入的開關。</figcaption></figure>
       </details>
       <details id="mac-screen-recording"><summary>我還要允許螢幕錄音嗎?</summary>
         <p><strong>不,不是隻供滑鼠和鍵盤分享</strong> 如果您想從 Windows 檢視 Mac 螢幕或視窗, 或是用 OneMouse 在 Mac 上抓取截圖, 請開啟它 <strong>麥克</strong>.</p>
@@ -235,14 +259,14 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
           <details class="handoff-original"><summary>檢視佈局示例</summary><figure class="shot"><a href="/assets/pairing/pc-peer-position-en.webp" aria-label="放大視窗對視窗安排示例"><img src="/assets/pairing/pc-peer-position-en.webp" width="2240" height="1800" alt="在 Windows 裝置中安排另一臺 Windows PC" loading="lazy"></a><figcaption><span class="shot-label">應用程式畫面範例</span> 符合您的裝置的實際位置 。</figcaption></figure></details></li>
       </ol>
       <details id="windows-bluetooth">
-        <summary>透過藍芽( β) 連線兩臺 Windows PC</summary>
+        <summary>連接兩台 Windows 電腦 · 藍牙（測試版）</summary>
         <ol>
-          <li>首先, 配對 Windows 藍芽設定中的 PC 。</li>
-          <li>在接收的PC上, 開啟 OneMouse 並前往 <span class="path">裝置 → 連線的其他方式 → 藍芽</span>,然後選擇 <strong>接收滑鼠與鍵盤輸入</strong>關掉就開啟藍芽</li>
-          <li>在寄送的 PC 上, 使用相同的選單來切換到 <strong>傳送滑鼠與鍵盤輸入</strong> 。開啟清單中接收的 PC 並安排您的裝置。</li>
+          <li>在 Windows 藍牙設定中配對兩台電腦，再分別開啟 OneMouse 的「裝置管理 → 其他連線方式 → Bluetooth」。</li>
+          <li>在要控制的電腦上開啟「在這台電腦上接收藍牙輸入」。</li>
+          <li>在連接滑鼠的電腦上關閉接收輸入的開關，重新整理清單，開啟另一台電腦旁的開關並調整裝置位置。</li>
         </ol>
-        <p>您不需要 Google 帳號或路由器。 要檢視遠端螢幕, 請使用相同的網路 。</p>
-        <figure class="shot shot--example"><a href="/assets/preview/guide/windows-bluetooth-setup-en.svg"><img src="/assets/preview/guide/windows-bluetooth-setup-en.svg" width="800" height="460" alt="OneMouse 在 Windows 上顯示藍芽的轉機位置並切換到接收輸入" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">應用程式介面示意圖</span>OneMouse 在 Windows 上顯示藍芽的轉機位置並切換到接收輸入</figcaption></figure>
+        <p>藍牙連線不支援遠端畫面傳輸。</p>
+        <figure class="shot shot--example"><a href="/assets/preview/guide/windows-bluetooth-setup-en.svg"><img src="/assets/preview/guide/windows-bluetooth-setup-en.svg" width="800" height="460" alt="連接兩台 Windows 電腦 · 藍牙（測試版）" loading="lazy" decoding="async"></a><figcaption>舊版畫面。現行版本只需在被控制的裝置開啟接收輸入的開關。</figcaption></figure>
       </details>
       <div class="tip"><strong>找不到其他的電腦嗎?</strong> 只有 LAN 要求兩臺PC 都在同一網路上。 對於藍芽, 檢查系統配對, 在接收的 PC 上接收模式, 在寄送的 PC 上接收連線開關 。 <a href="/zh-tw/help#connection-symptoms">問題處理連線</a></div>
     </section>

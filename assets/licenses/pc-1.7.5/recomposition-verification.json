@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-14",
+  "package": {
+    "filename": "OneMouse-Setup-1.7.5-x64.exe",
+    "sha256": "47370309e5972f777aa233db6f31df47065ee0e9a809622b84b854979517f393",
+    "bytes": 161044845,
+    "channel": "Public Windows Web Setup",
+    "url": "https://github.com/sdlckdrl/mouselink-web/releases/download/v1.7.5/OneMouse-Setup-1.7.5-x64.exe"
+  },
+  "original_backend_sha256": "cf2f36da7a7e469415bafd41807f2de019a7fdf8c83d4f37967accf22fac53e5",
+  "extracted_from_setup": true,
+  "normal_reconstructed_sha256": "6db261a65feddcd13bbceb4f173e13debb4520592ab6590402212744f4eabfc9",
+  "original_library_probe": {
+    "version": "0.151.3",
+    "marker": null,
+    "cache_marker": null,
+    "service_port": 5000,
+    "empty_cache": true,
+    "library_file": "zeroconf/__init__.py",
+    "cache_file": "zeroconf/_cache.cp311-win_amd64.pyd"
+  },
+  "unmodified_source_probe": {
+    "version": "0.151.3",
+    "marker": null,
+    "cache_marker": null,
+    "service_port": 5000,
+    "empty_cache": true,
+    "library_file": "zeroconf/__init__.py",
+    "cache_file": "zeroconf/_cache.py"
+  },
+  "modified_library_probe": {
+    "version": "0.151.3",
+    "marker": "modified-zeroconf-1.7.5",
+    "cache_marker": "modified-zeroconf-1.7.5",
+    "service_port": 5000,
+    "empty_cache": true,
+    "library_file": "zeroconf/__init__.py",
+    "cache_file": "zeroconf/_cache.py"
+  },
+  "unchanged_carchive_payloads": 725,
+  "removed_zeroconf_cython_extensions": 18,
+  "replacement_python_modules": 33,
+  "unchanged_bootloader": true,
+  "source_sha256": "ce6c548e665759b6150cef4db9ab9d7bdd89857e90c513abd6b7340bdd7dbd6a",
+  "application_started": false,
+  "scope": "Isolated imports and data-only APIs. No GUI, discovery, pairing or input tests. Module paths are relative to the temporary extraction directory.",
+  "original_setup_sha256": "47370309e5972f777aa233db6f31df47065ee0e9a809622b84b854979517f393"
+}

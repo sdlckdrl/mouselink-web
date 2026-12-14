@@ -47,6 +47,12 @@
 .shot-label{display:inline-block;margin-inline-end:.4rem;padding:.02rem .35rem;background:#e4eef3;color:#345264;border-radius:.25rem;font-size:.72rem;font-weight:760}
 .shot--diagram .shot-label{background:#e2f2ec;color:#196254}
 .panel details>.shot,.panel details #connect-bluetooth .shot{max-width:540px}
+#mac-bluetooth li strong{display:block}
+#alternatives h3{margin:.35rem 0 .65rem;font-size:1rem;text-wrap:balance}
+#alternatives ol,#windows-bluetooth ol,#mac-bluetooth ul{padding-inline-start:1.4rem;line-height:1.65}
+#alternatives li+li,#windows-bluetooth li+li,#mac-bluetooth li+li{margin-top:.65rem}
+#alternatives li::marker,#windows-bluetooth li::marker,#mac-bluetooth li::marker{color:var(--mint);font-weight:700}
+#alternatives:lang(ko),#windows-bluetooth:lang(ko),#mac-bluetooth:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
 @media(max-width:410px){.steps>li{padding:13px 10px 10px 36px}.steps>li::before{left:7px}.shot-label{font-size:.68rem}}
 
 .shot-dialog{padding:0;border:0;background:transparent;color:white;max-width:calc(100vw - 24px);max-height:calc(100dvh - 72px);overflow:visible}
@@ -137,7 +143,7 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
   <div class="hero"><div class="wrap">
     <p class="tag">Guia de configuração OneMouse</p>
     <h1>Que dispositivo você deseja conectar?</h1>
-    <p>Iniciar no PC Windows com o mouse e teclado que você deseja compartilhar. Escolha um dispositivo abaixo para configuração de rede local, ou escolha <a href="#connect-account">Conta do Google</a> ou <a href="#bluetooth">Bluetooth sem Wi-Fi (beta)</a>.</p>
+    <p>Comece no PC com Windows onde estão o mouse e o teclado. Para usar a rede local, selecione um dispositivo abaixo. Você também pode escolher outra forma de conexão. <a href="#connect-account">Conta do Google</a> · <a href="#bluetooth">Conexão por Bluetooth sem Wi-Fi (beta)</a></p>
     <nav class="device-nav" aria-label="Dispositivo a ligar">
       <a href="#android" data-device="android"><span class="number" aria-hidden="true">01</span> Android telefone ou tablet</a>
       <a href="#mac" data-device="mac"><span class="number" aria-hidden="true">02</span>Mac</a>
@@ -157,14 +163,14 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
     <section id="files" data-legacy-link aria-label="Arquivos e área de transferência"><h2>Arquivos e área de transferência</h2><p>Veja os passos detalhados no guia atual.</p><p><a href="/pt-br/guide-reference#files">Leia o guia completo</a></p></section>
     <section id="screenshots" data-legacy-link aria-label="Capturar e enviar imagens"><h2>Capturar e enviar imagens</h2><p>Veja os passos detalhados no guia atual.</p><p><a href="/pt-br/guide-reference#screenshots">Leia o guia completo</a></p></section>
     <section id="notifications" data-legacy-link aria-label="Notificações e respostas por telefone"><h2>Notificações e respostas por telefone</h2><p>Veja os passos detalhados no guia atual.</p><p><a href="/pt-br/guide-reference#notifications">Leia o guia completo</a></p></section>
-    <section id="bluetooth" data-legacy-link aria-label="Conectar via Bluetooth"><h2>Conectar via Bluetooth</h2><p>Bluetooth está em beta. Não é necessário Wi-Fi, Google login, código QR ou código de emparelhamento.</p><p><a href="#connect-bluetooth">Android</a> · <a href="#windows-bluetooth">PC Windows</a> · <a href="#mac-bluetooth">Mac</a> · <a href="/pt-br/guide-reference#bluetooth">Leia o guia completo</a></p></section>
+    <section id="bluetooth" data-legacy-link aria-label="Conectar por Bluetooth (beta)"><h2>Conectar por Bluetooth (beta)</h2><p>Conecte dispositivos próximos sem usar a mesma rede Wi-Fi nem fazer login no Google.</p><p><a href="#connect-bluetooth">Android</a> · <a href="#windows-bluetooth">PC Windows</a> · <a href="#mac-bluetooth">Mac</a> · <a href="/pt-br/guide-reference#bluetooth">Leia o guia completo</a></p></section>
     <section id="permissions" data-legacy-link aria-label="Permissões por dispositivo"><h2>Permissões por dispositivo</h2><p>Veja os passos detalhados no guia atual.</p><p><a href="/pt-br/guide-reference#permissions">Leia o guia completo</a></p></section>
     <section class="panel" id="android" data-device-panel aria-labelledby="android-title">
       <p class="pill">Recomendado · conectar através do mesmo roteador</p>
       <span id="start" aria-hidden="true"></span>
       <span id="connect-wifi" aria-hidden="true"></span>
       <h2 id="android-title" tabindex="-1">Conecte um telefone Android ou tablet</h2>
-      <p>Use um código QR ou um código de seis dígitos. Um PC com fio pode se conectar desde que ele use o mesmo roteador. Você não precisa entrar no Google. <a href="#connect-account">Conecte-se com uma conta do Google</a> · <a href="#connect-bluetooth">Ligar através de Bluetooth (beta)</a></p>
+      <p>Use um código QR ou um código de seis dígitos. Um PC com fio pode se conectar desde que ele use o mesmo roteador. Você não precisa entrar no Google. <a href="#connect-account">Conecte-se com uma conta do Google</a> · <a href="#connect-bluetooth">Conectar por Bluetooth (beta)</a></p>
       <ol class="steps">
         <li id="android-access"><h3>Abra o aplicativo e habilite o Android Acessibilidade</h3><p>No Windows e Android, <a href="/pt-br/#get">instalar o OneMouse</a> e conecte-se através do mesmo roteador. No seu telefone, siga estes passos para ativar o OneMouse's <strong>Acessibilidade</strong> serviço. O exemplo usa um dispositivo Galaxy; nomes de menu podem variar de acordo com o dispositivo e versão Android.</p>
           <figure class="shot shot--example shot--access-entry"><a href="/assets/preview/guide/android-access-entry-example.svg" aria-label="Aumentar o cartão de acessibilidade exigido no Android OneMouse Home"><img src="/assets/preview/guide/android-access-entry-example.svg" width="480" height="161" alt="Cartão de acessibilidade exigido no Android OneMouse Home" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Ilustração do tela da aplicação</span> 1 Toque neste cartão se ele aparecer. Caso contrário, abra Acessibilidade nas configurações do telefone.</figcaption></figure>
@@ -179,9 +185,28 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
         <li id="android-handoff" data-handoff="android"><h3>Organizar os dispositivos e mover o cursor através</h3><p>No Android Home, verificar <strong>PCs registrados</strong> para a conexão. No Windows, coloque o telefone ou tablet no lado onde ele se senta na vida real, em seguida, mova o cursor através do ponto de entrada nessa borda.</p>
           <details class="handoff-original"><summary>Ver o exemplo de disposição</summary><figure class="shot"><a href="/assets/pairing/pc-position-en.webp" aria-label="Aumentar o exemplo de layout do dispositivo Android"><img src="/assets/pairing/pc-position-en.webp" width="2240" height="1800" alt="Dispositivo Android colocado à direita do PC no Windows OneMouse" loading="lazy"></a><figcaption><span class="shot-label">Exemplo de tela do aplicativo</span> Mova o cursor para o dispositivo.</figcaption></figure></details></li>
       </ol>
-      <details id="alternatives"><summary>Alternativa: Bluetooth (beta)</summary>
-        <div id="connect-bluetooth"><h3>Ligar através de Bluetooth (beta)</h3><p>Bluetooth está em beta. Não é necessário Wi-Fi, Google login, código QR ou código de emparelhamento.</p><ol><li>Ligar Bluetooth em ambos os dispositivos. Em configurações Android OneMouse, toque <strong>Iniciar o modo Bluetooth</strong>. No Android 12 ou posterior, permitir dispositivos próximos, se solicitado. Habilitar Acessibilidade OneMouse para clicar e digitar.</li><li>Emparelhe seu telefone uma vez nas configurações do Bluetooth do Windows.</li><li>Em OneMouse para Windows, abra <strong>Dispositivos → Outras maneiras de conectar → Bluetooth</strong> e ligue o interruptor de conexão para o seu telefone. Uma vez conectado, organize os dispositivos e mova o cursor através.</li></ol><p>Bluetooth não carrega vídeo remoto.</p><p><a href="/pt-br/technical">Características por tipo de ligação</a></p>
-          <figure class="shot shot--detail"><a href="/assets/preview/guide/android-bluetooth-entry-ko.webp" aria-label="Aumentar o Android Outras maneiras de conectar tela mostrando configurações Bluetooth"><img src="/assets/preview/guide/android-bluetooth-entry-ko.webp" width="1048" height="303" alt="Android Outras maneiras de conectar tela mostrando configurações Bluetooth" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Aplicativo real · versão anterior</span> Expandir Outras maneiras de se conectar em Casa e tocar em configurações Bluetooth.</figcaption></figure><figure class="shot shot--example"><a href="/assets/preview/guide/android-bt-start-example.svg" aria-label="Aumentar o botão Android Iniciar o modo Bluetooth"><img src="/assets/preview/guide/android-bt-start-example.svg" width="480" height="281" alt="Configurações de conexão Android OneMouse e botão de modo Bluetooth Iniciar" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Ilustração do tela da aplicação</span> Toque em Iniciar o modo Bluetooth em Definições.</figcaption></figure></div>
+      <details id="alternatives"><summary>Conectar por Bluetooth (beta)</summary>
+        <div id="connect-bluetooth">
+          <h3>Modo padrão do OneMouse · Windows → Android</h3>
+          <p>Você não precisa de Wi-Fi, login do Google nem código de pareamento do OneMouse. Para usar o modo padrão, basta seguir estes três passos.</p>
+          <ol>
+            <li>Ative o Bluetooth nos dois dispositivos e também na aba Início do OneMouse para Android. No Android 12 ou mais recente, permita o acesso a Dispositivos próximos se o sistema pedir. Ative o OneMouse nas configurações de acessibilidade.</li>
+            <li>Emparelhe o celular nas configurações de Bluetooth do Windows. Só é preciso fazer isso uma vez. Se já estiver emparelhado, pule esta etapa.</li>
+            <li>No OneMouse para Windows, abra Gerenciamento de dispositivos → Outras formas de conectar → Bluetooth e clique em Atualizar. Ative a conexão ao lado do nome do celular e mova o cursor pela borda da tela que corresponde à posição do aparelho.</li>
+          </ol>
+          <p>O Bluetooth não transmite a imagem da tela remota. <a href="/pt-br/compatibility#support">Combinações de dispositivos compatíveis</a></p>
+        </div>
+        <details class="bt-hid-setup">
+          <summary><span>Mouse Bluetooth (HID) · Apenas nas versões de teste do Windows para o Android</span></summary>
+          <div>
+            <p>É preciso usar a versão de teste HID para Windows e o OneMouse Test para Android. O Android processa os comandos como os de um mouse Bluetooth físico. O comportamento dos cliques e do arrasto varia conforme o app. Alguns aparelhos podem não ser compatíveis com HID.</p>
+            <ol>
+              <li>Só na primeira configuração, na seção Bluetooth do PC, selecione Configuração de HID → Deixar o PC visível por 2 min. Escolha o PC nas configurações de Bluetooth do celular e confirme o pareamento se os códigos forem iguais nos dois dispositivos.</li>
+              <li>No celular, abra as configurações ao lado do nome do PC e ative Dispositivo de entrada. Se aparecerem apenas chamadas e áudio, verifique a outra opção com o mesmo nome.</li>
+              <li>Ative o Bluetooth no OneMouse do celular. No PC, atualize a lista e conecte o celular. Na entrada Bluetooth do celular cadastrado, selecione ⋯ → Modo do mouse → Mouse Bluetooth (HID). Quando aparecer HID pronto, mova o cursor para o celular.</li>
+            </ol>
+          </div>
+        </details>
       </details>
     </section>
     <section class="panel" id="mac" data-device-panel aria-labelledby="mac-title">
@@ -202,16 +227,15 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
       </ol>
       <div class="tip"><strong>Não consegues encontrar o teu Mac?</strong> Verifique se os dispositivos estão na mesma rede e verifique se o macOS pediu permissão de rede local. <a href="/pt-br/help#connection-symptoms">Solucionar problemas de conexões Mac</a></div>
       <details id="mac-bluetooth">
-        <summary>Conectar Windows e Mac via Bluetooth (beta)</summary>
-        <p>Conecte um dispositivo diretamente ao outro, sem acesso Wi-Fi ou ao Google. Primeiro, emparelhe ambos os dispositivos nas configurações Bluetooth do sistema operacional.</p>
-        <p>Em OneMouse no Mac, abra <span class="path">Dispositivos → Outras maneiras de se conectar</span> e, sobre o <strong>Bluetooth</strong> cartão, selecione <strong>Activar</strong>. O cartão pode aparecer diretamente na tela Dispositivos enquanto conectado.</p>
+        <summary>Conectar um PC com Windows e um Mac · Bluetooth (beta)</summary>
+        <p>Emparelhe os dois computadores nas configurações de Bluetooth do sistema. Nos dois, abra o OneMouse e vá até Gerenciamento de dispositivos → Outras formas de conectar → Bluetooth.</p>
         <ul>
-          <li><strong>Controle Mac a partir de Windows:</strong> No Mac, mude a direção de entrada para <strong>Receber entrada de mouse e teclado</strong>, em seguida, no Windows <strong>Dispositivos</strong> habilitar a conexão Mac na lista Bluetooth.</li>
-          <li><strong>Controle as janelas do Mac:</strong> No Windows, abrir <strong>Dispositivos → Outras maneiras de conectar → Bluetooth</strong> e ligar <strong>Receber entrada de mouse e teclado</strong>. No Mac, mude a direção de entrada para <strong>Enviar a entrada do mouse e do teclado</strong> e escolha o PC Windows na lista.</li>
+          <li><strong>Windows → Mac</strong> No Mac, ative “Receber comandos por Bluetooth neste Mac”. Em seguida, selecione o Mac no Windows para se conectar.</li>
+          <li><strong>Mac → Windows</strong> No Windows, ative “Receber comandos via Bluetooth neste PC”. No Mac, desative o recebimento de comandos e selecione o PC na lista.</li>
         </ul>
-        <p>Para receber a entrada no Mac, permitir <strong>Acessibilidade</strong> . Para enviar a entrada, também permitir <strong>Monitorização de Entradas</strong> . Bluetooth suporta entrada de mouse e teclado, compartilhamento de área de transferência de texto, e transferências de arquivos e pastas.</p>
-        <p><strong>O compartilhamento de tela e janela Mac requer Wi-Fi ou LAN</strong>. Você não pode ver uma tela ou janela Mac sobre Bluetooth.</p>
-        <figure class="shot shot--example"><a href="/assets/preview/guide/mac-app-bluetooth-ko.svg" aria-label="Aumentar o controle Bluetooth em dispositivos OneMouse no Mac"><img src="/assets/preview/guide/mac-app-bluetooth-ko.svg" width="800" height="520" alt="Controle Bluetooth em dispositivos OneMouse no Mac" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Ilustração do tela da aplicação</span> Selecione Habilitar na placa Bluetooth e, em seguida, escolha a direção de entrada.</figcaption></figure>
+        <p>No Mac, permita o acesso à Acessibilidade para receber comandos. Para enviá-los, permita também o Monitoramento de Entrada. O Bluetooth permite usar o mouse e o teclado, sincronizar textos da área de transferência e enviar arquivos e pastas.</p>
+        <p>O Bluetooth não transmite a imagem da tela remota.</p>
+        <figure class="shot shot--example"><a href="/assets/preview/guide/mac-app-bluetooth-ko.svg" aria-label="Conectar um PC com Windows e um Mac · Bluetooth (beta)"><img src="/assets/preview/guide/mac-app-bluetooth-ko.svg" width="800" height="520" alt="Conectar um PC com Windows e um Mac · Bluetooth (beta)" loading="lazy" decoding="async"></a><figcaption>Versão anterior · Na versão atual, ative o recebimento de comandos apenas no computador que deseja controlar.</figcaption></figure>
       </details>
       <details id="mac-screen-recording"><summary>Eu também preciso permitir a gravação de tela?</summary>
         <p><strong>Não, não para o mouse e teclado compartilhar sozinho.</strong> Se você quiser ver uma tela ou janela Mac do Windows, ou capturar uma captura de tela com OneMouse no Mac, permitir que ele em <strong>que Mac</strong>.</p>
@@ -235,14 +259,14 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
           <details class="handoff-original"><summary>Ver o exemplo de disposição</summary><figure class="shot"><a href="/assets/pairing/pc-peer-position-en.webp" aria-label="Aumentar o exemplo de arranjo Windows-to-Windows"><img src="/assets/pairing/pc-peer-position-en.webp" width="2240" height="1800" alt="Organizando outro PC Windows em dispositivos Windows" loading="lazy"></a><figcaption><span class="shot-label">Exemplo de tela do aplicativo</span> Coincidir com as posições reais dos seus dispositivos.</figcaption></figure></details></li>
       </ol>
       <details id="windows-bluetooth">
-        <summary>Conecte dois PCs com Windows via Bluetooth (beta)</summary>
+        <summary>Conectar dois PCs com Windows · Bluetooth (beta)</summary>
         <ol>
-          <li>Primeiro, emparelhe os PCs nas configurações do Bluetooth do Windows.</li>
-          <li>No PC receptor, abra OneMouse e vá para <span class="path">Dispositivos → Outras maneiras de conectar → Bluetooth</span>, em seguida, selecione <strong>Receber entrada de mouse e teclado</strong>. Ligue Bluetooth se estiver desligado.</li>
-          <li>No PC de envio, use o mesmo menu para alternar <strong>Enviar a entrada do mouse e do teclado</strong> Se necessário. Habilite o PC receptor na lista e organize seus dispositivos.</li>
+          <li>Emparelhe os dois PCs nas configurações de Bluetooth do Windows. Nos dois, abra o OneMouse e vá até Gerenciamento de dispositivos → Outras formas de conectar → Bluetooth.</li>
+          <li>No PC que deseja controlar, ative “Receber comandos via Bluetooth neste PC”.</li>
+          <li>No PC com o mouse, deixe o recebimento de comandos desativado, atualize a lista, ative a conexão com o outro PC e ajuste a posição dos dispositivos.</li>
         </ol>
-        <p>Você não precisa de uma conta ou roteador do Google. Para visualizar uma tela remota, use a mesma rede.</p>
-        <figure class="shot shot--example"><a href="/assets/preview/guide/windows-bluetooth-setup-en.svg"><img src="/assets/preview/guide/windows-bluetooth-setup-en.svg" width="800" height="460" alt="OneMouse no Windows mostrando onde ligar Bluetooth e alternar para receber entrada" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Recriação da interface do aplicativo</span>OneMouse no Windows mostrando onde ligar Bluetooth e alternar para receber entrada</figcaption></figure>
+        <p>O Bluetooth não transmite a imagem da tela remota.</p>
+        <figure class="shot shot--example"><a href="/assets/preview/guide/windows-bluetooth-setup-en.svg"><img src="/assets/preview/guide/windows-bluetooth-setup-en.svg" width="800" height="460" alt="Conectar dois PCs com Windows · Bluetooth (beta)" loading="lazy" decoding="async"></a><figcaption>Versão anterior · Na versão atual, ative o recebimento de comandos apenas no computador que deseja controlar.</figcaption></figure>
       </details>
       <div class="tip"><strong>Não consegues encontrar o outro PC?</strong> Apenas a LAN requer que ambos os PCs estejam na mesma rede. Para Bluetooth, verifique o emparelhamento do sistema, receba o modo no PC receptor e o interruptor de conexão no PC emissor. <a href="/pt-br/help#connection-symptoms">Resolução de problemas de conexões</a></div>
     </section>

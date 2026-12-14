@@ -71,7 +71,7 @@ html:lang(ko) body{word-break:keep-all}
       <p class="ey">Sumber terbuka</p>
       <h1 class="page">Lisensi sumber terbuka</h1>
       <p class="lead">Lisensi dan pemberitahuan hak cipta untuk komponen sumber terbuka yang disertakan dalam OneMouse. Teks lisensi asli, file NOTICE, dan kode sumber terkait tersedia di bawah.</p>
-      <p class="policy-date">Terakhir diperbarui: 5 November 2026</p>
+      <p class="policy-date">Diperbarui pada 14 Desember 2026</p>
     </section>
 
     <section>
@@ -79,7 +79,8 @@ html:lang(ko) body{word-break:keep-all}
         <div class="legal one">
         <article class="lcard">
           <h2>Daftar komponen terperinci</h2>
-          <p>Daftar ini mencakup komponen yang telah diverifikasi dalam Windows MSIX 1.6.2.0, Android 1.2.43 (79) edisi Play dan Galaxy, serta macOS 1.6.0. Ketersediaan pembaruan bergantung pada peninjauan dan publikasi oleh masing-masing toko. Versi aplikasi sebelumnya mungkin memiliki komponen yang berbeda.</p>
+          <p>Untuk Windows, daftar ini mencakup OneMouse 1.7.5 yang tersedia di situs web dan paket MSIX 1.8.0.0 yang dibuat secara lokal. Kami belum memverifikasi paket versi ini yang ditandatangani oleh Microsoft Store.</p>
+          <p>Untuk Android 1.2.57 (93), daftar ini mencantumkan dependensi yang ditentukan saat membangun versi rilis untuk Google Play dan Galaxy Store. Untuk macOS 1.6.10, daftar ini mencantumkan versi yang dikunci dalam kode sumber. Versi terdahulu mungkin menggunakan komponen lain.</p>
         </article>
 
         <article class="lcard">
@@ -92,25 +93,29 @@ html:lang(ko) body{word-break:keep-all}
             <li><strong>WebRTC Android SDK 144.7559.05</strong><br />Transmisi video layar jarak jauh<br /><a href="../assets/licenses/webrtc-android-144.7559.05-LICENSE.txt">BSD 3-Clause</a> · <a href="../assets/licenses/webrtc-android-144.7559.05-THIRD-PARTY-NOTICES.md">Pemberitahuan pihak ketiga</a> · <a href="../assets/licenses/webrtc-android-144.7559.05-PATENTS.txt">PATENTS</a></li>
             <li><strong>LazySodium Android 5.2.0 · libsodium 1.0.20</strong><br />Penyandingan dan enkripsi<br /><a href="../assets/licenses/MPL-2.0.txt">MPL 2.0</a> · <a href="../assets/licenses/libsodium-1.0.20-LICENSE.txt">ISC</a></li>
             <li><strong>Java Native Access (JNA) 5.19.1</strong><br />Akses ke pustaka native yang disertakan<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a></li>
-            <li><strong>AOSP Pinyin</strong><br />Masukan Pinyin bahasa Tionghoa dan masukan bahasa Jepang<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a> · <a href="#original-notices">Pemberitahuan pihak ketiga</a></li>
+            <li><strong>AOSP Pinyin · OpenWnn</strong><br />Masukan Pinyin bahasa Tionghoa dan masukan bahasa Jepang<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a> · <a href="#original-notices">Pemberitahuan pihak ketiga</a></li>
             <li><strong>Android NDK libc++ / LLVM runtime (28.2.13676358)</strong><br />Masukan Pinyin bahasa Tionghoa dan masukan bahasa Jepang<br /><a href="../assets/licenses/android-ndk-28.2.13676358-llvm-NOTICE.txt">Apache 2.0 with LLVM exception</a></li>
             <li><strong>Google Play Billing 8.3.0 · App Update 2.1.0 · In-App Review 2.0.2</strong><br />Khusus Google Play: penagihan, pembaruan, dan ulasan<br /><a href="https://developer.android.com/studio/terms" target="_blank" rel="noopener">Ketentuan SDK Google</a></li>
-            <li><strong>Enkoder Firebase</strong><br />Dependensi transitif SDK khusus Google Play<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a></li>
+            <li><strong>Firebase Encoders 17.0.0 · Encoders JSON 18.0.0 · Encoders Proto 16.0.0</strong><br />Dependensi transitif SDK khusus Google Play<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a></li>
           </ul>
-          <p>SDK Google Play dan enkoder Firebase hanya disertakan dalam edisi Play, bukan edisi Galaxy.</p>
-          <p><a href="../assets/licenses/android-1.2.43-runtime-components.json">Daftar komponen terperinci</a> · <a href="../assets/licenses/Android-THIRD-PARTY-NOTICES.txt">Pemberitahuan pihak ketiga</a></p>
+          <p>Hanya versi Google Play yang menyertakan Google Play SDK dan pustaka Firebase Encoders yang digunakan SDK tersebut untuk mengodekan data. OneMouse menggunakan layanan terpisah untuk login ke akun.</p>
+          <p>Android 1.2.57 · <a href="../assets/licenses/android-1.2.57-runtime-components.json">Daftar komponen terperinci</a> · <a href="../assets/licenses/Android-1.2.57-THIRD-PARTY-NOTICES.txt">Pemberitahuan pihak ketiga</a></p>
+          <p>Arsip Android 1.2.43 (79) · <a href="../assets/licenses/android-1.2.43-runtime-components.json">Daftar komponen terperinci</a> · <a href="../assets/licenses/Android-THIRD-PARTY-NOTICES.txt">Pemberitahuan pihak ketiga</a></p>
         </article>
 
         <article class="lcard">
           <h2>Aplikasi PC Windows</h2>
           <ul>
             <li><strong>Electron 45.2.3</strong><br />Antarmuka desktop dan runtime Chromium / Node.js<br /><a href="../assets/licenses/electron-45.2.3-LICENSE.txt">MIT</a> · <a href="../assets/licenses/electron-45.2.3-LICENSES.chromium.html">Chromium / Node.js / FFmpeg</a></li>
-            <li><strong>Python 3.11.9</strong><br />Runtime backend PC<br /><a href="../assets/licenses/python-3.11.9-LICENSE.txt">Lisensi PSF</a></li>
-            <li><strong>cryptography 50.0.1 · PyNaCl 1.6.2 · libsodium</strong><br />Penyandingan dan enkripsi<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a> / BSD 3 - Clause</li>
+            <li><strong>Python 3.11.9</strong><br />Runtime backend PC<br /><a href="../assets/licenses/python-3.11.9-LICENSE.txt">PSF License</a></li>
+            <li><strong>cryptography 50.0.1 · PyNaCl 1.6.2 · libsodium</strong><br />Penyandingan dan enkripsi<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a> / BSD 3-Clause · ISC</li>
             <li><strong>OpenSSL 3.0.13 (Python) · OpenSSL 4.0.2 (cryptography)</strong><br />Penyandingan dan enkripsi<br /><a href="../assets/licenses/openssl-3.0.13-LICENSE.txt">Apache 2.0</a> · <a href="../assets/licenses/openssl-4.0.2-LICENSE.txt">Apache 2.0</a></li>
-            <li><strong>zeroconf 0.151.3 · ifaddr 0.2.0</strong><br />Penemuan perangkat di jaringan lokal dan pencarian alamat antarmuka<br /><a href="../assets/licenses/LGPL-2.1.txt">LGPL 2.1-or-later</a> MIT <a href="#library-source">Kode sumber yang sesuai</a></li>
-            <li><strong>winsdk 1.0.0b10 · pyserial 3.5</strong><br />Bluetooth dan komunikasi serial di Windows<br />MIT</li>
+            <li><strong>zeroconf 0.151.3 · ifaddr 0.2.0</strong><br />Penemuan perangkat di jaringan lokal dan pencarian alamat antarmuka<br /><a href="../assets/licenses/LGPL-2.1.txt">LGPL 2.1-or-later</a> · MIT · <a href="#library-source">Kode sumber yang sesuai</a></li>
+            <li><strong>winsdk 1.0.0b10 · pyserial 3.5</strong><br />Bluetooth dan komunikasi serial di Windows<br />MIT · BSD 3-Clause</li>
             <li><strong>cffi 2.0.0</strong><br />Antarmuka Python untuk pustaka native<br /><a href="../assets/licenses/cffi-2.0.0-LICENSE.txt">MIT-0</a></li>
+            <li><strong>ViGEmClient 1.21.231.0</strong><br />Input dari gamepad virtual<br /><a href="../assets/licenses/ViGEmClient.LICENSE.txt">MIT</a></li>
+            <li><strong>ViGEmBus 1.22.0</strong><br />Driver gamepad virtual yang hanya disertakan dalam penginstal dari situs web<br /><a href="../assets/licenses/ViGEmBus.LICENSE.txt">BSD 3-Clause</a></li>
+            <li><strong>MttVDD 25.7.23</strong><br />Driver layar virtual yang hanya disertakan dalam penginstal dari situs web. Driver ini menyertakan kode contoh Microsoft.<br /><a href="../assets/licenses/MttVDD.LICENSE.txt">MIT</a> · <a href="../assets/licenses/MttVDD.MicrosoftSample.LICENSE.txt">MS-PL</a></li>
           </ul>
         </article>
 
@@ -128,27 +133,31 @@ html:lang(ko) body{word-break:keep-all}
           <ul>
             <li><a href="../assets/licenses/license-assets.json">Daftar sumber, versi, dan nilai SHA-256</a></li>
             <li><a href="../assets/licenses/onemouse-license-notices.zip">Unduh lisensi dan pemberitahuan</a></li>
-            <li><a href="../assets/licenses/Android-THIRD-PARTY-NOTICES.txt">Android: pemberitahuan pihak ketiga</a></li>
-            <li><a href="../assets/licenses/electron-45.2.3-LICENSE.txt">Elektron-MIT</a></li>
+            <li><a href="../assets/licenses/Android-1.2.57-THIRD-PARTY-NOTICES.txt">Android 1.2.57: pemberitahuan pihak ketiga</a></li>
+            <li><a href="../assets/licenses/electron-45.2.3-LICENSE.txt">Electron — MIT</a></li>
             <li><a href="../assets/licenses/electron-45.2.3-LICENSES.chromium.html">Chromium / Node.js / FFmpeg: pemberitahuan pihak ketiga</a></li>
-            <li><a href="../assets/licenses/webrtc-android-144.7559.05-LICENSE.txt">WebRTC Android - BSD 3-Clause</a></li>
+            <li><a href="../assets/licenses/webrtc-android-144.7559.05-LICENSE.txt">WebRTC Android — BSD 3-Clause</a></li>
             <li><a href="../assets/licenses/webrtc-android-144.7559.05-THIRD-PARTY-NOTICES.md">WebRTC Android: pemberitahuan pihak ketiga</a></li>
-            <li><a href="../assets/licenses/webrtc-macos-152.0.0-LICENSE.txt">WebRTC macOS - BSD 3-Clause</a></li>
-            <li><a href="../assets/licenses/swift-sodium-0.11.0-LICENSE.txt">Sodium / ISC</a></li>
+            <li><a href="../assets/licenses/webrtc-macos-152.0.0-LICENSE.txt">WebRTC macOS — BSD 3-Clause</a></li>
+            <li><a href="../assets/licenses/swift-sodium-0.11.0-LICENSE.txt">Swift Sodium — ISC</a></li>
             <li><a href="../assets/licenses/webrtc-sdk-android-144.7559.05-LICENSE.txt">Distributor WebRTC Android SDK: MIT</a></li>
             <li><a href="../assets/licenses/webrtc-macos-152.0.0-DISTRIBUTOR-LICENSE.md">Distributor WebRTC macOS: BSD 3-Clause</a></li>
             <li><a href="../assets/licenses/libsodium-1.0.20-LICENSE.txt">libsodium 1.0.20 — ISC</a></li>
             <li><a href="../assets/licenses/libsodium-1.0.22-LICENSE.txt">libsodium 1.0.22 — ISC</a></li>
-            <li><a href="../assets/licenses/python-3.11.9-LICENSE.txt">Lisensi Python - PSF</a></li>
+            <li><a href="../assets/licenses/python-3.11.9-LICENSE.txt">Python — PSF License</a></li>
             <li><a href="../assets/licenses/cryptography-50.0.1-LICENSE.txt">cryptography — Apache 2.0 / BSD 3-Clause</a></li>
             <li><a href="../assets/licenses/cryptography-50.0.1-LICENSE.APACHE.txt">cryptography — Apache License 2.0</a></li>
-            <li><a href="../assets/licenses/cryptography-50.0.1-LICENSE.BSD.txt">kriptografi - BSD 3-Clause</a></li>
+            <li><a href="../assets/licenses/cryptography-50.0.1-LICENSE.BSD.txt">cryptography — BSD 3-Clause</a></li>
             <li><a href="../assets/licenses/pynacl-1.6.2-LICENSE.txt">PyNaCl — Apache License 2.0</a></li>
             <li><a href="../assets/licenses/pynacl-1.6.2-libsodium-LICENSE.txt">libsodium yang disertakan dengan PyNaCl: ISC</a></li>
-            <li><a href="../assets/licenses/ifaddr-0.2.0-LICENSE.txt">iphaddr - MIT</a></li>
-            <li><a href="../assets/licenses/winsdk-1.0.0b10-LICENSE.txt">winsdk - MIT</a></li>
-            <li><a href="../assets/licenses/pyserial-3.5-LICENSE.txt">pyserial - BSD</a></li>
-            <li><a href="../assets/licenses/cffi-2.0.0-LICENSE.txt">cffi - MIT-0</a></li>
+            <li><a href="../assets/licenses/ifaddr-0.2.0-LICENSE.txt">ifaddr — MIT</a></li>
+            <li><a href="../assets/licenses/winsdk-1.0.0b10-LICENSE.txt">winsdk — MIT</a></li>
+            <li><a href="../assets/licenses/ViGEmClient.LICENSE.txt">ViGEmClient — MIT</a></li>
+            <li><a href="../assets/licenses/ViGEmBus.LICENSE.txt">ViGEmBus — BSD 3-Clause</a></li>
+            <li><a href="../assets/licenses/MttVDD.LICENSE.txt">MttVDD — MIT</a></li>
+            <li><a href="../assets/licenses/MttVDD.MicrosoftSample.LICENSE.txt">MttVDD · Microsoft Indirect Display Driver Sample — MS-PL</a></li>
+            <li><a href="../assets/licenses/pyserial-3.5-LICENSE.txt">pyserial — BSD</a></li>
+            <li><a href="../assets/licenses/cffi-2.0.0-LICENSE.txt">cffi — MIT-0</a></li>
             <li><a href="../assets/licenses/cffi-2.0.0-libffi-x86-x64-NOTICES.txt">libffi yang disertakan dengan cffi: pemberitahuan MIT</a></li>
             <li><a href="../assets/licenses/openssl-3.0.13-LICENSE.txt">OpenSSL 3.0.13 — Apache License 2.0</a></li>
             <li><a href="../assets/licenses/openssl-3.0.13-AUTHORS.md">OpenSSL 3.0.13 — AUTHORS</a></li>
@@ -178,9 +187,12 @@ html:lang(ko) body{word-break:keep-all}
           <p><a href="../assets/licenses/lazysodium-android-5.2.0-source.zip">Kode sumber yang sesuai: LazySodium Android 5.2.0</a></p>
           <p><a href="../assets/licenses/lazysodium-android-5.2.0-sources.jar">LazySodium Android 5.2.0: JAR kode sumber yang diterbitkan</a></p>
           <p>Kode sumber terkait dan materi penggabungan ulang untuk zeroconf 0.151.3 tersedia bagi rilis Windows yang tercantum di bawah ini. Alat ini mempertahankan kode objek aplikasi yang didistribusikan dan membuat berkas eksekusi terpisah menggunakan kode sumber zeroconf yang telah dimodifikasi. Alat ini tidak menimpa aplikasi asli atau mengasumsikan bahwa modul dalam berkas eksekusi yang dibundel dapat diganti secara otomatis.</p>
-          <p><a href="../assets/licenses/pc-1.6.9/README.html">Windows 1.6.9: petunjuk dan berkas untuk penggabungan ulang</a></p>
-          <p><a href="../assets/licenses/pc-1.7.0/README.html">Windows 1.7.0: petunjuk dan berkas untuk penggabungan ulang</a></p>
+          <p><a href="../assets/licenses/pc-1.8.0/README.html">Petunjuk dan berkas penggabungan ulang untuk Windows MSIX 1.8.0.0 (build lokal)</a></p>
+          <p><a href="../assets/licenses/pc-1.7.5/README.html">Windows 1.7.5: petunjuk dan berkas untuk penggabungan ulang</a></p>
           <p><a href="../assets/licenses/pc-1.7.2/README.html">Windows 1.7.2: petunjuk dan berkas untuk penggabungan ulang</a></p>
+          <p><a href="../assets/licenses/pc-1.7.1/README.html">Windows 1.7.1: petunjuk dan berkas untuk penggabungan ulang</a></p>
+          <p><a href="../assets/licenses/pc-1.7.0/README.html">Windows 1.7.0: petunjuk dan berkas untuk penggabungan ulang</a></p>
+          <p><a href="../assets/licenses/pc-1.6.9/README.html">Windows 1.6.9: petunjuk dan berkas untuk penggabungan ulang</a></p>
           <p><a href="../assets/licenses/pc-1.6.8/README.html">Windows 1.6.8: petunjuk dan berkas untuk penggabungan ulang</a></p>
           <p><a href="../assets/licenses/pc-1.6.5/README.html">Windows 1.6.5: petunjuk dan berkas untuk penggabungan ulang</a></p>
           <p><a href="../assets/licenses/pc-1.6.4/README.html">Windows 1.6.4: petunjuk dan berkas untuk penggabungan ulang</a></p>

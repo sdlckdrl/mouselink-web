@@ -47,6 +47,12 @@
 .shot-label{display:inline-block;margin-inline-end:.4rem;padding:.02rem .35rem;background:#e4eef3;color:#345264;border-radius:.25rem;font-size:.72rem;font-weight:760}
 .shot--diagram .shot-label{background:#e2f2ec;color:#196254}
 .panel details>.shot,.panel details #connect-bluetooth .shot{max-width:540px}
+#mac-bluetooth li strong{display:block}
+#alternatives h3{margin:.35rem 0 .65rem;font-size:1rem;text-wrap:balance}
+#alternatives ol,#windows-bluetooth ol,#mac-bluetooth ul{padding-inline-start:1.4rem;line-height:1.65}
+#alternatives li+li,#windows-bluetooth li+li,#mac-bluetooth li+li{margin-top:.65rem}
+#alternatives li::marker,#windows-bluetooth li::marker,#mac-bluetooth li::marker{color:var(--mint);font-weight:700}
+#alternatives:lang(ko),#windows-bluetooth:lang(ko),#mac-bluetooth:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
 @media(max-width:410px){.steps>li{padding:13px 10px 10px 36px}.steps>li::before{left:7px}.shot-label{font-size:.68rem}}
 
 .shot-dialog{padding:0;border:0;background:transparent;color:white;max-width:calc(100vw - 24px);max-height:calc(100dvh - 72px);overflow:visible}
@@ -138,7 +144,7 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
   <div class="hero"><div class="wrap">
     <p class="tag">OneMouse 接続ガイド</p>
     <h1>どの端末を接続しますか？</h1>
-    <p>マウスとキーボードをつないだ Windows PC から始めます。ローカルネットワークで接続する端末を下から選ぶか、<a href="#connect-account">Google アカウント</a>、または <a href="#bluetooth">Wi-Fi 不要の Bluetooth（ベータ版）</a>を使います。</p>
+    <p>マウスとキーボードを接続した Windows PC から始めます。同じネットワークで接続する端末を下から選んでください。ほかの接続方法も利用できます。 <a href="#connect-account">Google アカウント</a> · <a href="#bluetooth">Wi-Fi なしで Bluetooth 接続（ベータ版）</a></p>
     <nav class="device-nav" aria-label="接続する端末の種類">
       <a href="#android" data-device="android"><span class="number" aria-hidden="true">01</span>Android スマートフォン・タブレット</a>
       <a href="#mac" data-device="mac"><span class="number" aria-hidden="true">02</span>Mac</a>
@@ -158,7 +164,7 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
     <section id="files" data-legacy-link aria-label="ファイルとクリップボード"><h2>ファイルとクリップボード</h2><p>詳しくは既存のガイドをご覧ください。</p><p><a href="/ja/guide-reference#files">既存の詳しいガイドを見る</a></p></section>
     <section id="screenshots" data-legacy-link aria-label="スクリーンショットの撮影・送信"><h2>スクリーンショットの撮影・送信</h2><p>詳しくは既存のガイドをご覧ください。</p><p><a href="/ja/guide-reference#screenshots">既存の詳しいガイドを見る</a></p></section>
     <section id="notifications" data-legacy-link aria-label="スマートフォンの通知と返信"><h2>スマートフォンの通知と返信</h2><p>詳しくは既存のガイドをご覧ください。</p><p><a href="/ja/guide-reference#notifications">既存の詳しいガイドを見る</a></p></section>
-    <section id="bluetooth" data-legacy-link aria-label="Bluetooth で接続"><h2>Bluetooth で接続</h2><p>Bluetooth はベータ版です。Wi-Fi、Google ログイン、QR コードや認証番号での登録は不要です。</p><p><a href="#connect-bluetooth">Android</a> · <a href="#windows-bluetooth">Windows PC</a> · <a href="#mac-bluetooth">Mac</a> · <a href="/ja/guide-reference#bluetooth">既存の詳しいガイドを見る</a></p></section>
+    <section id="bluetooth" data-legacy-link aria-label="Bluetooth で接続する（ベータ版）"><h2>Bluetooth で接続する（ベータ版）</h2><p>同じ Wi-Fi に接続したり、Google にログインしたりせずに、近くの端末同士を接続できます。</p><p><a href="#connect-bluetooth">Android</a> · <a href="#windows-bluetooth">Windows PC</a> · <a href="#mac-bluetooth">Mac</a> · <a href="/ja/guide-reference#bluetooth">既存の詳しいガイドを見る</a></p></section>
     <section id="permissions" data-legacy-link aria-label="端末ごとに必要な権限"><h2>端末ごとに必要な権限</h2><p>詳しくは既存のガイドをご覧ください。</p><p><a href="/ja/guide-reference#permissions">既存の詳しいガイドを見る</a></p></section>
     <section class="panel" id="android" data-device-panel aria-labelledby="android-title">
       <p class="pill">おすすめ · 同じルーターで接続</p>
@@ -180,9 +186,28 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
         <li id="android-handoff" data-handoff="android"><h3>端末の配置を合わせてカーソルを移動する</h3><p>Android のホームにある <strong>登録済み PC</strong>で接続を確認します。Windows でスマートフォンやタブレットを実際に置いた方向に配置し、その側の画面端の通り道へカーソルを動かします。</p>
           <details class="handoff-original"><summary>配置の例を見る</summary><figure class="shot"><a href="/assets/pairing/pc-position-ja.webp" aria-label="Android 端末の配置例を拡大"><img src="/assets/pairing/pc-position-ja.webp" width="2240" height="1800" alt="Windows 版 OneMouse で Android を PC の右に配置した画面" loading="lazy"></a><figcaption><span class="shot-label">アプリの画面例（韓国語）</span>実際に端末を置いた方向へカーソルを移動します。</figcaption></figure></details></li>
       </ol>
-      <details id="alternatives"><summary>別の接続方法：Bluetooth（ベータ版）</summary>
-        <div id="connect-bluetooth"><h3>Bluetooth で接続（ベータ版）</h3><p>Bluetooth はベータ版です。Wi-Fi、Google ログイン、QR コードや認証番号での登録は不要です。</p><ol><li>両方の端末で Bluetooth をオンにし、Android 版 OneMouse の設定で <strong>Bluetooth モードを開始</strong>します。Android 12 以降で「付近のデバイス」の権限を求められたら許可してください。クリックや文字入力には OneMouse のユーザー補助もオンにします。</li><li>Windows の Bluetooth 設定でスマートフォンを一度ペアリングします。</li><li>Windows 版 OneMouse の <strong>デバイス管理 → その他の接続方法 → Bluetooth</strong> を開き、スマートフォンの接続スイッチをオンにします。接続後、端末の配置を合わせてカーソルを移動します。</li></ol><p>Bluetooth ではリモート画面の映像を転送できません。</p><p><a href="/ja/technical">接続方法ごとに使える機能</a></p>
-          <figure class="shot shot--detail"><a href="/assets/preview/guide/android-bluetooth-entry-ko.webp" aria-label="Android 版 OneMouse の「別の方法で接続」から Bluetooth 設定を開く実際の画面を拡大"><img src="/assets/preview/guide/android-bluetooth-entry-ko.webp" width="1048" height="303" alt="Android 版 OneMouse の「別の方法で接続」から Bluetooth 設定を開く実際の画面" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">旧バージョンの実際の画面（韓国語）</span>ホームで「別の方法で接続」を開き、「Bluetooth 設定」をタップします。</figcaption></figure><figure class="shot shot--example"><a href="/assets/preview/guide/android-bt-start-example.svg" aria-label="Android 版 OneMouse の Bluetooth モード開始ボタンを拡大"><img src="/assets/preview/guide/android-bt-start-example.svg" width="480" height="281" alt="Android 版 OneMouse の接続設定と Bluetooth モード開始ボタン" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">アプリ画面の再現（韓国語）</span>設定で「Bluetooth モードを開始」をタップします。</figcaption></figure></div>
+      <details id="alternatives"><summary>Bluetooth で接続する（ベータ版）</summary>
+        <div id="connect-bluetooth">
+          <h3>OneMouse 標準 · Windows → Android</h3>
+          <p>Wi-Fi、Google へのログイン、OneMouse の認証番号は不要です。標準モードの設定は次の 3 ステップで完了します。</p>
+          <ol>
+            <li>両方の端末で Bluetooth をオンにし、Android 版 OneMouse のホームでも Bluetooth をオンにします。Android 12 以降で「付近のデバイス」の権限を求められたら許可し、ユーザー補助の設定で OneMouse を有効にしてください。</li>
+            <li>Windows の Bluetooth 設定でスマートフォンとペアリングします。すでにペアリング済みの場合は、この手順を省略できます。</li>
+            <li>Windows 版 OneMouse の「デバイス管理 → ほかの接続方法 → Bluetooth」で「更新」を押します。スマートフォン名の横にあるスイッチをオンにし、端末の配置に合わせて画面の端からカーソルを移動します。</li>
+          </ol>
+          <p>Bluetooth 接続ではリモート画面を表示できません。 <a href="/ja/compatibility#support">対応する端末の組み合わせ</a></p>
+        </div>
+        <details class="bt-hid-setup">
+          <summary><span>Bluetooth マウス（HID）・Windows → Android テスト版限定</span></summary>
+          <div>
+            <p>Windows の HID テスト版と Android 版 OneMouse Test が必要です。Android は実際の Bluetooth マウスと同じように入力を処理します。クリックやドラッグの動作はアプリによって異なり、一部の端末では HID を利用できません。</p>
+            <ol>
+              <li>初回のみ、PC の Bluetooth 欄で「HID の接続方法 → 2 分間 PC を検出可能にする」を選びます。スマートフォンの Bluetooth 設定でこの PC を選び、両方の端末で番号が一致したら承認します。</li>
+              <li>スマートフォンで PC 名の横にある設定を開き、「入力デバイス」をオンにします。通話とオーディオしか表示されない場合は、同じ名前のもう一方の項目を確認してください。</li>
+              <li>スマートフォンの OneMouse で Bluetooth をオンにし、PC で一覧を更新して接続します。登録済みのスマートフォンの Bluetooth 項目で「⋯ → マウスモード → Bluetooth マウス（HID）」を選び、「HID 準備完了」と表示されたらカーソルを移動してください。</li>
+            </ol>
+          </div>
+        </details>
       </details>
     </section>
     <section class="panel" id="mac" data-device-panel aria-labelledby="mac-title">
@@ -203,16 +228,15 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
       </ol>
       <div class="tip"><strong>一覧に Mac が表示されませんか？</strong> 同じネットワークかどうか確認し、macOS でローカルネットワークのアクセス権限が必要なら許可します。 <a href="/ja/help#connection-symptoms">Mac のトラブルシューティング</a></div>
       <details id="mac-bluetooth">
-        <summary>Windows と Mac を Bluetooth で接続する（ベータ版）</summary>
-        <p>1 対 1 の直接接続です。同じ Wi-Fi や Google ログインは不要です。まず、両方の端末を OS の Bluetooth 設定でペアリングします。</p>
-        <p>Mac 版 OneMouse の <span class="path">デバイス管理 → 別の方法で接続</span>を開き、 <strong>Bluetooth</strong> カードで <strong>オンにする</strong>を押します。接続中はカードが「デバイス管理」に直接表示されることがあります。</p>
+        <summary>Windows PC と Mac を接続 · Bluetooth（ベータ版）</summary>
+        <p>両方の端末をシステムの Bluetooth 設定でペアリングし、それぞれの OneMouse で「デバイス管理 → ほかの接続方法 → Bluetooth」を開きます。</p>
         <ul>
-          <li><strong>Windows から Mac を操作：</strong> Mac で入力方向を <strong>マウス・キーボードの入力を受け取る</strong>に切り替え、Windows の <strong>デバイス管理</strong>の Bluetooth 一覧で Mac への接続をオンにします。</li>
-          <li><strong>Mac から Windows を操作：</strong> Windows の <strong>デバイス管理 → 別の方法で接続 → Bluetooth</strong>で <strong>マウス・キーボードの入力を受け取る</strong>をオンにします。Mac で入力方向を <strong>マウス・キーボードの入力を送る</strong>に切り替え、一覧から Windows PC を選びます。</li>
+          <li><strong>Windows → Mac</strong> Mac で「このMacでBluetooth入力を受け取る」をオンにし、Windows 側で Mac を選んで接続します。</li>
+          <li><strong>Mac → Windows</strong> Windows で「このPCでBluetooth入力を受信」をオンにします。Mac では入力の受信をオフにして、一覧から PC を選びます。</li>
         </ul>
-        <p>Mac は入力を受け取るときに <strong>アクセシビリティ</strong> の権限が必要です。送るときは <strong>入力監視</strong> の権限も必要です。マウス・キーボード入力、テキストのクリップボード、ファイル・フォルダの転送に対応します。</p>
-        <p><strong>Mac の画面・ウィンドウ共有は Wi-Fi・LAN 専用</strong>です。Bluetooth では画面やウィンドウを表示できません。</p>
-        <figure class="shot shot--example"><a href="/assets/preview/guide/mac-app-bluetooth-ko.svg" aria-label="Mac 版 OneMouse のデバイス管理で Bluetooth をオンにする位置を拡大"><img src="/assets/preview/guide/mac-app-bluetooth-ko.svg" width="800" height="520" alt="Mac 版 OneMouse のデバイス管理で Bluetooth をオンにする位置" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">アプリ画面の再現（韓国語）</span>Bluetooth カードの「オンにする」を押し、入力の方向を選びます。</figcaption></figure>
+        <p>Mac で入力を受け取るには「アクセシビリティ」を、送るには「入力監視」も許可してください。Bluetooth ではマウスとキーボードの操作、クリップボードのテキスト同期、ファイルとフォルダの転送ができます。</p>
+        <p>Bluetooth 接続ではリモート画面を表示できません。</p>
+        <figure class="shot shot--example"><a href="/assets/preview/guide/mac-app-bluetooth-ko.svg" aria-label="Windows PC と Mac を接続 · Bluetooth（ベータ版）"><img src="/assets/preview/guide/mac-app-bluetooth-ko.svg" width="800" height="520" alt="Windows PC と Mac を接続 · Bluetooth（ベータ版）" loading="lazy" decoding="async"></a><figcaption>旧バージョンの画面です。現行版では操作される側の端末のみ入力の受信をオンにしてください。</figcaption></figure>
       </details>
       <details id="mac-screen-recording"><summary>画面収録の権限も必要ですか？</summary>
         <p><strong>マウス・キーボード操作だけなら不要です。</strong> Windows から Mac の画面やウィンドウを見る場合や、Mac で OneMouse を使ってスクリーンショットを撮る場合は、 <strong>対象の Mac</strong>で許可します。</p>
@@ -236,14 +260,14 @@ a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
           <details class="handoff-original"><summary>配置の例を見る</summary><figure class="shot"><a href="/assets/pairing/pc-peer-position-ja.webp" aria-label="別の Windows PC の配置例を拡大"><img src="/assets/pairing/pc-peer-position-ja.webp" width="2240" height="1800" alt="Windows のデバイス管理で別の PC を配置する画面" loading="lazy"></a><figcaption><span class="shot-label">アプリの画面例（韓国語）</span>実際に端末がある方向に合わせます。</figcaption></figure></details></li>
       </ol>
       <details id="windows-bluetooth">
-        <summary>2 台の Windows PC を Bluetooth で接続する（ベータ版）</summary>
+        <summary>Windows PC 2 台を接続 · Bluetooth（ベータ版）</summary>
         <ol>
-          <li>まず、2 台の PC を Windows の Bluetooth 設定でペアリングします。</li>
-          <li>入力を受け取る PC の OneMouse で <span class="path">デバイス管理 → 別の方法で接続 → Bluetooth</span>を開き、 <strong>マウス・キーボードの入力を受け取る</strong>を選びます。Bluetooth がオフならオンにします。</li>
-          <li>入力を送る PC の同じメニューで、必要なら <strong>マウス・キーボードの入力を送る</strong>に切り替えます。一覧で受信側 PC の接続をオンにして、実際に置いた方向に配置します。</li>
+          <li>Windows の Bluetooth 設定で PC 同士をペアリングし、両方の OneMouse で「デバイス管理 → ほかの接続方法 → Bluetooth」を開きます。</li>
+          <li>操作される側の PC で「このPCでBluetooth入力を受信」をオンにします。</li>
+          <li>マウスを接続した PC では入力の受信をオフにし、一覧を更新します。相手の PC のスイッチをオンにし、端末の配置を調整します。</li>
         </ol>
-        <p>Google ログインやルーターは不要です。リモート画面には同じネットワークを使います。</p>
-        <figure class="shot shot--example"><a href="/assets/preview/guide/windows-bluetooth-setup-ja.svg"><img src="/assets/preview/guide/windows-bluetooth-setup-ja.svg" width="800" height="460" alt="Windows 版 OneMouse で Bluetooth をオンにし、入力の受信に切り替える場所" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">アプリ画面の再現</span>Windows 版 OneMouse で Bluetooth をオンにし、入力の受信に切り替える場所</figcaption></figure>
+        <p>Bluetooth 接続ではリモート画面を表示できません。</p>
+        <figure class="shot shot--example"><a href="/assets/preview/guide/windows-bluetooth-setup-ja.svg"><img src="/assets/preview/guide/windows-bluetooth-setup-ja.svg" width="800" height="460" alt="Windows PC 2 台を接続 · Bluetooth（ベータ版）" loading="lazy" decoding="async"></a><figcaption>旧バージョンの画面です。現行版では操作される側の端末のみ入力の受信をオンにしてください。</figcaption></figure>
       </details>
       <div class="tip"><strong>相手の PC が表示されませんか？</strong> 同じネットワークかどうかを確認するのは LAN 接続の場合だけです。Bluetooth では、OS でのペアリング、受信側 PC の入力受信モード、送信側 PC の接続スイッチを確認してください。 <a href="/ja/help#connection-symptoms">接続のトラブルシューティング</a></div>
     </section>
