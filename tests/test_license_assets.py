@@ -60,9 +60,34 @@ class LicenseAssetsTests(unittest.TestCase):
                 self.assertTrue(kits <= links)
                 self.assertIn(INDEX.name, links)
                 self.assertIn("onemouse-license-notices.zip", links)
+                self.assertTrue({
+                    "pywinrt-3.2.1-LICENSE.txt",
+                    "typing_extensions-4.16.0-LICENSE.txt",
+                    "android-1.2.59-runtime-components.json",
+                    "android-1.2.58-runtime-components.json",
+                    "Android-1.2.58-THIRD-PARTY-NOTICES.txt",
+                } <= links)
+                self.assertIn("resources/licenses/pc-1.8.2/", file.read_text(encoding="utf-8"))
                 if reference is None:
                     reference = links
                 self.assertEqual(reference, links)
+
+    def test_offline_windows_kit_and_shared_android_notices(self):
+        records = {row["file"]: row for row in json.loads(INDEX.read_bytes())["assets"]}
+        self.assertFalse((ASSETS / "pc-1.8.2").exists())
+        for name in ("pywinrt-3.2.1-LICENSE.txt", "typing_extensions-4.16.0-LICENSE.txt"):
+            self.assertTrue(records[name]["noticeBundleIncluded"])
+            self.assertTrue({
+                "windows-web-setup-1.8.2",
+                "windows-local-portable-1.8.2",
+                "windows-local-msix-1.8.2.0",
+            } <= set(records[name]["scope"]))
+        current = json.loads((ASSETS / "android-1.2.59-runtime-components.json").read_bytes())
+        previous = json.loads((ASSETS / "android-1.2.58-runtime-components.json").read_bytes())
+        self.assertEqual((current["appVersion"], current["versionCode"]), ("1.2.59", 95))
+        for key in ("components", "nativeAndVendored", "mplSource"):
+            self.assertEqual(current[key], previous[key])
+        self.assertTrue({"android-1.2.58", "android-1.2.59"} <= set(records[current["noticeFile"]]["scope"]))
 
     def test_windows_recomposition_materials(self):
         for folder in ASSETS.glob("pc-*"):

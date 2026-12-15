@@ -132,12 +132,12 @@
   "fr": ". Choisissez les applications à inclure et activer les notifications de périphérique dans Windows. Vérifiez les alertes passées et la période de conservation dans les paramètres de Windows.",
   "id": ". Pilih aplikasi mana yang disertakan dan nyalakan pemberitahuan perangkat di Windows. Periksa peringatan masa lalu dan periode penahanan dalam Pengaturan Windows."
  },
- ". Connection and remote-window shortcut numbers follow the same order.": {
-  "pt-BR": ". Os números de atalhos de conexão e de janela remota seguem a mesma ordem.",
-  "de": "Verbindungs- und Fernfenster-Verknüpfungsnummern folgen der gleichen Reihenfolge.",
-  "zh-TW": "。連線與遠端視窗捷徑數字遵循相同的順序。",
-  "fr": ". Les numéros de raccourci de connexion et de fenêtre distante suivent le même ordre.",
-  "id": ". Koneksi dan remote-jendela jalan pintas nomor mengikuti urutan yang sama."
+ ". Registered Bluetooth devices also follow this order.": {
+  "pt-BR": ". Essa ordem também se aplica aos dispositivos Bluetooth cadastrados.",
+  "de": ". Diese Reihenfolge gilt auch für registrierte Bluetooth-Geräte.",
+  "zh-TW": "。此順序也適用於已登錄的藍牙裝置。",
+  "fr": ". Cet ordre s’applique aussi aux appareils Bluetooth enregistrés.",
+  "id": ". Urutan ini juga berlaku untuk perangkat Bluetooth yang terdaftar."
  },
  ". Disconnecting remote control leaves the PC running. Bluetooth connections do not carry remote video.": {
   "pt-BR": ". Desligar o controle remoto deixa o PC em execução. As conexões Bluetooth não carregam vídeo remoto.",
@@ -146,12 +146,12 @@
   "fr": ". Déconnecter la télécommande laisse le PC en marche. Les connexions Bluetooth ne transportent pas de vidéo à distance.",
   "id": "Menonaktifkan remote control meninggalkan PC berjalan. koneksi Bluetooth tidak membawa video remote."
  },
- ". Drag the handle or use ↑/↓; changes save automatically, then choose": {
-  "pt-BR": ". Arraste o punho ou use ↑ / ↓; alterações salvar automaticamente, em seguida, escolher",
-  "de": "Ziehen Sie den Griff oder verwenden Sie ↑/↓; Änderungen automatisch speichern, dann wählen",
-  "zh-TW": "。拖曳手柄或使用 XQ/%; 變更自動儲存, 然後選擇",
-  "fr": ". Faites glisser la poignée ou utilisez ↑/↓; changez automatiquement en enregistrant, puis choisissez",
-  "id": ". Seret handle atau gunakan string.change save secara otomatis, then choose"
+ ". Drag a handle or use ↑/↓. Changes are saved automatically. When finished, select": {
+  "pt-BR": ". Arraste a alça ou use ↑/↓. As alterações são salvas automaticamente. Para terminar, selecione",
+  "de": ". Ziehen Sie den Griff oder verwenden Sie ↑/↓. Änderungen werden automatisch gespeichert. Wählen Sie abschließend",
+  "zh-TW": "。拖曳把手或使用 ↑/↓ 移動項目，系統會自動儲存變更。最後請選擇",
+  "fr": ". Faites glisser la poignée ou utilisez ↑/↓. Les modifications sont enregistrées automatiquement. Pour terminer, sélectionnez",
+  "id": ". Seret gagang atau gunakan ↑/↓. Perubahan disimpan otomatis. Setelah selesai, pilih"
  },
  ". Find the code on the other PC under": {
   "pt-BR": ". Encontre o código no outro PC sob",
@@ -1581,12 +1581,12 @@
   "fr": "Vous ne pouvez pas ramener le curseur sur votre PC ?",
   "id": "Tidak bisa membawa kursor kembali ke PC Anda?"
  },
- "Can't find Edit order?": {
-  "pt-BR": "Não foi possível encontrar a ordem de edição?",
-  "de": "Kannst du Edit Order nicht finden?",
-  "zh-TW": "找不到編輯命令嗎 ?",
-  "fr": "Vous ne trouvez pas l'ordre d'édition ?",
-  "id": "Tidak dapat menemukan urutan Edit?"
+ "Can’t find Edit list order?": {
+  "pt-BR": "Não encontra a opção Editar ordem da lista?",
+  "de": "Fehlt die Option „Listenreihenfolge bearbeiten“?",
+  "zh-TW": "找不到「編輯清單順序」嗎？",
+  "fr": "Vous ne trouvez pas « Modifier l’ordre de la liste » ?",
+  "id": "Tidak menemukan Edit urutan daftar?"
  },
  "Can't find the other PC?": {
   "pt-BR": "Não consegues encontrar o outro PC?",
@@ -2961,11 +2961,11 @@
   "id": "Manajemen perangkat"
  },
  "Device management → Edit list order": {
-  "pt-BR": "Gerenciamento de dispositivos → Editar ordem de lista",
-  "de": "Geräteverwaltung → Liste bearbeiten",
-  "zh-TW": "裝置管理 – 編輯清單排序",
-  "fr": "Gestion des périphériques → Modifier l'ordre de la liste",
-  "id": "Urutan daftar manajemen perangkat (device) Edit"
+  "pt-BR": "Gerenciamento de dispositivos → Editar ordem da lista",
+  "de": "Geräteverwaltung → Listenreihenfolge bearbeiten",
+  "zh-TW": "裝置管理 → 編輯清單順序",
+  "fr": "Gestion des appareils → Modifier l’ordre de la liste",
+  "id": "Manajemen perangkat → Edit urutan daftar"
  },
  "Device management → Other ways to connect": {
   "pt-BR": "Gerenciamento de dispositivos → Outras maneiras de conectar",
@@ -3065,13 +3065,6 @@
   "fr": "Dispositifs avec raccourcis numériques",
   "id": "Perangkat dengan nomor jalan pintas"
  },
- "Devices → Edit order": {
-  "pt-BR": "Dispositivos → Editar ordem",
-  "de": "Geräte → Auftrag bearbeiten",
-  "zh-TW": "裝置 − 編輯命令",
-  "fr": "Périphériques → Modifier l'ordre",
-  "id": "Urutan perangkat gledit"
- },
  "Devices → Other ways to connect": {
   "pt-BR": "Dispositivos → Outras maneiras de se conectar",
   "de": "Geräte → Andere Möglichkeiten zur Verbindung",
@@ -3143,10 +3136,10 @@
   "id": "Does drawing down, then right close my Android app?"
  },
  "Done": {
-  "pt-BR": "Feito",
-  "de": "Geschehen",
+  "pt-BR": "Concluído",
+  "de": "Fertig",
   "zh-TW": "完成",
-  "fr": "Fait",
+  "fr": "Terminé",
   "id": "Selesai"
  },
  "Don’t see OneMouse to PC in the menu?": {
@@ -4668,12 +4661,12 @@
   "fr": "Si vous avez demandé de vérifier à nouveau votre compte Google, effectuez la vérification de connexion. Si vous voyez --Vous ne pouvez pas créer plus de connexions,-- fermer les écrans et les connexions à distance inutilisés, puis essayez à nouveau après une courte attente.",
   "id": "Jika diminta untuk memverifikasi akun Google Anda lagi, melengkapi tanda tangan dalam verifikasi. Jika Anda melihat \"Tidak dapat membuat lebih banyak koneksi,\" close unused remote screends dan koneksi, maka coba lagi setelah tunggu singkat. Menghapus perangkat akun dan mengakhiri koneksi adalah tindakan yang berbeda."
  },
- "If at least two non-Bluetooth devices are registered, open": {
-  "pt-BR": "Se pelo menos dois dispositivos não- Bluetooth estiverem registados, abra",
-  "de": "Wenn mindestens zwei Nicht-Bluetooth-Geräte registriert sind, öffnen",
-  "zh-TW": "如果至少註冊了兩個非藍芽裝置, 請開啟",
-  "fr": "Si au moins deux dispositifs non Bluetooth sont enregistrés, ouvrir",
-  "id": "Jika setidaknya dua perangkat Bluetooth tidak terdaftar, buka"
+ "When at least two registered devices are visible on the main PC, open": {
+  "pt-BR": "Quando pelo menos dois dispositivos cadastrados aparecerem no PC principal, abra",
+  "de": "Wenn auf dem Haupt-PC mindestens zwei registrierte Geräte angezeigt werden, wählen Sie",
+  "zh-TW": "主電腦上顯示至少兩台已登錄的裝置時，請開啟",
+  "fr": "Si au moins deux appareils enregistrés sont visibles sur le PC principal, ouvrez",
+  "id": "Jika setidaknya dua perangkat terdaftar terlihat di PC utama, buka"
  },
  "If files, copy or capture does not work": {
   "pt-BR": "Se os arquivos, cópia ou captura não funcionarem",
@@ -5494,12 +5487,12 @@
   "fr": "Mac, Bluetooth (beta) ou Wi-Fi public",
   "id": "Mac, Bluetooth (beta) atau wi- Fi publik"
  },
- "Main PC: connect input control to the matching device in the list. Press the same number again to release the device you are currently controlling.": {
-  "pt-BR": "PC principal: conecte o controle de entrada ao dispositivo correspondente na lista. Pressione o mesmo número novamente para liberar o dispositivo que você está controlando atualmente.",
-  "de": "Haupt-PC: Verbinden Sie die Eingabesteuerung mit dem passenden Gerät in der Liste. Drücken Sie die gleiche Nummer erneut, um das Gerät freizugeben, das Sie gerade steuern.",
-  "zh-TW": "主 PC: 將輸入控制與清單中的匹配裝置連線。 再按相同的數字來放出您目前控制的裝置 。",
-  "fr": "PC principal : connectez le contrôle d'entrée au périphérique correspondant de la liste. Appuyez de nouveau sur le même numéro pour libérer le périphérique que vous contrôlez actuellement.",
-  "id": "PC utama: hubungkan kontrol masukan ke perangkat yang cocok dalam daftar. Tekan nomor yang sama lagi untuk merilis perangkat yang sedang Anda kendalikan."
+ "On the main PC, press the shortcut for a device to start or stop controlling it. For a registered Bluetooth device, the shortcut connects or disconnects it.": {
+  "pt-BR": "No PC principal, use o atalho do dispositivo para iniciar ou encerrar o controle. Para um dispositivo Bluetooth cadastrado, o atalho conecta ou desconecta o dispositivo.",
+  "de": "Verwenden Sie auf dem Haupt-PC das Tastenkürzel für das Gerät, um die Steuerung zu starten oder zu beenden. Bei einem registrierten Bluetooth-Gerät wird damit die Verbindung hergestellt oder getrennt.",
+  "zh-TW": "在主電腦上按下裝置編號對應的快速鍵，即可開始或停止控制。若是已登錄的藍牙裝置，按下快速鍵即可連線或中斷連線。",
+  "fr": "Sur le PC principal, utilisez le raccourci de l’appareil pour démarrer ou arrêter le contrôle. Pour un appareil Bluetooth enregistré, ce raccourci permet de le connecter ou de le déconnecter.",
+  "id": "Di PC utama, gunakan pintasan perangkat untuk memulai atau menghentikan kontrol. Untuk perangkat Bluetooth yang terdaftar, pintasan ini menyambungkan atau memutuskan koneksi perangkat."
  },
  "Main PC: copy a verification code while its phone notification is visible on the PC. Enable phone notification relay first.": {
   "pt-BR": "PC principal: copie um código de verificação enquanto sua notificação de telefone é visível no PC. Ative o relé de notificação de telefone primeiro.",
@@ -5515,19 +5508,12 @@
   "fr": "PC principal : retournez immédiatement le curseur au centre de votre propre moniteur tout en contrôlant un autre appareil.",
   "id": "PC Utama: segera kembalikan kursor ke pusat monitor Anda sendiri saat mengendalikan perangkat lain."
  },
- "Main PC: open the matching remote window or bring an existing window forward. Pressing it again does not close the window. It uses the same LAN device numbers as connection shortcuts; Bluetooth devices are excluded from numbering.": {
-  "pt-BR": "PC principal: abra a janela remota correspondente ou traga uma janela existente para a frente. Pressioná- la novamente não fecha a janela. Ela usa os mesmos números de dispositivos da LAN como atalhos de conexão; os dispositivos Bluetooth estão excluídos da numeração.",
-  "de": "Haupt-PC: Öffnen Sie das passende Fernfenster oder bringen Sie ein vorhandenes Fenster nach vorne. Drücken Sie es erneut, schließt das Fenster nicht. Es verwendet die gleichen LAN-Gerätenummern wie Verbindungskombinationen; Bluetooth-Geräte sind von der Nummerierung ausgeschlossen.",
-  "zh-TW": "主 PC: 開啟相對的遠端視窗或將已存在的視窗帶往前。 再按一次就不會關閉視窗。 它會使用相同的區域網裝置編號來做連線捷徑; 藍芽裝置不在編號中 。",
-  "fr": "PC principal : ouvrez la fenêtre distante correspondante ou faites avancer une fenêtre existante. L'appuyer sur elle ne ferme pas la fenêtre. Elle utilise les mêmes numéros de périphérique LAN que les raccourcis de connexion ; les périphériques Bluetooth sont exclus de la numérotation.",
-  "id": "PC utama: membuka jendela jarak jauh yang cocok atau membawa jendela yang ada ke depan. Menekan lagi tidak menutup jendela. Ini menggunakan nomor perangkat LAN yang sama dengan jalan pintas koneksi; perangkat Bluetooth dikeluarkan dari penjumlahan."
- },
- "Main PC: open the matching remote window or bring an existing window forward. Pressing it again does not close the window. It uses the same device numbers as connection shortcuts; Bluetooth devices are excluded from numbering.": {
-  "pt-BR": "PC principal: abra a janela remota correspondente ou traga uma janela existente para a frente. Pressioná- la novamente não fecha a janela. Ela usa os mesmos números de dispositivo que os atalhos de conexão; os dispositivos Bluetooth são excluídos da numeração.",
-  "de": "Haupt-PC: Öffnen Sie das passende Fernfenster oder bringen Sie ein vorhandenes Fenster nach vorne. Drücken Sie es erneut, schließt das Fenster nicht. Es verwendet die gleichen Gerätenummern wie Verbindungskombinationen; Bluetooth-Geräte sind von der Nummerierung ausgeschlossen.",
-  "zh-TW": "主 PC: 開啟相匹配的遠端視窗或將已存在的視窗帶往前。 再按一次就不會關閉視窗。 它會使用與連線捷徑相同的裝置號碼; 藍芽裝置被排除於編號之外 。",
-  "fr": "PC principal : ouvrez la fenêtre distante correspondante ou faites avancer une fenêtre existante. L'appuyer sur elle ne ferme pas la fenêtre. Elle utilise les mêmes numéros de périphérique que les raccourcis de connexion ; les périphériques Bluetooth sont exclus de la numérotation.",
-  "id": "PC utama: membuka jendela jarak jauh yang cocok atau membawa jendela yang ada ke depan. Menekan lagi tidak menutup jendela. Ini menggunakan nomor perangkat yang sama dengan jalan pintas koneksi; perangkat Bluetooth tidak termasuk dalam angka."
+ "On the main PC, use the same device numbers to open a remote window or bring it to the front. Pressing the shortcut again does not close it. Bluetooth connections do not support remote screens.": {
+  "pt-BR": "No PC principal, use a mesma numeração dos atalhos de conexão para abrir a janela remota ou trazê-la para a frente. Pressionar o atalho novamente não fecha a janela. A tela remota não está disponível via Bluetooth.",
+  "de": "Verwenden Sie auf dem Haupt-PC dieselben Gerätenummern wie bei den Verbindungskürzeln, um ein Remotefenster zu öffnen oder in den Vordergrund zu holen. Erneutes Drücken schließt das Fenster nicht. Über Bluetooth ist die Bildschirmübertragung nicht verfügbar.",
+  "zh-TW": "在主電腦上，使用與連線快速鍵相同的裝置編號開啟遠端視窗，或將已開啟的視窗移到最前方。再次按下不會關閉視窗。藍牙連線不支援遠端畫面。",
+  "fr": "Sur le PC principal, utilisez les mêmes numéros d’appareil que pour les raccourcis de connexion afin d’ouvrir une fenêtre distante ou de la ramener au premier plan. Une nouvelle pression ne ferme pas la fenêtre. L’écran distant n’est pas disponible en Bluetooth.",
+  "id": "Di PC utama, gunakan nomor perangkat yang sama dengan pintasan koneksi untuk membuka jendela jarak jauh atau menampilkannya di depan. Menekan pintasan lagi tidak akan menutup jendela. Layar jarak jauh tidak tersedia melalui Bluetooth."
  },
  "Main menu": {
   "pt-BR": "Menu principal",
@@ -6201,12 +6187,12 @@
   "fr": "Sur le PC principal, ouvrir",
   "id": "On the main PC, open"
  },
- "On the main PC, open Device Management and look for Edit list order when at least two eligible registered devices are listed. Supported numbered shortcuts follow the list order; screen layout stays the same. Bluetooth devices are excluded.": {
-  "pt-BR": "No PC principal, abra o Gerenciamento de Dispositivos e procure por Editar a ordem da lista quando pelo menos dois dispositivos registrados elegíveis estiverem listados. Os atalhos numerados suportados seguem a ordem da lista; o layout da tela permanece o mesmo. Os dispositivos Bluetooth estão excluídos.",
-  "de": "Öffnen Sie auf dem Haupt-PC die Geräteverwaltung und suchen Sie nach der Reihenfolge der Bearbeitungslisten, wenn mindestens zwei zugelassene Geräte aufgeführt sind. Unterstützte nummerierte Verknüpfungen folgen der Listenreihenfolge; Bildschirmlayout bleibt gleich. Bluetooth-Geräte sind ausgeschlossen.",
-  "zh-TW": "在主 PC 上, 當列出至少兩個符合資格的已登記裝置時, 開啟裝置管理並尋找編輯清單的順序 。 支援的編號捷徑遵循清單的順序; 螢幕布局保持相同 。 藍芽裝置被排除 。",
-  "fr": "Sur le PC principal, ouvrez la gestion des périphériques et recherchez l'ordre de liste d'édition lorsque au moins deux périphériques enregistrés admissibles sont listés. Les raccourcis numérotés pris en charge suivent l'ordre de liste; la disposition de l'écran reste la même. Les périphériques Bluetooth sont exclus.",
-  "id": "Pada PC utama, buka Manajemen Perangkat dan cari urutan daftar Sunting ketika setidaknya dua perangkat yang terdaftar. Jalan pintas yang didukung untuk mengikuti urutan daftar; tata letak layar tetap sama. Perangkat Bluetooth dikecualikan."
+ "On the main PC, open Device management → Edit list order. At least two registered devices must be visible. Registered Bluetooth devices count too. Reordering changes the numbered shortcuts without changing the screen layout.": {
+  "pt-BR": "No PC principal, abra Gerenciamento de dispositivos → Editar ordem da lista. Pelo menos dois dispositivos cadastrados precisam estar visíveis. Os dispositivos Bluetooth cadastrados também contam. Alterar a ordem muda os atalhos numéricos e mantém a disposição das telas.",
+  "de": "Wählen Sie auf dem Haupt-PC Geräteverwaltung → Listenreihenfolge bearbeiten. Mindestens zwei registrierte Geräte müssen sichtbar sein. Registrierte Bluetooth-Geräte zählen mit. Wenn Sie die Reihenfolge ändern, ändern sich die Nummern der Tastenkürzel. Die Bildschirmanordnung bleibt gleich.",
+  "zh-TW": "在主電腦上選擇「裝置管理 → 編輯清單順序」。清單上必須顯示至少兩台已登錄的裝置，已登錄的藍牙裝置也算在內。調整順序會變更數字快速鍵的編號，但不會影響螢幕配置。",
+  "fr": "Sur le PC principal, ouvrez Gestion des appareils → Modifier l’ordre de la liste. Au moins deux appareils enregistrés doivent être visibles. Les appareils Bluetooth enregistrés comptent aussi. La modification de l’ordre change les numéros des raccourcis sans modifier la disposition des écrans.",
+  "id": "Di PC utama, buka Manajemen perangkat → Edit urutan daftar. Setidaknya dua perangkat terdaftar harus terlihat. Perangkat Bluetooth yang terdaftar juga dihitung. Mengubah urutan akan mengubah nomor pintasan tanpa mengubah tata letak layar."
  },
  "On the receiving PC, open OneMouse and go to": {
   "pt-BR": "No PC receptor, abra OneMouse e vá para",
@@ -10450,13 +10436,6 @@
   "fr": "Avec OneMouse, déplacez le curseur au-delà du bord de votre écran Windows pour contrôler un téléphone ou une tablette Android, un autre PC Windows ou un Mac sur son propre écran. Mac nécessite Apple silicium et macOS 13 ou plus tard.",
   "id": "With OneMouse, move the cursor past the edge of your Windows screen to control an Android phone or tablet, another Windows PC, or a Mac on its own display. Mac necds Apple silicon and maCO 13 or later."
  },
- "With at least two LAN devices on the main PC, choose": {
-  "pt-BR": "Com pelo menos dois dispositivos LAN no PC principal, escolha",
-  "de": "Mit mindestens zwei LAN-Geräten auf dem Haupt-PC, wählen Sie",
-  "zh-TW": "主 PC 上至少有兩個區域網裝置, 請選擇",
-  "fr": "Avec au moins deux périphériques LAN sur le PC principal, choisissez",
-  "id": "Dengan setidaknya dua perangkat LAN pada PC utama, pilih"
- },
  "With direct control, you look at the device’s own screen. With mirroring, you control it in a window on your computer.": {
   "pt-BR": "Com controle direto, você olha para a tela do próprio dispositivo. Com espelhamento, você controla em uma janela em seu computador.",
   "de": "Mit direkter Kontrolle schaut man auf den Bildschirm des Geräts. Mit Spiegelung steuert man es in einem Fenster auf dem Computer.",
@@ -11234,12 +11213,12 @@
   "fr": "sur le bord correspondant. Le passage ne peut couvrir qu'une partie du bord.",
   "id": "di tepi korespondensi. Bagian ini mungkin mencakup hanya bagian dari tepi itu."
  },
- "on the main PC. The numbers change to match that order for devices that support numbered shortcuts.": {
-  "pt-BR": "no PC principal. Os números mudam para corresponder a essa ordem de dispositivos que suportam atalhos numerados.",
-  "de": "auf dem Haupt-PC: Die Nummern ändern sich entsprechend der Reihenfolge für Geräte, die nummerierte Verknüpfungen unterstützen.",
-  "zh-TW": "。數字會變更,以符合支援數字捷徑的裝置的順序。",
-  "fr": "sur le PC principal. Les nombres changent pour correspondre à cet ordre pour les appareils qui prennent en charge les raccourcis numérotés.",
-  "id": "pada PC utama. Nomor-nomor berubah untuk mencocokkan urutan untuk perangkat yang mendukung jalan pintas nomor."
+ ". Registered Bluetooth devices count too. Numbered shortcuts follow the list order.": {
+  "pt-BR": ". Os dispositivos Bluetooth cadastrados também entram na lista. Os atalhos numéricos seguem essa ordem.",
+  "de": ". Auch registrierte Bluetooth-Geräte zählen mit. Die Nummern der Tastenkürzel richten sich nach der Reihenfolge in der Liste.",
+  "zh-TW": "。已登錄的藍牙裝置也算在內。數字快速鍵會依清單順序重新編號。",
+  "fr": ". Les appareils Bluetooth enregistrés comptent aussi. Les numéros des raccourcis suivent l’ordre de la liste.",
+  "id": ". Perangkat Bluetooth yang terdaftar juga dihitung. Nomor pintasan mengikuti urutan daftar."
  },
  "on the mobile app's home screen and check that it is paired and connected. Send files from the transfer tab or Android's share menu, and send text through OneMouse to PC in the selection menu.": {
   "pt-BR": "na tela inicial do aplicativo móvel e verifique se ele está emparelhado e conectado. Envie arquivos da guia de transferência ou menu de compartilhamento do Android, e envie texto através do OneMouse para PC no menu de seleção.",

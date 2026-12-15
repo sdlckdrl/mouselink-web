@@ -1,6 +1,6 @@
 # OneMouse license notices and source references
 
-Last checked on 2026-12-14.
+Last checked on 2026-12-15.
 
 This directory contains publisher license and copyright notices, source
 references and versioned downloads. Combined files add headings to identify
@@ -8,15 +8,19 @@ the origin of each notice. The underlying publisher texts are preserved.
 
 ## Which files apply to my app?
 
-- Windows Web Setup 1.7.5 and the 1.8.0.0 and 1.8.1.0 MSIX builds use Electron
-  45.2.3 and CPython 3.11.9. All three packages include ViGEmClient. Only
-  the Web Setup includes the ViGEmBus and MttVDD driver installers and
-  the associated Microsoft sample notice. The older Web Setup 1.7.1
-  includes ViGEmClient and ViGEmBus.
-- The Android 1.2.58 (94) inventory covers the resolved release runtime
-  dependencies for Google Play (72) and Galaxy Store (56). The component
-  list identifies the channel for each artifact. The module versions and
-  channels match 1.2.57 (93) and 1.2.43 (79). Both inventories remain available.
+- Windows Web Setup and local Portable 1.8.2 and MSIX 1.8.2.0 use Electron
+  45.2.3 and CPython 3.11.9. They include ViGEmClient and, for optional
+  Bluetooth HID mouse input, PyWinRT 3.2.1 (MIT) and typing_extensions
+  4.16.0 (PSF-2.0). Only Web Setup includes the ViGEmBus and MttVDD
+  driver installers and the associated Microsoft sample notice.
+  Web Setup 1.7.5 and MSIX 1.8.0.0 and 1.8.1.0 use the same Electron,
+  CPython and ViGEmClient versions. Web Setup 1.7.1 includes ViGEmClient
+  and ViGEmBus.
+- The Android 1.2.59 (95) inventory covers the resolved release runtime
+  dependencies for Google Play (72) and Galaxy Store (56). Module versions
+  and channels match 1.2.58 (94), 1.2.57 (93) and 1.2.43 (79). The earlier
+  inventories remain available. Android uses system APIs for Bluetooth.
+  Releases 1.2.59 and 1.2.58 share Android-1.2.58-THIRD-PARTY-NOTICES.txt.
   Shrinking can remove unused code from a packaged application.
 - The macOS 1.6.10 source at f7bf49d4c0b27eb048dcfca10194132a0758c184
   pins WebRTC 152.0.0 and Swift Sodium 0.11.0, as did 1.6.0 at
@@ -26,12 +30,19 @@ the origin of each notice. The underlying publisher texts are preserved.
 ## Downloads
 
 The notice ZIP contains license, NOTICE and provenance texts. Download
-the Android runtime inventories, LazySodium sources and Windows object
-code separately. The index in license-assets.json records file sizes,
-SHA-256 digests, source URLs and the scope of each file.
+the Android runtime inventories, LazySodium sources and object code for
+earlier Windows versions separately. The index in license-assets.json
+records file sizes, SHA-256 digests, source URLs and the scope of each file.
 
-For zeroconf 0.151.3, select the pc-VERSION directory that matches your
-Windows build. Kits are available for 1.6.2, 1.6.4, 1.6.5, 1.6.8, 1.6.9,
+Web Setup and local Portable 1.8.2 and MSIX 1.8.2.0 each include a complete
+offline kit for zeroconf 0.151.3. In the app's resources/licenses/pc-1.8.2/
+folder, open README.en.md or README.ko.md. For Portable, copy the folder
+while the app is running. Use the source, license texts, original backend
+object code and recombination tool supplied with your own build. The MSIX
+backend was verified before Store signing.
+
+For earlier Windows builds, select the matching pc-VERSION directory.
+Kits are available for 1.6.2, 1.6.4, 1.6.5, 1.6.8, 1.6.9,
 1.7.0, 1.7.1, 1.7.2, 1.7.5, 1.8.0 and 1.8.1. Read README.html and compare the
 SHA-256 of resources/backend/MouseLinkBackend.exe with object-manifest.json.
 Download the kit ZIP and both object-code parts from that same directory.

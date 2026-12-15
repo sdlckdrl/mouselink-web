@@ -1,3 +1,4 @@
+import json
 import re
 import unittest
 from pathlib import Path
@@ -25,6 +26,23 @@ class Neat(HTMLParser):
     def handle_startendtag(self,tag,attrs): self.handle_starttag(tag,attrs)
 
 class FullLocaleTests(unittest.TestCase):
+    def test_windows_downloads_and_hid_guide_match_all_locales(self):
+        version = json.loads((ROOT / "latest.json").read_bytes())["pc"]["version"]
+        setup = (f"https://github.com/sdlckdrl/mouselink-web/releases/download/v{version}/"
+                 f"OneMouse-Setup-{version}-x64.exe")
+        self.assertIn(setup, (ROOT / "js/downloads.js").read_text(encoding="utf8"))
+        for lang in LANGS:
+            with self.subTest(lang=lang):
+                pages = {route: Page(generator.source(lang, route)) for route in ("index", "download")}
+                for page in pages.values():
+                    self.assertEqual([setup], [a["href"] for a in page.tags["a"]
+                                               if "data-latest-windows-download" in a])
+                    self.assertIn(f"/js/downloads.js?v={version}",
+                                  [s.get("src") for s in page.tags["script"]])
+                self.assertIn(addr(lang, "guide") + "#bluetooth-hid",
+                              [a.get("href") for a in pages["download"].tags["a"]])
+                self.assertIn("bluetooth-hid", ids(generator.source(lang, "guide")))
+
     def test_all_pages_keep_english_structure_and_local_links(self):
         for page in ROUTES:
             english=resolve(addr('en',page)).read_text(encoding='utf8')

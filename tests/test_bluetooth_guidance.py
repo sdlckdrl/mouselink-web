@@ -38,7 +38,7 @@ class BluetoothGuidanceTest(unittest.TestCase):
                 self.assertIn("Windows", connection)
                 self.assertIn("OneMouse", connection)
 
-    def test_hid_setup_is_separate_collapsed_and_for_test_builds_only(self):
+    def test_hid_setup_is_optional_and_lists_the_first_supported_versions(self):
         for language, prefix in LANGS.items():
             with self.subTest(language=language):
                 steps = []
@@ -47,6 +47,7 @@ class BluetoothGuidanceTest(unittest.TestCase):
                     panels = [n for n in guide.root.walk() if "bt-hid-setup" in n.attrs.get("class", "").split()]
                     self.assertEqual(len(panels), 1, page)
                     panel = panels[0]
+                    self.assertIs(panel, guide.by_id("bluetooth-hid"))
                     self.assertEqual(panel.tag, "details")
                     self.assertNotIn("open", panel.attrs)
                     self.assertNotIn(panel, guide.by_id("connect-bluetooth").walk())
@@ -54,7 +55,10 @@ class BluetoothGuidanceTest(unittest.TestCase):
                     self.assertEqual(len(summaries), 1)
                     for label in ("HID", "Windows", "Android"):
                         self.assertIn(label, summaries[0])
-                    self.assertIn("OneMouse Test", panel.text())
+                    self.assertRegex(summaries[0].casefold(), r"beta|bêta|베타|ベータ|测试功能")
+                    self.assertNotIn("OneMouse Test", panel.text())
+                    for label in ("Microsoft Store", "1.8.2", "1.2.59"):
+                        self.assertIn(label, panel.text())
                     steps.append([n.text() for n in panel.walk() if n.tag == "li"])
                 guide_steps, reference_steps = steps
                 self.assertEqual(guide_steps, reference_steps)
@@ -65,6 +69,15 @@ class BluetoothGuidanceTest(unittest.TestCase):
                 self.assertIn(INPUT_DEVICE_LABELS[language].casefold(), enable_input.casefold())
                 self.assertIn("OneMouse", select_mode)
                 self.assertIn("HID", select_mode)
+
+    def test_hid_deep_link_opens_both_disclosures(self):
+        for language, prefix in LANGS.items():
+            with self.subTest(language=language):
+                html = (ROOT / prefix / "guide.html").read_text(encoding="utf-8")
+                handler = html.split("function applyHash()", 1)[1].split("return showDevice(id);", 1)[0]
+                self.assertIn("'bluetooth-hid'].includes(id)", handler)
+                self.assertIn("document.getElementById('alternatives').open = true;", handler)
+                self.assertIn("if (id === 'bluetooth-hid') document.getElementById(id).open = true;", handler)
 
     def test_home_and_help_link_to_localized_bluetooth_setup(self):
         for language, prefix in LANGS.items():

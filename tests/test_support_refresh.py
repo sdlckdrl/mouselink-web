@@ -139,7 +139,7 @@ class SupportRefreshTest(unittest.TestCase):
                     self.assertTrue(any(node.attrs.get("href") == target for node in item.walk()))
                     Document(ROOT / locale / f"{page_name}.html").by_id(anchor)
 
-    def test_order_instructions_keep_registered_devices_and_bluetooth_exclusion(self):
+    def test_order_instructions_include_registered_bluetooth_devices(self):
         terms = {
             "": (("등록",), ("두 대 이상",), ("목록 순서 편집",), ("번호 단축키",)),
             "en": (("registered",), ("at least two",), ("Edit list order",), ("numbered shortcuts",)),
@@ -154,6 +154,9 @@ class SupportRefreshTest(unittest.TestCase):
                 for node in (guide, faq):
                     content = node.text().casefold()
                     self.assertTrue(any(label.casefold() in content for label in ("Bluetooth", "蓝牙")))
+                    for stale in ("제외", "non-bluetooth", "excluded", "quedan fuera", "no sean bluetooth",
+                                  "対象外", "以外", "不参与排序", "非 bluetooth"):
+                        self.assertNotIn(stale, content)
                     self.assertNotIn("lan", content)
                     for alternatives in terms[locale]:
                         self.assertTrue(any(term.casefold() in content for term in alternatives), alternatives)

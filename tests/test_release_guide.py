@@ -3,6 +3,7 @@ import re
 import unittest
 
 from test_mouse_gesture_help import Document, LOCALES, ROOT
+from test_web_locales import LANGS
 
 
 VERSION_PATTERN = re.compile(r"(?<![\d.])\d+\.\d+\.\d+(?!\d|\.\d)")
@@ -14,11 +15,16 @@ PENDING_TERMS = {
     "zh": ("计划", "尚未包含"),
 }
 NUMBERING_TERMS = {
-    "": ("메인 PC", "같은", "기기 번호", "Bluetooth", "제외"),
-    "en": ("main PC", "same", "device numbers", "Bluetooth", "excluded"),
-    "es": ("PC principal", "comparten", "números", "Bluetooth", "fuera"),
-    "ja": ("メインPC", "同じ", "番号", "Bluetooth", "除外"),
-    "zh": ("主电脑", "相同", "编号", "Bluetooth", "不参与"),
+    "ko": ("메인 PC", "같은", "기기 번호", "Bluetooth 연결에서는 원격 화면을 사용할 수 없"),
+    "en": ("main PC", "same", "device numbers", "Bluetooth connections do not support remote screens"),
+    "es": ("PC principal", "comparten", "números", "no está disponible por Bluetooth"),
+    "ja": ("メインPC", "同じ", "番号", "Bluetooth 接続ではリモート画面を利用できません"),
+    "zh": ("主电脑", "相同", "编号", "Bluetooth 连接不支持远程屏幕"),
+    "pt-BR": ("PC principal", "mesma numeração", "não está disponível via Bluetooth"),
+    "de": ("Haupt-PC", "dieselben Gerätenummern", "Über Bluetooth ist die Bildschirmübertragung nicht verfügbar"),
+    "zh-TW": ("主電腦", "相同", "裝置編號", "藍牙連線不支援遠端畫面"),
+    "fr": ("PC principal", "mêmes numéros", "n’est pas disponible en Bluetooth"),
+    "id": ("PC utama", "nomor perangkat yang sama", "tidak tersedia melalui Bluetooth"),
 }
 
 
@@ -63,15 +69,18 @@ class ReleaseGuideTest(unittest.TestCase):
                     self.assertNotIn(term.casefold(), content.casefold())
 
     def test_remote_window_shortcut_retains_role_and_numbering_conditions(self):
-        for locale in LOCALES:
-            with self.subTest(locale=locale or "ko"):
-                row = Document(ROOT / locale / "guide.html").by_id("shortcuts-next-release")
-                cells = [node for node in row.children if node.tag == "td"]
-                self.assertEqual(2, len(cells))
-                content = cells[1].text()
-                self.assertNotIn("LAN", content)
-                for term in NUMBERING_TERMS[locale]:
-                    self.assertIn(term.casefold(), content.casefold())
+        for language, prefix in LANGS.items():
+            for page in ("guide.html", "guide-reference.html"):
+                with self.subTest(language=language, page=page):
+                    row = Document(ROOT / prefix / page).by_id("shortcuts-next-release")
+                    cells = [node for node in row.children if node.tag == "td"]
+                    self.assertEqual(2, len(cells))
+                    content = cells[1].text()
+                    self.assertNotIn("LAN", content)
+                    for term in NUMBERING_TERMS[language]:
+                        self.assertIn(term.casefold(), content.casefold())
+                    connect = next(node for node in row.parent.children if node.tag == "tr")
+                    self.assertRegex(connect.text(), "Bluetooth|蓝牙|藍牙")
 
 
 if __name__ == "__main__":

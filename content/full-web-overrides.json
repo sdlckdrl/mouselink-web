@@ -918,19 +918,19 @@
   "fr": "La connexion Bluetooth ne permet pas d’afficher l’écran distant.",
   "id": "Layar jarak jauh tidak dapat ditampilkan melalui Bluetooth."
  },
- "Bluetooth mouse (HID) · Windows → Android test builds only": {
-  "pt-BR": "Mouse Bluetooth (HID) · Apenas nas versões de teste do Windows para o Android",
-  "de": "Bluetooth-Maus (HID) · Nur in den Testversionen für Windows → Android",
-  "zh-TW": "藍牙滑鼠 (HID) · 僅限 Windows → Android 專用測試版",
-  "fr": "Souris Bluetooth (HID) · Versions de test uniquement, de Windows vers Android",
-  "id": "Mouse Bluetooth (HID) · Khusus versi uji coba Windows → Android"
+ "Bluetooth mouse (HID, beta) · Windows → Android": {
+  "pt-BR": "Mouse Bluetooth (HID, beta) · Windows → Android",
+  "de": "Bluetooth-Maus (HID, Beta) · Windows → Android",
+  "zh-TW": "藍牙滑鼠（HID，Beta）· Windows → Android",
+  "fr": "Souris Bluetooth (HID, bêta) · Windows → Android",
+  "id": "Mouse Bluetooth (HID, beta) · Windows → Android"
  },
- "This option requires the Windows HID test build and OneMouse Test for Android. Android handles input just as it would from a physical Bluetooth mouse. Clicks and drags depend on the app, and some devices may not support HID.": {
-  "pt-BR": "É preciso usar a versão de teste HID para Windows e o OneMouse Test para Android. O Android processa os comandos como os de um mouse Bluetooth físico. O comportamento dos cliques e do arrasto varia conforme o app. Alguns aparelhos podem não ser compatíveis com HID.",
-  "de": "Sie benötigen die HID-Testversion für Windows und OneMouse Test für Android. Android verarbeitet die Eingaben wie bei einer echten Bluetooth-Maus. Wie sich Klicken und Ziehen auswirken, hängt von der App ab. Manche Geräte unterstützen HID nicht.",
-  "zh-TW": "這項功能需要 Windows HID 測試版和 Android 版 OneMouse Test。Android 會以與實體藍牙滑鼠相同的方式處理輸入。點按和拖曳的效果依應用程式而異，部分裝置可能不支援 HID。",
-  "fr": "Il vous faut la version de test HID pour Windows et OneMouse Test pour Android. Android traite les commandes comme celles d’une souris Bluetooth physique. Le comportement des clics et du glisser-déposer varie selon l’application. Certains appareils ne sont pas compatibles avec le mode HID.",
-  "id": "Anda memerlukan versi uji HID untuk Windows dan OneMouse Test untuk Android. Android memproses input layaknya mouse Bluetooth fisik. Cara kerja klik dan seret bergantung pada aplikasi. Sebagian perangkat mungkin tidak mendukung HID."
+ "For this optional mode, update OneMouse to version 1.8.2 or later on Windows (Microsoft Store or website installer) and 1.2.59 or later on Android. Android handles input as it would from a physical Bluetooth mouse. Clicks and drags can vary by app. Some devices do not support HID.": {
+  "pt-BR": "Para usar este modo opcional, atualize o OneMouse para a versão 1.8.2 ou posterior no Windows (Microsoft Store ou instalador do site) e 1.2.59 ou posterior no Android. O Android processa os comandos como se você usasse um mouse Bluetooth físico. Os cliques e o arrasto podem variar conforme o app. Alguns dispositivos não são compatíveis com HID.",
+  "de": "Für diesen optionalen Modus benötigen Sie OneMouse ab Version 1.8.2 unter Windows (Microsoft Store oder Installationsprogramm von der Website) und ab Version 1.2.59 unter Android. Android verarbeitet die Eingaben wie bei einer echten Bluetooth-Maus. Wie sich Klicken und Ziehen auswirken, hängt von der App ab. Manche Geräte unterstützen HID nicht.",
+  "zh-TW": "如要使用此模式，請將 Windows 版 OneMouse（Microsoft Store 版或官網安裝版）更新至 1.8.2 以上，並將 Android 版更新至 1.2.59 以上。Android 會以與實體藍牙滑鼠相同的方式處理輸入。點按和拖曳的效果依應用程式而異。部分裝置不支援 HID。",
+  "fr": "Pour utiliser ce mode facultatif, mettez à jour OneMouse sur Windows (version 1.8.2 ou ultérieure, via le Microsoft Store ou le programme d’installation du site) et sur Android (version 1.2.59 ou ultérieure). Android traite les commandes comme celles d’une souris Bluetooth physique. Les clics et les glissements peuvent varier selon l’application. Certains appareils ne prennent pas en charge le mode HID.",
+  "id": "Untuk menggunakan mode opsional ini, perbarui OneMouse ke versi 1.8.2 atau yang lebih baru di Windows (melalui Microsoft Store atau penginstal dari situs web) dan versi 1.2.59 atau yang lebih baru di Android. Android memproses input seperti saat Anda menggunakan mouse Bluetooth fisik. Fungsi klik dan seret dapat berbeda di setiap aplikasi. Beberapa perangkat tidak mendukung HID."
  },
  "For first-time setup only, open the Bluetooth section on the PC and select HID setup → Make PC discoverable for 2 min. Select the PC in your phone’s Bluetooth settings and confirm that the codes match on both devices.": {
   "pt-BR": "Só na primeira configuração, na seção Bluetooth do PC, selecione Configuração de HID → Deixar o PC visível por 2 min. Escolha o PC nas configurações de Bluetooth do celular e confirme o pareamento se os códigos forem iguais nos dois dispositivos.",
@@ -974,12 +974,12 @@
   "fr": "Actualisez la liste Bluetooth sur le PC. Si le téléphone a déjà été ajouté, activez sa connexion Bluetooth dans la liste des appareils enregistrés. Pour contrôler le téléphone depuis le PC, laissez l’option Recevoir les entrées Bluetooth sur ce PC désactivée.",
   "id": "Segarkan daftar Bluetooth di PC. Jika ponsel sudah ditambahkan, aktifkan koneksi Bluetooth di daftar perangkat terdaftar. Saat mengontrol ponsel dari PC, biarkan opsi Terima input Bluetooth di PC ini tetap nonaktif."
  },
- "Bluetooth setup and optional HID setup for test builds": {
-  "pt-BR": "Conexão por Bluetooth e configuração de HID nas versões de teste",
-  "de": "Bluetooth verbinden und HID in den Testversionen einrichten",
-  "zh-TW": "藍牙連線步驟與專用測試版 HID 設定",
-  "fr": "Connexion Bluetooth et configuration du mode HID dans les versions de test",
-  "id": "Cara menghubungkan Bluetooth dan menyiapkan HID di versi uji"
+ "Bluetooth pairing and optional HID mouse setup (beta)": {
+  "pt-BR": "Pareamento Bluetooth e configuração opcional do mouse HID (beta)",
+  "de": "Bluetooth-Kopplung und optionale Einrichtung der HID-Maus (Beta)",
+  "zh-TW": "藍牙配對與選用的 HID 滑鼠設定（Beta）",
+  "fr": "Association Bluetooth et configuration facultative de la souris HID (bêta)",
+  "id": "Penyandingan Bluetooth dan pengaturan mouse HID opsional (beta)"
  },
  "Supported device combinations": {
   "pt-BR": "Combinações de dispositivos compatíveis",
@@ -1344,5 +1344,33 @@
   "zh-TW": "文件視窗已移到平板。",
   "fr": "La fenêtre du document a été déplacée vers la tablette.",
   "id": "Jendela dokumen dipindahkan ke tablet."
+ },
+ "Set up a Bluetooth mouse (HID beta)": {
+  "pt-BR": "Configurar o mouse Bluetooth (HID em versão beta)",
+  "de": "Bluetooth-Maus einrichten (HID-Beta)",
+  "zh-TW": "設定藍牙滑鼠（HID 測試版）",
+  "fr": "Configurer la souris Bluetooth (HID en version bêta)",
+  "id": "Menyiapkan mouse Bluetooth (HID beta)"
+ },
+ "With HID mode (beta), supported Android devices recognize your PC mouse as a Bluetooth mouse. You can now set remote control permissions for each device. The remote toolbar takes up less space.": {
+  "pt-BR": "Com o modo HID (beta), dispositivos Android compatíveis reconhecem o mouse do PC como um mouse Bluetooth. Agora você pode definir as permissões de controle remoto para cada dispositivo. A barra de ferramentas do controle remoto ocupa menos espaço.",
+  "de": "Im HID-Modus (Beta) erkennen unterstützte Android-Geräte die PC-Maus als Bluetooth-Maus. Sie können die Berechtigungen für die Fernsteuerung jetzt für jedes Gerät einzeln festlegen. Die Symbolleiste für die Fernsteuerung ist kompakter.",
+  "zh-TW": "新增 HID 模式（測試版）。支援此功能的 Android 裝置可以將電腦滑鼠辨識為藍牙滑鼠。現在可以為每台裝置分別設定遠端控制權限，遠端控制工具列也更精簡了。",
+  "fr": "En mode HID (bêta), les appareils Android compatibles reconnaissent la souris du PC comme une souris Bluetooth. Vous pouvez désormais définir les autorisations de contrôle à distance pour chaque appareil. La barre d’outils de contrôle à distance est plus compacte.",
+  "id": "Dengan mode HID (beta), perangkat Android yang kompatibel mengenali mouse PC sebagai mouse Bluetooth. Kini Anda dapat mengatur izin kendali jarak jauh untuk tiap perangkat. Bilah alat kendali jarak jauh juga lebih ringkas."
+ },
+ "Windows 1.8.2": {
+  "pt-BR": "Windows 1.8.2",
+  "de": "Windows 1.8.2",
+  "zh-TW": "Windows 1.8.2",
+  "fr": "Windows 1.8.2",
+  "id": "Windows 1.8.2"
+ },
+ "· Requires OneMouse 1.8.2 or later on Windows and 1.2.59 or later on Android.": {
+  "pt-BR": "· Requer o OneMouse 1.8.2 ou posterior no Windows e 1.2.59 ou posterior no Android.",
+  "de": "· Erforderlich sind OneMouse ab Version 1.8.2 für Windows und ab Version 1.2.59 für Android.",
+  "zh-TW": "· 需要 Windows 版 OneMouse 1.8.2 以上版本和 Android 版 1.2.59 以上版本。",
+  "fr": "· Nécessite OneMouse 1.8.2 ou version ultérieure sous Windows et 1.2.59 ou version ultérieure sous Android.",
+  "id": "· Memerlukan OneMouse versi 1.8.2 atau lebih baru di Windows dan versi 1.2.59 atau lebih baru di Android."
  }
 }

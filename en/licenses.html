@@ -71,7 +71,7 @@ html:lang(ko) body{word-break:keep-all}
       <p class="ey">Open Source</p>
       <h1 class="page">Open Source Licenses</h1>
       <p class="lead">Licenses and copyright notices for open source components included in OneMouse. Original license texts, NOTICE files, and corresponding source are available below.</p>
-      <p class="policy-date">Last updated December 14, 2026</p>
+      <p class="policy-date">Last updated December 15, 2026</p>
     </section>
 
     <section>
@@ -79,8 +79,8 @@ html:lang(ko) body{word-break:keep-all}
         <div class="legal one">
         <article class="lcard">
           <h2>Detailed component inventory</h2>
-          <p>This inventory covers OneMouse for Windows 1.7.5 from the website and the locally built MSIX 1.8.1.0. We have not verified a Microsoft Store–signed package for this build.</p>
-          <p>For Android 1.2.58 (94), the inventory lists the dependencies resolved for the Google Play and Galaxy Store release builds. For macOS 1.6.10, it lists the versions pinned in the source tree. Earlier releases may use different components.</p>
+          <p>This inventory covers OneMouse for Windows 1.8.2 (website installer and local Portable build) and MSIX 1.8.2.0. We checked the MSIX before Microsoft Store signing.</p>
+          <p>For Android 1.2.59 (95), the inventory lists the dependencies resolved for the Google Play and Galaxy Store release builds. For macOS 1.6.10, it lists the versions pinned in the source tree. Earlier releases may use different components.</p>
         </article>
 
         <article class="lcard">
@@ -99,7 +99,8 @@ html:lang(ko) body{word-break:keep-all}
             <li><strong>Firebase Encoders 17.0.0 · Encoders JSON 18.0.0 · Encoders Proto 16.0.0</strong><br />Transitive dependencies of Play-only SDKs<br /><a href="../assets/licenses/APACHE-2.0.txt">Apache License 2.0</a></li>
           </ul>
           <p>Only the Google Play build includes the Google Play SDKs and the Firebase Encoders libraries they use to encode data. OneMouse handles account sign-in through a separate service.</p>
-          <p>Android 1.2.58 · <a href="../assets/licenses/android-1.2.58-runtime-components.json">Detailed component inventory</a> · <a href="../assets/licenses/Android-1.2.58-THIRD-PARTY-NOTICES.txt">Third-party notices</a></p>
+          <p>Android 1.2.59 · <a href="../assets/licenses/android-1.2.59-runtime-components.json">Detailed component inventory</a> · <a href="../assets/licenses/Android-1.2.58-THIRD-PARTY-NOTICES.txt">Third-party notices</a></p>
+          <p>Android 1.2.58 (94) archive · <a href="../assets/licenses/android-1.2.58-runtime-components.json">Detailed component inventory</a> · <a href="../assets/licenses/Android-1.2.58-THIRD-PARTY-NOTICES.txt">Third-party notices</a></p>
           <p>Android 1.2.57 (93) archive · <a href="../assets/licenses/android-1.2.57-runtime-components.json">Detailed component inventory</a> · <a href="../assets/licenses/Android-1.2.57-THIRD-PARTY-NOTICES.txt">Third-party notices</a></p>
           <p>Android 1.2.43 (79) archive · <a href="../assets/licenses/android-1.2.43-runtime-components.json">Detailed component inventory</a> · <a href="../assets/licenses/Android-THIRD-PARTY-NOTICES.txt">Third-party notices</a></p>
         </article>
@@ -113,6 +114,7 @@ html:lang(ko) body{word-break:keep-all}
             <li><strong>OpenSSL 3.0.13 (Python) · OpenSSL 4.0.2 (cryptography)</strong><br />Pairing and encryption<br /><a href="../assets/licenses/openssl-3.0.13-LICENSE.txt">Apache 2.0</a> · <a href="../assets/licenses/openssl-4.0.2-LICENSE.txt">Apache 2.0</a></li>
             <li><strong>zeroconf 0.151.3 · ifaddr 0.2.0</strong><br />Local network discovery and interface address lookup<br /><a href="../assets/licenses/LGPL-2.1.txt">LGPL 2.1-or-later</a> · MIT · <a href="#library-source">Corresponding source</a></li>
             <li><strong>winsdk 1.0.0b10 · pyserial 3.5</strong><br />Windows Bluetooth and serial communication<br />MIT · BSD 3-Clause</li>
+            <li><strong>PyWinRT 3.2.1 · typing_extensions 4.16.0</strong><br />Optional Bluetooth HID mouse support on Windows<br /><a href="../assets/licenses/pywinrt-3.2.1-LICENSE.txt">MIT</a> · <a href="../assets/licenses/typing_extensions-4.16.0-LICENSE.txt">PSF-2.0</a></li>
             <li><strong>cffi 2.0.0</strong><br />Python native library interfaces<br /><a href="../assets/licenses/cffi-2.0.0-LICENSE.txt">MIT-0</a></li>
             <li><strong>ViGEmClient 1.21.231.0</strong><br />Virtual gamepad input<br /><a href="../assets/licenses/ViGEmClient.LICENSE.txt">MIT</a></li>
             <li><strong>ViGEmBus 1.22.0</strong><br />Virtual gamepad driver, included only in the installer from the website<br /><a href="../assets/licenses/ViGEmBus.LICENSE.txt">BSD 3-Clause</a></li>
@@ -134,7 +136,7 @@ html:lang(ko) body{word-break:keep-all}
           <ul>
             <li><a href="../assets/licenses/license-assets.json">Sources, versions, and SHA-256 inventory</a></li>
             <li><a href="../assets/licenses/onemouse-license-notices.zip">Download licenses and notices</a></li>
-            <li><a href="../assets/licenses/Android-1.2.58-THIRD-PARTY-NOTICES.txt">Android 1.2.58 — Third-party notices</a></li>
+            <li><a href="../assets/licenses/Android-1.2.58-THIRD-PARTY-NOTICES.txt">Android 1.2.58 / 1.2.59 — Third-party notices</a></li>
             <li><a href="../assets/licenses/electron-45.2.3-LICENSE.txt">Electron — MIT</a></li>
             <li><a href="../assets/licenses/electron-45.2.3-LICENSES.chromium.html">Chromium / Node.js / FFmpeg — Third-party notices</a></li>
             <li><a href="../assets/licenses/webrtc-android-144.7559.05-LICENSE.txt">WebRTC Android — BSD 3-Clause</a></li>
@@ -153,6 +155,8 @@ html:lang(ko) body{word-break:keep-all}
             <li><a href="../assets/licenses/pynacl-1.6.2-libsodium-LICENSE.txt">PyNaCl bundled libsodium — ISC</a></li>
             <li><a href="../assets/licenses/ifaddr-0.2.0-LICENSE.txt">ifaddr — MIT</a></li>
             <li><a href="../assets/licenses/winsdk-1.0.0b10-LICENSE.txt">winsdk — MIT</a></li>
+            <li><a href="../assets/licenses/pywinrt-3.2.1-LICENSE.txt">PyWinRT — MIT</a></li>
+            <li><a href="../assets/licenses/typing_extensions-4.16.0-LICENSE.txt">typing_extensions — PSF-2.0</a></li>
             <li><a href="../assets/licenses/ViGEmClient.LICENSE.txt">ViGEmClient — MIT</a></li>
             <li><a href="../assets/licenses/ViGEmBus.LICENSE.txt">ViGEmBus — BSD 3-Clause</a></li>
             <li><a href="../assets/licenses/MttVDD.LICENSE.txt">MttVDD — MIT</a></li>
@@ -188,6 +192,7 @@ html:lang(ko) body{word-break:keep-all}
           <p><a href="../assets/licenses/lazysodium-android-5.2.0-source.zip">Corresponding source — LazySodium Android 5.2.0</a></p>
           <p><a href="../assets/licenses/lazysodium-android-5.2.0-sources.jar">LazySodium Android 5.2.0 — published sources JAR</a></p>
           <p>Corresponding source and recombination materials for zeroconf 0.151.3 are available for the Windows releases listed below. The tool retains the distributed application object code and builds a separate executable using modified zeroconf source. It does not overwrite the original app or assume that modules inside the bundled executable can be replaced automatically.</p>
+          <p>Windows 1.8.2 and MSIX 1.8.2.0 include the zeroconf 0.151.3 source, license texts, original backend object code and recombination tool in resources/licenses/pc-1.8.2/. Open README.en.md or README.ko.md in that folder. Use the files from your own build. For Portable, copy the folder while the app is running.</p>
           <p><a href="../assets/licenses/pc-1.8.1/README.html">Windows MSIX 1.8.1.0 recombination instructions and files (local build)</a></p>
           <p><a href="../assets/licenses/pc-1.8.0/README.html">Windows MSIX 1.8.0.0 recombination instructions and files (local build)</a></p>
           <p><a href="../assets/licenses/pc-1.7.5/README.html">Windows 1.7.5 recombination instructions and files</a></p>
