@@ -1148,7 +1148,7 @@
       <div class="tg-scene" data-scene>
         <img class="tg-backdrop" src="${art}" width="1536" height="1024" alt="" decoding="async" data-photo>
         <div class="tg-tablet" data-tablet>
-          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Gestes sur la tablette Android : gauche pour revenir, haut ou bas pour défiler, bas puis droite pour réduire l’application.">
+          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Gestes sur la tablette Android : à gauche pour revenir en arrière, vers le haut ou le bas pour faire défiler, vers le bas puis à droite pour revenir à l’écran d’accueil.">
             <div class="tg-browser" data-browser aria-hidden="true">
               <div class="tg-toolbar"><b>‹　›</b><span data-address>Internet · Carnet de voyage</span><b>⋮</b></div>
               <div class="tg-page-wrap" data-scroll><div class="tg-page" data-page></div></div>
@@ -1173,7 +1173,7 @@
         <button type="button" data-action="back">← Retour</button>
         <button type="button" data-action="up">↑ Haut</button>
         <button type="button" data-action="down">↓ Bas</button>
-        <button type="button" data-action="home">↓→ Réduire l’application</button>
+        <button type="button" data-action="home">↓→ Afficher l’écran d’accueil</button>
         <button type="button" data-reopen hidden>Ouvrir Internet</button>
       </div>
       <p class="tg-status" data-status role="status" aria-atomic="true"></p>`;
@@ -1217,7 +1217,7 @@
         tell(before===scroll.scrollTop?(action==='up'?"En haut de la page.":"En bas de la page."):(action==='up'?"Défilement vers le haut.":"Défilement vers le bas."));
       }else if(action==='home'){
         saved[index]=scroll.scrollTop;onHome=true;setArmed(false);renderMode();
-        tell("Application réduite. Sélectionnez Internet sur la tablette pour la rouvrir.");
+        tell("Vous êtes sur l’écran d’accueil. Touchez Internet sur la tablette pour rouvrir le navigateur.");
         if(focus)internet.focus({preventScroll:true});
       }
     }

@@ -184,7 +184,7 @@
     if(phase==='lose')announce('車にぶつかりました。最終スコアは '+score+' 点です。');
     else if(phase==='paused')announce('ゲームを一時停止しました。');
     else if(phase==='idle')announce('ジョイスティックか方向キーで車を避けます。A で加速、B で減速します。');
-    else if(score!==lastScore)announce('車 '+score+' 台を避けました。');
+    else if(score!==lastScore)announce(`避けた車の数：${score} 台`);
     lastScore=score;
   }
   function setupGame() {

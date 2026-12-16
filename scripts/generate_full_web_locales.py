@@ -127,10 +127,10 @@ def render(lang,page,catalog):
         if t is None: MISSING[(lang,key)]+=1; continue
         margin1=re.match(r'\s*',raw)[0]; margin2=re.search(r'\s*$',raw)[0]
         # Inline tags can separate a word from punctuation that moves in translation.
-        if kind=="text" and lang in FULL_SITE:
-            if t.startswith(('.', ',', ')')): margin1=''
-            elif raw.startswith(('.', ',')) and t[0].isalnum(): margin1=' '
-            if lang=="it" and t.endswith('’'): margin2=''
+        if kind=="text":
+            if t.startswith(('.', ',', ')', '»', '，', '。', '」', '）')): margin1=''
+            elif raw.startswith(('.', ',')) and t[0].isalnum() and lang!='zh-TW': margin1=' '
+            if t.endswith(('«','「','（')) or (lang in ('it','fr') and t.endswith(('’',"'"))): margin2=''
         changes.append((a,b,margin1+escape(t,quote=kind=="attribute")+margin2))
     for a,b,t in sorted(changes,reverse=True): s=s[:a]+t+s[b:]
     slug=LANGS[lang][0]
@@ -194,7 +194,7 @@ def migrate_extra(s,page,lang,catalog):
         s=s.replace('/js/'+stem+'-en.js','/js/'+stem+'-'+slug+'.js')
     shared = "guide-handoff|guide-handoff-workspace|preview-file-demo|preview-cursor-mode"
     s=re.sub(r'(/js/(?:'+shared+r')\.js)(?:\?[^"\']*)?',r'\1?v=locales14',s)
-    s=re.sub(r'(/js/onemouse-(?:demos|race)-'+re.escape(slug)+r'\.js)(?:\?[^"\']*)?',r'\1?v=locales14',s)
+    s=re.sub(r'(/js/onemouse-(?:demos|race)-'+re.escape(slug)+r'\.js)(?:\?[^"\']*)?',r'\1?v=locale-review',s)
     return s
 
 def normalize_markup(page,lang,src,allids):

@@ -1148,7 +1148,7 @@
       <div class="tg-scene" data-scene>
         <img class="tg-backdrop" src="${art}" width="1536" height="1024" alt="" decoding="async" data-photo>
         <div class="tg-tablet" data-tablet>
-          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Жесты для планшета Android: влево — назад, вверх или вниз — прокрутка, вниз и вправо — свернуть приложение.">
+          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Жесты на планшете Android: влево — назад, вверх или вниз — прокрутка, вниз и вправо — переход на главный экран.">
             <div class="tg-browser" data-browser aria-hidden="true">
               <div class="tg-toolbar"><b>‹　›</b><span data-address>Интернет · Дневник путешествия</span><b>⋮</b></div>
               <div class="tg-page-wrap" data-scroll><div class="tg-page" data-page></div></div>
@@ -1173,7 +1173,7 @@
         <button type="button" data-action="back">← Назад</button>
         <button type="button" data-action="up">↑ Вверх</button>
         <button type="button" data-action="down">↓ Вниз</button>
-        <button type="button" data-action="home">↓→ Свернуть приложение</button>
+        <button type="button" data-action="home">↓→ На главный экран</button>
         <button type="button" data-reopen hidden>Открыть приложение «Интернет»</button>
       </div>
       <p class="tg-status" data-status role="status" aria-atomic="true"></p>`;
@@ -1217,7 +1217,7 @@
         tell(before===scroll.scrollTop?(action==='up'?"Начало страницы.":"Конец страницы."):(action==='up'?"Прокручено вверх.":"Прокручено вниз."));
       }else if(action==='home'){
         saved[index]=scroll.scrollTop;onHome=true;setArmed(false);renderMode();
-        tell("Приложение свёрнуто. Чтобы снова его открыть, выберите «Интернет» на планшете.");
+        tell("Открыт главный экран. Нажмите «Интернет» на планшете, чтобы снова открыть браузер.");
         if(focus)internet.focus({preventScroll:true});
       }
     }

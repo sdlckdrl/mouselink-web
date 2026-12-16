@@ -182,10 +182,10 @@
   "id": "Gambar tidak dapat dimuat."
  },
  "Accessibility": {
-  "pt-BR": "Acessibilidade",
+  "pt-BR": "acessibilidade",
   "de": "Bedienungshilfen",
-  "zh-TW": "輔助使用",
-  "fr": "Accessibilité",
+  "zh-TW": "無障礙功能",
+  "fr": "accessibilité",
   "id": "Aksesibilitas"
  },
  "App screen example": {
@@ -239,7 +239,7 @@
  },
  "App capture · earlier version": {
   "pt-BR": "Captura do aplicativo · versão anterior",
-  "de": "App-Aufnahme · ältere Version",
+  "de": "Screenshot aus einer früheren App-Version",
   "zh-TW": "應用程式截圖（舊版）",
   "fr": "Capture de l’application · ancienne version",
   "id": "Tangkapan layar aplikasi · versi sebelumnya"
@@ -283,13 +283,13 @@
   "id": "Android 11 atau yang lebih baru dan izin aksesibilitas"
  },
  "Android OneMouse QR scanning tab": {
-  "id": "Tab pemindai QR OneMouse untuk Android"
+  "id": "Tab pemindaian kode QR di OneMouse untuk Android"
  },
  "Android OneMouse connection settings and Start Bluetooth mode button": {
   "id": "Pengaturan koneksi OneMouse di Android dan tombol Mulai mode Bluetooth"
  },
  "Android OneMouse number code tab": {
-  "id": "Tab kode angka OneMouse untuk Android"
+  "id": "Tab Kode angka di OneMouse untuk Android"
  },
  "Android app and permission limits": {
   "id": "Batasan aplikasi dan izin Android"
@@ -343,7 +343,7 @@
   "id": "Ketentuan Google SDK"
  },
  "Grant notification access on Android and turn on": {
-  "id": "Berikan akses notifikasi di Android lalu aktifkan"
+  "id": "Di Android, izinkan OneMouse mengakses notifikasi, lalu aktifkan"
  },
  "How do I control or stop a scroll gesture on Android?": {
   "id": "Bagaimana cara mengatur atau menghentikan gestur gulir di Android?"
@@ -370,7 +370,7 @@
   "id": "Geser kursor Windows melewati tepi layar untuk melanjutkan pekerjaan di Android, Mac, atau PC lain."
  },
  "On Android Home, check": {
-  "id": "Di Beranda Android, periksa"
+  "id": "Di tab Beranda OneMouse untuk Android, buka"
  },
  "On Android, use an app that supports image pasting. Receiving an image does not automatically paste it or save it to the gallery.": {
   "id": "Di Android, gunakan aplikasi yang mendukung penempelan gambar. Gambar yang diterima tidak otomatis ditempel atau disimpan ke galeri."
@@ -385,7 +385,7 @@
   "id": "Di PC utama, buka"
  },
  "Open Windows from Android": {
-  "id": "Buka Windows dari Android"
+  "id": "Akses Windows dari Android"
  },
  "Open the Android screen on your PC": {
   "id": "Buka layar Android di PC Anda"
@@ -452,20 +452,20 @@
  "Apple Silicon, macOS 13 or later": {
   "pt-BR": "Apple Silicon, macOS 13 ou posterior",
   "de": "Apple Silicon, macOS 13 oder neuer",
-  "zh-TW": "Apple Silicon，macOS 13 以上",
+  "zh-TW": "Apple 晶片，macOS 13 或更新版本",
   "fr": "Apple Silicon, macOS 13 ou version ultérieure",
   "id": "Apple Silicon, macOS 13 atau lebih baru"
  },
  "OneMouse overview video preview": {
   "pt-BR": "Prévia do vídeo de apresentação do OneMouse",
-  "de": "Vorschau des OneMouse-Übersichtsvideos",
+  "de": "Vorschau zum Einführungsvideo für OneMouse",
   "zh-TW": "OneMouse 介紹影片預覽",
   "fr": "Aperçu de la vidéo de présentation de OneMouse",
   "id": "Pratinjau video pengenalan OneMouse"
  },
  "OneMouse to PC": {
-  "pt-BR": "OneMouse para o PC",
-  "de": "OneMouse zum PC",
+  "pt-BR": "OneMouse para PC",
+  "de": "OneMouse an PC",
   "zh-TW": "OneMouse 傳送至電腦",
   "fr": "OneMouse vers le PC",
   "id": "OneMouse ke PC"
@@ -601,7 +601,7 @@
   "de": "Apache 2.0 with LLVM exception",
   "zh-TW": "Apache 2.0 with LLVM exception",
   "fr": "Apache 2.0 with LLVM exception",
-  "id": "Apache 2.0 with LLVM exception"
+  "id": "Apache 2.0 dengan pengecualian LLVM"
  },
  "AndroidX Core 1.18.0 · Activity 1.13.0 · AppCompat 1.8.0 · Browser 1.9.0": {
   "pt-BR": "AndroidX Core 1.18.0 · Activity 1.13.0 · AppCompat 1.8.0 · Browser 1.9.0",
@@ -741,7 +741,7 @@
   "de": "Kotlin standard library 2.2.21 · kotlinx-coroutines 1.9.0",
   "zh-TW": "Kotlin standard library 2.2.21 · kotlinx-coroutines 1.9.0",
   "fr": "Kotlin standard library 2.2.21 · kotlinx-coroutines 1.9.0",
-  "id": "Kotlin standard library 2.2.21 · kotlinx-coroutines 1.9.0"
+  "id": "Pustaka standar Kotlin 2.2.21 · kotlinx-coroutines 1.9.0"
  },
  "Windows 1.6.2.0 recombination instructions and files": {
   "pt-BR": "Windows 1.6.2.0 recombination instructions and files",
@@ -874,7 +874,7 @@
   "de": "Bluetooth ohne WLAN nutzen (Beta)",
   "zh-TW": "不需 Wi-Fi，透過藍牙連線（測試版）",
   "fr": "Connexion Bluetooth sans Wi-Fi (bêta)",
-  "id": "Terhubung lewat Bluetooth tanpa Wi-Fi (beta)"
+  "id": "Hubungkan melalui Bluetooth tanpa Wi-Fi (beta)"
  },
  "Connect via Bluetooth (beta)": {
   "pt-BR": "Conectar por Bluetooth (beta)",
@@ -888,7 +888,7 @@
   "de": "Sie brauchen weder WLAN noch eine Google-Anmeldung oder einen OneMouse-Kopplungscode. Im Standardmodus genügen diese drei Schritte.",
   "zh-TW": "不需要 Wi-Fi、Google 登入或 OneMouse 配對碼。使用預設模式只要三個步驟。",
   "fr": "Pas besoin de Wi-Fi, de connexion à Google ni de code d’association OneMouse. Ces trois étapes suffisent pour le mode par défaut.",
-  "id": "Anda tidak perlu Wi-Fi, login Google, atau kode penyandingan OneMouse. Tiga langkah berikut sudah cukup untuk mode default."
+  "id": "Anda tidak perlu Wi-Fi, akun Google, atau kode penyandingan OneMouse. Cukup ikuti tiga langkah berikut untuk mode bawaan."
  },
  "Turn on Bluetooth on both devices and switch on Bluetooth on the Home tab in OneMouse for Android. On Android 12 or later, allow Nearby devices if prompted. Enable OneMouse in Accessibility settings.": {
   "pt-BR": "Ative o Bluetooth nos dois dispositivos e também na aba Início do OneMouse para Android. No Android 12 ou mais recente, permita o acesso a Dispositivos próximos se o sistema pedir. Ative o OneMouse nas configurações de acessibilidade.",
@@ -905,9 +905,9 @@
   "id": "Sandingkan ponsel dengan PC melalui pengaturan Bluetooth Windows. Cukup lakukan sekali. Lewati langkah ini jika kedua perangkat sudah disandingkan."
  },
  "In OneMouse for Windows, open Device management → Other ways to connect → Bluetooth and select Refresh. Switch on the connection next to your phone’s name, then move the pointer across the screen edge that matches your layout.": {
-  "pt-BR": "No OneMouse para Windows, abra Gerenciamento de dispositivos → Outras formas de conectar → Bluetooth e clique em Atualizar. Ative a conexão ao lado do nome do celular e mova o cursor pela borda da tela que corresponde à posição do aparelho.",
+  "pt-BR": "No OneMouse para Windows, abra Gerenciamento de dispositivos → Outras formas de conectar → Bluetooth e clique em Atualizar. Ative a conexão ao lado do nome do celular e mova o ponteiro até a borda correspondente à posição dele.",
   "de": "Öffnen Sie in OneMouse für Windows „Geräteverwaltung → Weitere Verbindungsoptionen → Bluetooth“ und wählen Sie „Aktualisieren“. Schalten Sie die Verbindung neben dem Namen Ihres Smartphones ein und bewegen Sie den Mauszeiger über den Bildschirmrand, an dem das Smartphone angeordnet ist.",
-  "zh-TW": "在 Windows 版 OneMouse 開啟「裝置管理 → 其他連線方式 → Bluetooth」，點選「重新整理」。開啟手機名稱旁的連線開關，再依照裝置位置將游標移過對應的螢幕邊緣。",
+  "zh-TW": "在 Windows 版 OneMouse 開啟「裝置管理 → 其他連線方式 → 藍牙」，選擇「重新整理」。開啟手機名稱旁的連線開關，再依照裝置配置，將游標移出對應的螢幕邊緣。",
   "fr": "Dans OneMouse pour Windows, ouvrez Gestion des appareils → Autres modes de connexion → Bluetooth, puis cliquez sur Actualiser. Activez la connexion à côté du nom du téléphone et déplacez le pointeur au-delà du bord de l’écran correspondant à la position du téléphone.",
   "id": "Di OneMouse untuk Windows, buka Manajemen perangkat → Cara lain untuk terhubung → Bluetooth, lalu pilih Segarkan. Nyalakan sakelar di samping nama ponsel dan gerakkan kursor melewati tepi layar sesuai posisi ponsel."
  },
@@ -939,12 +939,12 @@
   "fr": "Lors de la première configuration uniquement, dans la rubrique Bluetooth du PC, choisissez Configuration HID → Rendre le PC visible pendant 2 min. Sélectionnez le PC dans les paramètres Bluetooth du téléphone et acceptez l’association si les codes affichés sur les deux appareils sont identiques.",
   "id": "Hanya saat pertama kali menyiapkan HID, buka bagian Bluetooth di PC lalu pilih Panduan koneksi HID → Tampilkan PC selama 2 menit. Pilih PC di setelan Bluetooth ponsel dan setujui penyandingan jika kode di kedua perangkat sama."
  },
- "Open the PC’s settings on your phone and turn on Input device. If you only see calls and audio, check the other entry with the same name.": {
-  "pt-BR": "No celular, abra as configurações ao lado do nome do PC e ative Dispositivo de entrada. Se aparecerem apenas chamadas e áudio, verifique a outra opção com o mesmo nome.",
-  "de": "Öffnen Sie auf dem Smartphone die Einstellungen neben dem PC-Namen und aktivieren Sie „Eingabegerät“. Sehen Sie nur Anrufe und Audio, prüfen Sie den zweiten Eintrag mit demselben Namen.",
-  "zh-TW": "在手機上開啟電腦名稱旁的設定，啟用「輸入裝置」。如果只看到通話和音訊選項，請查看另一個同名項目。",
-  "fr": "Sur le téléphone, ouvrez les réglages à côté du nom du PC et activez Périphérique d’entrée. Si vous ne voyez que les appels et l’audio, vérifiez l’autre entrée du même nom.",
-  "id": "Di ponsel, buka setelan di samping nama PC dan aktifkan Perangkat input. Jika yang muncul hanya panggilan dan audio, periksa entri lain dengan nama yang sama."
+ "In your phone’s Bluetooth settings, open the options for the paired PC and turn on Input device. If you only see calls and audio, check the other entry with the same name.": {
+  "pt-BR": "Nas configurações de Bluetooth do celular, abra as opções do PC pareado e ative Dispositivo de entrada. Se aparecerem apenas chamadas e áudio, confira a outra entrada com o mesmo nome.",
+  "de": "Öffnen Sie in den Bluetooth-Einstellungen des Smartphones die Optionen des gekoppelten PCs. Aktivieren Sie „Eingabegerät“. Sehen Sie nur Anrufe und Audio, prüfen Sie den anderen Eintrag mit demselben Namen.",
+  "zh-TW": "在手機的藍牙設定中，開啟已配對電腦的設定，啟用「輸入裝置」。若只有通話和音訊選項，請查看另一個同名項目。",
+  "fr": "Dans les paramètres Bluetooth du téléphone, ouvrez les options du PC associé et activez Périphérique d’entrée. Si seuls les appels et l’audio sont proposés, vérifiez l’autre entrée du même nom.",
+  "id": "Di pengaturan Bluetooth ponsel, buka opsi untuk PC yang telah disandingkan dan aktifkan Perangkat input. Jika hanya ada opsi panggilan dan audio, periksa entri lain dengan nama yang sama."
  },
  "Turn on Bluetooth in OneMouse on your phone, then refresh the list and connect on the PC. In your registered phone’s Bluetooth entry, select ⋯ → Mouse mode → Bluetooth mouse (HID). Move the pointer across when you see HID ready.": {
   "pt-BR": "Ative o Bluetooth no OneMouse do celular. No PC, atualize a lista e conecte o celular. Na entrada Bluetooth do celular cadastrado, selecione ⋯ → Modo do mouse → Mouse Bluetooth (HID). Quando aparecer HID pronto, mova o cursor para o celular.",
@@ -993,14 +993,14 @@
   "de": "OneMouse-Standardmodus · Windows → Android",
   "zh-TW": "OneMouse 預設模式 · Windows → Android",
   "fr": "Mode par défaut de OneMouse · Windows → Android",
-  "id": "Mode default OneMouse · Windows → Android"
+  "id": "Mode bawaan OneMouse · Windows → Android"
  },
  "Connect nearby devices without a shared Wi-Fi network or a Google sign-in.": {
   "pt-BR": "Conecte dispositivos próximos sem usar a mesma rede Wi-Fi nem fazer login no Google.",
   "de": "Verbinden Sie Geräte in der Nähe ohne gemeinsames WLAN und ohne Google-Anmeldung.",
   "zh-TW": "不必連上同一個 Wi-Fi 或登入 Google，就能連接附近的裝置。",
   "fr": "Connectez les appareils à proximité sans réseau Wi-Fi commun ni connexion à Google.",
-  "id": "Hubungkan perangkat di sekitar Anda tanpa jaringan Wi-Fi yang sama atau login Google."
+  "id": "Hubungkan perangkat di sekitar tanpa harus memakai jaringan Wi-Fi yang sama atau masuk ke akun Google."
  },
  "Detailed Bluetooth instructions": {
   "pt-BR": "Instruções detalhadas de conexão por Bluetooth",
@@ -1012,7 +1012,7 @@
  "Detailed Bluetooth instructions →": {
   "pt-BR": "Instruções detalhadas de conexão por Bluetooth →",
   "de": "Detaillierte Bluetooth-Anleitung →",
-  "zh-TW": "查看藍牙連線詳細步驟 →",
+  "zh-TW": "藍牙連線詳細步驟 →",
   "fr": "Instructions détaillées pour le Bluetooth →",
   "id": "Petunjuk lengkap koneksi Bluetooth →"
  },
@@ -1026,7 +1026,7 @@
  "Share a mouse and keyboard, sync your clipboard and transfer files between Windows and Android or between two Windows PCs.": {
   "pt-BR": "Compartilhe o mouse e o teclado, sincronize a área de transferência e transfira arquivos entre Windows e Android ou entre dois PCs com Windows.",
   "de": "Zwischen Windows und Android oder zwischen zwei Windows-PCs können Sie Maus und Tastatur gemeinsam nutzen, die Zwischenablage synchronisieren und Dateien übertragen.",
-  "zh-TW": "您可以在 Windows 和 Android 之間，或兩台 Windows 電腦之間共用滑鼠與鍵盤、同步剪貼簿及傳送檔案。",
+  "zh-TW": "可在 Windows 與 Android 之間，或在兩台 Windows 電腦之間共用滑鼠和鍵盤、同步剪貼簿和傳送檔案。",
   "fr": "Partagez la souris et le clavier, synchronisez le presse-papiers et transférez des fichiers entre Windows et Android ou entre deux PC Windows.",
   "id": "Gunakan satu mouse dan keyboard, sinkronkan papan klip, dan transfer file antara Windows dan Android atau antara dua PC Windows."
  },
@@ -1060,7 +1060,7 @@
  },
  "Turn on “Receive Bluetooth input on this Mac” on the Mac, then select the Mac in OneMouse on Windows.": {
   "pt-BR": "No Mac, ative “Receber comandos por Bluetooth neste Mac”. Em seguida, selecione o Mac no Windows para se conectar.",
-  "de": "Aktivieren Sie auf dem Mac „Bluetooth-Eingaben auf diesem Mac empfangen“. Wählen Sie anschließend unter Windows den Mac aus.",
+  "de": "Aktivieren Sie auf dem Mac „Bluetooth-Eingaben auf diesem Mac empfangen“. Wählen Sie anschließend in OneMouse für Windows den Mac aus.",
   "zh-TW": "在 Mac 開啟「在這部 Mac 上接收藍牙輸入」，接著在 Windows 選取這部 Mac 並連線。",
   "fr": "Sur le Mac, activez « Recevoir les entrées Bluetooth sur ce Mac », puis sélectionnez le Mac dans OneMouse sous Windows.",
   "id": "Di Mac, aktifkan “Terima input Bluetooth di Mac ini”, lalu pilih Mac di OneMouse pada Windows."
@@ -1076,7 +1076,7 @@
   "pt-BR": "No Mac, permita o acesso à Acessibilidade para receber comandos. Para enviá-los, permita também o Monitoramento de Entrada. O Bluetooth permite usar o mouse e o teclado, sincronizar textos da área de transferência e enviar arquivos e pastas.",
   "de": "Erlauben Sie auf dem Mac für den Empfang die Bedienungshilfen und zum Senden zusätzlich die Eingabeüberwachung. Bluetooth unterstützt Maus und Tastatur, die Synchronisierung von Text in der Zwischenablage und die Übertragung von Dateien und Ordnern.",
   "zh-TW": "在 Mac 上接收輸入時，請允許輔助使用權限。傳送輸入時，還需允許輸入監控。藍牙支援滑鼠與鍵盤操作、剪貼簿文字同步，以及檔案與檔案夾傳輸。",
-  "fr": "Sur le Mac, autorisez l’accès à l’accessibilité pour recevoir les commandes, ainsi que la surveillance de l’entrée pour les envoyer. Le Bluetooth prend en charge la souris, le clavier, la synchronisation du texte du presse-papiers et le transfert de fichiers et de dossiers.",
+  "fr": "Sur le Mac, autorisez « Accessibilité » pour recevoir les commandes. Pour envoyer les commandes du Mac, autorisez aussi « Surveillance de l’entrée ». Le Bluetooth transmet les commandes de la souris et du clavier. Il permet également de synchroniser le texte du presse-papiers et de transférer des fichiers et des dossiers.",
   "id": "Di Mac, izinkan Aksesibilitas untuk menerima input. Untuk mengirim input, izinkan juga Pemantauan Input. Bluetooth mendukung mouse dan keyboard, sinkronisasi teks papan klip, serta transfer file dan folder."
  },
  "Connect two Windows PCs": {
@@ -1179,22 +1179,22 @@
  },
  "Turn on the second monitor in the PC app.": {
   "pt-BR": "Ative o segundo monitor no app do PC.",
-  "de": "Aktiviere den zweiten Monitor in der PC-App.",
+  "de": "Aktivieren Sie den Zweitmonitor in der PC-App.",
   "zh-TW": "在電腦應用程式中開啟第二螢幕。",
   "fr": "Activez le second écran dans l’application sur le PC.",
   "id": "Aktifkan monitor kedua di aplikasi PC."
  },
  "Click the button on the PC screen, then drag the document by its title bar to the other screen.": {
   "pt-BR": "Clique no botão na tela do PC e arraste a janela do documento pela barra de título até a outra tela.",
-  "de": "Klicke auf die Schaltfläche am PC und ziehe das Dokument an der Titelleiste auf den anderen Bildschirm.",
+  "de": "Klicken Sie auf die Schaltfläche am PC. Ziehen Sie das Dokumentfenster an seiner Titelleiste auf den anderen Bildschirm.",
   "zh-TW": "按下電腦畫面中的按鈕，再拖曳文件視窗的標題列，把視窗移到旁邊的螢幕。",
-  "fr": "Cliquez sur le bouton sur le PC, puis faites glisser le document par sa barre de titre vers l’autre écran.",
+  "fr": "Cliquez sur le bouton à l’écran du PC, puis saisissez la fenêtre du document par sa barre de titre et faites-la glisser sur l’autre écran.",
   "id": "Tekan tombol di layar PC, lalu seret bilah judul jendela dokumen ke layar sebelah."
  },
  "Interactive demo · Windows → Android": {
   "pt-BR": "Demonstração interativa · Windows → Android",
   "de": "Interaktive Demo · Windows → Android",
-  "zh-TW": "網頁體驗 · Windows → Android",
+  "zh-TW": "互動示範 · Windows → Android",
   "fr": "Démo interactive · Windows → Android",
   "id": "Demo interaktif · Windows → Android"
  },
@@ -1207,7 +1207,7 @@
  },
  "Edit a document on your computer and keep reference material open on your tablet. You get extra space for windows instead of a copy of the same screen.": {
   "pt-BR": "Edite um documento no computador e deixe o material de consulta aberto no tablet. Assim você ganha espaço para outras janelas sem duplicar a tela.",
-  "de": "Bearbeiten Sie ein Dokument am Computer und öffnen Sie das Referenzmaterial auf dem Tablet. So gewinnen Sie Platz für weitere Fenster, ohne den Bildschirm zu spiegeln.",
+  "de": "Bearbeiten Sie ein Dokument am Computer und lassen Sie Begleitmaterial auf dem Tablet geöffnet. So haben Sie mehr Platz für Fenster, ohne denselben Bildschirm zu spiegeln.",
   "zh-TW": "在電腦編輯文件，把參考資料放在平板上。這會擴充桌面空間，而不是顯示相同畫面。",
   "fr": "Modifiez un document sur l’ordinateur et gardez vos références ouvertes sur la tablette. Vous gagnez de la place pour vos fenêtres, sans dupliquer l’écran.",
   "id": "Edit dokumen di komputer dan buka bahan referensi di tablet. Ruang untuk jendela aplikasi bertambah tanpa menampilkan layar yang sama."
@@ -1235,17 +1235,17 @@
  },
  "Connect a second display from Windows or Mac": {
   "pt-BR": "Conecte uma segunda tela pelo Windows ou Mac",
-  "de": "Einen Zweitmonitor mit Windows oder Mac verbinden",
+  "de": "Einen zweiten Bildschirm von Windows oder Mac aus verbinden",
   "zh-TW": "從 Windows 或 Mac 延伸螢幕",
   "fr": "Connectez un deuxième écran depuis Windows ou Mac",
   "id": "Sambungkan layar kedua dari Windows atau Mac"
  },
- "Supported devices: Send from Windows or Mac to Android, another Windows PC, or Mac. Both devices need versions of OneMouse that support this feature.": {
-  "pt-BR": "Dispositivos compatíveis: envie do Windows ou Mac para Android, outro PC com Windows ou um Mac. Os dois dispositivos precisam de versões do OneMouse compatíveis com esse recurso.",
-  "de": "Unterstützte Geräte: Windows oder Mac kann an Android, einen anderen Windows-PC oder Mac senden. Auf beiden Geräten ist eine OneMouse-Version mit dieser Funktion nötig.",
-  "zh-TW": "支援組合：可從 Windows 或 Mac 傳送到 Android、另一部 Windows 電腦或 Mac。兩部裝置都需要支援此功能的 OneMouse 版本。",
-  "fr": "Appareils compatibles : envoyez l’image depuis Windows ou Mac vers Android, un autre PC Windows ou un Mac. Les deux appareils doivent disposer d’une version de OneMouse compatible avec cette fonction.",
-  "id": "Perangkat yang didukung: kirim dari Windows atau Mac ke Android, PC Windows lain, atau Mac. Kedua perangkat memerlukan versi OneMouse yang mendukung fitur ini."
+ "You can use an Android device, another Windows PC or a Mac as a second monitor for Windows or Mac. Both devices need a version of OneMouse that supports this feature.": {
+  "pt-BR": "Você pode usar um dispositivo Android, outro PC com Windows ou um Mac como segundo monitor do seu PC com Windows ou Mac. Os dois dispositivos precisam de uma versão compatível do OneMouse.",
+  "de": "Ein Android-Gerät, ein weiterer Windows-PC oder ein Mac kann als zweiter Monitor für Ihren Windows-PC oder Mac dienen. Beide Geräte benötigen eine OneMouse-Version, die diese Funktion unterstützt.",
+  "zh-TW": "您可以將 Android 裝置、另一台 Windows 電腦或 Mac 當作 Windows 電腦或 Mac 的第二個螢幕。兩台裝置上的 OneMouse 都必須支援此功能。",
+  "fr": "Utilisez un appareil Android, un autre PC Windows ou un Mac comme second écran de votre PC Windows ou de votre Mac. Les deux appareils doivent disposer d’une version compatible de OneMouse.",
+  "id": "Anda dapat menggunakan perangkat Android, PC Windows lain, atau Mac sebagai monitor kedua untuk PC Windows atau Mac Anda. Kedua perangkat harus menggunakan versi OneMouse yang mendukung fitur ini."
  },
  "Open OneMouse on both devices and connect them on the same network.": {
   "pt-BR": "Abra o OneMouse nos dois dispositivos e conecte-os na mesma rede.",
@@ -1258,7 +1258,7 @@
   "pt-BR": "No computador que envia a imagem, abra o gerenciamento de dispositivos e clique no ícone de monitor ao lado do outro dispositivo.",
   "de": "Öffnen Sie auf dem sendenden Computer die Geräteverwaltung und klicken Sie auf das Monitorsymbol neben dem anderen Gerät.",
   "zh-TW": "在傳送畫面的電腦上開啟裝置管理，點選接收裝置旁的螢幕圖示。",
-  "fr": "Sur l’ordinateur qui envoie l’image, ouvrez la gestion des appareils et cliquez sur l’icône d’écran à côté de l’autre appareil.",
+  "fr": "Sur l’ordinateur dont vous voulez étendre l’écran, ouvrez « Gestion des appareils » et cliquez sur l’icône d’écran à côté de l’autre appareil.",
   "id": "Di komputer pengirim, buka pengelolaan perangkat dan klik ikon monitor di sebelah perangkat penerima."
  },
  "When the second display opens, drag a document or browser window onto it.": {
@@ -1277,16 +1277,16 @@
  },
  "If you’re sharing from Windows, the main PC needs a virtual display driver. Follow the app’s instructions: some editions install the driver in the app, while others require separate setup.": {
   "pt-BR": "Para enviar pelo Windows, o PC principal precisa de um driver de vídeo virtual. Siga as instruções do app: algumas versões instalam o driver pelo app, enquanto outras exigem uma configuração separada.",
-  "de": "Beim Senden unter Windows benötigt der Haupt-PC einen virtuellen Bildschirmtreiber. Folgen Sie der Anleitung in der App: Einige Versionen installieren den Treiber direkt, bei anderen ist eine separate Einrichtung nötig.",
+  "de": "Wenn Sie Ihren Bildschirm von Windows aus teilen, benötigt der Haupt-PC einen virtuellen Bildschirmtreiber. Folgen Sie der Anleitung in der App. Je nach Ausgabe wird der Treiber direkt in der App installiert oder muss separat eingerichtet werden.",
   "zh-TW": "從 Windows 傳送畫面時，主電腦需要虛擬顯示器驅動程式。請依應用程式的提示操作：部分版本可直接安裝，其他版本需另外準備。",
-  "fr": "Pour envoyer l’image depuis Windows, le PC principal a besoin d’un pilote d’affichage virtuel. Suivez les indications de l’application : certaines versions installent le pilote directement, d’autres demandent une configuration séparée.",
+  "fr": "Pour étendre l’écran sous Windows, le PC principal doit disposer d’un pilote d’affichage virtuel. Suivez les instructions de l’application : certaines éditions installent le pilote directement et d’autres nécessitent une installation séparée.",
   "id": "Jika mengirim layar dari Windows, PC utama memerlukan driver layar virtual. Ikuti petunjuk aplikasi: beberapa versi memasangnya langsung dari aplikasi, sementara versi lain perlu dipasang terpisah."
  },
  "If you’re sharing from a Mac, grant OneMouse screen recording permission when macOS asks. If Android is receiving the display, unlock it and leave OneMouse open.": {
   "pt-BR": "Para enviar pelo Mac, permita a gravação de tela para o OneMouse quando o macOS solicitar. Para receber no Android, desbloqueie o dispositivo e mantenha o OneMouse aberto.",
   "de": "Erlauben Sie OneMouse auf dem sendenden Mac die Bildschirmaufnahme, wenn macOS danach fragt. Für den Empfang auf Android entsperren Sie das Gerät und lassen OneMouse geöffnet.",
   "zh-TW": "從 Mac 傳送畫面時，若 macOS 要求權限，請允許 OneMouse 錄製螢幕。若用 Android 接收，請解鎖裝置並保持 OneMouse 開啟。",
-  "fr": "Si vous envoyez l’image depuis un Mac, autorisez l’enregistrement d’écran pour OneMouse si macOS le demande. Pour la recevoir sur Android, déverrouillez l’appareil et laissez OneMouse ouvert.",
+  "fr": "Pour étendre l’écran d’un Mac, autorisez OneMouse à enregistrer l’écran si macOS vous le demande. Si vous utilisez un appareil Android comme second écran, déverrouillez-le et laissez OneMouse ouvert.",
   "id": "Jika mengirim layar dari Mac, izinkan OneMouse merekam layar saat diminta macOS. Jika menerima layar di Android, buka kunci perangkat dan biarkan OneMouse terbuka."
  },
  "The document window spans both screens.": {
@@ -1312,7 +1312,7 @@
  },
  "Connected. Move your cursor or the document window to the tablet.": {
   "pt-BR": "Conectado. Mova o cursor ou a janela do documento para o tablet.",
-  "de": "Verbunden. Bewege den Mauszeiger oder das Dokumentfenster auf das Tablet.",
+  "de": "Verbunden. Bewegen Sie den Mauszeiger oder das Dokumentfenster auf das Tablet.",
   "zh-TW": "已連線。試著將游標或文件視窗移到平板。",
   "fr": "Connecté. Déplacez le curseur ou la fenêtre du document vers la tablette.",
   "id": "Terhubung. Pindahkan kursor atau jendela dokumen ke tablet."

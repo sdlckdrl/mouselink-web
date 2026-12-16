@@ -184,7 +184,7 @@
     if(phase==='lose')announce('Has chocado. Puntuación final: '+score+' puntos.');
     else if(phase==='paused')announce('Has pausado la partida.');
     else if(phase==='idle')announce('Esquiva los coches con la palanca o las flechas. A acelera y B frena.');
-    else if(score!==lastScore)announce('Has esquivado '+score+' coches.');
+    else if(score!==lastScore)announce(`Vehículos esquivados: ${score}.`);
     lastScore=score;
   }
   function setupGame() {

@@ -173,18 +173,18 @@
       nodes.overlay.hidden=phase==='playing';
       if(phase!=='playing'){
         nodes.title.textContent={idle:"Mini yarış",paused:"Duraklatıldı",lose:"Bir araca çarptınız"}[phase];
-        nodes.subtitle.textContent={idle:"Android oyun kumandasıyla başlat",paused:"Devam etmek için sürdürün",lose:"Tekrar deneyin."}[phase];
+        nodes.subtitle.textContent={idle:"Android oyun kumandasıyla başlat",paused:"Oyuna dönmek için “Devam et”e basın.",lose:"Tekrar deneyin."}[phase];
       }
     });
     desk.dataset.phase=phase;
     pedals.forEach(button=>{button.disabled=phase!=='playing';});
     stick.setAttribute('aria-disabled',String(phase!=='playing'));
-    toggle.textContent={idle:"Başlat",playing:"Duraklat",paused:"Sürdür",lose:"Yeniden dene"}[phase];
+    toggle.textContent={idle:"Başlat",playing:"Duraklat",paused:"Devam et",lose:"Yeniden dene"}[phase];
     gameReset.disabled=phase==='idle';
     if(phase==='lose')announce("Çarpışma. Son puan: "+score+".");
     else if(phase==='paused')announce("Oyun duraklatıldı.");
     else if(phase==='idle')announce("Araçlardan kaçmak için kumanda çubuğunu veya ok tuşlarını kullanın. A hızlandırır, B fren yapar.");
-    else if(score!==lastScore)announce("Geçilen araç: "+score+" adet.");
+    else if(score!==lastScore)announce(`Atlatılan araç sayısı: ${score}.`);
     lastScore=score;
   }
   function setupGame() {
@@ -297,8 +297,8 @@
     aLabel.textContent=result?"Yeniden dene":mode==='breakout'?"Başlat":"Zıpla";
     primary.setAttribute('aria-label',result?"A Yeniden dene":mode==='breakout'?"A Topu at":"A Zıpla");
     primary.disabled=paused;
-    bLabel.textContent=paused?"Sürdür":"Duraklat";
-    arcadePause.setAttribute('aria-label',paused?"B Sürdür":"B Duraklat");
+    bLabel.textContent=paused?"Devam et":"Duraklat";
+    arcadePause.setAttribute('aria-label',paused?"B Devam et":"B Duraklat");
     arcadePause.disabled=Boolean(result);
     slide.hidden=mode!=='breakout'||locked;
     arcadeStick.setAttribute('aria-disabled',String(locked));

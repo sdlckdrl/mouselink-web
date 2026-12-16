@@ -1148,7 +1148,7 @@
       <div class="tg-scene" data-scene>
         <img class="tg-backdrop" src="${art}" width="1536" height="1024" alt="" decoding="async" data-photo>
         <div class="tg-tablet" data-tablet>
-          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Android tablet gestures: left goes back, up or down scrolls, and down then right minimizes the app.">
+          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Android tablet gestures: draw left to go back, up or down to scroll, or down then right to go to the Home screen.">
             <div class="tg-browser" data-browser aria-hidden="true">
               <div class="tg-toolbar"><b>‹　›</b><span data-address>Internet · Travel journal</span><b>⋮</b></div>
               <div class="tg-page-wrap" data-scroll><div class="tg-page" data-page></div></div>
@@ -1173,7 +1173,7 @@
         <button type="button" data-action="back">← Back</button>
         <button type="button" data-action="up">↑ Up</button>
         <button type="button" data-action="down">↓ Down</button>
-        <button type="button" data-action="home">↓→ Minimize app</button>
+        <button type="button" data-action="home">↓→ Go to Home</button>
         <button type="button" data-reopen hidden>Open Internet</button>
       </div>
       <p class="tg-status" data-status role="status" aria-atomic="true"></p>`;
@@ -1217,7 +1217,7 @@
         tell(before===scroll.scrollTop?(action==='up'?'At the top of the page.':'At the bottom of the page.'):(action==='up'?'Scrolled up.':'Scrolled down.'));
       }else if(action==='home'){
         saved[index]=scroll.scrollTop;onHome=true;setArmed(false);renderMode();
-        tell('App minimized. Select Internet on the tablet to reopen it.');
+        tell('Home screen. Select Internet on the tablet to reopen the browser.');
         if(focus)internet.focus({preventScroll:true});
       }
     }

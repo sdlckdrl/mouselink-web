@@ -1148,7 +1148,7 @@
       <div class="tg-scene" data-scene>
         <img class="tg-backdrop" src="${art}" width="1536" height="1024" alt="" decoding="async" data-photo>
         <div class="tg-tablet" data-tablet>
-          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Android 平板手势：向左返回，向上或向下滚动，先下后右可最小化应用">
+          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Android 平板手势：向左返回，向上或向下滚动，先下后右返回主屏幕。">
             <div class="tg-browser" data-browser aria-hidden="true">
               <div class="tg-toolbar"><b>‹　›</b><span data-address>浏览器 · 旅行记录</span><b>⋮</b></div>
               <div class="tg-page-wrap" data-scroll><div class="tg-page" data-page></div></div>
@@ -1173,7 +1173,7 @@
         <button type="button" data-action="back">← 返回</button>
         <button type="button" data-action="up">↑ 向上</button>
         <button type="button" data-action="down">↓ 向下</button>
-        <button type="button" data-action="home">↓→ 最小化应用</button>
+        <button type="button" data-action="home">↓→ 返回主屏幕</button>
         <button type="button" data-reopen hidden>打开浏览器</button>
       </div>
       <p class="tg-status" data-status role="status" aria-atomic="true"></p>`;
@@ -1217,7 +1217,7 @@
         tell(before===scroll.scrollTop?(action==='up'?'已到页首。':'已到页尾。'):(action==='up'?'已向上滚动。':'已向下滚动。'));
       }else if(action==='home'){
         saved[index]=scroll.scrollTop;onHome=true;setArmed(false);renderMode();
-        tell('应用已最小化。点击平板上的浏览器即可重新打开。');
+        tell('已返回主屏幕。点击平板上的浏览器即可重新打开。');
         if(focus)internet.focus({preventScroll:true});
       }
     }

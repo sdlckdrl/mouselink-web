@@ -173,7 +173,7 @@
       nodes.overlay.hidden=phase==='playing';
       if(phase!=='playing'){
         nodes.title.textContent={idle:"Minicorsa",paused:"In pausa",lose:"Hai urtato un’auto"}[phase];
-        nodes.subtitle.textContent={idle:"Inizia con il controller Android",paused:"Riprendi per continuare",lose:"Riprova."}[phase];
+        nodes.subtitle.textContent={idle:"Inizia con il controller Android",paused:"Seleziona Riprendi per tornare in gioco.",lose:"Riprova."}[phase];
       }
     });
     desk.dataset.phase=phase;
@@ -184,7 +184,7 @@
     if(phase==='lose')announce("Incidente. Punteggio finale: "+score+".");
     else if(phase==='paused')announce("Gioco in pausa.");
     else if(phase==='idle')announce("Usa il joystick o i tasti freccia per schivare le auto. A accelera e B frena.");
-    else if(score!==lastScore)announce("Hai schivato "+score+" auto.");
+    else if(score!==lastScore)announce(`Auto evitate: ${score}.`);
     lastScore=score;
   }
   function setupGame() {

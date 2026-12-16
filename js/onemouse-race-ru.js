@@ -173,7 +173,7 @@
       nodes.overlay.hidden=phase==='playing';
       if(phase!=='playing'){
         nodes.title.textContent={idle:"Мини-гонки",paused:"Пауза",lose:"Вы столкнулись с машиной"}[phase];
-        nodes.subtitle.textContent={idle:"Запустите игру с геймпада Android",paused:"Нажмите «Продолжить», чтобы вернуться в игру",lose:"Попробуйте снова."}[phase];
+        nodes.subtitle.textContent={idle:"Запустите игру с геймпада Android",paused:"Нажмите «Продолжить», чтобы вернуться в игру.",lose:"Попробуйте снова."}[phase];
       }
     });
     desk.dataset.phase=phase;
@@ -184,7 +184,7 @@
     if(phase==='lose')announce("Столкновение. Итоговый счёт: "+score+".");
     else if(phase==='paused')announce("Игра приостановлена.");
     else if(phase==='idle')announce("Объезжайте машины с помощью джойстика или клавиш со стрелками. A ускоряет, B тормозит.");
-    else if(score!==lastScore)announce("Удалось объехать: "+score+" машин.");
+    else if(score!==lastScore)announce(`Машин объехано: ${score}.`);
     lastScore=score;
   }
   function setupGame() {

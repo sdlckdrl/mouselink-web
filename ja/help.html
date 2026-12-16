@@ -49,7 +49,7 @@
     nav a[aria-current],nav a:hover{color:var(--mint);text-decoration:underline}
     main{padding-block:clamp(2.25rem,7vw,5rem) 3rem}
     .hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:1rem 2.5rem;align-items:end;margin-bottom:2.35rem}
-    h1{font-size:clamp(2.15rem,5.3vw,4.25rem);line-height:1.12;letter-spacing:-.055em;word-break:keep-all;margin-bottom:1rem}
+    h1{font-size:clamp(2.15rem,5.3vw,4.25rem);line-height:1.12;letter-spacing:-.055em;word-break:normal;margin-bottom:1rem}
     h2{font-size:clamp(1.25rem,2.5vw,1.64rem);letter-spacing:-.035em}
     h3{font-size:1.05rem;margin-bottom:.45rem}
     .eyebrow{display:block;font-size:.9rem;font-weight:800;color:var(--mint);margin-bottom:.6rem}
@@ -65,7 +65,7 @@
     .solutions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;align-items:start}
     .issue{scroll-margin-top:1.25rem;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.15rem}
     .issue:target{border-color:var(--mint)}
-    .issue h2{margin-bottom:.6rem;word-break:keep-all}
+    .issue h2{margin-bottom:.6rem;word-break:normal}
     .steps{padding-left:1.35em;margin:.25rem 0 .85rem}
     .steps li+li{margin-top:.35rem}.steps strong{color:var(--text)}
     details{border-top:1px solid var(--line);padding-top:.2rem}
@@ -263,7 +263,7 @@
                 <p>最新版に更新してアプリを開き直しても問題が続く場合に、リセットしてください。問題が1台だけなら、まずデバイス管理でその端末だけを削除し、ペアリングし直してください。</p>
                 <ol>
                   <li><strong>Windows 版 OneMouse:</strong> 設定 → 詳細設定 → デバイスをリセット. この PC に保存されたすべてのペアリング、デバイス一覧、配置、別名が消去されます。一般設定と受信ファイルは保持されます。</li>
-                  <li><strong>Android:</strong> 端末の設定 → アプリ → OneMouse → ストレージ → データを消去. OneMouse の端末内の設定とペアリング情報が消去されます。項目名は機種によって異なります。アプリを開き直し、OneMouse のユーザー補助サービスを有効にしてください。</li>
+                  <li><strong>Android:</strong> 端末の設定 → アプリ → OneMouse → ストレージ → データを消去。OneMouse の端末内の設定とペアリング情報が消去されます。項目名は機種によって異なります。アプリを開き直し、OneMouse のユーザー補助サービスを有効にしてください。</li>
                 </ol>
                 <div class="faq-shots">
                   <figure class="faq-shot">
@@ -339,7 +339,7 @@
             </details>
             <details class="fold" id="mouse-gestures-faq">
               <summary><span>Android で OneMouse のマウスジェスチャーを使うにはどうすればいいですか？</span></summary>
-              <div class="fold-body"><p>Android 版 OneMouse の「設定」→「入力とクリップボード」でマウスジェスチャーを有効にし、使いたいアプリを許可してください。PC のカーソルを Android に移し、右ボタンを押したまま軌跡を描き、ボタンを離してください。Android のシステム画面と権限設定画面では使えません。 この Android ジェスチャーは、Windows・Mac の画面や別のリモートウィンドウには適用されません。 <a class="text-link" href="/ja/features#mouse-gestures">マウスジェスチャーの使い方</a></p></div>
+              <div class="fold-body"><p>Android 版 OneMouse の「設定」→「入力・クリップボード」でマウスジェスチャーを有効にし、使いたいアプリを許可してください。PC のカーソルを Android に移し、右ボタンを押したまま軌跡を描き、ボタンを離してください。Android のシステム画面と権限設定画面では使えません。 この Android ジェスチャーは、Windows・Mac の画面や別のリモートウィンドウには適用されません。 <a class="text-link" href="/ja/features#mouse-gestures">マウスジェスチャーの使い方</a></p></div>
             </details>
             <details class="fold" id="mouse-gestures-history">
               <summary><span>一部の Android アプリで「進む」や「再読み込み」が使えないのはなぜですか？</span></summary>

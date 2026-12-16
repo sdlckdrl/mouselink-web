@@ -1148,7 +1148,7 @@
       <div class="tg-scene" data-scene>
         <img class="tg-backdrop" src="${art}" width="1536" height="1024" alt="" decoding="async" data-photo>
         <div class="tg-tablet" data-tablet>
-          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Gesti del tablet Android: a sinistra torni indietro, verso l’alto o il basso scorri, verso il basso e poi a destra riduci a icona l’app.">
+          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Gesti sul tablet Android: a sinistra per tornare indietro, in alto o in basso per scorrere, in basso e poi a destra per tornare alla schermata Home.">
             <div class="tg-browser" data-browser aria-hidden="true">
               <div class="tg-toolbar"><b>‹　›</b><span data-address>Internet · Diario di viaggio</span><b>⋮</b></div>
               <div class="tg-page-wrap" data-scroll><div class="tg-page" data-page></div></div>
@@ -1173,7 +1173,7 @@
         <button type="button" data-action="back">← Indietro</button>
         <button type="button" data-action="up">↑ Su</button>
         <button type="button" data-action="down">↓ Giù</button>
-        <button type="button" data-action="home">↓→ Riduci a icona l’app</button>
+        <button type="button" data-action="home">↓→ Torna alla schermata Home</button>
         <button type="button" data-reopen hidden>Apri Internet</button>
       </div>
       <p class="tg-status" data-status role="status" aria-atomic="true"></p>`;
@@ -1217,7 +1217,7 @@
         tell(before===scroll.scrollTop?(action==='up'?"All’inizio della pagina.":"Alla fine della pagina."):(action==='up'?"Scorrimento verso l’alto.":"Scorrimento verso il basso."));
       }else if(action==='home'){
         saved[index]=scroll.scrollTop;onHome=true;setArmed(false);renderMode();
-        tell("App ridotta a icona. Seleziona Internet sul tablet per riaprirla.");
+        tell("Sei nella schermata Home. Tocca Internet sul tablet per riaprire il browser.");
         if(focus)internet.focus({preventScroll:true});
       }
     }

@@ -173,7 +173,7 @@
       nodes.overlay.hidden=phase==='playing';
       if(phase!=='playing'){
         nodes.title.textContent={idle:"Mini-Rennen",paused:"Pausiert",lose:"Sie sind mit einem Auto zusammengestoßen"}[phase];
-        nodes.subtitle.textContent={idle:"Mit dem Android-Gamepad starten",paused:"Zum Weiterspielen fortsetzen",lose:"Versuchen Sie es noch einmal."}[phase];
+        nodes.subtitle.textContent={idle:"Mit dem Android-Gamepad starten",paused:"Wählen Sie „Fortsetzen“, um weiterzuspielen.",lose:"Versuchen Sie es noch einmal."}[phase];
       }
     });
     desk.dataset.phase=phase;
@@ -184,7 +184,7 @@
     if(phase==='lose')announce("Unfall. Endpunktzahl: "+score+".");
     else if(phase==='paused')announce("Spiel pausiert.");
     else if(phase==='idle')announce("Weichen Sie den Autos mit dem Joystick oder den Pfeiltasten aus. Mit A geben Sie Gas, mit B bremsen Sie.");
-    else if(score!==lastScore)announce("Umfahren: "+score+" Autos.");
+    else if(score!==lastScore)announce(`Ausgewichene Autos: ${score}.`);
     lastScore=score;
   }
   function setupGame() {

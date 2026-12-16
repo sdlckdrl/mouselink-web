@@ -173,7 +173,7 @@
       nodes.overlay.hidden=phase==='playing';
       if(phase!=='playing'){
         nodes.title.textContent={idle:"迷你賽車",paused:"已暫停",lose:"你撞到車了"}[phase];
-        nodes.subtitle.textContent={idle:"使用 Android 遊戲控制器開始",paused:"繼續遊戲即可接著玩",lose:"再試一次。"}[phase];
+        nodes.subtitle.textContent={idle:"使用 Android 遊戲控制器開始",paused:"選擇「繼續」即可回到遊戲。",lose:"再試一次。"}[phase];
       }
     });
     desk.dataset.phase=phase;
@@ -184,7 +184,7 @@
     if(phase==='lose')announce("撞車了。最終分數： "+score+".");
     else if(phase==='paused')announce("遊戲已暫停。");
     else if(phase==='idle')announce("用搖桿或方向鍵閃避車輛，按 A 加速、B 煞車。");
-    else if(score!==lastScore)announce("已閃過 "+score+" 輛車。");
+    else if(score!==lastScore)announce(`已閃過的車輛：${score} 輛。`);
     lastScore=score;
   }
   function setupGame() {

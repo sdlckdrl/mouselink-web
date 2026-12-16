@@ -173,7 +173,7 @@
       nodes.overlay.hidden=phase==='playing';
       if(phase!=='playing'){
         nodes.title.textContent={idle:"Balap mini",paused:"Dijeda",lose:"Anda menabrak mobil"}[phase];
-        nodes.subtitle.textContent={idle:"Mulai dengan gamepad Android",paused:"Lanjutkan untuk bermain kembali",lose:"Coba lagi."}[phase];
+        nodes.subtitle.textContent={idle:"Mulai dengan gamepad Android",paused:"Pilih Lanjutkan untuk kembali bermain.",lose:"Coba lagi."}[phase];
       }
     });
     desk.dataset.phase=phase;
@@ -184,7 +184,7 @@
     if(phase==='lose')announce("Tabrakan. Skor akhir: "+score+".");
     else if(phase==='paused')announce("Permainan dijeda.");
     else if(phase==='idle')announce("Hindari mobil dengan joystick atau tombol panah. Tekan A untuk mempercepat dan B untuk mengerem.");
-    else if(score!==lastScore)announce("Anda menghindari "+score+" mobil.");
+    else if(score!==lastScore)announce(`Mobil yang dihindari: ${score}.`);
     lastScore=score;
   }
   function setupGame() {

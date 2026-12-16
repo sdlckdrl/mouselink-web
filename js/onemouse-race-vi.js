@@ -173,7 +173,7 @@
       nodes.overlay.hidden=phase==='playing';
       if(phase!=='playing'){
         nodes.title.textContent={idle:"Đua xe mini",paused:"Tạm dừng",lose:"Bạn đã đâm vào xe khác"}[phase];
-        nodes.subtitle.textContent={idle:"Bắt đầu bằng tay cầm Android",paused:"Chọn Tiếp tục để chơi tiếp",lose:"Thử lại."}[phase];
+        nodes.subtitle.textContent={idle:"Bắt đầu bằng tay cầm Android",paused:"Chọn Tiếp tục để chơi tiếp.",lose:"Thử lại."}[phase];
       }
     });
     desk.dataset.phase=phase;
@@ -184,7 +184,7 @@
     if(phase==='lose')announce("Va chạm. Điểm cuối cùng: "+score+".");
     else if(phase==='paused')announce("Đã tạm dừng trò chơi.");
     else if(phase==='idle')announce("Dùng cần điều khiển hoặc các phím mũi tên để tránh xe. Nhấn A để tăng tốc và B để phanh.");
-    else if(score!==lastScore)announce("Đã tránh được "+score+" xe.");
+    else if(score!==lastScore)announce(`Số xe đã tránh được: ${score}.`);
     lastScore=score;
   }
   function setupGame() {

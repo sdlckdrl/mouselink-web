@@ -637,16 +637,16 @@
   "Taşındı: {!0!}.",
   "Đã di chuyển {!0!}."
  ],
- "Android tablet gestures: left goes back, up or down scrolls, and down then right minimizes the app.": [
-  "Gestos no tablet Android: para a esquerda volta, para cima ou para baixo rola, e para baixo e depois à direita minimiza o app.",
-  "Gesten auf dem Android-Tablet: Nach links geht es zurück, nach oben oder unten wird gescrollt, nach unten und dann rechts minimiert die App.",
-  "Android 平板手勢：向左返回，向上或下捲動，向下再向右可將應用程式最小化。",
-  "Gestes sur la tablette Android : gauche pour revenir, haut ou bas pour défiler, bas puis droite pour réduire l’application.",
-  "Gestur tablet Android: ke kiri untuk kembali, ke atas atau bawah untuk menggulir, ke bawah lalu kanan untuk meminimalkan aplikasi.",
-  "Жесты для планшета Android: влево — назад, вверх или вниз — прокрутка, вниз и вправо — свернуть приложение.",
-  "Gesti del tablet Android: a sinistra torni indietro, verso l’alto o il basso scorri, verso il basso e poi a destra riduci a icona l’app.",
-  "Android tablet hareketleri: Sola çizmek geri götürür. Yukarı veya aşağı çizmek sayfayı kaydırır. Aşağı, ardından sağa çizmek uygulamayı küçültür.",
-  "Cử chỉ trên máy tính bảng Android: sang trái để quay lại, lên hoặc xuống để cuộn, xuống rồi sang phải để thu nhỏ ứng dụng."
+ "Android tablet gestures: draw left to go back, up or down to scroll, or down then right to go to the Home screen.": [
+  "Gestos no tablet Android: para a esquerda para voltar, para cima ou para baixo para rolar e para baixo e depois à direita para ir à tela inicial.",
+  "Gesten auf dem Android-Tablet: Nach links geht es zurück, nach oben oder unten scrollen Sie und nach unten und dann rechts gelangen Sie zum Startbildschirm.",
+  "Android 平板手勢：向左返回，向上或向下捲動，先往下再往右可回到主畫面。",
+  "Gestes sur la tablette Android : à gauche pour revenir en arrière, vers le haut ou le bas pour faire défiler, vers le bas puis à droite pour revenir à l’écran d’accueil.",
+  "Gestur di tablet Android: ke kiri untuk kembali, ke atas atau bawah untuk menggulir, ke bawah lalu ke kanan untuk membuka layar utama.",
+  "Жесты на планшете Android: влево — назад, вверх или вниз — прокрутка, вниз и вправо — переход на главный экран.",
+  "Gesti sul tablet Android: a sinistra per tornare indietro, in alto o in basso per scorrere, in basso e poi a destra per tornare alla schermata Home.",
+  "Android tablette sola çizerek geri dönün, yukarı veya aşağı çizerek kaydırın. Ana ekrana dönmek için önce aşağı, sonra sağa çizin.",
+  "Cử chỉ trên máy tính bảng Android: sang trái để quay lại, lên hoặc xuống để cuộn, xuống rồi sang phải để về màn hình chính."
  ],
  "Right-click": [
   "Clique com o botão direito",
@@ -736,16 +736,16 @@
   "↓ Aşağı",
   "↓ Xuống"
  ],
- "↓→ Minimize app": [
-  "↓→ Minimizar app",
-  "↓→ App minimieren",
-  "↓→ 最小化應用程式",
-  "↓→ Réduire l’application",
-  "↓→ Minimalkan aplikasi",
-  "↓→ Свернуть приложение",
-  "↓→ Riduci a icona l’app",
-  "↓→ Uygulamayı küçült",
-  "↓→ Thu nhỏ ứng dụng"
+ "↓→ Go to Home": [
+  "↓→ Ir para a tela inicial",
+  "↓→ Zum Startbildschirm",
+  "↓→ 返回主畫面",
+  "↓→ Afficher l’écran d’accueil",
+  "↓→ Buka layar utama",
+  "↓→ На главный экран",
+  "↓→ Torna alla schermata Home",
+  "↓→ Ana ekrana dön",
+  "↓→ Về màn hình chính"
  ],
  "Open Internet": [
   "Abrir Internet",
@@ -956,16 +956,16 @@
   "Aşağı kaydırıldı.",
   "Đã cuộn xuống."
  ],
- "App minimized. Select Internet on the tablet to reopen it.": [
-  "App minimizado. Toque em Internet no tablet para reabri-lo.",
-  "App minimiert. Wählen Sie Internet auf dem Tablet, um sie erneut zu öffnen.",
-  "應用程式已最小化。選取平板上的「網際網路」即可重新開啟。",
-  "Application réduite. Sélectionnez Internet sur la tablette pour la rouvrir.",
-  "Aplikasi diminimalkan. Pilih Internet di tablet untuk membukanya kembali.",
-  "Приложение свёрнуто. Чтобы снова его открыть, выберите «Интернет» на планшете.",
-  "App ridotta a icona. Seleziona Internet sul tablet per riaprirla.",
-  "Uygulama küçültüldü. Yeniden açmak için tablette İnternet’i seçin.",
-  "Đã thu nhỏ ứng dụng. Chọn Internet trên máy tính bảng để mở lại."
+ "Home screen. Select Internet on the tablet to reopen the browser.": [
+  "Você voltou à tela inicial. Toque em Internet no tablet para reabrir o navegador.",
+  "Der Startbildschirm ist geöffnet. Tippen Sie auf dem Tablet auf „Internet“, um den Browser erneut zu öffnen.",
+  "已回到主畫面。點選平板上的「網際網路」即可重新開啟瀏覽器。",
+  "Vous êtes sur l’écran d’accueil. Touchez Internet sur la tablette pour rouvrir le navigateur.",
+  "Anda kembali ke layar utama. Ketuk Internet di tablet untuk membuka kembali browser.",
+  "Открыт главный экран. Нажмите «Интернет» на планшете, чтобы снова открыть браузер.",
+  "Sei nella schermata Home. Tocca Internet sul tablet per riaprire il browser.",
+  "Ana ekrana döndünüz. Tarayıcıyı yeniden açmak için tablette İnternet’e dokunun.",
+  "Đã về màn hình chính. Chạm vào Internet trên máy tính bảng để mở lại trình duyệt."
  ],
  "Right-click canceled.": [
   "Clique direito cancelado.",
@@ -1386,15 +1386,15 @@
   "Bạn đã đâm vào xe khác"
  ],
  "Resume to continue": [
-  "Retome para continuar",
-  "Zum Weiterspielen fortsetzen",
-  "繼續遊戲即可接著玩",
-  "Reprenez pour continuer",
-  "Lanjutkan untuk bermain kembali",
-  "Нажмите «Продолжить», чтобы вернуться в игру",
-  "Riprendi per continuare",
-  "Devam etmek için sürdürün",
-  "Chọn Tiếp tục để chơi tiếp"
+  "Selecione Continuar para voltar ao jogo.",
+  "Wählen Sie „Fortsetzen“, um weiterzuspielen.",
+  "選擇「繼續」即可回到遊戲。",
+  "Sélectionnez « Reprendre » pour revenir au jeu.",
+  "Pilih Lanjutkan untuk kembali bermain.",
+  "Нажмите «Продолжить», чтобы вернуться в игру.",
+  "Seleziona Riprendi per tornare in gioco.",
+  "Oyuna dönmek için “Devam et”e basın.",
+  "Chọn Tiếp tục để chơi tiếp."
  ],
  "Try again.": [
   "Tente de novo.",
@@ -1415,7 +1415,7 @@
   "Lanjutkan",
   "Продолжить",
   "Riprendi",
-  "Sürdür",
+  "Devam et",
   "Tiếp tục"
  ],
  "Retry": [
@@ -1462,27 +1462,16 @@
   "Araçlardan kaçmak için kumanda çubuğunu veya ok tuşlarını kullanın. A hızlandırır, B fren yapar.",
   "Dùng cần điều khiển hoặc các phím mũi tên để tránh xe. Nhấn A để tăng tốc và B để phanh."
  ],
- "Dodged": [
-  "Você desviou de",
-  "Umfahren:",
-  "已閃過",
-  "Voitures évitées :",
-  "Anda menghindari",
-  "Удалось объехать:",
-  "Hai schivato",
-  "Geçilen araç:",
-  "Đã tránh được"
- ],
- "cars.": [
-  "carros.",
-  "Autos.",
-  "輛車。",
-  "au total.",
-  "mobil.",
-  "машин.",
-  "auto.",
-  "adet.",
-  "xe."
+ "Cars avoided: {!0!}.": [
+  "Carros evitados: {!0!}.",
+  "Ausgewichene Autos: {!0!}.",
+  "已閃過的車輛：{!0!} 輛。",
+  "Voitures évitées : {!0!}.",
+  "Mobil yang dihindari: {!0!}.",
+  "Машин объехано: {!0!}.",
+  "Auto evitate: {!0!}.",
+  "Atlatılan araç sayısı: {!0!}.",
+  "Số xe đã tránh được: {!0!}."
  ],
  "Race started. Change lanes with the joystick, accelerate with A, and brake with B.": [
   "Corrida iniciada. Mude de faixa com o joystick, acelere com A e freie com B.",
@@ -1569,7 +1558,7 @@
   "B Lanjutkan",
   "B Продолжить",
   "B Riprendi",
-  "B Sürdür",
+  "B Devam et",
   "B Tiếp tục"
  ],
  "You won.": [

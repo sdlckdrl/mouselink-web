@@ -1148,7 +1148,7 @@
       <div class="tg-scene" data-scene>
         <img class="tg-backdrop" src="${art}" width="1536" height="1024" alt="" decoding="async" data-photo>
         <div class="tg-tablet" data-tablet>
-          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Gestur tablet Android: ke kiri untuk kembali, ke atas atau bawah untuk menggulir, ke bawah lalu kanan untuk meminimalkan aplikasi.">
+          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Gestur di tablet Android: ke kiri untuk kembali, ke atas atau bawah untuk menggulir, ke bawah lalu ke kanan untuk membuka layar utama.">
             <div class="tg-browser" data-browser aria-hidden="true">
               <div class="tg-toolbar"><b>‹　›</b><span data-address>Internet · Jurnal perjalanan</span><b>⋮</b></div>
               <div class="tg-page-wrap" data-scroll><div class="tg-page" data-page></div></div>
@@ -1173,7 +1173,7 @@
         <button type="button" data-action="back">← Kembali</button>
         <button type="button" data-action="up">↑ Atas</button>
         <button type="button" data-action="down">↓ Bawah</button>
-        <button type="button" data-action="home">↓→ Minimalkan aplikasi</button>
+        <button type="button" data-action="home">↓→ Buka layar utama</button>
         <button type="button" data-reopen hidden>Buka Internet</button>
       </div>
       <p class="tg-status" data-status role="status" aria-atomic="true"></p>`;
@@ -1217,7 +1217,7 @@
         tell(before===scroll.scrollTop?(action==='up'?"Di bagian atas halaman.":"Di bagian bawah halaman."):(action==='up'?"Digulir ke atas.":"Digulir ke bawah."));
       }else if(action==='home'){
         saved[index]=scroll.scrollTop;onHome=true;setArmed(false);renderMode();
-        tell("Aplikasi diminimalkan. Pilih Internet di tablet untuk membukanya kembali.");
+        tell("Anda kembali ke layar utama. Ketuk Internet di tablet untuk membuka kembali browser.");
         if(focus)internet.focus({preventScroll:true});
       }
     }

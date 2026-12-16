@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Teknis &amp; Keamanan 124; OneMouse untuk Android, Windows, dan Mac</title>
+    <title>Teknologi dan Keamanan | OneMouse untuk Android, Windows, dan Mac</title>
     <meta
       name="description"
-      content="How OneMouse connects Windows, Android, another Windows PC, and Apple Silicon Mac running macOS 13 +, including permissions, local data flow, and support scope."
+      content="Cara OneMouse menghubungkan Windows ke Android, PC Windows lain, serta Mac dengan Apple Silicon dan macOS 13+. Panduan ini mencakup izin, pengiriman data dalam jaringan lokal, dan cakupan dukungan."
     />
     <meta name="robots" content="index,follow,max-image-preview:large" />
     <link rel="stylesheet" href="../css/onemouse.css" />
@@ -86,7 +86,7 @@ html:lang(ko) body{word-break:keep-all}
         </p>
         <nav class="toc" aria-label="Pada halaman ini">
           <a href="#data-flow">Lokal pertama</a>
-          <a href="#permissions">Hak</a>
+          <a href="#permissions">Izin</a>
           <a href="#handling">Penanganan data</a>
           <a href="#network">Jaringan</a>
           <a href="#scope">Cakupan dukungan</a>
@@ -101,7 +101,7 @@ html:lang(ko) body{word-break:keep-all}
             <p class="ey">Lokal Pertama</p>
             <h2 class="sec">Data bergerak langsung antara perangkat terhubung.</h2>
           </div>
-          <p class="sec-lead" style="max-width: 64ch">Masukan tetikus dan papan ketik, berkas, dan data clipboard berjalan langsung antara perangkat yang terhubung. Koneksi LAN menggunakan jaringan lokal yang sama (kabel atau Wi-Fi). Google menghubungkan akun dengan menggunakan layanan akun untuk daftar perangkat dan sinyal koneksi, bukan untuk mengunggah masukan atau berkas.</p>
+          <p class="sec-lead" style="max-width: 64ch">Input mouse dan keyboard, file, serta isi papan klip dikirim langsung antarperangkat yang terhubung. Koneksi LAN menggunakan jaringan lokal yang sama, baik melalui kabel maupun Wi-Fi. Jika Anda menautkan akun Google, layanan akun menangani daftar perangkat dan sinyal koneksi. Input dan file tidak diunggah ke layanan tersebut.</p>
         </div>
       </section>
 
@@ -109,29 +109,29 @@ html:lang(ko) body{word-break:keep-all}
       <section class="section-alt" id="permissions">
         <div class="wrap">
           <div class="sec-head">
-            <p class="ey">Hak</p>
+            <p class="ey">Izin</p>
             <h2 class="sec">Hanya apa yang dibutuhkan fitur.</h2>
-            <p class="sec-lead">Android may ask for some permissions when the app opened. See below for feature-specific minetions, like as accessibility and screen capture.</p>
+            <p class="sec-lead">Android mungkin meminta beberapa izin saat aplikasi dibuka. Lihat persyaratan tiap fitur di bawah, termasuk Aksesibilitas dan pengambilan layar.</p>
           </div>
           <div class="cards">
             <article class="card accent">
               <p class="card-lbl">Diperlukan</p>
               <h3>Layanan Aksesibilitas</h3>
               <p>
-                To control Android with your PC 's mouse and keyboard and to handle remote input and screenscreen-related actions, the Accessibility Service is needed. OneMouse' s core features depend on it.
+                Layanan Aksesibilitas diperlukan untuk mengendalikan Android dengan mouse dan keyboard PC serta menangani input jarak jauh dan tindakan pada layar. Fitur utama OneMouse memerlukan layanan ini.
               </p>
             </article>
             <article class="card">
               <p class="card-lbl">Ketika memulai remote control</p>
               <h3>Persetujuan penangkapan layar</h3>
               <p>
-                Approved through an Android system prompt when you open the mobile remote control window. Some content, like as secure screents, may not appear.
+                Android menampilkan permintaan izin sistem saat Anda membuka jendela kendali ponsel. Sebagian konten, seperti layar yang dilindungi, mungkin tidak tampil.
               </p>
             </article>
             <article class="card">
               <p class="card-lbl">Ketika aplikasi bertanya</p>
               <h3>Perangkat Wi-Fi terdekat</h3>
-              <p>On Android 13 and later, the app can ask for Nearby Wi-Fi devices and notifikasi permissions when you first open it. On Android 12 and later, Bluetooth mode can ask for the separate Nearby devices permission.</p>
+              <p>Pada Android 13 atau lebih baru, aplikasi dapat meminta izin Perangkat Wi-Fi di sekitar dan notifikasi saat pertama kali dibuka. Pada Android 12 atau lebih baru, mode Bluetooth dapat meminta izin Perangkat di sekitar secara terpisah.</p>
             </article>
             <article class="card">
               <p class="card-lbl">Ketika layanan dimulai</p>
@@ -153,10 +153,10 @@ html:lang(ko) body{word-break:keep-all}
               </p>
             </article>
             <article class="card accent">
-              <p class="card-lbl">Mac</p>
+              <p class="card-lbl">Mac · khusus macOS 15+</p>
               <h3>Jaringan Lokal</h3>
               <p>
-                Memungkinkan Mac untuk menemukan Windows PC pada macOS 15 +. MaOS 13 / 14 mungkin tidak menunjukkan izin ini dan waktu-jalan memperlakukannya sebagai tidak diperlukan.
+                Izin ini memungkinkan Mac menemukan PC Windows di macOS 15+. Di macOS 13/14, izin ini mungkin tidak ditampilkan dan tidak diperlukan untuk menjalankan aplikasi.
               </p>
             </article>
             <article class="card accent">
@@ -186,7 +186,7 @@ html:lang(ko) body{word-break:keep-all}
           </div>
           <div class="panel">
             <ul>
-              <li>Pasangan LAN / Bluetooth tidak memerlukan tanda-masuk. Inikan akun Google opsional menggunakan layanan akun bagi daftar perangkat dan sinyal koneksi. Lihat <a class="text-link" href="./privacy#google-account">penanganan data akun</a>.</li>
+              <li>Penyandingan melalui LAN atau Bluetooth tidak memerlukan akun. Jika Anda menautkan akun Google, layanan akun digunakan untuk daftar perangkat dan sinyal koneksi. Lihat <a class="text-link" href="./privacy#google-account">penanganan data akun</a>.</li>
               <li>
                 Berkas yang Anda kirim tidak disimpan pada server. Mereka langsung menuju perangkat yang Anda pilih.
               </li>
@@ -213,7 +213,7 @@ html:lang(ko) body{word-break:keep-all}
             <div class="panel tip">
               <h3>Pengaturan yang direkomendasikan</h3>
               <ul>
-                <li>WiFi yang sama pada router Wi- Fi pribadi (2.4 atau 5 GHz, baik baik baik saja)</li>
+                <li>Jaringan Wi-Fi yang sama melalui router pribadi (2,4 atau 5 GHz)</li>
                 <li>Sebuah jaringan yang memungkinkan perangkat komunikasi device- to-device</li>
                 <li>OneMouse diperbolehkan masuk ke dalam firewall Windows</li>
                 <li>Pada macOS 15 +, Akses Jaringan Lokal diijinkan bagi OneMouse di Mac</li>
@@ -222,7 +222,7 @@ html:lang(ko) body{word-break:keep-all}
             <div class="panel">
               <h3>Pengaturan terbatas</h3>
               <ul>
-                <li>Isolasi klien pada tamu atau perusahaan Wi- Fi</li>
+                <li>Isolasi klien pada jaringan Wi-Fi tamu atau kantor</li>
                 <li>Inbound diblokir pada jaringan yang ditandai sebagai "Publik"</li>
                 <li>Dalam kasus ini, gunakan koneksi Bluetooth langsung atau hotspot pribadi</li>
               </ul>
@@ -241,10 +241,10 @@ html:lang(ko) body{word-break:keep-all}
           </div>
           <div class="panel">
             <ul>
-              <li>Windows 10 atau 11 (x64): menghubungkan dengan Windows PC lain, Android, atau Mac.</li>
-              <li>Android 8.0 or later: phones and tables can receive Windows mouse and keyboard input. Membuka Windows remote screen from Android is a separate feature.</li>
+              <li>Windows 10 atau 11 (x64): dapat terhubung ke PC Windows lain, Android, atau Mac.</li>
+              <li>Android 8.0 atau lebih baru: ponsel dan tablet dapat menerima input mouse dan keyboard dari Windows. Membuka layar Windows dari Android adalah fitur terpisah.</li>
               <li>Apple Silicon Mac dengan macOS 13 atau kemudian: terhubung ke Windows over LAN, dengan akun Google, atau melalui Bluetooth (beta). Mac-to- Windows mouse dan masukan keyboard juga dapat diatur melalui Bluetooth.</li>
-              <li>Bluetooth adalah opsi beta bagi pasangan yang didukung dan tidak memerlukan Wi-Fi maupun Google sign- in. Ini tidak membawa video jarak jauh. Untuk melihat layar atau jendela Mac dari Windows, gunakan jaringan lokal yang sama dan berikan izin Pengamatan Layar pada Mac.</li>
+              <li>Bluetooth tersedia dalam versi beta untuk pasangan perangkat yang didukung tanpa Wi-Fi atau akun Google. Tampilan layar jarak jauh tidak tersedia melalui Bluetooth. Untuk menampilkan layar atau jendela Mac dari Windows, gunakan jaringan lokal yang sama dan berikan izin Perekaman Layar di Mac.</li>
               <li>Koneksi USB / ADB secara resmi tidak didukung.</li>
             </ul>
             <p><a class="text-link" href="/id/guide">Panduan koneksi berdasarkan perangkat</a></p>
@@ -272,14 +272,14 @@ html:lang(ko) body{word-break:keep-all}
             <div class="log-item">
               <time datetime="2026-11-24">2026.11.24</time>
               <div>
-                <p><b><a href="https://github.com/sdlckdrl/mouselink-web/releases/tag/v1.7.1">Windows 1.7,1</a></b></p>
+                <p><b><a href="https://github.com/sdlckdrl/mouselink-web/releases/tag/v1.7.1">Windows 1.7.1</a></b></p>
                 <p>Pemasang standar Windows 10 / 11 x64 (EXE).</p>
               </div>
             </div>
             <div class="log-item">
               <time datetime="2026-11-19">2026.11.19</time>
               <div>
-                <p><b><a href="https://github.com/sdlckdrl/mouselink-web/releases/tag/v1.7.0">Windows 1.7,0</a></b></p>
+                <p><b><a href="https://github.com/sdlckdrl/mouselink-web/releases/tag/v1.7.0">Windows 1.7.0</a></b></p>
                 <p>Penerbit Windows 10 / 11 x64. Masukan ini mengacu pada EXE yang tersedia dari situs web.</p>
               </div>
             </div>
@@ -306,7 +306,7 @@ html:lang(ko) body{word-break:keep-all}
             <div class="log-item">
               <time datetime="2026-10-10">2026.10.10</time>
               <div>
-                <p><b>Windows 1.5,4</b></p>
+                <p><b>Windows 1.5.4</b></p>
                 <ul style="margin: 8px 0 0; padding-left: 18px">
                   <li>
                     <p>
@@ -320,7 +320,7 @@ html:lang(ko) body{word-break:keep-all}
                   </li>
                   <li>
                     <p>
-                      Peningkatan tombol-benar seret masukan di Jendela Jauh Windows untuk fitur dan ekstensi peramban yang telah ada.
+                      Input saat menyeret dengan tombol kanan mouse di jendela jarak jauh Windows diperbaiki untuk mendukung fitur gestur dan ekstensi browser yang sudah tersedia.
                     </p>
                   </li>
                   <li>
@@ -334,7 +334,7 @@ html:lang(ko) body{word-break:keep-all}
             <div class="log-item">
               <time datetime="2026-08">2026.08</time>
               <p>
-                <b>Dukungan maOS publik 13 +</b> - DMG publik kini tersedia untuk Apple Silicon Mac. Hubungkan dan atur Mac dari Windows untuk melanjutkan menggunakan masukan mouse dan keyboard, berkas, dan papan klip.
+                <b>Dukungan publik untuk macOS 13+</b> - DMG publik kini tersedia untuk Apple Silicon Mac. Hubungkan dan atur Mac dari Windows untuk melanjutkan menggunakan masukan mouse dan keyboard, berkas, dan papan klip.
               </p>
             </div>
             <div class="log-item">
@@ -350,7 +350,7 @@ html:lang(ko) body{word-break:keep-all}
               <time datetime="2026-08">2026.08</time>
               <p>
                 <b
-                  >Coming in the next Windows and Android releases: stable phone orientasi and multi- device handoffs</b
+                  >Pada rilis Windows dan Android berikutnya: orientasi ponsel yang stabil dan perpindahan antarperangkat yang lebih andal</b
                 >
                 - telepon tunggal tidak akan lagi alternatif antara lanskap dan potret di tata letak perangkat, dan posisi kursor dan keadaan koneksi akan tetap stabil selama handoff berulang di beberapa perangkat.
               </p>
@@ -358,7 +358,7 @@ html:lang(ko) body{word-break:keep-all}
             <div class="log-item">
               <time datetime="2026-07">2026.07</time>
               <p>
-                <b>Pengaturan perangkat pintar</b> · <b>Lihat tata letak lengkap pada PC lain</b> - perangkat tidak lagi tumpang tindih, dan menyeret satu antara dua orang lain basah ke tempatnya. Pindahkan perangkat jangkar dan sisanya magnet - snap kembali ke Windows PC, dan PC kedua terhubung melalui Bluetooth atau Wi- Fi sekarang menunjukkan pengaturan penuh Windows PC juga.
+                <b>Pengaturan perangkat pintar</b> · <b>Lihat tata letak lengkap pada PC lain</b> — Perangkat tidak lagi saling tumpang tindih. Saat diseret ke antara dua perangkat lain, perangkat akan tersisip di sana. Jika perangkat acuan dipindah, perangkat lain kembali merapat ke PC Windows. PC kedua yang terhubung lewat Bluetooth atau Wi-Fi juga menampilkan seluruh tata letak PC Windows.
               </p>
             </div>
             <div class="log-item">
@@ -390,7 +390,7 @@ html:lang(ko) body{word-break:keep-all}
             <div class="log-item">
               <time datetime="2026-06">2026.06</time>
               <p>
-                <b>Koneksi Bluetooth langsung</b> · <b>Bluetooth PC-to- PC</b> - terhubung ke telepon Anda atau PC lain tanpa router Wi- Fi untuk bertukar masukan, papan klip, dan berkas.
+                <b>Koneksi Bluetooth langsung</b> · <b>Bluetooth PC-to- PC</b> — Hubungkan ponsel atau PC lain tanpa router Wi-Fi untuk berbagi input, isi papan klip, dan file.
               </p>
             </div>
           </div>

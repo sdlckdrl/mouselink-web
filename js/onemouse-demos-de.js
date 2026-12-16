@@ -1148,7 +1148,7 @@
       <div class="tg-scene" data-scene>
         <img class="tg-backdrop" src="${art}" width="1536" height="1024" alt="" decoding="async" data-photo>
         <div class="tg-tablet" data-tablet>
-          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Gesten auf dem Android-Tablet: Nach links geht es zurück, nach oben oder unten wird gescrollt, nach unten und dann rechts minimiert die App.">
+          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Gesten auf dem Android-Tablet: Nach links geht es zurück, nach oben oder unten scrollen Sie und nach unten und dann rechts gelangen Sie zum Startbildschirm.">
             <div class="tg-browser" data-browser aria-hidden="true">
               <div class="tg-toolbar"><b>‹　›</b><span data-address>Internet · Reisetagebuch</span><b>⋮</b></div>
               <div class="tg-page-wrap" data-scroll><div class="tg-page" data-page></div></div>
@@ -1173,7 +1173,7 @@
         <button type="button" data-action="back">← Zurück</button>
         <button type="button" data-action="up">↑ Nach oben</button>
         <button type="button" data-action="down">↓ Nach unten</button>
-        <button type="button" data-action="home">↓→ App minimieren</button>
+        <button type="button" data-action="home">↓→ Zum Startbildschirm</button>
         <button type="button" data-reopen hidden>Internet öffnen</button>
       </div>
       <p class="tg-status" data-status role="status" aria-atomic="true"></p>`;
@@ -1217,7 +1217,7 @@
         tell(before===scroll.scrollTop?(action==='up'?"Am Seitenanfang.":"Am Seitenende."):(action==='up'?"Nach oben gescrollt.":"Nach unten gescrollt."));
       }else if(action==='home'){
         saved[index]=scroll.scrollTop;onHome=true;setArmed(false);renderMode();
-        tell("App minimiert. Wählen Sie Internet auf dem Tablet, um sie erneut zu öffnen.");
+        tell("Der Startbildschirm ist geöffnet. Tippen Sie auf dem Tablet auf „Internet“, um den Browser erneut zu öffnen.");
         if(focus)internet.focus({preventScroll:true});
       }
     }

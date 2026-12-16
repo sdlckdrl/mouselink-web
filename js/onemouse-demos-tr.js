@@ -1148,7 +1148,7 @@
       <div class="tg-scene" data-scene>
         <img class="tg-backdrop" src="${art}" width="1536" height="1024" alt="" decoding="async" data-photo>
         <div class="tg-tablet" data-tablet>
-          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Android tablet hareketleri: Sola çizmek geri götürür. Yukarı veya aşağı çizmek sayfayı kaydırır. Aşağı, ardından sağa çizmek uygulamayı küçültür.">
+          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Android tablette sola çizerek geri dönün, yukarı veya aşağı çizerek kaydırın. Ana ekrana dönmek için önce aşağı, sonra sağa çizin.">
             <div class="tg-browser" data-browser aria-hidden="true">
               <div class="tg-toolbar"><b>‹　›</b><span data-address>İnternet · Gezi günlüğü</span><b>⋮</b></div>
               <div class="tg-page-wrap" data-scroll><div class="tg-page" data-page></div></div>
@@ -1173,7 +1173,7 @@
         <button type="button" data-action="back">← Geri</button>
         <button type="button" data-action="up">↑ Yukarı</button>
         <button type="button" data-action="down">↓ Aşağı</button>
-        <button type="button" data-action="home">↓→ Uygulamayı küçült</button>
+        <button type="button" data-action="home">↓→ Ana ekrana dön</button>
         <button type="button" data-reopen hidden>İnternet’i aç</button>
       </div>
       <p class="tg-status" data-status role="status" aria-atomic="true"></p>`;
@@ -1217,7 +1217,7 @@
         tell(before===scroll.scrollTop?(action==='up'?"Sayfanın başındasınız.":"Sayfanın sonundasınız."):(action==='up'?"Yukarı kaydırıldı.":"Aşağı kaydırıldı."));
       }else if(action==='home'){
         saved[index]=scroll.scrollTop;onHome=true;setArmed(false);renderMode();
-        tell("Uygulama küçültüldü. Yeniden açmak için tablette İnternet’i seçin.");
+        tell("Ana ekrana döndünüz. Tarayıcıyı yeniden açmak için tablette İnternet’e dokunun.");
         if(focus)internet.focus({preventScroll:true});
       }
     }

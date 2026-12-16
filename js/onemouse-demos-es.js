@@ -1148,7 +1148,7 @@
       <div class="tg-scene" data-scene>
         <img class="tg-backdrop" src="${art}" width="1536" height="1024" alt="" decoding="async" data-photo>
         <div class="tg-tablet" data-tablet>
-          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Gestos en la tableta Android: izquierda para volver, arriba o abajo para desplazarte, y abajo seguido de derecha para minimizar la aplicación.">
+          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Gestos en la tableta Android: izquierda para volver, arriba o abajo para desplazarte y abajo seguido de derecha para ir a la pantalla de inicio.">
             <div class="tg-browser" data-browser aria-hidden="true">
               <div class="tg-toolbar"><b>‹　›</b><span data-address>Internet · Diario de viaje</span><b>⋮</b></div>
               <div class="tg-page-wrap" data-scroll><div class="tg-page" data-page></div></div>
@@ -1173,7 +1173,7 @@
         <button type="button" data-action="back">← Atrás</button>
         <button type="button" data-action="up">↑ Arriba</button>
         <button type="button" data-action="down">↓ Abajo</button>
-        <button type="button" data-action="home">↓→ Minimizar aplicación</button>
+        <button type="button" data-action="home">↓→ Ir a la pantalla de inicio</button>
         <button type="button" data-reopen hidden>Abrir Internet</button>
       </div>
       <p class="tg-status" data-status role="status" aria-atomic="true"></p>`;
@@ -1217,7 +1217,7 @@
         tell(before===scroll.scrollTop?(action==='up'?'Estás al principio de la página.':'Estás al final de la página.'):(action==='up'?'Te has desplazado hacia arriba.':'Te has desplazado hacia abajo.'));
       }else if(action==='home'){
         saved[index]=scroll.scrollTop;onHome=true;setArmed(false);renderMode();
-        tell('Has minimizado la aplicación. Toca «Internet» en la tableta para volver a abrirla.');
+        tell('Estás en la pantalla de inicio. Toca «Internet» en la tableta para volver a abrir el navegador.');
         if(focus)internet.focus({preventScroll:true});
       }
     }

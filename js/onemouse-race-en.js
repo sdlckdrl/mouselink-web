@@ -184,7 +184,7 @@
     if(phase==='lose')announce('Crash. Final score: '+score+'.');
     else if(phase==='paused')announce('Game paused.');
     else if(phase==='idle')announce('Use the joystick or arrow keys to dodge cars. A accelerates and B brakes.');
-    else if(score!==lastScore)announce('Dodged '+score+' cars.');
+    else if(score!==lastScore)announce(`Cars avoided: ${score}.`);
     lastScore=score;
   }
   function setupGame() {

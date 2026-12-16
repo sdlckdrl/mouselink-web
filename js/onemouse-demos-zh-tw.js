@@ -1148,7 +1148,7 @@
       <div class="tg-scene" data-scene>
         <img class="tg-backdrop" src="${art}" width="1536" height="1024" alt="" decoding="async" data-photo>
         <div class="tg-tablet" data-tablet>
-          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Android 平板手勢：向左返回，向上或下捲動，向下再向右可將應用程式最小化。">
+          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Android 平板手勢：向左返回，向上或向下捲動，先往下再往右可回到主畫面。">
             <div class="tg-browser" data-browser aria-hidden="true">
               <div class="tg-toolbar"><b>‹　›</b><span data-address>網際網路 · 旅行日誌</span><b>⋮</b></div>
               <div class="tg-page-wrap" data-scroll><div class="tg-page" data-page></div></div>
@@ -1173,7 +1173,7 @@
         <button type="button" data-action="back">← 返回</button>
         <button type="button" data-action="up">↑ 向上</button>
         <button type="button" data-action="down">↓ 向下</button>
-        <button type="button" data-action="home">↓→ 最小化應用程式</button>
+        <button type="button" data-action="home">↓→ 返回主畫面</button>
         <button type="button" data-reopen hidden>開啟網際網路</button>
       </div>
       <p class="tg-status" data-status role="status" aria-atomic="true"></p>`;
@@ -1217,7 +1217,7 @@
         tell(before===scroll.scrollTop?(action==='up'?"已到頁首。":"已到頁尾。"):(action==='up'?"已向上捲動。":"已向下捲動。"));
       }else if(action==='home'){
         saved[index]=scroll.scrollTop;onHome=true;setArmed(false);renderMode();
-        tell("應用程式已最小化。選取平板上的「網際網路」即可重新開啟。");
+        tell("已回到主畫面。點選平板上的「網際網路」即可重新開啟瀏覽器。");
         if(focus)internet.focus({preventScroll:true});
       }
     }

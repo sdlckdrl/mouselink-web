@@ -173,7 +173,7 @@
       nodes.overlay.hidden=phase==='playing';
       if(phase!=='playing'){
         nodes.title.textContent={idle:"Mini-course",paused:"En pause",lose:"Vous avez heurté une voiture"}[phase];
-        nodes.subtitle.textContent={idle:"Démarrez avec la manette Android",paused:"Reprenez pour continuer",lose:"Réessayez."}[phase];
+        nodes.subtitle.textContent={idle:"Démarrez avec la manette Android",paused:"Sélectionnez « Reprendre » pour revenir au jeu.",lose:"Réessayez."}[phase];
       }
     });
     desk.dataset.phase=phase;
@@ -184,7 +184,7 @@
     if(phase==='lose')announce("Collision. Score final : "+score+".");
     else if(phase==='paused')announce("Jeu en pause.");
     else if(phase==='idle')announce("Évitez les voitures avec le joystick ou les touches fléchées. A accélère et B freine.");
-    else if(score!==lastScore)announce("Voitures évitées : "+score+" au total.");
+    else if(score!==lastScore)announce(`Voitures évitées : ${score}.`);
     lastScore=score;
   }
   function setupGame() {

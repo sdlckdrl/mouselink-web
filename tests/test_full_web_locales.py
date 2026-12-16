@@ -26,6 +26,52 @@ class Neat(HTMLParser):
     def handle_startendtag(self,tag,attrs): self.handle_starttag(tag,attrs)
 
 class FullLocaleTests(unittest.TestCase):
+    def test_pairing_and_home_actions_match_the_apps(self):
+        # The feature page and the interactive tablet should teach the same gesture.
+        # First two labels come from Windows, the last one from Android.
+        labels = {
+            'ko': ('기기 관리', '페어링', '홈 화면으로 이동'),
+            'en': ('Device management', 'Pair', 'Go to Home'),
+            'ja': ('デバイス管理', 'ペアリング', 'ホーム画面に戻る'),
+            'zh': ('设备管理', '配对', '返回主屏幕'),
+            'es': ('Gestión de dispositivos', 'Vincular', 'Ir a la pantalla de inicio'),
+            'pt-BR': ('Gerenciamento de dispositivos', 'Emparelhar', 'Ir para a tela inicial'),
+            'de': ('Geräteverwaltung', 'Koppeln', 'Zum Startbildschirm'),
+            'zh-TW': ('裝置管理', '配對', '返回主畫面'),
+            'fr': ('Gestion des appareils', 'Associer', 'Afficher l’écran d’accueil'),
+            'id': ('Manajemen perangkat', 'Sandingkan', 'Buka layar utama'),
+            'ru': ('Управление устройствами', 'Создать пару', 'На главный экран'),
+            'it': ('Gestione dispositivi', 'Abbina', 'Torna alla schermata Home'),
+            'tr': ('Cihaz yönetimi', 'Eşleştir', 'Ana ekrana dön'),
+            'vi': ('Quản lý thiết bị', 'Ghép nối', 'Về màn hình chính'),
+        }
+        self.assertEqual(set(LANGS), set(labels))
+        for lang, (devices, pair, home) in labels.items():
+            with self.subTest(lang=lang):
+                guide = generator.source(lang, 'guide')
+                self.assertIn(f'<span class="path">{devices} → ', guide)
+                self.assertIn(f'<strong>{pair}</strong>', guide)
+                features = generator.source(lang, 'features')
+                card = re.search(r'data-gesture="minimize"[^>]*>(.*?)</article>', features, re.S)
+                self.assertIsNotNone(card)
+                self.assertIn(f'<h4>{home}</h4>', card[1])
+                slug = LANGS[lang][0]
+                demo = f'onemouse-demos-{slug}.js' if slug else 'preview-tablet-gesture-demo.js'
+                script = (ROOT / 'js' / demo).read_text(encoding='utf8')
+                self.assertIn(f'data-action="home">↓→ {home}</button>', script)
+
+    def test_product_names_and_title_separators(self):
+        for lang in LANGS:
+            with self.subTest(lang=lang):
+                self.assertIn('Windows 10, Windows 11', generator.source(lang, 'index'))
+                for page in ROUTES + STATIC_INDEXABLE:
+                    text = generator.source(lang, page)
+                    title = re.search(r'<title>(.*?)</title>', text, re.S)[1]
+                    self.assertIn('OneMouse', title, page)
+                    self.assertNotRegex(title, r'\bQQ\b|(?:124|126);|□|\ufffd', page)
+                    self.assertNotIn('One Mouse', text, page)
+                    self.assertNotRegex(text, r'&(?:amp;)?\s+#160;', page)
+
     def test_windows_downloads_and_hid_guide_match_all_locales(self):
         version = json.loads((ROOT / "latest.json").read_bytes())["pc"]["version"]
         setup = (f"https://github.com/sdlckdrl/mouselink-web/releases/download/v{version}/"

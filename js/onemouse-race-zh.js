@@ -184,7 +184,7 @@
     if(phase==='lose')announce('发生碰撞。最终得分 '+score+' 分。');
     else if(phase==='paused')announce('游戏已暂停。');
     else if(phase==='idle')announce('用摇杆或方向键避开车辆。A 加速，B 减速。');
-    else if(score!==lastScore)announce('已避开 '+score+' 辆车。');
+    else if(score!==lastScore)announce(`已避开车辆：${score} 辆。`);
     lastScore=score;
   }
   function setupGame() {

@@ -1148,7 +1148,7 @@
       <div class="tg-scene" data-scene>
         <img class="tg-backdrop" src="${art}" width="1536" height="1024" alt="" decoding="async" data-photo>
         <div class="tg-tablet" data-tablet>
-          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Android タブレットのジェスチャー：左で戻る、上下でスクロール、下から右に描くとアプリを最小化">
+          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Android タブレットのジェスチャー：左で戻る、上下でスクロール、下から右に描くとホーム画面に戻ります。">
             <div class="tg-browser" data-browser aria-hidden="true">
               <div class="tg-toolbar"><b>‹　›</b><span data-address>インターネット · 旅の記録</span><b>⋮</b></div>
               <div class="tg-page-wrap" data-scroll><div class="tg-page" data-page></div></div>
@@ -1173,7 +1173,7 @@
         <button type="button" data-action="back">← 戻る</button>
         <button type="button" data-action="up">↑ 上へ</button>
         <button type="button" data-action="down">↓ 下へ</button>
-        <button type="button" data-action="home">↓→ アプリを最小化</button>
+        <button type="button" data-action="home">↓→ ホーム画面に戻る</button>
         <button type="button" data-reopen hidden>インターネットを開く</button>
       </div>
       <p class="tg-status" data-status role="status" aria-atomic="true"></p>`;
@@ -1217,7 +1217,7 @@
         tell(before===scroll.scrollTop?(action==='up'?'ページの一番上です。':'ページの一番下です。'):(action==='up'?'上にスクロールしました。':'下にスクロールしました。'));
       }else if(action==='home'){
         saved[index]=scroll.scrollTop;onHome=true;setArmed(false);renderMode();
-        tell('アプリを最小化しました。タブレットの「インターネット」を押すと再度開きます。');
+        tell('ホーム画面に戻りました。タブレットの「インターネット」をタップするとブラウザが再び開きます。');
         if(focus)internet.focus({preventScroll:true});
       }
     }

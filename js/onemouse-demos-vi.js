@@ -1148,7 +1148,7 @@
       <div class="tg-scene" data-scene>
         <img class="tg-backdrop" src="${art}" width="1536" height="1024" alt="" decoding="async" data-photo>
         <div class="tg-tablet" data-tablet>
-          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Cử chỉ trên máy tính bảng Android: sang trái để quay lại, lên hoặc xuống để cuộn, xuống rồi sang phải để thu nhỏ ứng dụng.">
+          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Cử chỉ trên máy tính bảng Android: sang trái để quay lại, lên hoặc xuống để cuộn, xuống rồi sang phải để về màn hình chính.">
             <div class="tg-browser" data-browser aria-hidden="true">
               <div class="tg-toolbar"><b>‹　›</b><span data-address>Internet · Nhật ký du lịch</span><b>⋮</b></div>
               <div class="tg-page-wrap" data-scroll><div class="tg-page" data-page></div></div>
@@ -1173,7 +1173,7 @@
         <button type="button" data-action="back">← Quay lại</button>
         <button type="button" data-action="up">↑ Lên</button>
         <button type="button" data-action="down">↓ Xuống</button>
-        <button type="button" data-action="home">↓→ Thu nhỏ ứng dụng</button>
+        <button type="button" data-action="home">↓→ Về màn hình chính</button>
         <button type="button" data-reopen hidden>Mở Internet</button>
       </div>
       <p class="tg-status" data-status role="status" aria-atomic="true"></p>`;
@@ -1217,7 +1217,7 @@
         tell(before===scroll.scrollTop?(action==='up'?"Đã đến đầu trang.":"Đã đến cuối trang."):(action==='up'?"Đã cuộn lên.":"Đã cuộn xuống."));
       }else if(action==='home'){
         saved[index]=scroll.scrollTop;onHome=true;setArmed(false);renderMode();
-        tell("Đã thu nhỏ ứng dụng. Chọn Internet trên máy tính bảng để mở lại.");
+        tell("Đã về màn hình chính. Chạm vào Internet trên máy tính bảng để mở lại trình duyệt.");
         if(focus)internet.focus({preventScroll:true});
       }
     }

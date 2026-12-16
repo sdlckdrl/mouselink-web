@@ -46,7 +46,7 @@
       <div class="tg-scene" data-scene>
         <img class="tg-backdrop" src="${art}" width="1536" height="1024" alt="" decoding="async" data-photo>
         <div class="tg-tablet" data-tablet>
-          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Android 태블릿 제스처: 왼쪽은 뒤로, 위아래는 스크롤, 아래로 그은 다음 오른쪽은 앱 최소화">
+          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="왼쪽은 뒤로, 위아래는 스크롤, 아래로 그은 뒤 오른쪽은 홈 화면으로 이동합니다.">
             <div class="tg-browser" data-browser aria-hidden="true">
               <div class="tg-toolbar"><b>‹　›</b><span data-address>인터넷 · 여행 기록</span><b>⋮</b></div>
               <div class="tg-page-wrap" data-scroll><div class="tg-page" data-page></div></div>
@@ -71,7 +71,7 @@
         <button type="button" data-action="back">← 뒤로</button>
         <button type="button" data-action="up">↑ 위로</button>
         <button type="button" data-action="down">↓ 아래로</button>
-        <button type="button" data-action="home">↓→ 앱 최소화</button>
+        <button type="button" data-action="home">↓→ 홈 화면으로 이동</button>
         <button type="button" data-reopen hidden>인터넷 열기</button>
       </div>
       <p class="tg-status" data-status role="status" aria-atomic="true"></p>`;
@@ -115,7 +115,7 @@
         tell(before===scroll.scrollTop?(action==='up'?'페이지 맨 위예요.':'페이지 맨 아래예요.'):(action==='up'?'위로 스크롤했어요.':'아래로 스크롤했어요.'));
       }else if(action==='home'){
         saved[index]=scroll.scrollTop;onHome=true;setArmed(false);renderMode();
-        tell('앱을 최소화했어요. 태블릿의 인터넷을 누르면 다시 열려요.');
+        tell('홈 화면으로 돌아왔어요. 태블릿에서 인터넷을 누르면 다시 열려요.');
         if(focus)internet.focus({preventScroll:true});
       }
     }

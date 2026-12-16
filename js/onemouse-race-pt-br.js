@@ -173,7 +173,7 @@
       nodes.overlay.hidden=phase==='playing';
       if(phase!=='playing'){
         nodes.title.textContent={idle:"Minicorrida",paused:"Pausado",lose:"Você bateu em um carro"}[phase];
-        nodes.subtitle.textContent={idle:"Comece pelo controle Android",paused:"Retome para continuar",lose:"Tente de novo."}[phase];
+        nodes.subtitle.textContent={idle:"Comece pelo controle Android",paused:"Selecione Continuar para voltar ao jogo.",lose:"Tente de novo."}[phase];
       }
     });
     desk.dataset.phase=phase;
@@ -184,7 +184,7 @@
     if(phase==='lose')announce("Batida. Pontuação final: "+score+".");
     else if(phase==='paused')announce("Jogo pausado.");
     else if(phase==='idle')announce("Use o joystick ou as setas para desviar dos carros. A acelera e B freia.");
-    else if(score!==lastScore)announce("Você desviou de "+score+" carros.");
+    else if(score!==lastScore)announce(`Carros evitados: ${score}.`);
     lastScore=score;
   }
   function setupGame() {

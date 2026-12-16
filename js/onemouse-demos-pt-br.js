@@ -1148,7 +1148,7 @@
       <div class="tg-scene" data-scene>
         <img class="tg-backdrop" src="${art}" width="1536" height="1024" alt="" decoding="async" data-photo>
         <div class="tg-tablet" data-tablet>
-          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Gestos no tablet Android: para a esquerda volta, para cima ou para baixo rola, e para baixo e depois à direita minimiza o app.">
+          <div class="tg-surface" data-surface data-mode="browser" tabindex="0" role="group" aria-label="Gestos no tablet Android: para a esquerda para voltar, para cima ou para baixo para rolar e para baixo e depois à direita para ir à tela inicial.">
             <div class="tg-browser" data-browser aria-hidden="true">
               <div class="tg-toolbar"><b>‹　›</b><span data-address>Internet · Diário de viagem</span><b>⋮</b></div>
               <div class="tg-page-wrap" data-scroll><div class="tg-page" data-page></div></div>
@@ -1173,7 +1173,7 @@
         <button type="button" data-action="back">← Voltar</button>
         <button type="button" data-action="up">↑ Acima</button>
         <button type="button" data-action="down">↓ Abaixo</button>
-        <button type="button" data-action="home">↓→ Minimizar app</button>
+        <button type="button" data-action="home">↓→ Ir para a tela inicial</button>
         <button type="button" data-reopen hidden>Abrir Internet</button>
       </div>
       <p class="tg-status" data-status role="status" aria-atomic="true"></p>`;
@@ -1217,7 +1217,7 @@
         tell(before===scroll.scrollTop?(action==='up'?"Início da página.":"Fim da página."):(action==='up'?"Rolagem para cima.":"Rolagem para baixo."));
       }else if(action==='home'){
         saved[index]=scroll.scrollTop;onHome=true;setArmed(false);renderMode();
-        tell("App minimizado. Toque em Internet no tablet para reabri-lo.");
+        tell("Você voltou à tela inicial. Toque em Internet no tablet para reabrir o navegador.");
         if(focus)internet.focus({preventScroll:true});
       }
     }
