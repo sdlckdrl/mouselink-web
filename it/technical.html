@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tecnologia e sicurezza | OneMouse per Android, Windows e Mac</title>
+    <meta
+      name="description"
+      content="Come OneMouse connette Windows, Android, altri PC Windows e Mac con Apple Silicon e macOS 13 o successivo. Include autorizzazioni, flusso dei dati locali e compatibilità."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="stylesheet" href="../css/onemouse.css" />
+    <link rel="canonical" href="https://onemouse.pages.dev/it/technical" />
+    <link rel="alternate" hreflang="ko" href="https://onemouse.pages.dev/technical">
+<link rel="alternate" hreflang="en" href="https://onemouse.pages.dev/en/technical">
+<link rel="alternate" hreflang="ja" href="https://onemouse.pages.dev/ja/technical">
+<link rel="alternate" hreflang="zh" href="https://onemouse.pages.dev/zh/technical">
+<link rel="alternate" hreflang="es" href="https://onemouse.pages.dev/es/technical">
+<link rel="alternate" hreflang="pt-BR" href="https://onemouse.pages.dev/pt-br/technical">
+<link rel="alternate" hreflang="de" href="https://onemouse.pages.dev/de/technical">
+<link rel="alternate" hreflang="zh-TW" href="https://onemouse.pages.dev/zh-tw/technical">
+<link rel="alternate" hreflang="fr" href="https://onemouse.pages.dev/fr/technical">
+<link rel="alternate" hreflang="id" href="https://onemouse.pages.dev/id/technical">
+<link rel="alternate" hreflang="ru" href="https://onemouse.pages.dev/ru/technical">
+<link rel="alternate" hreflang="it" href="https://onemouse.pages.dev/it/technical">
+<link rel="alternate" hreflang="tr" href="https://onemouse.pages.dev/tr/technical">
+<link rel="alternate" hreflang="vi" href="https://onemouse.pages.dev/vi/technical">
+<link rel="alternate" hreflang="x-default" href="https://onemouse.pages.dev/technical">
+  <link rel="icon" href="/assets/preview/onemouse-android-icon.png" type="image/png" sizes="240x240">
+<link rel="stylesheet" href="/assets/preview/one-preview.css?v=light1">
+<meta name="theme-color" content="#f5f8fa">
+
+<style>
+:root{color-scheme:light;--paper:var(--preview-bg);--paper2:#eaf3f4;--card:var(--preview-panel);--ink:var(--preview-ink);--muted:var(--preview-muted);--line:var(--preview-line);--line-soft:#eaf1f4;--coral-deep:var(--preview-accent);--coral:#68a892;--blue:#224d96;--shadow-soft:0 9px 20px -18px #152c4055;--shadow:0 16px 32px -25px #152c4070}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--preview-bg);color:var(--preview-ink);font:1rem/1.68 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-wrap:anywhere}
+html:lang(ko) body{word-break:keep-all}
+.legal-skip{position:absolute;top:6px;left:8px;z-index:4;transform:translateY(-180%);padding:.55rem .8rem;border-radius:.45rem;color:white;background:var(--preview-accent)}
+.legal-skip:focus{transform:none}
+#legal-content{padding:0 0 3rem}
+#legal-content .wrap{width:min(880px,calc(100% - 36px));margin-inline:auto}
+#legal-content.main-grid-aligned .wrap:not(.narrow){width:min(1070px,calc(100% - 36px))}
+#legal-content .phero{padding:clamp(32px,6vw,68px) 0 1.45rem}
+#legal-content .ey{padding:0;background:none;color:var(--preview-accent);font-size:.9rem;font-weight:800;letter-spacing:.02em;margin:0 0 .4rem}
+#legal-content h1{font-size:clamp(2rem,5vw,3.55rem);font-weight:800;letter-spacing:-.045em;margin:0;line-height:1.14}
+#legal-content h2{font-size:clamp(1.15rem,3vw,1.55rem);line-height:1.3;letter-spacing:-.025em;margin:0 0 .6rem}
+#legal-content .lead{font-size:1.06rem;margin:.85rem 0 .65rem}
+#legal-content .lead,#legal-content .policy-date{color:var(--preview-muted)}
+#legal-content .policy-date{font-size:.9rem;margin:.55rem 0 0}
+#legal-content .legal{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+#legal-content .phero+section{padding-top:0}
+#legal-content .lcard p,#legal-content .lcard ul,#legal-content .lcard ol{font-size:inherit;color:inherit}
+#legal-content .lcard{background:var(--preview-panel);border:1px solid var(--preview-line);border-radius:14px;padding:clamp(16px,3vw,25px);scroll-margin-top:1rem}
+#legal-content .lcard p,#legal-content .lcard ul,#legal-content .lcard ol{margin:.3rem 0 .65rem}
+#legal-content .lcard li+li{margin-top:.4rem}
+#legal-content .num{display:inline-block;font-size:.84em;color:var(--preview-accent);margin-inline-end:.4em}
+#legal-content a,.legal-languages a{color:var(--preview-accent);text-decoration:underline;text-underline-offset:.2em}
+#legal-content a:focus-visible,.legal-languages a:focus-visible{outline:3px solid var(--preview-accent);outline-offset:3px}
+.legal-languages{width:min(880px,calc(100% - 36px));display:flex;flex-wrap:wrap;gap:.3rem .95rem;margin:.75rem auto 0;color:var(--preview-muted);font-size:.85rem}
+.legal-languages a,.legal-languages span{display:inline-flex;align-items:center;min-height:36px}
+.legal-languages [aria-current]{font-weight:800;color:var(--preview-ink)}
+.preview-footer a[aria-current]{font-weight:800;color:var(--preview-accent)}
+.preview-footer .ato-badge img{display:block;max-width:100%;object-fit:contain}
+</style>
+
+<link rel="stylesheet" href="/css/official-footer.css?v=1">
+<link rel="stylesheet" href="/css/official-language-picker.css?v=1">
+<script src="/js/official-language-picker.js?v=1" defer></script>
+</head>
+  <body>
+    <a class="legal-skip" href="#legal-content">Vai al contenuto</a>
+<header class="preview-header"><div class="preview-frame">
+  <a class="preview-brand" href="/it/" aria-label="Home di OneMouse"><span class="preview-mark" aria-hidden="true"><img src="/assets/preview/onemouse-android-icon.png" alt="" width="33" height="33"></span>OneMouse</a>
+  <nav class="preview-nav" aria-label="Menu principale"><a href="/it/">Home</a><a href="/it/features">Funzionalità</a><a href="/it/guide">Guida alla configurazione</a><a href="/it/help">Assistenza</a><a href="/it/contact">Contatta l’assistenza</a><a href="/it/download">Scarica</a></nav>
+
+  <div class="one-language-select"><label class="one-language-label" for="one-language-picker">Lingua</label><select id="one-language-picker" data-language-picker data-current-language="it" hidden><option value="ko" lang="ko" data-language-route="/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">한국어</option><option value="en" lang="en" data-language-route="/en/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">English</option><option value="ja" lang="ja" data-language-route="/ja/technical" data-fragments="data-flow handling legal-content network permissions roles scope updates updates-history-note">日本語</option><option value="zh" lang="zh" data-language-route="/zh/technical" data-fragments="data-flow handling legal-content network permissions roles scope updates updates-history-note">简体中文</option><option value="es" lang="es" data-language-route="/es/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Español</option><option value="pt-BR" lang="pt-BR" data-language-route="/pt-br/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Português (Brasil)</option><option value="de" lang="de" data-language-route="/de/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Deutsch</option><option value="zh-TW" lang="zh-TW" data-language-route="/zh-tw/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">繁體中文</option><option value="fr" lang="fr" data-language-route="/fr/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Français</option><option value="id" lang="id" data-language-route="/id/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Bahasa Indonesia</option><option value="ru" lang="ru" data-language-route="/ru/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Русский</option><option value="it" lang="it" data-language-route="/it/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note" selected>Italiano</option><option value="tr" lang="tr" data-language-route="/tr/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Türkçe</option><option value="vi" lang="vi" data-language-route="/vi/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Tiếng Việt</option></select><noscript><nav class="one-language-fallback" aria-label="Lingua"><a href="/technical" lang="ko" hreflang="ko">한국어</a><a href="/en/technical" lang="en" hreflang="en">English</a><a href="/ja/technical" lang="ja" hreflang="ja">日本語</a><a href="/zh/technical" lang="zh" hreflang="zh">简体中文</a><a href="/es/technical" lang="es" hreflang="es">Español</a><a href="/pt-br/technical" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/de/technical" lang="de" hreflang="de">Deutsch</a><a href="/zh-tw/technical" lang="zh-TW" hreflang="zh-TW">繁體中文</a><a href="/fr/technical" lang="fr" hreflang="fr">Français</a><a href="/id/technical" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/ru/technical" lang="ru" hreflang="ru">Русский</a><span lang="it" aria-current="true">Italiano</span><a href="/tr/technical" lang="tr" hreflang="tr">Türkçe</a><a href="/vi/technical" lang="vi" hreflang="vi">Tiếng Việt</a></nav></noscript></div>
+</div></header>
+
+
+    <main id="legal-content" class="main-grid-aligned">
+      <section class="phero wrap">
+        <p class="ey">Tecnologia e sicurezza</p>
+        <h1 class="page">Connessioni e sicurezza</h1>
+        <p class="lead">
+          Come vengono gestiti i dati e quali autorizzazioni servono. Per la configurazione, consulta la <a class="text-link" href="./guide" style="color: var(--coral-deep); font-weight: 700">Guida utente</a>.
+        </p>
+        <nav class="toc" aria-label="In questa pagina">
+          <a href="#data-flow">Priorità alla rete locale</a>
+          <a href="#permissions">Autorizzazioni</a>
+          <a href="#handling">Gestione dei dati</a>
+          <a href="#network">Rete</a>
+          <a href="#scope">Compatibilità</a>
+          <a href="#updates">Registro aggiornamenti</a>
+        </nav>
+      </section>
+
+      <!-- LOCAL FIRST -->
+      <section id="data-flow">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Priorità alla rete locale</p>
+            <h2 class="sec">I dati viaggiano direttamente tra i dispositivi connessi.</h2>
+          </div>
+          <p class="sec-lead" style="max-width: 64ch">L’input di mouse e tastiera, i file e gli appunti viaggiano direttamente tra i dispositivi connessi. Una connessione LAN usa la stessa rete locale, via cavo o Wi-Fi. Il collegamento dell’account Google usa un servizio account per gli elenchi dei dispositivi e i segnali di connessione, senza caricare input o file.</p>
+        </div>
+      </section>
+
+      <!-- PERMISSIONS -->
+      <section class="section-alt" id="permissions">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Autorizzazioni</p>
+            <h2 class="sec">Solo le autorizzazioni necessarie per ogni funzione.</h2>
+            <p class="sec-lead">Android può richiedere alcune autorizzazioni all’apertura dell’app. Consulta i requisiti delle singole funzioni qui sotto, tra cui accessibilità e acquisizione dello schermo.</p>
+          </div>
+          <div class="cards">
+            <article class="card accent">
+              <p class="card-lbl">Obbligatorio</p>
+              <h3>Servizio di accessibilità</h3>
+              <p>
+                Il servizio di accessibilità serve per controllare Android con mouse e tastiera del PC e per gestire l’input remoto e le azioni relative allo schermo. Le funzionalità principali di OneMouse dipendono da questo servizio.
+              </p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">All’avvio del controllo remoto</p>
+              <h3>Approvazione per l’acquisizione dello schermo</h3>
+              <p>
+                L’approvazione avviene tramite una richiesta di sistema Android quando apri la finestra di controllo remoto del telefono. Alcuni contenuti, come le schermate protette, potrebbero non apparire.
+              </p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">Quando l’app lo richiede</p>
+              <h3>Dispositivi Wi-Fi nelle vicinanze</h3>
+              <p>Su Android 13 e versioni successive, alla prima apertura l’app può richiedere le autorizzazioni Dispositivi Wi-Fi nelle vicinanze e Notifiche. Su Android 12 e versioni successive, la modalità Bluetooth può richiedere l’autorizzazione separata Dispositivi nelle vicinanze.</p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">All’avvio del servizio</p>
+              <h3>Notifiche</h3>
+              <p>Servono a mostrare lo stato della connessione in background. Vengono richieste solo quando necessario.</p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">Quando regoli la luminosità</p>
+              <h3>Modifica delle impostazioni di sistema</h3>
+              <p>
+                Serve una sola volta, la prima volta che regoli la luminosità del telefono con Alt+Shift+↑/↓.
+              </p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">Consigliato</p>
+              <h3>Esclusione dall’ottimizzazione della batteria</h3>
+              <p>
+                Consigliata per la stabilità se la connessione si interrompe quando si spegne lo schermo. È facoltativa.
+              </p>
+            </article>
+            <article class="card accent">
+              <p class="card-lbl">Mac · Solo macOS 15 o successivo</p>
+              <h3>Rete locale</h3>
+              <p>
+                Consente al Mac di trovare il PC Windows su macOS 15 e versioni successive. Su macOS 13 o 14, l’autorizzazione potrebbe non comparire e l’app la considera facoltativa.
+              </p>
+            </article>
+            <article class="card accent">
+              <p class="card-lbl">Obbligatoria su Mac</p>
+              <h3>Accessibilità</h3>
+              <p>
+                Consente al Mac di eseguire l’input di mouse e tastiera ricevuto da Windows. Per ricevere l’input di base non serve Monitoraggio input.
+              </p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">Solo per la condivisione dello schermo del Mac</p>
+              <h3>Registrazione schermo e audio di sistema</h3>
+              <p>
+                Viene usata solo per condividere lo schermo del Mac con Windows. OneMouse non acquisisce l’audio di sistema.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- DATA HANDLING -->
+      <section id="handling">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Gestione dei dati</p>
+            <h2 class="sec">Gestione dei dati</h2>
+          </div>
+          <div class="panel">
+            <ul>
+              <li>L’abbinamento tramite LAN o Bluetooth non richiede l’accesso. Il collegamento facoltativo dell’account Google usa un servizio account per gli elenchi dei dispositivi e i segnali di connessione. Consulta la <a class="text-link" href="./privacy#google-account">gestione dei dati dell’account</a>.</li>
+              <li>
+                I file inviati vengono trasferiti direttamente al dispositivo selezionato e non vengono archiviati su un server.
+              </li>
+              <li>
+                <b>I dati di accessibilità non vengono mai usati per la pubblicità o per raccogliere il contenuto dello schermo.</b> Vengono usati solo per le funzioni indicate, come l’inoltro dell’input e il controllo remoto.
+              </li>
+              <li>Per inviare file, scegli un dispositivo o trascina i file su di esso. Con la condivisione degli appunti attiva, non occorre scegliere una destinazione ogni volta che copi del testo.</li>
+              <li>
+                L’app per Mac conserva la chiave di sessione dell’abbinamento nel Portachiavi di macOS. La cancellazione dell’abbinamento rimuove la connessione attendibile.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- NETWORK -->
+      <section class="section-alt" id="network">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Rete</p>
+            <h2 class="sec">Condizioni di rete</h2>
+          </div>
+          <div class="split">
+            <div class="panel tip">
+              <h3>Configurazione consigliata</h3>
+              <ul>
+                <li>Stessa rete Wi-Fi di un router personale (2,4 o 5 GHz)</li>
+                <li>Una rete che consente la comunicazione tra dispositivi</li>
+                <li>OneMouse consentito in ingresso nel firewall di Windows</li>
+                <li>Su macOS 15 o successivo, accesso alla rete locale consentito a OneMouse sul Mac</li>
+              </ul>
+            </div>
+            <div class="panel">
+              <h3>Configurazione con limitazioni</h3>
+              <ul>
+                <li>Isolamento dei client su reti Wi-Fi aziendali o per ospiti</li>
+                <li>Traffico in ingresso bloccato su una rete contrassegnata come «Pubblica»</li>
+                <li>In questi casi, usa una connessione Bluetooth diretta o un hotspot personale</li>
+              </ul>
+            </div>
+          </div>
+          <p class="sec-lead" style="margin-top: 16px">I dispositivi devono poter comunicare direttamente tra loro.</p>
+        </div>
+      </section>
+
+      <!-- SCOPE -->
+      <section id="scope">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Compatibilità</p>
+            <h2 class="sec">Piattaforme e connessioni supportate</h2>
+          </div>
+          <div class="panel">
+            <ul>
+              <li>Windows 10 o 11 (x64): si connette a un altro PC Windows, ad Android o a un Mac.</li>
+              <li>Android 8.0 o successivo: telefoni e tablet possono ricevere l’input di mouse e tastiera da Windows. L’apertura dello schermo remoto di Windows da Android è una funzione separata.</li>
+              <li>Mac con Apple Silicon e macOS 13 o successivo: connessione a Windows via LAN, tramite account Google o via Bluetooth (beta). Puoi inviare l’input di mouse e tastiera dal Mac a Windows anche via Bluetooth.</li>
+              <li>Bluetooth (beta) è disponibile per le combinazioni supportate e non richiede Wi-Fi o accesso con Google. Non trasmette video remoto. Per visualizzare da Windows lo schermo o una finestra del Mac, usa la stessa rete locale e concedi l’autorizzazione Registrazione schermo sul Mac.</li>
+              <li>Le connessioni USB o ADB non sono supportate ufficialmente.</li>
+            </ul>
+            <p><a class="text-link" href="/it/guide">Guide alla connessione per dispositivo</a></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- UPDATES -->
+      <section class="section-alt" id="updates">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Aggiornamenti</p>
+            <h2 class="sec">Registro degli aggiornamenti recenti.</h2>
+            <p class="sec-lead" id="updates-history-note">Le versioni pianificate indicate nelle voci precedenti riflettono lo stato al momento della pubblicazione.</p>
+          </div>
+          <h3>Aggiornamenti delle app</h3>
+          <div class="log">
+            <div class="log-item">
+              <time datetime="2026-12-15">2026.12.15</time>
+              <div>
+                <p><b><a href="https://github.com/sdlckdrl/mouselink-web/releases/tag/v1.8.2">Windows 1.8.2</a></b></p>
+                <p>Con la modalità HID (beta), i dispositivi Android compatibili riconoscono il mouse del PC come un mouse Bluetooth. Ora puoi impostare le autorizzazioni di controllo remoto per ciascun dispositivo. La barra degli strumenti remota occupa meno spazio.</p>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-11-24">2026.11.24</time>
+              <div>
+                <p><b><a href="https://github.com/sdlckdrl/mouselink-web/releases/tag/v1.7.1">Windows 1.7.1</a></b></p>
+                <p>Pubblicato il programma di installazione standard (EXE) per Windows 10/11 x64.</p>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-11-19">2026.11.19</time>
+              <div>
+                <p><b><a href="https://github.com/sdlckdrl/mouselink-web/releases/tag/v1.7.0">Windows 1.7.0</a></b></p>
+                <p>Pubblicato il programma di installazione per Windows 10/11 x64. Questa voce si riferisce all’EXE disponibile sul sito.</p>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-11-18">2026.11.18</time>
+              <div>
+                <p><b><a href="https://play.google.com/store/apps/details?id=com.mouselink.app">Android · Google Play</a></b></p>
+                <ul style="margin: 8px 0 0; padding-left: 18px">
+                  <li>L’input del mouse gestisce in modo più affidabile la sospensione e la ripresa quando il telefono si blocca o si sblocca.</li>
+                  <li>L’app sincronizza il proprio stato con il PC in modo più affidabile quando il telefono si riattiva, si sblocca o cambia rete.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-11-17">2026.11.17</time>
+              <div>
+                <p><b><a href="https://github.com/sdlckdrl/mouselink-web/releases/tag/mac-v1.6.8">macOS 1.6.8 · Apple Silicon</a></b></p>
+                <ul style="margin: 8px 0 0; padding-left: 18px">
+                  <li>Premi Control+Option+S per acquisire una parte dello schermo del Mac. Quando controlli Windows via Bluetooth (beta), puoi selezionare un’area su Windows e visualizzarla in anteprima sul Mac.</li>
+                  <li>Se il rilevamento Bluetooth scade, puoi riprovare dalla riga del dispositivo. I pulsanti di acquisizione e anteprima hanno un contrasto maggiore.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-10-10">2026.10.10</time>
+              <div>
+                <p><b>Windows 1.5.4</b></p>
+                <ul style="margin: 8px 0 0; padding-left: 18px">
+                  <li>
+                    <p>
+                      Riordina l’elenco dei dispositivi sulla rete locale (LAN) del PC principale trascinando le voci o usando i pulsanti su e giù. L’ordine viene salvato automaticamente e determina i numeri delle scorciatoie di connessione e delle finestre remote.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Rispondi direttamente alle notifiche del PC. Le app per PC e Android devono supportare le risposte e nella notifica originale del telefono deve essere disponibile un’azione di risposta.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Migliorato l’input di trascinamento con il tasto destro nelle finestre remote di Windows per le funzionalità e le estensioni per i gesti già presenti nei browser.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Risolto l’invio involontario dell’eseguibile di OneMouse al telefono durante l’avvio automatico.
+                    </p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-08">2026.08</time>
+              <p>
+                <b>Supporto pubblico per macOS 13 o successivo</b> — È disponibile un DMG pubblico per Mac con Apple Silicon. Connetti e disponi un Mac da Windows per continuare a usare mouse, tastiera, file e appunti.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-08">2026.08</time>
+              <p>
+                <b
+                  >Nella prossima versione per Windows: trascinamento dei file e ritorno più affidabili</b
+                >
+                — Lo stato del puntatore e del trascinamento rimarrà sincronizzato durante il passaggio di un file tra PC e Mac, il ritorno prima del rilascio, il completamento o l’annullamento del trasferimento.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-08">2026.08</time>
+              <p>
+                <b
+                  >Nelle prossime versioni di Windows e Android: orientamento stabile del telefono e passaggio tra più dispositivi</b
+                >
+                — Nella disposizione dei dispositivi, lo stesso telefono non alternerà più l’orientamento verticale e orizzontale. La posizione del puntatore e lo stato della connessione resteranno stabili nei passaggi ripetuti tra più dispositivi.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-07">2026.07</time>
+              <p>
+                <b>Disposizione dei dispositivi più intuitiva</b> · <b>Vedi la disposizione completa su un altro PC</b> — I dispositivi non si sovrappongono più e, trascinandone uno tra altri due, lo inserisci tra loro. Spostando il dispositivo di riferimento, gli altri si riagganciano al PC Windows. Anche un secondo PC connesso via Bluetooth o Wi-Fi ora mostra la disposizione completa del PC Windows.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-07">2026.07</time>
+              <p>
+                <b>Schermo acceso durante la connessione · Luminosità ridotta quando inattivo</b> — Lo schermo del telefono resta acceso durante la connessione e riduce la luminosità quando è inattivo per risparmiare batteria. Funziona anche con più dispositivi connessi contemporaneamente.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-07">2026.07</time>
+              <p>
+                <b>Vedi le posizioni degli altri dispositivi dal telefono</b> ·
+                <b>disposizione in catena (su una sola fila)</b> — Dal telefono puoi controllare come sono disposti gli altri dispositivi connessi e allineare PC, telefono e PC su una sola fila.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-07">2026.07</time>
+              <p>
+                <b>Effetto al passaggio del puntatore tra dispositivi</b> ·
+                <b>Ctrl+Alt+Backspace per ricentrare il puntatore</b> — Il passaggio del puntatore tra i dispositivi ha un effetto fluido. Se non lo trovi più, puoi riportarlo al centro del monitor.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-07">2026.07</time>
+              <p>
+                <b>Invio nei servizi di messaggistica con Invio</b> — Nelle app di messaggistica, premi Invio sulla tastiera del PC per inviare e Maiusc+Invio per andare a capo.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-06">2026.06</time>
+              <p>
+                <b>Connessione Bluetooth diretta</b> · <b>Bluetooth tra PC</b> — Connettiti al telefono o a un altro PC senza un router Wi-Fi per condividere input, appunti e file.
+              </p>
+            </div>
+          </div>
+          <div class="lcard website-update" style="margin-top: 1.25rem">
+            <h3>Aggiornamenti del sito</h3>
+            <p><time datetime="2026-11-20">2026.11.20</time></p>
+            <p><a href="/it/compare">Confronto tra app</a> ora mostra gli strumenti affiancati e <a href="/it/help#faq">Assistenza</a> ora raccoglie le domande frequenti. Queste modifiche riguardano il sito, non le versioni delle app.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="preview-footer official-footer"><div class="preview-frame">
+  <div class="official-footer-credit"><span>© 2026 OneMouse</span><a class="ato-badge" href="https://alternativeto.net/software/onemouse/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="OneMouse | AlternativeTo" width="171" height="55" loading="lazy"></a></div>
+  <nav class="preview-refs" aria-label="Risorse"><a href="/it/compare">Confronta le app</a><a href="/it/technical">Tecnologia e sicurezza</a><a href="/it/privacy">Informativa sulla privacy</a><a href="/it/terms">Condizioni d’uso</a><a href="/it/licenses">Licenze open source</a></nav>
+</div></footer>
+  </body>
+</html>

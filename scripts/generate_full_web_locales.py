@@ -9,10 +9,14 @@ ROOT=Path(__file__).resolve().parents[1]
 HOST="https://onemouse.pages.dev"
 EXISTING={"ko":("","한국어"),"en":("en","English"),"ja":("ja","日本語"),"zh":("zh","简体中文"),"es":("es","Español")}
 NEW={"pt-BR":("pt-br","Português (Brasil)"),"de":("de","Deutsch"),"zh-TW":("zh-tw","繁體中文"),"fr":("fr","Français"),"id":("id","Bahasa Indonesia")}
+FULL_SITE={"ru":("ru","Русский"),"it":("it","Italiano"),"tr":("tr","Türkçe"),"vi":("vi","Tiếng Việt")}
+NEW.update(FULL_SITE)
+OG_LOCALES={"pt-BR":"pt_BR","de":"de_DE","zh-TW":"zh_TW","fr":"fr_FR","id":"id_ID",
+            "ru":"ru_RU","it":"it_IT","tr":"tr_TR","vi":"vi_VN"}
 LANGS=EXISTING|NEW
 CORE=("index","features","guide","help","download","compatibility")
 INDEXABLE=CORE+("compare","technical","privacy","terms","licenses","pricing")
-# These pages have their own localized markup and sitemap entries.
+# Contact is maintained separately for the original ten languages.
 STATIC_INDEXABLE=("contact",)
 # The standalone remote demo stays public but is excluded from search.
 PUBLIC=INDEXABLE+("remote",)
@@ -21,6 +25,7 @@ ROUTES=PUBLIC+REFERENCE
 VOID=set("area base br col embed hr img input link meta param source track wbr".split())
 RAW={"style","script","code","kbd","samp"}
 ATTRS=set("alt aria-label aria-description title placeholder data-ready-label data-empty-label data-note data-label data-status data-play-label data-pause-label data-video-title".split())
+ATTRS.update("data-subject data-copied data-manual data-long data-empty".split())
 EXTEND_LABELS=set("data-split data-start data-stop data-to-tablet data-to-pc data-initial data-connected data-pc-cursor data-tablet-cursor data-pc-window data-tablet-window".split())
 PICK=re.compile(r'<div class="one-language-select">.*?</noscript>\s*</div>',re.S)
 ALT=re.compile(r'<link rel="alternate" hreflang="[^"]+" href="[^"]+"\s*/?>')
@@ -28,6 +33,7 @@ MARK=re.compile(r'<!-- additional-locales:(?:start|end) -->\n?')
 BASIC=re.compile(r'((?i:Windows(?: [0-9]+)?|Android(?: [0-9.]+\+?)?|macOS|Mac|Apple Silicon|Bluetooth|Wi-Fi|LAN|OneMouse|One Mouse|Ctrl|Alt|Shift|Enter|Esc|Tab|A|D|W|S)|[A-Z0-9_-]{2,8})')
 ATTR=re.compile(r"""([a-zA-Z_:][-\w:.]*)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""")
 LABELS={"ko":"언어 선택","en":"Language","ja":"言語","zh":"语言","es":"Idioma","pt-BR":"Idioma","de":"Sprache","zh-TW":"語言","fr":"Langue","id":"Bahasa"}
+LABELS.update({"ru":"Язык","it":"Lingua","tr":"Dil","vi":"Ngôn ngữ"})
 MISSING=Counter()
 
 def norm(value): return re.sub(r'\s+', ' ', value).strip()
@@ -82,7 +88,7 @@ class Scan(HTMLParser):
         translated=ATTRS|EXTEND_LABELS if "data-extend-demo" in atts else ATTRS
         for m in ATTR.finditer(raw):
             k=m[1].lower()
-            if k not in translated and not (k=="content" and tag=="meta" and atts.get("name",atts.get("property","")) in {"description","og:title","og:description","twitter:title","twitter:description","og:image:alt","twitter:image:alt"}): continue
+            if k not in translated and not (k=="content" and tag=="meta" and atts.get("name",atts.get("property","")) in {"description","keywords","og:title","og:description","twitter:title","twitter:description","og:image:alt","twitter:image:alt"}): continue
             g=2 if m[2] is not None else 3 if m[3] is not None else 4
             if g==4: continue
             self.todo.append((offset+m.start(g),offset+m.end(g),"attribute"))
@@ -91,6 +97,8 @@ class Scan(HTMLParser):
 def raw_base(page):
     s=source("en",page)
     s=PICK.sub("<!--WEB_PICKER-->",s)
+    # A platform setting can have the same English label but different localized names.
+    s=re.sub(r' data-i18n-context="([^"]+)">([^<>]+)<',r'>\2 (\1)<',s)
     return s
 
 def collect(page):
@@ -118,6 +126,11 @@ def render(lang,page,catalog):
         t=catalog.get(key,{}).get(lang)
         if t is None: MISSING[(lang,key)]+=1; continue
         margin1=re.match(r'\s*',raw)[0]; margin2=re.search(r'\s*$',raw)[0]
+        # Inline tags can separate a word from punctuation that moves in translation.
+        if kind=="text" and lang in FULL_SITE:
+            if t.startswith(('.', ',', ')')): margin1=''
+            elif raw.startswith(('.', ',')) and t[0].isalnum(): margin1=' '
+            if lang=="it" and t.endswith('’'): margin2=''
         changes.append((a,b,margin1+escape(t,quote=kind=="attribute")+margin2))
     for a,b,t in sorted(changes,reverse=True): s=s[:a]+t+s[b:]
     slug=LANGS[lang][0]
@@ -125,7 +138,7 @@ def render(lang,page,catalog):
     s=re.sub(r'(?<=href=["\'])/en/(?=(?:'+ '|'.join(ROUTES[1:]+STATIC_INDEXABLE)+r')(?=[#?."\'/]|$)|[#"\'])',f'/{slug}/',s)
     s=s.replace(f'{HOST}{addr("en",page)}"',f'{HOST}{addr(lang,page)}"')
     # Keep locale value and metadata consistent on social cards.
-    s=re.sub(r'(<meta\b[^>]*property="og:locale"[^>]*content=")[^"]+',lambda m:m[1]+{"pt-BR":"pt_BR","de":"de_DE","zh-TW":"zh_TW","fr":"fr_FR","id":"id_ID"}[lang],s)
+    s=re.sub(r'(<meta\b[^>]*property="og:locale"[^>]*content=")[^"]+',lambda m:m[1]+OG_LOCALES[lang],s)
     return re.sub(r"[ \t]+$", "", s, flags=re.M)
 
 def write(p,s):
@@ -176,11 +189,9 @@ def migrate_extra(s,page,lang,catalog):
         s=s.replace("'"+phrase+"'","'"+escaped+"'")
     for stem in ('onemouse-demos','onemouse-race'):
         s=s.replace('/js/'+stem+'-en.js','/js/'+stem+'-'+slug+'.js')
-    # The second-monitor demo uses the feature page's versioned cursor script.
-    shared = "guide-handoff|guide-handoff-workspace|preview-file-demo"
-    if page != "features": shared += "|preview-cursor-mode"
-    s=re.sub(r'(/js/(?:'+shared+r')\.js)(?:\?[^"\']*)?',r'\1?v=tenlang2',s)
-    s=re.sub(r'(/js/onemouse-(?:demos|race)-'+re.escape(slug)+r'\.js)(?:\?[^"\']*)?',r'\1?v=tenlang2',s)
+    shared = "guide-handoff|guide-handoff-workspace|preview-file-demo|preview-cursor-mode"
+    s=re.sub(r'(/js/(?:'+shared+r')\.js)(?:\?[^"\']*)?',r'\1?v=locales14',s)
+    s=re.sub(r'(/js/onemouse-(?:demos|race)-'+re.escape(slug)+r'\.js)(?:\?[^"\']*)?',r'\1?v=locales14',s)
     return s
 
 def normalize_markup(page,lang,src,allids):
@@ -200,7 +211,7 @@ def normalize_markup(page,lang,src,allids):
     s=re.sub(r'^[ \t]*'+ALT.pattern+r'[ \t]*\n?', '',s,flags=re.M)
     s=ALT.sub("",s).replace(line,group)
     picker=language_picker(page,lang,allids)
-    if lang in NEW: s=s.replace("<!--WEB_PICKER-->",picker)
+    if "<!--WEB_PICKER-->" in s: s=s.replace("<!--WEB_PICKER-->",picker)
     else: s,n=PICK.subn(lambda _:picker,s,count=1); assert n==1,(page,lang)
     return s
 
@@ -213,7 +224,7 @@ def localized_sitemap(s):
     last=s.index(end,first)
     # Keep each route's published metadata, including lastmod, across rebuilds.
     previous={m[1]:m[0] for m in re.finditer(r'<url>\s*<loc>([^<]+)</loc>.*?</url>',s[first:last],re.S)}
-    urls=(HOST+addr(l,page) for l in NEW for page in INDEXABLE)
+    urls=(HOST+addr(l,page) for l in NEW for page in INDEXABLE+(STATIC_INDEXABLE if l in FULL_SITE else ()))
     entries=[previous.get(url,f'<url><loc>{url}</loc></url>') for url in urls]
     return s[:first]+'\n'+''.join(f'  {entry}\n' for entry in entries)+s[last:]
 
@@ -224,8 +235,8 @@ def refresh_sitemap():
     h=re.sub(r'\n# Additional localized reference pages\..*?\n# End additional localized reference pages\.\n','\n',hp.read_text(encoding='utf-8'),flags=re.S).rstrip()
     write(hp,h+'\n\n# Additional localized reference pages.\n'+''.join(f'{addr(l,page)}\n  X-Robots-Tag: noindex, follow\n\n' for l in NEW for page in REFERENCE)+'# End additional localized reference pages.\n')
 
-def collect_all():
-    return sorted(set().union(*(collect(p)|set(extract_extra(p)) for p in ROUTES)))
+def collect_all(pages=ROUTES+STATIC_INDEXABLE):
+    return sorted(set().union(*(collect(p)|set(extract_extra(p)) for p in pages)))
 
 def main():
     if '--extract' in sys.argv:
@@ -238,12 +249,19 @@ def main():
         p=ROOT/'content'/(name+'.json')
         if p.exists():
             for k,v in json.loads(p.read_text(encoding='utf8')).items(): catalog.setdefault(k,{}).update(v)
-    required={(l,k) for k in collect_all() for l in NEW if l not in catalog.get(k,{})}
+    for lang in FULL_SITE:
+        translations=json.loads((ROOT/'content'/f'full-web-{lang}.json').read_text(encoding='utf8'))
+        for key,value in translations.items():
+            catalog.setdefault(key,{})[lang]=value
+    required={(l,k) for pages,langs in ((ROUTES,NEW),(STATIC_INDEXABLE,FULL_SITE))
+              for k in collect_all(pages) for l in langs if not catalog.get(k,{}).get(l,'').strip()}
     if required:
         raise SystemExit(f'Missing {len(required)} entries: {sorted(required)[:8]}')
     outputs={}
-    for page in ROUTES:
-        current={l:source(l,page) for l in EXISTING}|{l:migrate_extra(render(l,page,catalog),page,l,catalog) for l in NEW}
+    for page in ROUTES+STATIC_INDEXABLE:
+        generated=FULL_SITE if page in STATIC_INDEXABLE else NEW
+        current={l:migrate_extra(render(l,page,catalog),page,l,catalog) if l in generated else source(l,page)
+                 for l in LANGS}
         allids={l:ids(s) for l,s in current.items()}
         for l,s in current.items():
             outputs[pagefile(l,page)]=normalize_markup(page,l,s,allids)

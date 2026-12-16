@@ -27,7 +27,7 @@ async function run(){
  const ev=async expression=>{const o=await c('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(o.exceptionDetails)throw Error(o.exceptionDetails.exception?.description||o.exceptionDetails.text);return o.result.value};
  const until=async(s)=>{for(let i=0;i<95;i++){if(await ev(s))return;await sleep(65)}throw Error('Timed out waiting for '+s+' at '+await ev('location.href'))};
 
- const locales=['','en','ja','zh','zh-tw','es','pt-br','de','fr','id'];
+ const locales=['','en','ja','zh','zh-tw','es','pt-br','de','fr','id','ru','it','tr','vi'];
  for(const lang of locales)for (const width of [320,1280]) {
   const mobile=width===320;
   const p=(lang?'/'+lang:'')+'/features.html';

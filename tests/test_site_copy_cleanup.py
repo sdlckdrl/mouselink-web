@@ -1,10 +1,11 @@
-"""Keep concise public copy discoverable and consistent across five locales."""
+"""Keep concise public copy and localized navigation discoverable."""
 import json
 import unittest
 from urllib.parse import unquote, urljoin, urlsplit
 from xml.etree import ElementTree
 
 from test_mouse_gesture_help import Document, LOCALES, ROOT
+from test_web_locales import LANGS
 
 
 PAGES = ("index", "guide", "help", "compare", "technical")
@@ -97,23 +98,22 @@ class SiteCopyCleanupTest(unittest.TestCase):
                                     for node in permissions.walk()))
 
     def test_home_keeps_language_choices_and_visible_guide_links(self):
-        for locale in LOCALES:
-            with self.subTest(locale=locale or "ko"):
-                home = Document(ROOT / locale / "index.html")
+        for language, prefix in LANGS.items():
+            with self.subTest(language=language):
+                home = Document(ROOT / prefix / "index.html")
                 picker = home.by_id("one-language-picker")
                 self.assertEqual("select", picker.tag)
                 options = [node for node in picker.walk() if node.tag == "option"]
-                self.assertEqual(["ko", "en", "ja", "zh", "es", "pt-BR", "de", "zh-TW", "fr", "id"],
-                                 [node.attrs.get("value") for node in options])
+                self.assertEqual(list(LANGS), [node.attrs.get("value") for node in options])
                 selected, = [node for node in options if "selected" in node.attrs]
-                self.assertEqual(locale or "ko", selected.attrs["value"])
+                self.assertEqual(language, selected.attrs["value"])
                 headers = [node for node in home.root.walk() if node.tag == "header"]
                 self.assertTrue(any(picker in list(header.walk()) for header in headers))
                 nav, = [node for node in home.root.walk() if has_class(node, "one-language-fallback")]
-                supported = {"", "en", "es", "ja", "zh", "pt-br", "de", "zh-tw", "fr", "id"}
-                expected = {f"/{lang}/" if lang else "/" for lang in supported - {locale}}
+                expected = {lang: f"/{route}" for lang, route in LANGS.items() if lang != language}
                 self.assertEqual(expected, {
-                    node.attrs.get("href") for node in nav.walk() if node.tag == "a"
+                    node.attrs.get("hreflang"): node.attrs.get("href")
+                    for node in nav.walk() if node.tag == "a"
                 })
                 for key in ("setup", "help", "faq"):
                     node = home.by_id(key)

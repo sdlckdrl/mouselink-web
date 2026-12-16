@@ -187,15 +187,11 @@ class SupportRefreshTest(unittest.TestCase):
                     for option in document.by_id("one-language-picker").children:
                         if option.tag == "option":
                             fragments = set(option.attrs["data-fragments"].split())
-                            if option.attrs["value"] in {"pt-BR", "de", "zh-TW", "fr", "id"}:
-                                # Each localized version must preserve its source anchors.
-                                route = option.attrs["data-language-route"].lstrip("/")
-                                target = Document(ROOT / (route + ".html"))
-                                self.assertTrue(anchors <= fragments)
-                                for ident in fragments:
-                                    self.assertIsNotNone(target.by_id(ident))
-                            else:
-                                self.assertTrue(anchors <= fragments)
+                            self.assertTrue(anchors <= fragments)
+                            route = option.attrs["data-language-route"].lstrip("/")
+                            target = Document(ROOT / (route + ".html"))
+                            for ident in fragments:
+                                self.assertIsNotNone(target.by_id(ident))
 
     def test_device_reset_faq_links_to_localized_reconnection_steps(self):
         for locale in LOCALES:

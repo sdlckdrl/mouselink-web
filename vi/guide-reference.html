@@ -1,0 +1,1361 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hướng dẫn | OneMouse — Kết nối Android, PC Windows và máy Mac</title>
+    <meta
+      name="description"
+      content="Thiết lập OneMouse và tìm hiểu cách chụp và chia sẻ ảnh màn hình, điều khiển PC từ Android, truyền tệp và dữ liệu bảng nhớ tạm, kết nối Bluetooth."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="stylesheet" href="../css/onemouse.css" />
+    <link rel="stylesheet" href="../css/guide-help.css" />
+    <script src="../js/guide-help.js" defer></script>
+    <link rel="canonical" href="https://onemouse.pages.dev/en/guide" />
+    <link rel="alternate" hreflang="ko" href="https://onemouse.pages.dev/guide-reference">
+<link rel="alternate" hreflang="en" href="https://onemouse.pages.dev/en/guide-reference">
+<link rel="alternate" hreflang="ja" href="https://onemouse.pages.dev/ja/guide-reference">
+<link rel="alternate" hreflang="zh" href="https://onemouse.pages.dev/zh/guide-reference">
+<link rel="alternate" hreflang="es" href="https://onemouse.pages.dev/es/guide-reference">
+<link rel="alternate" hreflang="pt-BR" href="https://onemouse.pages.dev/pt-br/guide-reference">
+<link rel="alternate" hreflang="de" href="https://onemouse.pages.dev/de/guide-reference">
+<link rel="alternate" hreflang="zh-TW" href="https://onemouse.pages.dev/zh-tw/guide-reference">
+<link rel="alternate" hreflang="fr" href="https://onemouse.pages.dev/fr/guide-reference">
+<link rel="alternate" hreflang="id" href="https://onemouse.pages.dev/id/guide-reference">
+<link rel="alternate" hreflang="ru" href="https://onemouse.pages.dev/ru/guide-reference">
+<link rel="alternate" hreflang="it" href="https://onemouse.pages.dev/it/guide-reference">
+<link rel="alternate" hreflang="tr" href="https://onemouse.pages.dev/tr/guide-reference">
+<link rel="alternate" hreflang="vi" href="https://onemouse.pages.dev/vi/guide-reference">
+<link rel="alternate" hreflang="x-default" href="https://onemouse.pages.dev/guide-reference">
+  <link rel="stylesheet" href="/css/official-language-picker.css?v=1">
+<script src="/js/official-language-picker.js?v=1" defer></script>
+</head>
+  <body>
+    <header class="site">
+      <div class="wrap hd">
+        <a class="brand" href="./" aria-label="Trang chủ OneMouse"><span class="om">OM</span>OneMouse</a>
+        <nav class="nav" aria-label="Điều hướng chính">
+          <a href="./">Tổng quan</a>
+          <a href="./#use">Tính năng</a>
+          <a href="./guide" class="on">Hướng dẫn</a>
+          <a href="./help">Trợ giúp</a>
+        </nav>
+        <div class="hd-right">
+          <div class="one-language-select"><label class="one-language-label" for="one-language-picker">Ngôn ngữ</label><select id="one-language-picker" data-language-picker data-current-language="vi" hidden><option value="ko" lang="ko" data-language-route="/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">한국어</option><option value="en" lang="en" data-language-route="/en/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">English</option><option value="ja" lang="ja" data-language-route="/ja/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">日本語</option><option value="zh" lang="zh" data-language-route="/zh/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">简体中文</option><option value="es" lang="es" data-language-route="/es/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">Español</option><option value="pt-BR" lang="pt-BR" data-language-route="/pt-br/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">Português (Brasil)</option><option value="de" lang="de" data-language-route="/de/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">Deutsch</option><option value="zh-TW" lang="zh-TW" data-language-route="/zh-tw/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">繁體中文</option><option value="fr" lang="fr" data-language-route="/fr/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">Français</option><option value="id" lang="id" data-language-route="/id/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">Bahasa Indonesia</option><option value="ru" lang="ru" data-language-route="/ru/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">Русский</option><option value="it" lang="it" data-language-route="/it/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">Italiano</option><option value="tr" lang="tr" data-language-route="/tr/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">Türkçe</option><option value="vi" lang="vi" data-language-route="/vi/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote" selected>Tiếng Việt</option></select><noscript><nav class="one-language-fallback" aria-label="Ngôn ngữ"><a href="/guide-reference" lang="ko" hreflang="ko">한국어</a><a href="/en/guide-reference" lang="en" hreflang="en">English</a><a href="/ja/guide-reference" lang="ja" hreflang="ja">日本語</a><a href="/zh/guide-reference" lang="zh" hreflang="zh">简体中文</a><a href="/es/guide-reference" lang="es" hreflang="es">Español</a><a href="/pt-br/guide-reference" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/de/guide-reference" lang="de" hreflang="de">Deutsch</a><a href="/zh-tw/guide-reference" lang="zh-TW" hreflang="zh-TW">繁體中文</a><a href="/fr/guide-reference" lang="fr" hreflang="fr">Français</a><a href="/id/guide-reference" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/ru/guide-reference" lang="ru" hreflang="ru">Русский</a><a href="/it/guide-reference" lang="it" hreflang="it">Italiano</a><a href="/tr/guide-reference" lang="tr" hreflang="tr">Türkçe</a><span lang="vi" aria-current="true">Tiếng Việt</span></nav></noscript></div>
+          <a class="hd-cta" href="./#get">Tải xuống</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-grid-aligned">
+      <section class="phero wrap">
+        <p class="ey">Hướng dẫn</p>
+        <h1 class="page">Từng bước từ kết nối lần đầu đến các tính năng hằng ngày.</h1>
+        <p class="lead">
+          Đa số người dùng chỉ cần làm theo thứ tự này. Để tìm hiểu sâu hơn về mạng, xem
+          <a href="./technical" style="color: var(--coral-deep); font-weight: 700"
+            >Kỹ thuật và bảo mật</a
+          >. Khi gặp sự cố, hãy xem thêm
+          <a href="./help" style="color: var(--coral-deep); font-weight: 700">Trợ giúp</a>
+          để tìm cách khắc phục.
+        </p>
+        <nav class="toc" aria-label="Trên trang này">
+          <a href="#start">Thiết lập trong 5 phút</a>
+          <a href="#position">Đặt vị trí điện thoại</a>
+          <a href="#remote">Màn hình từ xa</a>
+          <a href="#mobile-pc-remote">Điều khiển PC từ điện thoại</a>
+          <a href="#mouse-gestures">Cử chỉ chuột</a>
+          <a href="#files">Tệp và bảng nhớ tạm</a>
+          <a href="#screenshots">Chụp và gửi ảnh màn hình</a>
+          <a href="#text-to-pc">Từ điện thoại đến PC</a>
+          <a href="#notifications">Thông báo và trả lời</a>
+          <a href="#quick">Phím tắt số</a>
+          <a href="#bluetooth">Kết nối Bluetooth</a>
+          <a href="#pcpc">Kết nối PC khác</a>
+          <a href="#mac">Kết nối máy Mac</a>
+          <a href="#shortcuts">Bảng phím tắt</a>
+        </nav>
+      </section>
+
+      <!-- QUICK START -->
+      <section id="start">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Thiết lập Android</p>
+            <h2 class="sec">Chọn cách kết nối trong ứng dụng hiện tại.</h2>
+            <p class="sec-lead">
+              Chọn tài khoản Google, ghép nối QR/mã số trên cùng Wi-Fi hoặc Bluetooth. Cả ba cách đều cần Trợ năng Android để điều khiển điện thoại bằng chuột và bàn phím PC.
+            </p>
+          </div>
+          <div class="connection-picker" data-connection-picker>
+            <div
+              class="connection-options"
+              data-connection-options
+              aria-label="Phương thức kết nối"
+              hidden
+            >
+              <button
+                type="button"
+                data-connection-choice="account"
+                aria-controls="connect-account"
+                hidden
+              >
+                Tài khoản Google
+              </button>
+              <button
+                type="button"
+                data-connection-choice="wifi"
+                aria-controls="connect-wifi"
+                hidden
+              >
+                Wi-Fi · QR/mã số
+              </button>
+              <button
+                type="button"
+                data-connection-choice="bluetooth"
+                aria-controls="connect-bluetooth"
+                hidden
+              >
+                Bluetooth
+              </button>
+            </div>
+            <section class="connection-panel" id="connect-account" data-connection-panel="account">
+              <h3>Kết nối bằng cùng tài khoản Google</h3>
+              <p class="connection-description">
+                Tìm thiết bị có kết nối Internet trong danh sách tài khoản. Không cần mã QR hay mã ghép nối.
+              </p>
+              <ol class="connection-steps">
+                <li>
+                  Đăng nhập bằng <b>cùng tài khoản Google</b> trong <b>Quản lý thiết bị</b> trên Windows và trên Trang chủ OneMouse trên điện thoại.
+                </li>
+                <li>
+                  Giữ cả hai ứng dụng mở và kiểm tra danh sách thiết bị. Nếu thiếu thiết bị kia, kiểm tra địa chỉ tài khoản và kết nối Internet rồi chọn <b>Làm mới</b>.
+                </li>
+                <li>
+                  Trong mục <b>PC đã đăng ký</b> trên màn hình chính của điện thoại, chọn
+                  <b>Kết nối thiết bị</b> cho PC đó và kiểm tra kết nối. Nếu đã kết nối, tiếp tục bước sau. Xác nhận các yêu cầu cấp quyền trên thiết bị kia.
+                </li>
+                <li>
+                  Bật Dịch vụ trợ năng trên điện thoại và đặt <b>Vị trí điện thoại</b> trên PC. Di chuyển chuột qua <b>vùng chuyển con trỏ</b> trên cạnh đã thiết lập.
+                </li>
+              </ol>
+              <p class="connection-note">
+                Cần có Internet. Khả năng kết nối thiết bị tùy thuộc vào mạng. Chọn Wi-Fi hoặc Bluetooth để dùng OneMouse mà không đăng nhập.
+              </p>
+              <a class="text-link" href="./help#account-connect-help"
+                >Thiếu thiết bị trong tài khoản hoặc không kết nối được? →</a
+              >
+            </section>
+            <section class="connection-panel" id="connect-wifi" data-connection-panel="wifi">
+              <h3>Ghép nối bằng mã QR hoặc mã sáu chữ số trên cùng Wi-Fi</h3>
+              <p class="connection-description">
+                Không cần đăng nhập Google. PC có thể dùng LAN có dây nếu kết nối với cùng bộ định tuyến như điện thoại.
+              </p>
+              <div class="timeline">
+                <div class="tstep">
+                  <div class="rail"><span class="num">1</span><span class="line"></span></div>
+                  <div class="body">
+                    <h4>Kết nối PC và điện thoại với cùng mạng Wi-Fi</h4>
+                    <p>Chạy OneMouse trên cả hai thiết bị. Mở Quản lý thiết bị trong ứng dụng PC.</p>
+                  </div>
+                </div>
+                <div class="tstep">
+                  <div class="rail"><span class="num">2</span><span class="line"></span></div>
+                  <div class="body">
+                    <h4>Cấp quyền Trợ năng trên Android</h4>
+                    <p>
+                      Bật dịch vụ trong Cài đặt Android → Trợ năng → Ứng dụng đã cài đặt (hoặc Ứng dụng đã tải xuống) → OneMouse. Tên trình đơn tùy nhà sản xuất. Kiểm tra cả các quyền cần để tìm thiết bị như Thiết bị Wi-Fi ở gần.
+                    </p>
+                  </div>
+                </div>
+                <div class="tstep">
+                  <div class="rail"><span class="num">3</span><span class="line"></span></div>
+                  <div class="body">
+                    <h4>Hiện mã QR và mã ghép nối trên PC</h4>
+                    <p>
+                      Trong Quản lý thiết bị, mở rộng Cách kết nối khác và chọn Mã QR và mã ghép nối của PC này. Hộp thoại hiện mã QR và mã sáu chữ số.
+                    </p>
+                  </div>
+                </div>
+                <div class="tstep">
+                  <div class="rail"><span class="num">4</span><span class="line"></span></div>
+                  <div class="body">
+                    <h4>Xác thực trên điện thoại bằng mã số hoặc QR</h4>
+                    <p>
+                      Chọn Trang chủ → Cách kết nối khác → Thêm bằng mã QR hoặc mã ghép nối. Nhập sáu chữ số trong mục Mã số rồi chọn Kết nối, hoặc chọn Quét mã QR → Mở camera để quét mã QR của PC. Chỉ cần chọn một cách.
+                    </p>
+                  </div>
+                </div>
+                <div class="tstep">
+                  <div class="rail"><span class="num">5</span><span class="line"></span></div>
+                  <div class="body">
+                    <h4>Kiểm tra PC đã đăng ký và trạng thái kết nối</h4>
+                    <p>
+                      Xác nhận PC hiện trong PC đã đăng ký trên màn hình chính của điện thoại. Thiết bị đã đăng ký không cần xác thực lại mỗi lần.
+                    </p>
+                  </div>
+                </div>
+                <div class="tstep">
+                  <div class="rail"><span class="num">6</span></div>
+                  <div class="body">
+                    <h4>Đặt vị trí điện thoại và chuyển chuột sang</h4>
+                    <p>
+                      Chỉnh Vị trí điện thoại khớp với vị trí thực của điện thoại rồi di chuyển chuột qua <b>vùng chuyển con trỏ đã thiết lập</b> trên cạnh đó. Nếu vùng này hẹp, thử giữa cạnh trước.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <details class="fold pairing-screens">
+                <summary>
+                  <span>Xem màn hình ghép nối trong ứng dụng hiện tại</span
+                  ><small>Hiện mã PC → thêm PC trên điện thoại → chọn mã số hoặc QR</small>
+                </summary>
+                <div class="fold-body">
+                  <div class="pairing-gallery">
+                    <figure class="pairing-shot pairing-shot-pc">
+                      <a href="../assets/pairing/pc-code-en.webp" target="_blank" rel="noopener">
+                        <img
+                          src="../assets/pairing/pc-code-en.webp"
+                          alt="1. Hiện mã QR và mã ghép nối PC: Quản lý thiết bị → Cách kết nối khác → Mã QR và mã ghép nối của PC này"
+                          width="888"
+                          height="742"
+                          loading="lazy"
+                        />
+                      </a>
+                      <figcaption>
+                        <b>1. Hiện mã QR và mã ghép nối PC</b
+                        ><span>Quản lý thiết bị → Cách kết nối khác → Mã QR và mã ghép nối của PC này</span>
+                      </figcaption>
+                    </figure>
+                    <figure class="pairing-shot pairing-overview-shot">
+                      <a
+                        href="../assets/pairing/android-other-en.webp"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="../assets/pairing/android-other-en.webp"
+                          alt="2. Thêm PC trên điện thoại: Trang chủ → Cách kết nối khác → Thêm bằng mã QR hoặc mã ghép nối"
+                          width="1080"
+                          height="2400"
+                          loading="lazy"
+                        />
+                      </a>
+                      <figcaption>
+                        <b>2. Thêm PC trên điện thoại</b
+                        ><span>Trang chủ → Cách kết nối khác → Thêm bằng mã QR hoặc mã ghép nối</span>
+                      </figcaption>
+                    </figure>
+                    <figure class="pairing-shot pairing-dialog-shot">
+                      <a
+                        href="../assets/pairing/android-code-en.webp"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="../assets/pairing/android-code-en.webp"
+                          alt="3. Kết nối bằng mã số: Trong thẻ Mã số, nhập sáu chữ số trên PC và chọn Kết nối."
+                          width="1080"
+                          height="2400"
+                          loading="lazy"
+                        />
+                      </a>
+                      <figcaption>
+                        <b>3. Kết nối bằng mã số</b
+                        ><span
+                          >Trong thẻ Mã số, nhập sáu chữ số trên PC và chọn Kết nối.</span
+                        >
+                      </figcaption>
+                    </figure>
+                    <figure class="pairing-shot pairing-dialog-shot">
+                      <a href="../assets/pairing/android-qr-en.webp" target="_blank" rel="noopener">
+                        <img
+                          src="../assets/pairing/android-qr-en.webp"
+                          alt="Hoặc kết nối bằng mã QR: Chọn Quét mã QR → Mở camera rồi quét mã QR của PC. Chỉ cần dùng mã số hoặc QR, không cần cả hai."
+                          width="1080"
+                          height="2400"
+                          loading="lazy"
+                        />
+                      </a>
+                      <figcaption>
+                        <b>Hoặc kết nối bằng mã QR</b
+                        ><span
+                          >Chọn Quét mã QR → Mở camera rồi quét mã QR của PC. Chỉ cần dùng mã số hoặc QR, không cần cả hai.</span
+                        >
+                      </figcaption>
+                    </figure>
+                  </div>
+                  <p class="pairing-example-note">
+                    Ảnh chụp ứng dụng thực tế với thiết bị và mã minh họa. Khi kết nối, dùng mã số hoặc mã QR trên ứng dụng PC của bạn. Chọn ảnh để xem ở kích thước đầy đủ.
+                  </p>
+                </div>
+              </details>
+            </section>
+            <section
+              class="connection-panel"
+              id="connect-bluetooth"
+              data-connection-panel="bluetooth"
+            >
+              <h3>Kết nối qua Bluetooth (thử nghiệm)</h3>
+              <p>Không cần Wi-Fi, đăng nhập Google hay mã ghép nối OneMouse. Chỉ cần ba bước sau để dùng chế độ mặc định.</p>
+              <ol class="connection-steps">
+                <li>Bật Bluetooth trên cả hai thiết bị và bật Bluetooth trong thẻ Trang chủ của OneMouse cho Android. Trên Android 12 trở lên, cấp quyền Thiết bị ở gần nếu được hỏi. Bật OneMouse trong cài đặt Trợ năng.</li>
+                <li>Ghép nối với điện thoại một lần trong cài đặt Bluetooth của Windows. Bỏ qua nếu đã ghép nối.</li>
+                <li>Trong OneMouse cho Windows, mở Quản lý thiết bị → Cách kết nối khác → Bluetooth và chọn Làm mới. Bật kết nối cạnh tên điện thoại rồi di chuyển con trỏ qua cạnh màn hình tương ứng với bố trí của bạn.</li>
+              </ol>
+              <p class="connection-note">Không thể truyền video từ xa qua Bluetooth.</p>
+              <a class="text-link" href="#bluetooth">Hướng dẫn Bluetooth chi tiết →</a>
+            </section>
+          </div>
+          <p class="connection-followup">
+            Quyền điều khiển: Cài đặt Android → Trợ năng → Ứng dụng đã cài đặt (hoặc Ứng dụng đã tải xuống) → OneMouse.
+            <a class="text-link" href="./help#cursor-not-crossing"
+              >Đã kết nối nhưng chuột không chuyển sang? →</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <!-- POSITION -->
+      <section class="section-alt" id="position">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Vị trí điện thoại</p>
+            <h2 class="sec">
+              Sau khi kết nối, chỉ cần đặt vị trí điện thoại đúng như thực tế.
+            </h2>
+          </div>
+          <p class="sec-lead" style="max-width: 60ch">
+            Kéo từng thiết bị đến vị trí thực trên màn hình bố trí. Di chuyển qua <b>vùng chuyển con trỏ</b> trên cạnh tương ứng đã thiết lập. Vùng chuyển có thể chỉ chiếm một phần của cạnh đó.
+          </p>
+          <details class="fold">
+            <summary><span>Xem màn hình bố trí</span></summary>
+            <div class="fold-body">
+              <a href="../assets/pairing/pc-position-en.webp" target="_blank" rel="noopener"
+                ><img
+                  src="../assets/pairing/pc-position-en.webp"
+                  alt="Bố trí thiết bị OneMouse hiện tại với thiết bị Android mẫu ở bên phải PC"
+                  width="2240"
+                  height="1800"
+                  loading="lazy"
+                  style="border-radius: 12px"
+              /></a>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- REMOTE CONTROL -->
+      <section id="remote">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Điều khiển từ xa</p>
+            <h2 class="sec">Mở màn hình từ xa từ Quản lý thiết bị.</h2>
+          </div>
+          <div class="split lead-left">
+            <div>
+              <p class="sec-lead" style="margin-bottom: 16px">
+                Trong Quản lý thiết bị, bấm biểu tượng điều khiển từ xa ở hàng thiết bị Android đã ghép nối để mở màn hình điện thoại trong cửa sổ riêng. Lần đầu mở cần cho phép chụp màn hình trên Android.
+              </p>
+              <div class="panel">
+                <h3>Điều khiển trong cửa sổ Android</h3>
+                <ul>
+                  <li>Thao tác bấm chuột trái, kéo và lăn chuột được chuyển trực tiếp.</li>
+                  <li>Nhấn con lăn chuột để về màn hình chính.</li>
+                  <li>
+                    Dữ liệu từ bàn phím PC, kể cả bộ gõ IME và chữ ngoài hệ Latinh, được gửi đến trường nhập hiện tại trên điện thoại.
+                  </li>
+                  <li>
+                    Nếu màn hình trống, kiểm tra hộp thoại yêu cầu chụp màn hình rồi tắt và bật lại điều khiển từ xa.
+                  </li>
+                </ul>
+              </div>
+              <div class="panel tip" style="margin-top: 18px">
+                <h3 id="windows-remote">Kéo bằng chuột phải trong cửa sổ từ xa trên Windows</h3>
+                <p>
+                  Mở cửa sổ bằng biểu tượng điều khiển từ xa trong Quản lý thiết bị hoặc phím tắt mặc định
+                  <b>Ctrl+Alt+Shift+1~9</b>. Kéo bằng chuột phải hoạt động với tiện ích cử chỉ đã thiết lập trong trình duyệt trên PC đích, độc lập với cử chỉ Android.
+                </p>
+                <p>
+                  <a href="./help#windows-remote-gestures-faq">Trợ giúp cửa sổ từ xa</a>
+                </p>
+              </div>
+            </div>
+            <div>
+              <details class="fold" open>
+                <summary><span>Hàng thiết bị và biểu tượng</span></summary>
+                <div class="fold-body">
+                  <a
+                    href="../assets/guide_remote_control_devices.jpg"
+                    target="_blank"
+                    rel="noopener"
+                    ><img
+                      src="../assets/guide_remote_control_devices.jpg"
+                      alt="Biểu tượng điều khiển từ xa trong Quản lý thiết bị"
+                      loading="lazy"
+                      style="border-radius: 12px"
+                  /></a>
+                </div>
+              </details>
+              <details class="fold">
+                <summary><span>Cửa sổ điều khiển từ xa đang mở</span></summary>
+                <div class="fold-body">
+                  <a
+                    href="../assets/guide_mobile_remote_control_window.jpg"
+                    target="_blank"
+                    rel="noopener"
+                    ><img
+                      src="../assets/guide_mobile_remote_control_window.jpg"
+                      alt="Cửa sổ điều khiển điện thoại từ xa đang mở"
+                      loading="lazy"
+                      style="border-radius: 12px"
+                  /></a>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MOBILE TO PC REMOTE CONTROL -->
+      <section class="section-alt" id="mobile-pc-remote">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Android → Windows</p>
+            <h2 class="sec">Mở và điều khiển màn hình PC từ điện thoại.</h2>
+            <p class="sec-lead">
+              Xem màn hình PC, chạm để bấm, di chuyển con trỏ và nhập bằng bàn phím điện thoại. Cả PC và Android cần ứng dụng mới có hỗ trợ tính năng này.
+            </p>
+          </div>
+          <div class="split lead-left">
+            <div>
+              <div class="panel">
+                <h3>Mở màn hình từ xa</h3>
+                <ol>
+                  <li>
+                    Chạy OneMouse trên PC. Ghép nối các thiết bị trên cùng mạng Wi-Fi hoặc liên kết bằng cùng tài khoản Google.
+                  </li>
+                  <li>Trong danh sách PC đã đăng ký trên Android, chọn <b>Màn hình từ xa</b> cho PC đó.</li>
+                  <li>
+                    Nếu yêu cầu xuất hiện trên PC, chọn <b>Cho phép</b>. Với điện thoại của mình, bạn có thể chọn <b>Luôn cho phép thiết bị này</b> cho các phiên sau.
+                  </li>
+                  <li>
+                    Khi đã kết nối, dùng cảm ứng để điều khiển màn hình. Mở bảng điều khiển bằng biểu tượng cài đặt bên phải.
+                  </li>
+                </ol>
+              </div>
+              <div class="panel" style="margin-top: 18px">
+                <h3>Chọn cách điều khiển phù hợp</h3>
+                <ul>
+                  <li><b>Chế độ cảm ứng:</b> chạm vào nơi muốn bấm và kéo để di chuyển mục.</li>
+                  <li><b>Chế độ con trỏ:</b> trượt một ngón tay để di chuyển con trỏ và chạm để bấm.</li>
+                  <li>
+                    Nhấn giữ tại chỗ rồi nhấc ngón tay để bấm chuột phải. Trong chế độ con trỏ, nhấn giữ rồi di chuyển để kéo hoặc chạm hai lần và di chuyển khi giữ lần chạm thứ hai.
+                  </li>
+                  <li>
+                    Chụm hoặc tách hai ngón tay để thu phóng. Ở mức 1×, di chuyển hai ngón để cuộn trên PC. Khi phóng to, di chuyển hai ngón để dịch vùng xem.
+                  </li>
+                  <li>
+                    Dùng <b>Bàn phím</b> để nhập hoặc bật <b>Chỉ xem</b> khi bạn chỉ muốn xem.
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div>
+              <figure class="feature-figure">
+                <img
+                  class="feature-visual"
+                  src="../assets/feature-mobile-pc-remote-photo.webp"
+                  alt="Hình minh họa chân thực cách điều khiển PC Windows bằng điện thoại Android"
+                  width="1536"
+                  height="1024"
+                  loading="lazy"
+                />
+                <figcaption>
+                  Ví dụ do AI tạo · Giao diện thực tế tùy phiên bản ứng dụng.
+                </figcaption>
+              </figure>
+              <div class="panel tip" style="margin-top: 18px">
+                <h3>Chất lượng, tốc độ khung hình và ngắt kết nối</h3>
+                <p>
+                  Chọn chất lượng hình ảnh và tốc độ khung hình tối đa trong bảng điều khiển. PC hỗ trợ đổi chất lượng trực tiếp sẽ áp dụng ngay mà không cần kết nối lại. Độ phân giải và tốc độ khung hình thực tế tùy hiệu năng thiết bị và điều kiện mạng.
+                </p>
+                <p>
+                  Để kết thúc, dùng <b>Bảng điều khiển → Ngắt kết nối</b>. PC vẫn chạy khi ngắt điều khiển từ xa. Kết nối Bluetooth không truyền video từ xa.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-alt" id="remote-gesture-examples">
+        <div class="wrap gesture-guide" data-animation-playing="false">
+          <div class="gesture-guide-heading">
+            <div>
+              <h3>Làm theo chuyển động để học cách điều khiển từ xa</h3>
+              <p>
+                Các hoạt ảnh minh họa này giới thiệu thao tác cơ bản ở chế độ con trỏ. Đây không phải bản ghi ứng dụng.
+              </p>
+            </div>
+            <button
+              type="button"
+              class="btn btn-sec sm"
+              data-demo-toggle
+              data-play-label="Phát ví dụ"
+              data-pause-label="Tạm dừng"
+              aria-pressed="false"
+              hidden
+            >
+              Phát ví dụ
+            </button>
+          </div>
+          <div class="gesture-demo-grid">
+            <article class="gesture-demo" data-gesture-demo="move">
+              <div class="gesture-stage" aria-hidden="true">
+                <div class="demo-window"><i></i><span></span><span></span></div>
+                <b class="demo-pointer"></b><i class="demo-finger"></i>
+              </div>
+              <h4>1. Di chuyển con trỏ</h4>
+              <p>
+                Trượt một ngón tay để di chuyển con trỏ. Nhấc ngón tay và đặt lại để tiếp tục di chuyển.
+              </p>
+            </article>
+            <article class="gesture-demo" data-gesture-demo="click">
+              <div class="gesture-stage" aria-hidden="true">
+                <div class="demo-window"><i></i><span></span><span></span></div>
+                <b class="demo-pointer"></b><i class="demo-finger"></i><i class="demo-tap-ring"></i>
+              </div>
+              <h4>2. Bấm</h4>
+              <p>
+                Đưa con trỏ đến một nút rồi chạm một lần. Thao tác bấm diễn ra tại con trỏ, không phải tại ngón tay.
+              </p>
+            </article>
+            <article class="gesture-demo" data-gesture-demo="drag">
+              <div class="gesture-stage" aria-hidden="true">
+                <div class="demo-window"><i></i><span></span><span></span></div>
+                <b class="demo-pointer"></b><i class="demo-finger"></i>
+              </div>
+              <h4>3. Kéo cửa sổ hoặc mục</h4>
+              <p>
+                Đặt con trỏ trên thanh tiêu đề hoặc một mục rồi giữ yên ngón tay đến khi con trỏ chuyển xanh lam. Di chuyển ngón tay để kéo rồi nhấc lên để thả.
+              </p>
+            </article>
+            <article class="gesture-demo" data-gesture-demo="scroll">
+              <div class="gesture-stage" aria-hidden="true">
+                <div class="demo-window">
+                  <i></i>
+                  <div class="demo-lines">
+                    <span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+                <i class="demo-finger"></i><i class="demo-finger demo-finger-second"></i>
+              </div>
+              <h4>4. Cuộn và thu phóng</h4>
+              <p>
+                Ở mức 1×, trượt đồng thời hai ngón tay để cuộn trên PC. Tách hai ngón để phóng to. Sau khi phóng to, di chuyển cả hai ngón để dịch vùng xem.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ANDROID MOUSE GESTURES -->
+      <section id="mouse-gestures">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Cử chỉ chuột Android</p>
+            <h2 class="sec" id="mouse-gestures-title">
+              Giữ chuột phải và vẽ để điều hướng.
+            </h2>
+            <p class="sec-lead">
+              Cách bật cử chỉ, bảy mẫu nét vẽ và giới hạn hỗ trợ.
+            </p>
+          </div>
+          <div class="panel gesture-setup">
+            <h3>1. Bật cử chỉ</h3>
+            <p>
+              Trong Cài đặt → Nhập liệu và bảng nhớ tạm, bật Cử chỉ chuột (mặc định tắt) rồi chọn ứng dụng. Cả PC và Android đều cần bản hỗ trợ cử chỉ.
+            </p>
+            <p>
+              Chọn <b>Tất cả ứng dụng</b> để dùng cử chỉ trong ứng dụng và trên màn hình chính.
+              <a href="./help#mouse-gestures-faq">Kiểm tra giới hạn hỗ trợ</a>
+            </p>
+            <h3>2. Giữ, vẽ, thả</h3>
+            <p>Đưa con trỏ PC sang điện thoại hoặc máy tính bảng Android và mở ứng dụng đã chọn.</p>
+            <ol class="gesture-steps">
+              <li>Giữ chuột phải trên nội dung trang.</li>
+              <li>Vẽ lần lượt theo các hướng và kiểm tra thao tác cạnh vệt đỏ.</li>
+              <li>Thả nút để thực hiện. Trang không cuộn trong khi vẽ.</li>
+            </ol>
+            <p>
+              Mũi tên và thước dọc cho biết hướng và mức cuộn theo độ dài nét, không cho biết vị trí trên trang hay khoảng cách chính xác.
+            </p>
+          </div>
+          <div class="table-wrap gesture-patterns">
+            <table class="kt gesture-table" aria-labelledby="mouse-gestures-title">
+              <thead>
+                <tr>
+                  <th scope="col">Cử chỉ</th>
+                  <th scope="col">Thao tác</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-gesture-action="back">
+                  <td><span role="img" aria-label="Trái">←</span></td>
+                  <td>
+                    <b>Quay lại</b><small>Vẽ sang trái để quay lại trang hoặc màn hình trước.</small>
+                  </td>
+                </tr>
+                <tr data-gesture-action="forward">
+                  <td><span role="img" aria-label="Phải">→</span></td>
+                  <td>
+                    <b>Tiến tới</b><small>Vẽ sang phải để mở lại trang sau khi quay lại.</small>
+                  </td>
+                </tr>
+                <tr data-gesture-action="scroll_up">
+                  <td><span role="img" aria-label="Lên">↑</span></td>
+                  <td>
+                    <b>Cuộn lên</b
+                    ><small
+                      >Vẽ lên rồi thả. Nét dài cuộn nhiều hơn, nét ngắn cuộn ít hơn.</small
+                    >
+                  </td>
+                </tr>
+                <tr data-gesture-action="scroll_down">
+                  <td><span role="img" aria-label="Xuống">↓</span></td>
+                  <td>
+                    <b>Cuộn xuống</b
+                    ><small
+                      >Vẽ xuống rồi thả. Nét dài cuộn nhiều hơn, nét ngắn cuộn ít hơn.</small
+                    >
+                  </td>
+                </tr>
+                <tr data-gesture-action="minimize">
+                  <td><span role="img" aria-label="Xuống rồi sang phải">↓ →</span></td>
+                  <td><b>Thu nhỏ ứng dụng</b><small>Về màn hình chính mà không đóng ứng dụng.</small></td>
+                </tr>
+                <tr data-gesture-action="reload">
+                  <td><span role="img" aria-label="Lên rồi xuống">↑ ↓</span></td>
+                  <td><b>Tải lại</b><small>Làm mới trang trong trình duyệt hỗ trợ.</small></td>
+                </tr>
+                <tr data-gesture-action="recents">
+                  <td><span role="img" aria-label="Lên rồi sang phải">↑ →</span></td>
+                  <td>
+                    <b>Ứng dụng gần đây</b><small>Mở danh sách ứng dụng gần đây để chọn ứng dụng khác.</small>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="panel gesture-notes">
+            <h3>Khi cử chỉ không hoạt động</h3>
+            <ul>
+              <li>Chỉ dùng khi điều khiển trực tiếp Android, không áp dụng khi điều khiển Windows/Mac hay trong cửa sổ phản chiếu.</li>
+              <li>Tiến tới mở lại trang trong lịch sử trình duyệt. Tiến tới và Tải lại cần trình duyệt hỗ trợ.</li>
+              <li>Bắt đầu trên nội dung trang. Bấm nhanh chuột phải vẫn hoạt động như thường lệ.</li>
+              <li>Khoảng cuộn tùy ứng dụng. Màn hình chính và ngăn ứng dụng chỉ dùng một lần vuốt.</li>
+            </ul>
+            <p>
+              <a href="./help#mouse-gestures-faq">Trợ giúp về cử chỉ</a> ·
+              <a href="./help#mouse-gestures-scroll">Giới hạn và cách hủy cuộn</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FILES -->
+      <section class="section-alt" id="files">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Tệp và bảng nhớ tạm</p>
+            <h2 class="sec">
+              Gửi tệp từ màn hình truyền, vùng Quick Drop hoặc bằng cách kéo giữa hai máy tính.
+            </h2>
+          </div>
+          <div class="split lead-left">
+            <div>
+              <ul class="panel" style="list-style: none; padding-left: 22px">
+                <li style="margin: 0 0 8px">
+                  Thả tệp lên <b>màn hình truyền</b> hoặc vào <b>vùng thả nhỏ</b> để gửi đến thiết bị Android, PC Windows hoặc máy Mac đã chọn.
+                </li>
+                <li style="margin: 8px 0">
+                  <b>Từ Windows đến Windows hoặc Mac qua LAN</b>: giữ tệp, kéo qua ranh giới màn hình đã bố trí rồi thả trên thiết bị đích.
+                </li>
+                <li style="margin: 8px 0">
+                  <a class="text-link" href="#text-to-pc">Gửi từ Android đến PC</a>
+                </li>
+                <li style="margin: 8px 0 0">
+                  Nếu không bắt đầu được, kiểm tra trạng thái kết nối và thiết bị đã chọn.
+                </li>
+              </ul>
+            </div>
+            <div>
+              <div class="panel tip">
+                <h3>Vùng Quick Drop</h3>
+                <ul>
+                  <li>Nhấn <b>Ctrl+Alt+D</b> để ẩn hoặc hiện vùng thả.</li>
+                  <li>Vị trí và trạng thái được lưu trong ứng dụng PC.</li>
+                </ul>
+              </div>
+              <details class="fold">
+                <summary><span>Màn hình vùng Quick Drop</span></summary>
+                <div class="fold-body">
+                  <a href="../assets/guide_quick_drop_send.png" target="_blank" rel="noopener"
+                    ><img
+                      src="../assets/guide_quick_drop_send.png"
+                      alt="Gửi tệp bằng vùng Quick Drop"
+                      loading="lazy"
+                      style="border-radius: 12px"
+                  /></a>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCREENSHOT CAPTURE AND SHARING -->
+      <section id="screenshots">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Chụp và gửi ảnh màn hình</p>
+            <h2 class="sec">Chụp phần bạn cần và gửi đến nơi bạn muốn.</h2>
+            <p class="sec-lead">
+              Chụp màn hình PC của bạn hoặc thiết bị đang điều khiển. Sao chép hoặc lưu kết quả từ bản xem trước hay gửi đến bảng nhớ tạm của thiết bị đã kết nối.
+            </p>
+          </div>
+          <div class="split lead-left">
+            <div>
+              <div class="panel">
+                <h3>Các bước chụp và gửi</h3>
+                <ol>
+                  <li>
+                    Nhấn tổ hợp mặc định <b>Ctrl+Alt+S</b> trên Windows. Nếu đang điều khiển thiết bị khác, bạn sẽ chụp màn hình thiết bị đó. Nếu không, bạn sẽ chụp màn hình PC này.
+                  </li>
+                  <li>Kéo để chọn vùng hoặc chọn <b>Toàn màn hình</b> trên thanh công cụ.</li>
+                  <li>
+                    Trong bản xem trước nhỏ trên PC, chọn <b>Sao chép</b> hoặc <b>Lưu</b>. Để dùng ảnh trên thiết bị khác, chọn <b>Gửi</b> rồi chọn thiết bị nhận.
+                  </li>
+                  <li>
+                    Trên thiết bị nhận, dán ảnh vào ứng dụng hỗ trợ dán hình ảnh.
+                  </li>
+                </ol>
+                <p>
+                  Nếu đã đổi phím tắt, dùng tổ hợp đã thiết lập. Khi đang chọn vùng, nhấn
+                  <b>Esc</b> hoặc Hủy để đóng vùng chọn mà không gửi ảnh.
+                </p>
+              </div>
+            </div>
+            <figure class="feature-figure">
+              <img
+                class="feature-visual"
+                src="../assets/feature-screenshot-share-photo.webp"
+                alt="Hình minh họa chân thực bản xem trước ảnh chụp trên PC và điện thoại Android nhận cùng ảnh đó"
+                width="1536"
+                height="1024"
+                loading="lazy"
+              />
+              <figcaption>
+                Ví dụ do AI tạo · Giao diện thực tế tùy phiên bản ứng dụng.
+              </figcaption>
+            </figure>
+          </div>
+          <div class="panel tip" style="margin-top: 18px">
+            <h3>Kiểm tra kết nối và quyền</h3>
+            <ul>
+              <li>
+                <b>Gửi ảnh cần Wi-Fi/LAN</b> và cả hai ứng dụng phải hỗ trợ. Thiết bị chỉ kết nối qua Bluetooth không thể nhận ảnh theo cách này.
+              </li>
+              <li>
+                Để chụp màn hình Android cần
+                <b>Android 11 trở lên và quyền Trợ năng</b>. Chụp màn hình Mac cần quyền ghi màn hình. Có thể không chụp được màn hình được bảo vệ.
+              </li>
+              <li>
+                Trên Android, dùng ứng dụng hỗ trợ dán hình ảnh. Ảnh nhận được không tự động dán hoặc lưu vào thư viện.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- MOBILE TO PC -->
+      <section id="text-to-pc">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Từ điện thoại đến PC</p>
+            <h2 class="sec">Gửi tệp và văn bản đã chọn từ điện thoại đến PC.</h2>
+            <p class="sec-lead">
+              Khi truyền qua LAN, chọn <b>PC mặc định</b> trên màn hình chính của ứng dụng điện thoại và kiểm tra xem đã ghép nối và kết nối chưa. Gửi tệp từ thẻ Truyền hoặc trình đơn chia sẻ của Android. Gửi văn bản qua OneMouse đến PC trong trình đơn chọn.
+            </p>
+          </div>
+          <div class="split lead-left">
+            <div class="panel">
+              <h3>Gửi tệp</h3>
+              <ol>
+                <li>
+                  Trong ứng dụng điện thoại, mở thẻ <b>Truyền</b> rồi chạm vào <b>Chọn tệp và gửi đến PC</b>.
+                </li>
+                <li>Chọn tệp để gửi đến PC đang chọn.</li>
+                <li>
+                  Trong ứng dụng ảnh hoặc tài liệu, bạn cũng có thể chọn <b>Chia sẻ</b> rồi chọn OneMouse.
+                </li>
+              </ol>
+            </div>
+            <div class="panel">
+              <h3>Gửi văn bản</h3>
+              <ol>
+                <li>Nhấn giữ và chọn văn bản trên Android rồi mở <b>Thêm</b>.</li>
+                <li>Chạm vào <b>OneMouse đến PC</b> để sao chép vào bảng nhớ tạm của PC.</li>
+                <li>
+                  Nếu lần đầu không thấy tùy chọn này, hãy bật OneMouse một lần trong Quản lý ứng dụng rồi chọn lại.
+                </li>
+              </ol>
+            </div>
+          </div>
+          <div class="panel tip" style="margin-top: 18px">
+            <h3 id="file-receive-folder">Tìm tệp đã nhận trên PC</h3>
+            <p>
+              Trên PC, vào <b>Cài đặt → Chung → Truyền tệp → Vị trí tệp đã nhận</b>, dùng
+              <b>Đổi thư mục</b> để chọn nơi lưu và <b>Mở thư mục</b> để xem. Có thể dùng trên cả PC chính và PC phụ.
+            </p>
+            <p>
+              <a href="./help#file-receive-folder-faq">Cài đặt thư mục và khắc phục sự cố</a>
+            </p>
+          </div>
+          <details class="fold">
+            <summary>
+              <span>Xem màn hình truyền văn bản</span
+              ><small>Cách bật và dùng OneMouse đến PC từ trình đơn chọn trên Android.</small>
+            </summary>
+            <div
+              class="fold-body"
+              style="
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                gap: 12px;
+              "
+            >
+              <figure>
+                <img
+                  src="../assets/text_to_pc_step_1.jpg"
+                  alt="Chọn văn bản và mở trình đơn Thêm"
+                  loading="lazy"
+                  style="border-radius: 12px"
+                />
+                <figcaption>1. Chọn văn bản</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="../assets/text_to_pc_step_2.jpg"
+                  alt="Mở Quản lý ứng dụng từ trình đơn chọn văn bản"
+                  loading="lazy"
+                  style="border-radius: 12px"
+                />
+                <figcaption>2. Mở Quản lý ứng dụng</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="../assets/text_to_pc_step_3.jpg"
+                  alt="Bật OneMouse trong Quản lý ứng dụng"
+                  loading="lazy"
+                  style="border-radius: 12px"
+                />
+                <figcaption>3. Bật OneMouse</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="../assets/text_to_pc_step_4.jpg"
+                  alt="Chọn OneMouse đến PC từ trình đơn Thêm"
+                  loading="lazy"
+                  style="border-radius: 12px"
+                />
+                <figcaption>4. Gửi đến PC</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="../assets/text_to_pc_step_5.jpg"
+                  alt="Đã gửi văn bản đến bảng nhớ tạm của PC"
+                  loading="lazy"
+                  style="border-radius: 12px"
+                />
+                <figcaption>5. Dán trên PC</figcaption>
+              </figure>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- NOTIFICATIONS -->
+      <section class="section-alt" id="notifications">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Thông báo và trả lời</p>
+            <h2 class="sec">Đọc thông báo điện thoại và trả lời nếu được hỗ trợ.</h2>
+          </div>
+          <div class="split">
+            <div class="panel">
+              <h3>Nhận thông báo và xem lịch sử</h3>
+              <p>
+                Trong ứng dụng Android, bật <b>Gửi thông báo đến PC</b>, cho phép truy cập thông báo và chọn ứng dụng cần chuyển tiếp. Trên PC chính, bật thông báo thiết bị trong
+                <b>Cài đặt → Thông báo</b>.
+              </p>
+              <p>
+                Cùng màn hình này hiển thị lịch sử và cài đặt thời gian lưu.
+                <a href="./help#phone-notifications">Tìm hiểu thêm về thông báo</a>
+              </p>
+            </div>
+            <div class="panel">
+              <h3>Trả lời thông báo đang hiện</h3>
+              <p>
+                <b>Trả lời</b> xuất hiện khi PC và Android hỗ trợ trả lời và thông báo gốc trên điện thoại cho phép nhập câu trả lời tự do. Nhập câu trả lời rồi chọn <b>Gửi</b> hoặc
+                <b>Ctrl+Enter</b> để gửi qua ứng dụng gốc trên điện thoại (<b>Enter</b> dùng để xuống dòng).
+              </p>
+              <p><a href="./help#notification-reply-faq">Thiếu nút Trả lời hay không gửi được?</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUICK CONNECT -->
+      <section id="quick">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Phím tắt số</p>
+            <h2 class="sec">Kết nối ngay bằng số trong danh sách thiết bị.</h2>
+          </div>
+          <div class="split">
+            <div class="panel">
+              <h3>Ctrl + Alt + 1~9</h3>
+              <ul>
+                <li>
+                  Theo mặc định, 9 thiết bị LAN đầu tiên trong danh sách thiết bị trên PC chính được gán
+                  <b>Ctrl+Alt+1~9</b>. Xem <a href="#shortcuts">cài đặt phím tắt</a> để đổi phím.
+                </li>
+                <li>Nhấn số để kết nối với thiết bị tương ứng.</li>
+                <li>
+                  Nhấn lại cùng số để ngừng điều khiển thiết bị hiện tại.
+                </li>
+              </ul>
+            </div>
+            <div class="panel tip">
+              <h3>Tự động kết nối lại</h3>
+              <ul>
+                <li>
+                  Khi bật, ứng dụng PC tự động kết nối lại khi thiết bị gần nhất xuất hiện trở lại hoặc chỉ có một thiết bị sẵn sàng.
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="panel tip" style="margin-top: 18px">
+            <h3 id="device-order">Đổi thứ tự thiết bị và phím tắt số</h3>
+            <p>
+              Khi PC chính hiển thị ít nhất hai thiết bị đã đăng ký, mở <b>Quản lý thiết bị → Chỉnh sửa thứ tự danh sách</b>. Kéo tay nắm hoặc dùng ↑/↓. Thay đổi được lưu tự động. Khi hoàn tất, chọn <b>Xong</b>. Thiết bị Bluetooth đã đăng ký cũng theo thứ tự này.
+            </p>
+            <p>
+              <a href="./help#device-order-faq">Không tìm thấy Chỉnh sửa thứ tự danh sách?</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLUETOOTH -->
+      <section class="section-alt" id="bluetooth">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Bluetooth</p>
+            <h2 class="sec">Kết nối qua Bluetooth (thử nghiệm)</h2>
+            <p class="sec-lead">Kết nối các thiết bị ở gần mà không cần chung mạng Wi-Fi hay đăng nhập Google.<br>
+              Dùng chung chuột và bàn phím, đồng bộ bảng nhớ tạm và truyền tệp giữa Windows và Android hoặc giữa hai PC Windows.</p>
+          </div>
+          <div class="split lead-left">
+            <div>
+              <div class="panel" style="margin-bottom: 14px">
+                <h3>Phù hợp khi</h3>
+                <ul>
+                  <li>Bạn ở trong phòng, ngoài trời hoặc trong xe mà không có Wi-Fi chung</li>
+                  <li>Wi-Fi khách hoặc tường lửa chặn tìm thiết bị</li>
+                  <li>Bạn chủ yếu nhập liệu và dùng bảng nhớ tạm ở mức nhẹ</li>
+                </ul>
+              </div>
+              <div class="panel tip">
+                <h3>Điều cần biết</h3>
+                <ul>
+                  <li>Bluetooth không truyền video từ xa.</li>
+                  <li>
+                    Bluetooth trên Mac đang thử nghiệm (bật trong cài đặt ứng dụng, mặc định tắt). LAN được hỗ trợ chính thức. Chỉ chia sẻ màn hình/cửa sổ Mac qua LAN.
+                  </li>
+                </ul>
+                <p>
+                  <a class="text-link" href="/vi/help#bluetooth-help">Khắc phục sự cố Bluetooth</a>
+                </p>
+              </div>
+            </div>
+            <div>
+              <div class="panel">
+                <h3>Các bước kết nối</h3>
+                <div class="timeline" style="margin-top: 8px">
+                  <div class="tstep">
+                    <div class="rail"><span class="num">1</span><span class="line"></span></div>
+                    <div class="body" style="padding-bottom: 14px">
+                      <h4>Bật Bluetooth trên cả hai thiết bị và bật Bluetooth trong thẻ Trang chủ của OneMouse cho Android. Trên Android 12 trở lên, cấp quyền Thiết bị ở gần nếu được hỏi. Bật OneMouse trong cài đặt Trợ năng.</h4>
+                    </div>
+                  </div>
+                  <div class="tstep">
+                    <div class="rail"><span class="num">2</span><span class="line"></span></div>
+                    <div class="body" style="padding-bottom: 14px">
+                      <h4>Ghép nối với điện thoại một lần trong cài đặt Bluetooth của Windows. Bỏ qua nếu đã ghép nối.</h4>
+                    </div>
+                  </div>
+                  <div class="tstep">
+                    <div class="rail"><span class="num">3</span><span class="line"></span></div>
+                    <div class="body" style="padding-bottom: 14px">
+                      <h4>Trong OneMouse cho Windows, mở Quản lý thiết bị → Cách kết nối khác → Bluetooth và chọn Làm mới. Bật kết nối cạnh tên điện thoại rồi di chuyển con trỏ qua cạnh màn hình tương ứng với bố trí của bạn.</h4>
+                    </div>
+                  </div>
+                  <div class="tstep">
+                    <div class="rail"><span class="num">4</span></div>
+                    <div class="body" style="padding-bottom: 0">
+                      <h4>Không thể truyền video từ xa qua Bluetooth.</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <details class="fold bt-hid-setup" id="bluetooth-hid">
+                <summary><span>Chuột Bluetooth (HID, thử nghiệm) · Windows → Android</span></summary>
+                <div class="fold-body">
+                  <p>Để dùng chế độ tùy chọn này, cập nhật OneMouse lên bản 1.8.2 trở lên trên Windows (Microsoft Store hoặc trình cài đặt từ trang web) và 1.2.59 trở lên trên Android. Android xử lý thao tác như với chuột Bluetooth thật. Thao tác bấm và kéo có thể khác nhau tùy ứng dụng. Một số thiết bị không hỗ trợ HID.</p>
+                  <ol>
+                    <li>Chỉ khi thiết lập lần đầu, mở mục Bluetooth trên PC và chọn Thiết lập HID → Cho phép tìm thấy PC trong 2 phút. Chọn PC trong cài đặt Bluetooth trên điện thoại rồi xác nhận mã trên hai thiết bị trùng nhau.</li>
+                    <li>Mở cài đặt của PC trên điện thoại và bật Thiết bị đầu vào. Nếu chỉ có cuộc gọi và âm thanh, hãy kiểm tra mục khác cùng tên.</li>
+                    <li>Bật Bluetooth trong OneMouse trên điện thoại rồi làm mới danh sách và kết nối trên PC. Trong mục Bluetooth của điện thoại đã đăng ký, chọn ⋯ → Chế độ chuột → Chuột Bluetooth (HID). Khi thấy HID sẵn sàng, di chuyển con trỏ sang.</li>
+                  </ol>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PC TO PC -->
+      <section id="pcpc">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">PC khác</p>
+            <h2 class="sec">Kết nối PC Windows khác: chọn thiết bị, kết nối rồi bố trí.</h2>
+          </div>
+          <div class="split lead-left">
+            <div>
+              <div class="panel">
+                <h3>Kết nối</h3>
+                <ul>
+                  <li>
+                    Chạy OneMouse trên cả hai PC Windows. Đăng nhập cùng tài khoản Google hoặc kết nối hai PC với cùng mạng để ghép nối LAN.
+                  </li>
+                  <li>
+                    Với LAN, mở <b>Quản lý thiết bị → Cách kết nối khác</b> trên PC điều khiển, chọn PC Windows kia, nhập mã 6 chữ số của máy đó rồi chọn
+                    <b>Ghép nối</b>. Tìm mã trên PC kia trong
+                    <b>Quản lý thiết bị → Cách kết nối khác → Mã QR và mã ghép nối của PC này</b>. Ghép nối LAN không cần đăng nhập.
+                  </li>
+                  <li>
+                    Kiểm tra trạng thái kết nối của PC đã đăng ký và bật <b>Kết nối</b> nếu cần. Sau đó đặt PC trong trình chỉnh sửa bố trí sao cho khớp vị trí thực.
+                  </li>
+                  <li>
+                    Di chuyển chuột theo hướng đó để điều khiển PC kia và kéo tệp qua ranh giới để trao đổi.
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div>
+              <details class="fold" open>
+                <summary><span>Màn hình ghép nối và bố trí</span></summary>
+                <div class="fold-body">
+                  <figure class="feature-figure" style="margin-bottom: 18px">
+                    <a href="../assets/pairing/pc-peer-en.webp" target="_blank" rel="noopener"
+                      ><img
+                        src="../assets/pairing/pc-peer-en.webp"
+                        alt="Màn hình Cách kết nối khác hiện tại với mã ghép nối sáu chữ số của PC Windows kia"
+                        width="2240"
+                        height="1800"
+                        loading="lazy"
+                        style="border-radius: 12px"
+                    /></a>
+                    <figcaption>
+                      1. Nhập mã sáu chữ số của PC kia rồi chọn Ghép nối. Mã và tên thiết bị chỉ là ví dụ.
+                    </figcaption>
+                  </figure>
+                  <figure class="feature-figure">
+                    <a
+                      href="../assets/pairing/pc-peer-position-en.webp"
+                      target="_blank"
+                      rel="noopener"
+                      ><img
+                        src="../assets/pairing/pc-peer-position-en.webp"
+                        alt="Màn hình quản lý thiết bị hiện tại đang bố trí PC Windows đã kết nối"
+                        width="2240"
+                        height="1800"
+                        loading="lazy"
+                        style="border-radius: 12px"
+                    /></a>
+                    <figcaption>
+                      2. Kiểm tra kết nối rồi bố trí PC kia đúng vị trí thực.
+                    </figcaption>
+                  </figure>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MAC -->
+      <section class="section-alt" id="mac">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Mac · Hỗ trợ công khai</p>
+            <h2 class="sec">Kết nối máy Mac dùng Apple Silicon chạy macOS 13 trở lên từ Windows.</h2>
+            <p class="sec-lead">
+              Cài bản DMG công khai trên máy Mac rồi bắt đầu và quản lý kết nối LAN từ OneMouse trên Windows. Làm theo năm bước sau.
+            </p>
+          </div>
+          <div class="split lead-left">
+            <div class="timeline">
+              <div class="tstep">
+                <div class="rail"><span class="num">1</span><span class="line"></span></div>
+                <div class="body">
+                  <h4>Kết nối Windows và Mac với cùng mạng cục bộ</h4>
+                  <p>
+                    Chạy OneMouse trên Windows 10/11 và máy Mac khi cả hai máy tính kết nối với cùng mạng Wi-Fi hoặc LAN. Bắt đầu và quản lý kết nối từ Windows.
+                  </p>
+                </div>
+              </div>
+              <div class="tstep">
+                <div class="rail"><span class="num">2</span><span class="line"></span></div>
+                <div class="body">
+                  <h4>Cấp quyền trên máy Mac</h4>
+                  <p>
+                    Cho phép <b>Trợ năng</b> để máy Mac thực hiện thao tác chuột và bàn phím nhận được. Trên macOS 15 trở lên, cấp thêm quyền <b>Mạng cục bộ</b> để tìm thiết bị. macOS 13/14 có thể không hiện mục này.
+                  </p>
+                </div>
+              </div>
+              <div class="tstep">
+                <div class="rail"><span class="num">3</span><span class="line"></span></div>
+                <div class="body">
+                  <h4>Chọn máy Mac trong Windows</h4>
+                  <p>Mở Quản lý thiết bị trong ứng dụng Windows rồi chọn máy Mac đã tìm thấy.</p>
+                </div>
+              </div>
+              <div class="tstep">
+                <div class="rail"><span class="num">4</span><span class="line"></span></div>
+                <div class="body">
+                  <h4>Nhập mã 6 chữ số của máy Mac</h4>
+                  <p>
+                    Nhập mã ghép nối 6 chữ số hiển thị trên máy Mac vào Windows rồi xác nhận ghép nối.
+                  </p>
+                </div>
+              </div>
+              <div class="tstep">
+                <div class="rail"><span class="num">5</span></div>
+                <div class="body">
+                  <h4>Bố trí máy Mac và chuyển sang</h4>
+                  <p>
+                    Đặt máy Mac cạnh màn hình Windows trong trình chỉnh sửa bố trí. Đưa con trỏ qua cạnh đó để điều khiển và trao đổi tệp cùng nội dung bảng nhớ tạm theo cả hai chiều.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="panel tip">
+                <h3>Tùy chọn chia sẻ màn hình qua LAN</h3>
+                <p>
+                  Chỉ cần quyền Ghi màn hình và âm thanh hệ thống khi chọn xem hoặc điều khiển màn hình Mac từ Windows. OneMouse không thu âm thanh hệ thống.
+                </p>
+              </div>
+              <div class="panel" style="margin-top: 14px">
+                <h3>Bluetooth trên Mac</h3>
+                <p>
+                  Bluetooth trên máy Mac có ở dạng thử nghiệm: bật trong cài đặt ứng dụng Mac (mặc định tắt). LAN vẫn là phương thức được hỗ trợ chính thức. Chỉ chia sẻ màn hình hoặc cửa sổ qua LAN.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PERMISSIONS (short summary + link) -->
+      <section id="permissions">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Quyền</p>
+            <h2 class="sec">Mỗi nền tảng chỉ yêu cầu quyền cần thiết cho các tính năng của mình.</h2>
+            <p class="sec-lead">
+              Điều khiển Android cần Dịch vụ trợ năng. Điều khiển Mac cần quyền Trợ năng. Xem màn hình Android hoặc Mac từ xa còn cần phê duyệt chụp hoặc ghi màn hình.
+            </p>
+          </div>
+          <div style="margin-top: 18px">
+            <a class="btn btn-sec sm" href="./technical#permissions"
+              >Xem chi tiết quyền theo nền tảng</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- SHORTCUTS -->
+      <span id="keyboard-shortcuts" aria-hidden="true"></span>
+      <section id="shortcuts">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <h2 class="sec">Phím tắt và điều kiện sử dụng.</h2>
+            <p class="sec-lead">
+              Đây là các phím tắt PC mặc định. Trong Cài đặt → Phím tắt trên PC, bạn có thể đổi từng tổ hợp, tắt từng thao tác hoặc tắt toàn bộ phím tắt. Nếu đã thay đổi, hãy dùng tổ hợp đã lưu.
+            </p>
+          </div>
+          <h3 id="pc-shortcuts-title">Mặc định của ứng dụng Windows</h3>
+          <div class="table-wrap">
+            <table class="kt" aria-labelledby="pc-shortcuts-title">
+              <thead>
+                <tr>
+                  <th scope="col">Phím tắt mặc định</th>
+                  <th scope="col">Thao tác và điều kiện</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>1~9</kbd></td>
+                  <td>
+                    Trên PC chính, nhấn phím tắt của thiết bị để bắt đầu hoặc dừng điều khiển. Với thiết bị Bluetooth đã đăng ký, phím tắt dùng để kết nối hoặc ngắt kết nối.
+                  </td>
+                </tr>
+                <tr id="shortcuts-next-release" data-shortcut-action="remote-window">
+                  <td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>1~9</kbd></td>
+                  <td>
+                    Trên PC chính, dùng cùng số thiết bị để mở cửa sổ từ xa hoặc đưa lên trước. Nhấn lại phím tắt không đóng cửa sổ. Kết nối Bluetooth không hỗ trợ màn hình từ xa.
+                  </td>
+                </tr>
+                <tr>
+                  <td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>D</kbd></td>
+                  <td>Hiện / ẩn vùng Quick Drop.</td>
+                </tr>
+                <tr>
+                  <td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>S</kbd></td>
+                  <td>
+                    Chọn một vùng trên PC Windows, máy Mac hoặc thiết bị Android đang điều khiển và nhận ảnh trên PC chính. Nếu không điều khiển thiết bị nào, chụp trên PC này. Cả hai ứng dụng phải hỗ trợ và thiết bị đích cần quyền chụp màn hình.
+                  </td>
+                </tr>
+                <tr>
+                  <td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>V</kbd></td>
+                  <td>
+                    PC chính: sao chép mã xác minh khi thông báo điện thoại đang hiển thị trên PC. Hãy bật chuyển tiếp thông báo điện thoại trước.
+                  </td>
+                </tr>
+                <tr>
+                  <td><kbd>Ctrl</kbd>+<kbd>V</kbd></td>
+                  <td>
+                    Nhận và dán tệp chia sẻ đã sao chép trên PC khác. Khi không có tệp chờ, vẫn có thể dán bình thường.
+                  </td>
+                </tr>
+                <tr>
+                  <td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Backspace</kbd></td>
+                  <td>
+                    PC chính: đưa ngay con trỏ về giữa màn hình của bạn khi đang điều khiển thiết bị khác.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 id="android-shortcuts-title">Khi điều khiển trực tiếp Android</h3>
+          <p>
+            Đây là các tổ hợp phím gửi đến Android, độc lập với cài đặt phím tắt ứng dụng PC ở trên. Việc sửa văn bản phụ thuộc vào ứng dụng và trường nhập liệu đích.
+          </p>
+          <div class="table-wrap">
+            <table class="kt" aria-labelledby="android-shortcuts-title">
+              <thead>
+                <tr>
+                  <th scope="col">Phím tắt mặc định</th>
+                  <th scope="col">Thao tác và điều kiện</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><kbd>PrintScreen</kbd></td>
+                  <td>
+                    Android 11 trở lên: chụp màn hình điện thoại khi điều khiển trực tiếp và gửi đến PC. Cần quyền Trợ năng.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↑</kbd> /
+                    <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd>
+                  </td>
+                  <td>
+                    Tăng / giảm độ sáng màn hình Android. Cần quyền thay đổi cài đặt hệ thống.
+                  </td>
+                </tr>
+                <tr>
+                  <td><kbd>Alt</kbd>+<kbd>↑</kbd> / <kbd>Alt</kbd>+<kbd>↓</kbd></td>
+                  <td>Tăng / giảm âm lượng nội dung nghe nhìn trên Android.</td>
+                </tr>
+                <tr>
+                  <td>
+                    <kbd>Alt</kbd>+<kbd>Tab</kbd> / <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Tab</kbd>
+                  </td>
+                  <td>
+                    Chuyển ứng dụng gần đây / duyệt theo chiều ngược lại. Thả Alt để vào ứng dụng đã chọn.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <kbd>Ctrl</kbd>+<kbd>A</kbd> / <kbd>Ctrl</kbd>+<kbd>C</kbd> /
+                    <kbd>Ctrl</kbd>+<kbd>X</kbd> / <kbd>Ctrl</kbd>+<kbd>V</kbd>
+                  </td>
+                  <td>Chọn tất cả / sao chép / cắt / dán trong trường văn bản được hỗ trợ.</td>
+                </tr>
+                <tr>
+                  <td>
+                    <kbd>Ctrl</kbd>+<kbd>Insert</kbd> / <kbd>Shift</kbd>+<kbd>Insert</kbd> /
+                    <kbd>Shift</kbd>+<kbd>Delete</kbd>
+                  </td>
+                  <td>Sao chép / dán / cắt trong trường văn bản được hỗ trợ.</td>
+                </tr>
+                <tr>
+                  <td><kbd>Ctrl</kbd>+<kbd>Z</kbd></td>
+                  <td>Hoàn tác trong ứng dụng và trường văn bản hỗ trợ.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="panel">
+            <h3>Dùng bàn phím Windows để điều khiển máy Mac</h3>
+            <p>
+              Theo cách gán phím Windows mặc định, Ctrl được gửi dưới dạng Command và Alt dưới dạng Option. Bạn có thể chuyển sang cách gán phím bổ trợ gốc của Mac trong cài đặt bàn phím của ứng dụng Mac. Các phím tắt ứng dụng Windows ở trên vẫn dùng Ctrl, không thay bằng Command.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap ft">
+        <span>© 2026 OneMouse</span>
+        <a
+          class="ato-badge"
+          href="https://alternativeto.net/software/onemouse/about/?utm_source=badge&amp;utm_medium=referral"
+          target="_blank"
+          rel="noopener"
+          ><img
+            src="https://alternativeto.net/static/badges/badge-compact-color.svg"
+            alt="OneMouse | AlternativeTo"
+            width="171"
+            height="55"
+            loading="lazy"
+        /></a>
+        <span class="links"
+          ><a href="./compare">So sánh</a><a href="./technical">Kỹ thuật và bảo mật</a
+          ><a href="./privacy">Chính sách quyền riêng tư</a><a href="./terms">Điều khoản dịch vụ</a
+          ><a href="./licenses">Giấy phép nguồn mở</a></span
+        >
+      </div>
+    </footer>
+  </body>
+</html>

@@ -9,6 +9,8 @@ INPUT_DEVICE_LABELS = {
     "ko": "입력 기기", "en": "Input device", "ja": "入力デバイス", "zh": "输入设备",
     "es": "Dispositivo de entrada", "pt-BR": "Dispositivo de entrada", "de": "Eingabegerät",
     "zh-TW": "輸入裝置", "fr": "Périphérique d’entrée", "id": "Perangkat input",
+    "ru": "Устройство ввода", "it": "Dispositivo di input", "tr": "Giriş cihazı",
+    "vi": "Thiết bị đầu vào",
 }
 
 
@@ -55,7 +57,7 @@ class BluetoothGuidanceTest(unittest.TestCase):
                     self.assertEqual(len(summaries), 1)
                     for label in ("HID", "Windows", "Android"):
                         self.assertIn(label, summaries[0])
-                    self.assertRegex(summaries[0].casefold(), r"beta|bêta|베타|ベータ|测试功能")
+                    self.assertRegex(summaries[0].casefold(), r"beta|bêta|бета|thử nghiệm|베타|ベータ|测试功能")
                     self.assertNotIn("OneMouse Test", panel.text())
                     for label in ("Microsoft Store", "1.8.2", "1.2.59"):
                         self.assertIn(label, panel.text())

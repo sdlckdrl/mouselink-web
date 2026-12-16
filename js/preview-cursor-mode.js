@@ -16,6 +16,10 @@
     "zh-tw":["滑動手指來移動游標，輕點即可在游標所指處按一下。","若要拖曳，先按住片刻再滑動。","啟用右鍵模式後，滑動手指畫出手勢。"],
     "fr":["Glissez un doigt pour déplacer le pointeur. Touchez pour cliquer à l’endroit pointé.","Pour faire glisser un élément, maintenez brièvement le doigt appuyé avant de le déplacer.","Lorsque le clic droit est activé, glissez le doigt pour dessiner un geste."],
     "id":["Geser satu jari untuk menggerakkan kursor. Ketuk untuk mengeklik titik yang ditunjuk.","Untuk menyeret, tahan sebentar sebelum menggeser.","Saat klik kanan aktif, geser jari untuk menggambar gestur."],
+    "ru":["Проведите пальцем, чтобы переместить курсор. Коснитесь экрана для щелчка там, где находится указатель.","Для перетаскивания ненадолго задержите палец, затем проведите им.","Когда включена правая кнопка, проведите пальцем, чтобы нарисовать жест."],
+    "it":["Scorri con un dito per spostare il puntatore. Tocca per fare clic dove punta.","Per trascinare, tieni premuto brevemente prima di scorrere.","Con il clic destro attivato, scorri con il dito per tracciare un gesto."],
+    "tr":["İşaretçiyi hareket ettirmek için parmağınızı kaydırın. İşaretçinin bulunduğu yeri tıklamak için dokunun.","Sürüklemek için kısa süre basılı tutun, ardından parmağınızı kaydırın.","Sağ tıklama düğmesi etkinken bir hareket çizmek için parmağınızı kaydırın."],
+    "vi":["Trượt ngón tay để di chuyển con trỏ. Chạm để nhấp vào vị trí con trỏ đang chỉ.","Để kéo, hãy nhấn giữ một lát trước khi trượt.","Khi đã bật chế độ nhấp chuột phải, hãy trượt ngón tay để vẽ cử chỉ."],
   /* end-web-demo-locales */
     ko: ['손가락을 밀면 커서가 움직여요. 짧게 탭하면 커서 위치를 클릭해요.', '드래그하려면 잠깐 누른 뒤 미세요.', '우클릭 모드에서는 손가락을 밀어 방향을 그리세요.'],
     en: ['Slide a finger to move the cursor. Tap to click where it is pointing.', 'To drag, hold briefly before sliding.', 'With right-click armed, slide your finger to draw a gesture.'],

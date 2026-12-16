@@ -1,4 +1,4 @@
-"""Keep the remote-window shortcut in all five localized PC shortcut tables."""
+"""Keep the remote-window shortcut and its requirements in localized PC shortcut tables."""
 import re
 import unittest
 
@@ -25,14 +25,18 @@ NUMBERING_TERMS = {
     "zh-TW": ("主電腦", "相同", "裝置編號", "藍牙連線不支援遠端畫面"),
     "fr": ("PC principal", "mêmes numéros", "n’est pas disponible en Bluetooth"),
     "id": ("PC utama", "nomor perangkat yang sama", "tidak tersedia melalui Bluetooth"),
+    "ru": ("основном ПК", "те же номера устройств", "Удалённые экраны не поддерживаются при подключении по Bluetooth"),
+    "it": ("PC principale", "stessi numeri dei dispositivi", "Le connessioni Bluetooth non supportano gli schermi remoti"),
+    "tr": ("Ana bilgisayarda", "aynı cihaz numaraları", "Bluetooth bağlantıları uzak ekranları desteklemez"),
+    "vi": ("PC chính", "cùng số thiết bị", "Kết nối Bluetooth không hỗ trợ màn hình từ xa"),
 }
 
 
 class ReleaseGuideTest(unittest.TestCase):
     def test_remote_window_shortcut_is_the_second_pc_table_row(self):
-        for locale in LOCALES:
-            with self.subTest(locale=locale or "ko"):
-                guide = Document(ROOT / locale / "guide.html")
+        for language, prefix in LANGS.items():
+            with self.subTest(language=language):
+                guide = Document(ROOT / prefix / "guide.html")
                 row = guide.by_id("shortcuts-next-release")
                 table, = [node for node in guide.root.walk()
                           if node.tag == "table" and node.attrs.get("aria-labelledby") == "pc-shortcuts-title"]
@@ -49,9 +53,9 @@ class ReleaseGuideTest(unittest.TestCase):
                                         if node.attrs.get("data-shortcut-action") == "remote-window"])
 
     def test_remote_window_shortcut_uses_keyboard_markup_and_plus_separators(self):
-        for locale in LOCALES:
-            with self.subTest(locale=locale or "ko"):
-                row = Document(ROOT / locale / "guide.html").by_id("shortcuts-next-release")
+        for language, prefix in LANGS.items():
+            with self.subTest(language=language):
+                row = Document(ROOT / prefix / "guide.html").by_id("shortcuts-next-release")
                 cells = [node for node in row.children if node.tag == "td"]
                 self.assertEqual(2, len(cells))
                 self.assertEqual(["Ctrl", "Alt", "Shift", "1~9"],

@@ -7,8 +7,11 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 ROUTES = ("", "features", "guide", "help", "download", "compatibility")
-LANGS = dict(zip(("ko","en","ja","zh","es","pt-BR","de","zh-TW","fr","id"),
-                 ("","en/","ja/","zh/","es/","pt-br/","de/","zh-tw/","fr/","id/")))
+LANGS = {
+    "ko": "", "en": "en/", "ja": "ja/", "zh": "zh/", "es": "es/",
+    "pt-BR": "pt-br/", "de": "de/", "zh-TW": "zh-tw/", "fr": "fr/", "id": "id/",
+    "ru": "ru/", "it": "it/", "tr": "tr/", "vi": "vi/",
+}
 HOST = "https://onemouse.pages.dev"
 
 class Page(HTMLParser):
@@ -44,9 +47,10 @@ class LocaleTests(unittest.TestCase):
                     self.assertEqual(len(pickers),1)
                     self.assertEqual(lang,pickers[0]["data-current-language"])
                     opts = [a for a in p.tags["option"] if "data-language-route" in a]
-                    self.assertEqual(len(opts),10)
+                    self.assertEqual(len(opts), len(LANGS))
                     self.assertEqual({l:"/"+d+page for l,d in LANGS.items()},
                                      {o["value"]:o["data-language-route"] for o in opts})
+                    self.assertEqual(list(LANGS), [o["lang"] for o in opts])
                     self.assertEqual([lang],[o["value"] for o in opts if "selected" in o])
                     self.assertIn(HOST+route,[a["href"] for a in p.tags["link"] if a["rel"]=="canonical"])
                     if lang in ("ko","en","ja","zh","es"):

@@ -21,9 +21,13 @@ Windows 마우스와 키보드로 Android, 다른 Windows PC, macOS 13+ Apple Si
 | 다른 도구와 비교 | [프로그램 비교](https://onemouse.pages.dev/compare) |
 | 개인정보·약관·라이선스 | [개인정보](https://onemouse.pages.dev/privacy) · [약관](https://onemouse.pages.dev/terms) · [라이선스](https://onemouse.pages.dev/licenses) |
 
-언어: [한국어](https://onemouse.pages.dev/) · [English](https://onemouse.pages.dev/en/) ·
-[Español](https://onemouse.pages.dev/es/) · [日本語](https://onemouse.pages.dev/ja/) ·
-[中文](https://onemouse.pages.dev/zh/).
+지원 언어는 [한국어](https://onemouse.pages.dev/) · [English](https://onemouse.pages.dev/en/) ·
+[日本語](https://onemouse.pages.dev/ja/) · [简体中文](https://onemouse.pages.dev/zh/) ·
+[Español](https://onemouse.pages.dev/es/) · [Português (Brasil)](https://onemouse.pages.dev/pt-br/) ·
+[Deutsch](https://onemouse.pages.dev/de/) · [繁體中文](https://onemouse.pages.dev/zh-tw/) ·
+[Français](https://onemouse.pages.dev/fr/) · [Bahasa Indonesia](https://onemouse.pages.dev/id/) ·
+[Русский](https://onemouse.pages.dev/ru/) · [Italiano](https://onemouse.pages.dev/it/) ·
+[Türkçe](https://onemouse.pages.dev/tr/) · [Tiếng Việt](https://onemouse.pages.dev/vi/)입니다.
 
 ## 데모
 

@@ -1,0 +1,1359 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kılavuz | OneMouse — Android, Windows PC ve Mac’i bağlayın</title>
+    <meta
+      name="description"
+      content="OneMouse’u kurun. Ekran görüntüsü alıp paylaşmayı, Android’den bilgisayarı uzaktan denetlemeyi, dosya ve pano aktarımını ve Bluetooth bağlantılarını öğrenin."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="stylesheet" href="../css/onemouse.css" />
+    <link rel="stylesheet" href="../css/guide-help.css" />
+    <script src="../js/guide-help.js" defer></script>
+    <link rel="canonical" href="https://onemouse.pages.dev/en/guide" />
+    <link rel="alternate" hreflang="ko" href="https://onemouse.pages.dev/guide-reference">
+<link rel="alternate" hreflang="en" href="https://onemouse.pages.dev/en/guide-reference">
+<link rel="alternate" hreflang="ja" href="https://onemouse.pages.dev/ja/guide-reference">
+<link rel="alternate" hreflang="zh" href="https://onemouse.pages.dev/zh/guide-reference">
+<link rel="alternate" hreflang="es" href="https://onemouse.pages.dev/es/guide-reference">
+<link rel="alternate" hreflang="pt-BR" href="https://onemouse.pages.dev/pt-br/guide-reference">
+<link rel="alternate" hreflang="de" href="https://onemouse.pages.dev/de/guide-reference">
+<link rel="alternate" hreflang="zh-TW" href="https://onemouse.pages.dev/zh-tw/guide-reference">
+<link rel="alternate" hreflang="fr" href="https://onemouse.pages.dev/fr/guide-reference">
+<link rel="alternate" hreflang="id" href="https://onemouse.pages.dev/id/guide-reference">
+<link rel="alternate" hreflang="ru" href="https://onemouse.pages.dev/ru/guide-reference">
+<link rel="alternate" hreflang="it" href="https://onemouse.pages.dev/it/guide-reference">
+<link rel="alternate" hreflang="tr" href="https://onemouse.pages.dev/tr/guide-reference">
+<link rel="alternate" hreflang="vi" href="https://onemouse.pages.dev/vi/guide-reference">
+<link rel="alternate" hreflang="x-default" href="https://onemouse.pages.dev/guide-reference">
+  <link rel="stylesheet" href="/css/official-language-picker.css?v=1">
+<script src="/js/official-language-picker.js?v=1" defer></script>
+</head>
+  <body>
+    <header class="site">
+      <div class="wrap hd">
+        <a class="brand" href="./" aria-label="OneMouse ana sayfası"><span class="om">OM</span>OneMouse</a>
+        <nav class="nav" aria-label="Ana gezinme menüsü">
+          <a href="./">Genel bakış</a>
+          <a href="./#use">Özellikler</a>
+          <a href="./guide" class="on">Kılavuz</a>
+          <a href="./help">Yardım</a>
+        </nav>
+        <div class="hd-right">
+          <div class="one-language-select"><label class="one-language-label" for="one-language-picker">Dil</label><select id="one-language-picker" data-language-picker data-current-language="tr" hidden><option value="ko" lang="ko" data-language-route="/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">한국어</option><option value="en" lang="en" data-language-route="/en/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">English</option><option value="ja" lang="ja" data-language-route="/ja/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">日本語</option><option value="zh" lang="zh" data-language-route="/zh/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">简体中文</option><option value="es" lang="es" data-language-route="/es/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">Español</option><option value="pt-BR" lang="pt-BR" data-language-route="/pt-br/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">Português (Brasil)</option><option value="de" lang="de" data-language-route="/de/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">Deutsch</option><option value="zh-TW" lang="zh-TW" data-language-route="/zh-tw/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">繁體中文</option><option value="fr" lang="fr" data-language-route="/fr/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">Français</option><option value="id" lang="id" data-language-route="/id/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">Bahasa Indonesia</option><option value="ru" lang="ru" data-language-route="/ru/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">Русский</option><option value="it" lang="it" data-language-route="/it/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">Italiano</option><option value="tr" lang="tr" data-language-route="/tr/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote" selected>Türkçe</option><option value="vi" lang="vi" data-language-route="/vi/guide-reference" data-fragments="android-shortcuts-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi device-order file-receive-folder files keyboard-shortcuts mac mobile-pc-remote mouse-gestures mouse-gestures-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc windows-remote">Tiếng Việt</option></select><noscript><nav class="one-language-fallback" aria-label="Dil"><a href="/guide-reference" lang="ko" hreflang="ko">한국어</a><a href="/en/guide-reference" lang="en" hreflang="en">English</a><a href="/ja/guide-reference" lang="ja" hreflang="ja">日本語</a><a href="/zh/guide-reference" lang="zh" hreflang="zh">简体中文</a><a href="/es/guide-reference" lang="es" hreflang="es">Español</a><a href="/pt-br/guide-reference" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/de/guide-reference" lang="de" hreflang="de">Deutsch</a><a href="/zh-tw/guide-reference" lang="zh-TW" hreflang="zh-TW">繁體中文</a><a href="/fr/guide-reference" lang="fr" hreflang="fr">Français</a><a href="/id/guide-reference" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/ru/guide-reference" lang="ru" hreflang="ru">Русский</a><a href="/it/guide-reference" lang="it" hreflang="it">Italiano</a><span lang="tr" aria-current="true">Türkçe</span><a href="/vi/guide-reference" lang="vi" hreflang="vi">Tiếng Việt</a></nav></noscript></div>
+          <a class="hd-cta" href="./#get">İndir</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-grid-aligned">
+      <section class="phero wrap">
+        <p class="ey">Kılavuz</p>
+        <h1 class="page">İlk bağlantıdan günlük özelliklere adım adım.</h1>
+        <p class="lead">
+          Çoğu kullanıcı için bu sırayı izlemek yeterlidir. Ayrıntılı ağ bilgileri için şu bölüme bakın:
+          <a href="./technical" style="color: var(--coral-deep); font-weight: 700"
+            >Teknoloji ve Güvenlik</a
+          >. Bir şey çalışmadığında ise şu bölüme bakın:
+          <a href="./help" style="color: var(--coral-deep); font-weight: 700">Yardım</a>.
+        </p>
+        <nav class="toc" aria-label="Bu sayfada">
+          <a href="#start">5 dakikada kurulum</a>
+          <a href="#position">Telefonunuzu yerleştirin</a>
+          <a href="#remote">Uzak ekranlar</a>
+          <a href="#mobile-pc-remote">Bilgisayarı mobil cihazdan denetleyin</a>
+          <a href="#mouse-gestures">Fare hareketleri</a>
+          <a href="#files">Dosyalar ve pano</a>
+          <a href="#screenshots">Ekran görüntüsü alın ve gönderin</a>
+          <a href="#text-to-pc">Mobil cihazdan bilgisayara</a>
+          <a href="#notifications">Bildirimler ve yanıtlar</a>
+          <a href="#quick">Sayısal kısayollar</a>
+          <a href="#bluetooth">Bluetooth bağlantısı</a>
+          <a href="#pcpc">Başka bir bilgisayarı bağlayın</a>
+          <a href="#mac">Mac bağlayın</a>
+          <a href="#shortcuts">Kısayol tablosu</a>
+        </nav>
+      </section>
+
+      <!-- QUICK START -->
+      <section id="start">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Android kurulumu</p>
+            <h2 class="sec">Güncel uygulamada nasıl bağlanacağınızı seçin.</h2>
+            <p class="sec-lead">
+              Google Hesabı, aynı Wi-Fi ağında QR kodu veya eşleştirme kodu ya da Bluetooth ile bağlanmayı seçin. Üç yöntemde de telefonu bilgisayar faresi ve klavyesiyle denetlemek için Android Erişilebilirlik izni gerekir.
+            </p>
+          </div>
+          <div class="connection-picker" data-connection-picker>
+            <div
+              class="connection-options"
+              data-connection-options
+              aria-label="Bağlantı yöntemi"
+              hidden
+            >
+              <button
+                type="button"
+                data-connection-choice="account"
+                aria-controls="connect-account"
+                hidden
+              >
+                Google Hesabı
+              </button>
+              <button
+                type="button"
+                data-connection-choice="wifi"
+                aria-controls="connect-wifi"
+                hidden
+              >
+                Wi-Fi · QR kodu veya eşleştirme kodu
+              </button>
+              <button
+                type="button"
+                data-connection-choice="bluetooth"
+                aria-controls="connect-bluetooth"
+                hidden
+              >
+                Bluetooth
+              </button>
+            </div>
+            <section class="connection-panel" id="connect-account" data-connection-panel="account">
+              <h3>Aynı Google Hesabıyla bağlanın</h3>
+              <p class="connection-description">
+                İnternete bağlı cihazlarınızı hesap listesinde bulun. QR koduna veya eşleştirme koduna gerek yoktur.
+              </p>
+              <ol class="connection-steps">
+                <li>
+                  Şu hesapla oturum açın: <b>aynı Google Hesabı</b>. Şu bölümden başlayın: <b>Cihazlar</b> (Windows’ta) ve telefonunuzda OneMouse ana sayfasını kullanın.
+                </li>
+                <li>
+                  İki uygulamayı da açık tutup cihaz listesini kontrol edin. Diğer cihaz eksikse hesabın e-posta adresini ve internet bağlantısını kontrol edin. Ardından şu seçeneği seçin: <b>Yenile</b>.
+                </li>
+                <li>
+                  Şu bölümde: <b>Kayıtlı bilgisayarlar</b> (telefonun ana sayfasında), şu seçeneği seçin:
+                  <b>Cihazı bağla</b>. İlgili bilgisayarın bağlandığını doğrulayın. Zaten bağlıysa sonraki adıma geçin. Diğer cihazdaki izin isteklerini onaylayın.
+                </li>
+                <li>
+                  Telefonun Erişilebilirlik Hizmeti’ni etkinleştirin ve şu ayarı yapın: <b>Telefon yerleşimi</b> (bilgisayarda). Fareyi ayarlanan <b>işaretçi geçiş alanından</b> geçirin.
+                </li>
+              </ol>
+              <p class="connection-note">
+                İnternet erişimi gerekir. Cihazların bağlanabilmesi ağa bağlıdır. OneMouse’u oturum açmadan kullanmak için Wi-Fi veya Bluetooth’u seçin.
+              </p>
+              <a class="text-link" href="./help#account-connect-help"
+                >Hesabınızda cihaz görünmüyor veya bağlanamıyor musunuz? →</a
+              >
+            </section>
+            <section class="connection-panel" id="connect-wifi" data-connection-panel="wifi">
+              <h3>Aynı Wi-Fi ağında QR koduyla veya altı haneli kodla eşleştirin</h3>
+              <p class="connection-description">
+                Google ile oturum açmak gerekmez. Bilgisayar telefonla aynı yönlendiriciye bağlıysa kablolu yerel ağı kullanabilir.
+              </p>
+              <div class="timeline">
+                <div class="tstep">
+                  <div class="rail"><span class="num">1</span><span class="line"></span></div>
+                  <div class="body">
+                    <h4>Bilgisayarı ve telefonu aynı Wi-Fi ağına bağlayın</h4>
+                    <p>İki cihazda da OneMouse’u çalıştırın. Bilgisayar uygulamasında Cihazlar bölümünü açın.</p>
+                  </div>
+                </div>
+                <div class="tstep">
+                  <div class="rail"><span class="num">2</span><span class="line"></span></div>
+                  <div class="body">
+                    <h4>Android Erişilebilirlik iznini verin</h4>
+                    <p>
+                      Android Ayarları → Erişilebilirlik → Yüklü uygulamalar (veya İndirilen uygulamalar) → OneMouse bölümünden hizmeti etkinleştirin. Menü adları üreticiye göre değişir. Ayrıca cihaz keşfi için Yakındaki Wi-Fi cihazları gibi gerekli izinleri kontrol edin.
+                    </p>
+                  </div>
+                </div>
+                <div class="tstep">
+                  <div class="rail"><span class="num">3</span><span class="line"></span></div>
+                  <div class="body">
+                    <h4>QR kodunu ve eşleştirme kodunu bilgisayarda gösterin</h4>
+                    <p>
+                      Cihazlar bölümünde Diğer bağlantı yöntemleri’ni genişletip “Bu bilgisayarın QR kodu ve eşleştirme kodu”nu seçin. Bu pencerede QR kodu ve altı haneli kod gösterilir.
+                    </p>
+                  </div>
+                </div>
+                <div class="tstep">
+                  <div class="rail"><span class="num">4</span><span class="line"></span></div>
+                  <div class="body">
+                    <h4>Telefonda eşleştirme koduyla veya QR koduyla doğrulayın</h4>
+                    <p>
+                      Ana sayfa → Diğer bağlantı yöntemleri → QR kodu veya eşleştirme koduyla ekle yolunu izleyin. Altı haneyi Sayısal kod bölümüne girip “Bağlan”ı seçebilir veya QR kodunu tara → Kamerayı aç yoluyla bilgisayar ekranındaki QR kodunu tarayabilirsiniz. Yöntemlerden birini seçin.
+                    </p>
+                  </div>
+                </div>
+                <div class="tstep">
+                  <div class="rail"><span class="num">5</span><span class="line"></span></div>
+                  <div class="body">
+                    <h4>Kayıtlı bilgisayarı ve bağlantı durumunu kontrol edin</h4>
+                    <p>
+                      Bilgisayarın telefonun ana sayfasında Kayıtlı bilgisayarlar altında göründüğünü doğrulayın. Zaten kayıtlı cihazları her seferinde bu yöntemle doğrulamanız gerekmez.
+                    </p>
+                  </div>
+                </div>
+                <div class="tstep">
+                  <div class="rail"><span class="num">6</span></div>
+                  <div class="body">
+                    <h4>Telefon yerleşimini ayarlayın ve fareyi geçirin</h4>
+                    <p>
+                      Telefon yerleşimini telefonun fiziksel konumuyla eşleştirin. Ardından fareyi <b>ayarlanan geçiş alanından</b> geçirin. Alan darsa önce kenarın ortasından geçmeyi deneyin.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <details class="fold pairing-screens">
+                <summary>
+                  <span>Güncel uygulamanın eşleştirme ekranlarını görün</span
+                  ><small>Bilgisayar kodunu gösterin → Telefonunuzda bilgisayarı ekleyin → Sayısal kodu veya QR kodunu seçin</small>
+                </summary>
+                <div class="fold-body">
+                  <div class="pairing-gallery">
+                    <figure class="pairing-shot pairing-shot-pc">
+                      <a href="../assets/pairing/pc-code-en.webp" target="_blank" rel="noopener">
+                        <img
+                          src="../assets/pairing/pc-code-en.webp"
+                          alt="1. Bilgisayarın QR kodunu ve eşleştirme kodunu gösterin: Cihazlar → Diğer bağlantı yöntemleri → Bu bilgisayarın QR kodu ve eşleştirme kodu"
+                          width="888"
+                          height="742"
+                          loading="lazy"
+                        />
+                      </a>
+                      <figcaption>
+                        <b>1. Bilgisayarın QR kodunu ve eşleştirme kodunu gösterin</b
+                        ><span>Cihazlar → Diğer bağlantı yöntemleri → Bu bilgisayarın QR kodu ve eşleştirme kodu</span>
+                      </figcaption>
+                    </figure>
+                    <figure class="pairing-shot pairing-overview-shot">
+                      <a
+                        href="../assets/pairing/android-other-en.webp"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="../assets/pairing/android-other-en.webp"
+                          alt="2. Bilgisayarı telefonunuzda ekleyin: Ana sayfa → Diğer bağlantı yöntemleri → QR kodu veya eşleştirme koduyla ekle"
+                          width="1080"
+                          height="2400"
+                          loading="lazy"
+                        />
+                      </a>
+                      <figcaption>
+                        <b>2. Bilgisayarı telefonunuzda ekleyin</b
+                        ><span>Ana sayfa → Diğer bağlantı yöntemleri → QR kodu veya eşleştirme koduyla ekle</span>
+                      </figcaption>
+                    </figure>
+                    <figure class="pairing-shot pairing-dialog-shot">
+                      <a
+                        href="../assets/pairing/android-code-en.webp"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="../assets/pairing/android-code-en.webp"
+                          alt="3. Sayısal kodla bağlanın: Sayısal kod sekmesine bilgisayarın altı haneli kodunu girin ve “Bağlan”ı seçin."
+                          width="1080"
+                          height="2400"
+                          loading="lazy"
+                        />
+                      </a>
+                      <figcaption>
+                        <b>3. Sayısal kodla bağlanın</b
+                        ><span
+                          >Sayısal kod sekmesine bilgisayarın altı haneli kodunu girin ve “Bağlan”ı seçin.</span
+                        >
+                      </figcaption>
+                    </figure>
+                    <figure class="pairing-shot pairing-dialog-shot">
+                      <a href="../assets/pairing/android-qr-en.webp" target="_blank" rel="noopener">
+                        <img
+                          src="../assets/pairing/android-qr-en.webp"
+                          alt="QR koduyla da bağlanabilirsiniz: QR kodunu tara → Kamerayı aç yolunu izleyin ve bilgisayarın QR kodunu tarayın. Sayısal kod veya QR kodu yöntemlerinden birini kullanın."
+                          width="1080"
+                          height="2400"
+                          loading="lazy"
+                        />
+                      </a>
+                      <figcaption>
+                        <b>QR koduyla bağlanın</b
+                        ><span
+                          >QR kodunu tara → Kamerayı aç yolunu izleyin ve bilgisayarın QR kodunu tarayın. Sayısal kod veya QR kodu yöntemlerinden birini kullanın.</span
+                        >
+                      </figcaption>
+                    </figure>
+                  </div>
+                  <p class="pairing-example-note">
+                    Örnek cihaz ve kodlarla alınmış gerçek uygulama ekran görüntüleri. Bağlanırken kendi bilgisayar uygulamanızda gösterilen kodu veya QR kodunu kullanın. Bir görüntüyü tam boy görmek için seçin.
+                  </p>
+                </div>
+              </details>
+            </section>
+            <section
+              class="connection-panel"
+              id="connect-bluetooth"
+              data-connection-panel="bluetooth"
+            >
+              <h3>Bluetooth ile bağlanın (beta)</h3>
+              <p>Wi-Fi, Google ile oturum açma veya OneMouse eşleştirme kodu gerekmez. Varsayılan mod için şu üç adım yeterlidir.</p>
+              <ol class="connection-steps">
+                <li>Her iki cihazda da Bluetooth’u açın. Ardından Android için OneMouse’un Ana sayfa sekmesinden Bluetooth’u etkinleştirin. Android 12 veya üstünde istenirse Yakındaki cihazlar iznini verin. Erişilebilirlik ayarlarında OneMouse’u etkinleştirin.</li>
+                <li>Telefonunuzu Windows Bluetooth ayarlarında bir kez eşleştirin. Cihazlar zaten eşleştirilmişse bu adımı atlayın.</li>
+                <li>Windows için OneMouse’ta Cihaz yönetimi → Diğer bağlantı yöntemleri → Bluetooth bölümünü açıp “Yenile”yi seçin. Telefonunuzun adının yanındaki bağlantı anahtarını açın. Ardından işaretçiyi, yerleşiminize uyan ekran kenarından geçirin.</li>
+              </ol>
+              <p class="connection-note">Bluetooth üzerinden uzak ekran görüntüsü aktarılmaz.</p>
+              <a class="text-link" href="#bluetooth">Ayrıntılı Bluetooth talimatları →</a>
+            </section>
+          </div>
+          <p class="connection-followup">
+            Giriş izni: Android Ayarları → Erişilebilirlik → Yüklü uygulamalar (veya İndirilen uygulamalar) → OneMouse.
+            <a class="text-link" href="./help#cursor-not-crossing"
+              >Bağlantı kuruldu ancak fare diğer ekrana geçmiyor mu? →</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <!-- POSITION -->
+      <section class="section-alt" id="position">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Telefon konumu</p>
+            <h2 class="sec">
+              Bağlandıktan sonra telefonun konumunu, gerçekte durduğu yerle eşleştirin.
+            </h2>
+          </div>
+          <p class="sec-lead" style="max-width: 60ch">
+            Yerleşim ekranında her cihazı fiziksel konumuna sürükleyin. Ardından şu alandan geçin: <b>işaretçi geçiş alanından</b>. Bu alan, ilgili kenarın yalnızca bir bölümünü kaplayabilir.
+          </p>
+          <details class="fold">
+            <summary><span>Yerleşim ekranını görün</span></summary>
+            <div class="fold-body">
+              <a href="../assets/pairing/pc-position-en.webp" target="_blank" rel="noopener"
+                ><img
+                  src="../assets/pairing/pc-position-en.webp"
+                  alt="OneMouse’un güncel cihaz yerleşiminde, bilgisayarın sağına yerleştirilmiş örnek Android cihaz"
+                  width="2240"
+                  height="1800"
+                  loading="lazy"
+                  style="border-radius: 12px"
+              /></a>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- REMOTE CONTROL -->
+      <section id="remote">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Uzaktan denetim</p>
+            <h2 class="sec">Uzak ekranları Cihazlar bölümünden açın.</h2>
+          </div>
+          <div class="split lead-left">
+            <div>
+              <p class="sec-lead" style="margin-bottom: 16px">
+                Cihazlar bölümünde eşleştirilmiş Android cihazın satırındaki uzaktan denetim simgesine dokunun. Telefonun ekranını gösteren ayrı bir pencere açılır. İlk açılışta Android ekran yakalama onayı gerekir.
+              </p>
+              <div class="panel">
+                <h3>Android penceresindeki denetimler</h3>
+                <ul>
+                  <li>Sol tıklama, sürükleme ve tekerlek hareketi doğrudan iletilir.</li>
+                  <li>Ana ekrana dönmek için fare tekerleğine basın.</li>
+                  <li>
+                    Bilgisayar klavyesinden giriş, giriş yöntemi düzenleyicisi (IME) ve Latin alfabesi dışındaki karakterler dahil olmak üzere, telefondaki geçerli metin alanına gönderilir.
+                  </li>
+                  <li>
+                    Ekran boş görünüyorsa ekran yakalama onay penceresini kontrol edin ve uzaktan denetimi kapatıp yeniden açın.
+                  </li>
+                </ul>
+              </div>
+              <div class="panel tip" style="margin-top: 18px">
+                <h3 id="windows-remote">Windows uzak pencerelerinde sağ düğmeyle sürükleme</h3>
+                <p>
+                  Pencereyi Cihazlar bölümündeki uzaktan denetim simgesinden veya şu varsayılan kısayolla açın:
+                  <b>Ctrl+Alt+Shift+1~9</b>. Sağ düğmeyle sürükleme, hedef bilgisayarın tarayıcısında ayarlı hareket uzantılarıyla çalışır ve Android hareketlerinden ayrıdır.
+                </p>
+                <p>
+                  <a href="./help#windows-remote-gestures-faq">Uzak pencere yardımı</a>
+                </p>
+              </div>
+            </div>
+            <div>
+              <details class="fold" open>
+                <summary><span>Cihaz satırı ve simgesi</span></summary>
+                <div class="fold-body">
+                  <a
+                    href="../assets/guide_remote_control_devices.jpg"
+                    target="_blank"
+                    rel="noopener"
+                    ><img
+                      src="../assets/guide_remote_control_devices.jpg"
+                      alt="Cihazlar bölümündeki uzaktan denetim simgesi"
+                      loading="lazy"
+                      style="border-radius: 12px"
+                  /></a>
+                </div>
+              </details>
+              <details class="fold">
+                <summary><span>Açık uzaktan denetim penceresi</span></summary>
+                <div class="fold-body">
+                  <a
+                    href="../assets/guide_mobile_remote_control_window.jpg"
+                    target="_blank"
+                    rel="noopener"
+                    ><img
+                      src="../assets/guide_mobile_remote_control_window.jpg"
+                      alt="Açık mobil uzaktan denetim penceresi"
+                      loading="lazy"
+                      style="border-radius: 12px"
+                  /></a>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MOBILE TO PC REMOTE CONTROL -->
+      <section class="section-alt" id="mobile-pc-remote">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Android → Windows</p>
+            <h2 class="sec">Bilgisayarınızın ekranını telefonunuzda açın ve denetleyin.</h2>
+            <p class="sec-lead">
+              Bilgisayarınızın ekranını görün, dokunarak tıklayın, işaretçiyi hareket ettirin ve telefonunuzun klavyesiyle yazın. Bilgisayarda ve Android’de bu özelliği destekleyen güncel uygulamalar gerekir.
+            </p>
+          </div>
+          <div class="split lead-left">
+            <div>
+              <div class="panel">
+                <h3>Uzak ekranı açın</h3>
+                <ol>
+                  <li>
+                    Bilgisayarda OneMouse’u çalıştırın. Cihazları aynı Wi-Fi ağında eşleştirin veya aynı Google Hesabıyla bağlayın.
+                  </li>
+                  <li>Android’de kayıtlı bilgisayar listesinde şu seçeneği seçin: <b>Uzak ekran</b>. Seçiminizi ilgili bilgisayar için yapın.</li>
+                  <li>
+                    Bilgisayarda bir istek görünürse şu seçeneği seçin: <b>İzin ver</b>. Kendi telefonunuz için şu seçeneği kullanabilirsiniz: <b>Bu cihaza her zaman izin ver</b>. Bu ayar gelecekteki oturumlar için geçerlidir.
+                  </li>
+                  <li>
+                    Bağlandıktan sonra ekranı dokunarak denetleyin. Sağdaki ayar simgesiyle denetim panelini açın.
+                  </li>
+                </ol>
+              </div>
+              <div class="panel" style="margin-top: 18px">
+                <h3>Size uygun denetimleri seçin</h3>
+                <ul>
+                  <li><b>Dokunma modu:</b> Tıklamak istediğiniz yere dokunun. Öğeleri taşımak için sürükleyin.</li>
+                  <li><b>İşaretçi modu:</b> İşaretçiyi hareket ettirmek için parmağınızı kaydırın, tıklamak için dokunun.</li>
+                  <li>
+                    Sağ tıklamak için parmağınızı hareket ettirmeden basılı tutup kaldırın. İşaretçi modunda sürüklemek için basılı tutup hareket ettirin veya iki kez dokunup ikinci dokunuşta basılı tutarak hareket ettirin.
+                  </li>
+                  <li>
+                    Yakınlaştırmak için iki parmağınızı birbirine yaklaştırın veya uzaklaştırın. 1× düzeyinde bilgisayar ekranını kaydırmak için iki parmağınızı hareket ettirin. Yakınlaştırdıktan sonra görünümü kaydırmak için aynı hareketi kullanın.
+                  </li>
+                  <li>
+                    Şu seçeneği kullanın: <b>Klavye</b>. Yalnızca izlemek istediğinizde şu seçeneği etkinleştirin: <b>Yalnızca görüntüle</b>.
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div>
+              <figure class="feature-figure">
+                <img
+                  class="feature-visual"
+                  src="../assets/feature-mobile-pc-remote-photo.webp"
+                  alt="Android telefondan Windows bilgisayarı denetlemeyi gösteren fotoğraf gerçekliğinde kullanım örneği"
+                  width="1536"
+                  height="1024"
+                  loading="lazy"
+                />
+                <figcaption>
+                  Yapay zekâyla oluşturulmuş kullanım örneği · Gerçek arayüz uygulama sürümüne göre değişebilir.
+                </figcaption>
+              </figure>
+              <div class="panel tip" style="margin-top: 18px">
+                <h3>Kalite, kare hızı ve bağlantıyı kesme</h3>
+                <p>
+                  Görüntü kalitesini ve en yüksek kare hızını denetim panelinden seçin. Canlı kalite değişikliğini destekleyen bilgisayarlar ayarları yeniden bağlantı kurmadan uygular. Gerçek çözünürlük ve kare hızı, cihaz performansına ve ağ koşullarına bağlıdır.
+                </p>
+                <p>
+                  Bitirmek için şu yolu kullanın: <b>Denetim paneli → Bağlantıyı kes</b>. Uzaktan denetim bağlantısı kesildiğinde bilgisayar çalışmaya devam eder. Bluetooth bağlantıları uzak ekran görüntüsünü taşımaz.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-alt" id="remote-gesture-examples">
+        <div class="wrap gesture-guide" data-animation-playing="false">
+          <div class="gesture-guide-heading">
+            <div>
+              <h3>Uzaktan denetimi öğrenmek için hareketleri izleyin</h3>
+              <p>
+                Bu açıklayıcı animasyonlar işaretçi modunun temel hareketlerini gösterir. Uygulama kayıtları değildir.
+              </p>
+            </div>
+            <button
+              type="button"
+              class="btn btn-sec sm"
+              data-demo-toggle
+              data-play-label="Örnekleri oynat"
+              data-pause-label="Duraklat"
+              aria-pressed="false"
+              hidden
+            >
+              Örnekleri oynat
+            </button>
+          </div>
+          <div class="gesture-demo-grid">
+            <article class="gesture-demo" data-gesture-demo="move">
+              <div class="gesture-stage" aria-hidden="true">
+                <div class="demo-window"><i></i><span></span><span></span></div>
+                <b class="demo-pointer"></b><i class="demo-finger"></i>
+              </div>
+              <h4>1. İşaretçiyi hareket ettirin</h4>
+              <p>
+                İşaretçiyi hareket ettirmek için bir parmağınızı kaydırın. Hareketi sürdürmek için parmağınızı kaldırıp yeniden konumlandırın.
+              </p>
+            </article>
+            <article class="gesture-demo" data-gesture-demo="click">
+              <div class="gesture-stage" aria-hidden="true">
+                <div class="demo-window"><i></i><span></span><span></span></div>
+                <b class="demo-pointer"></b><i class="demo-finger"></i><i class="demo-tap-ring"></i>
+              </div>
+              <h4>2. Tıklayın</h4>
+              <p>
+                İşaretçiyi bir düğmenin üzerine getirip bir kez dokunun. Tıklama işaretçinin olduğu yerde gerçekleşir.
+              </p>
+            </article>
+            <article class="gesture-demo" data-gesture-demo="drag">
+              <div class="gesture-stage" aria-hidden="true">
+                <div class="demo-window"><i></i><span></span><span></span></div>
+                <b class="demo-pointer"></b><i class="demo-finger"></i>
+              </div>
+              <h4>3. Bir pencereyi veya öğeyi sürükleyin</h4>
+              <p>
+                İşaretçiyi başlık çubuğu veya öğe üzerine getirin. İşaretçi maviye dönene kadar parmağınızı hareket ettirmeden basılı tutun. Sürüklemek için parmağınızı hareket ettirin, öğeyi bırakmak için kaldırın.
+              </p>
+            </article>
+            <article class="gesture-demo" data-gesture-demo="scroll">
+              <div class="gesture-stage" aria-hidden="true">
+                <div class="demo-window">
+                  <i></i>
+                  <div class="demo-lines">
+                    <span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+                <i class="demo-finger"></i><i class="demo-finger demo-finger-second"></i>
+              </div>
+              <h4>4. Kaydırın ve yakınlaştırın</h4>
+              <p>
+                1× düzeyinde bilgisayar ekranını kaydırmak için iki parmağınızı birlikte kaydırın. Yakınlaştırmak için iki parmağınızı açın. Yakınlaştırdıktan sonra görünümü kaydırmak için parmaklarınızı birlikte hareket ettirin.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ANDROID MOUSE GESTURES -->
+      <section id="mouse-gestures">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Android fare hareketleri</p>
+            <h2 class="sec" id="mouse-gestures-title">
+              Gezinmek için sağ düğmeyi basılı tutup hareketi çizin.
+            </h2>
+            <p class="sec-lead">
+              Hareketleri etkinleştirme, yedi çizim deseni ve destek sınırları.
+            </p>
+          </div>
+          <div class="panel gesture-setup">
+            <h3>1. Hareketleri etkinleştirin</h3>
+            <p>
+              Ayarlar → Yazma ve pano bölümünde “Fare hareketleri”ni açıp uygulamaları seçin. Fare hareketleri varsayılan olarak kapalıdır. Bilgisayarda ve Android’de hareketleri destekleyen bir sürüm gerekir.
+            </p>
+            <p>
+              Şu seçeneği seçin: <b>Tüm uygulamalar</b>. Böylece hareketleri uygulamalarda ve ana ekranda kullanabilirsiniz.
+              <a href="./help#mouse-gestures-faq">Destek sınırlarını kontrol edin</a>
+            </p>
+            <h3>2. Basılı tutun, çizin ve bırakın</h3>
+            <p>Bilgisayar işaretçisini Android telefona veya tablete geçirin ve seçili uygulamalardan birini açın.</p>
+            <ol class="gesture-steps">
+              <li>Sayfa içeriğinin üzerinde sağ fare düğmesini basılı tutun.</li>
+              <li>Yönleri sırayla çizin. Kırmızı izin yanındaki işlemi kontrol edin.</li>
+              <li>İşlemi çalıştırmak için bırakın. Çizim sırasında sayfa kaymaz.</li>
+            </ol>
+            <p>
+              Ok ve dikey gösterge, çizginin uzunluğuna göre kaydırma yönünü ve gücünü gösterir. Sayfadaki konumu veya kesin mesafeyi göstermez.
+            </p>
+          </div>
+          <div class="table-wrap gesture-patterns">
+            <table class="kt gesture-table" aria-labelledby="mouse-gestures-title">
+              <thead>
+                <tr>
+                  <th scope="col">Hareket</th>
+                  <th scope="col">İşlem</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-gesture-action="back">
+                  <td><span role="img" aria-label="Sol">←</span></td>
+                  <td>
+                    <b>Geri</b><small>Önceki sayfaya veya ekrana dönmek için sola çizin.</small>
+                  </td>
+                </tr>
+                <tr data-gesture-action="forward">
+                  <td><span role="img" aria-label="Sağ">→</span></td>
+                  <td>
+                    <b>İleri</b><small>Geri gittikten sonra ayrıldığınız sayfaya dönmek için sağa çizin.</small>
+                  </td>
+                </tr>
+                <tr data-gesture-action="scroll_up">
+                  <td><span role="img" aria-label="Yukarı">↑</span></td>
+                  <td>
+                    <b>Yukarı kaydır</b
+                    ><small
+                      >Yukarı doğru çizip bırakın. Uzun çizgi daha fazla, kısa çizgi daha az kaydırır.</small
+                    >
+                  </td>
+                </tr>
+                <tr data-gesture-action="scroll_down">
+                  <td><span role="img" aria-label="Aşağı">↓</span></td>
+                  <td>
+                    <b>Aşağı kaydır</b
+                    ><small
+                      >Aşağı doğru çizip bırakın. Uzun çizgi daha fazla, kısa çizgi daha az kaydırır.</small
+                    >
+                  </td>
+                </tr>
+                <tr data-gesture-action="minimize">
+                  <td><span role="img" aria-label="Aşağı, ardından sağa">↓ →</span></td>
+                  <td><b>Uygulamayı küçült</b><small>Uygulamayı kapatmadan ana ekrana gidin.</small></td>
+                </tr>
+                <tr data-gesture-action="reload">
+                  <td><span role="img" aria-label="Yukarı, ardından aşağı">↑ ↓</span></td>
+                  <td><b>Yeniden yükle</b><small>Desteklenen bir tarayıcıda sayfayı yenileyin.</small></td>
+                </tr>
+                <tr data-gesture-action="recents">
+                  <td><span role="img" aria-label="Yukarı, ardından sağa">↑ →</span></td>
+                  <td>
+                    <b>Son kullanılan uygulamalar</b><small>Başka bir uygulama seçmek için son kullanılan uygulamaları açın.</small>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="panel gesture-notes">
+            <h3>Hareket çalışmıyorsa</h3>
+            <ul>
+              <li>Hareketler doğrudan Android denetiminde çalışır. Windows veya Mac denetiminde ya da yansıtma penceresinde çalışmaz.</li>
+              <li>İleri, tarayıcı geçmişindeki bir sayfayı geri getirir. İleri ve Yeniden yükle işlemleri tarayıcı desteği gerektirir.</li>
+              <li>Çizime sayfa içeriğinin üzerinden başlayın. Tek başına kısa bir sağ tıklama normal şekilde çalışır.</li>
+              <li>Kaydırma mesafesi uygulamaya göre değişir. Ana ekran ve uygulama çekmecesi yalnızca tek kaydırma hareketi kullanır.</li>
+            </ul>
+            <p>
+              <a href="./help#mouse-gestures-faq">Fare hareketleri yardımı</a> ·
+              <a href="./help#mouse-gestures-scroll">Kaydırma sınırları ve iptal</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FILES -->
+      <section class="section-alt" id="files">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Dosyalar ve pano</p>
+            <h2 class="sec">
+              Aktarım ekranından, Hızlı gönderim alanından veya masaüstünden masaüstüne sürükleyerek dosya gönderin.
+            </h2>
+          </div>
+          <div class="split lead-left">
+            <div>
+              <ul class="panel" style="list-style: none; padding-left: 22px">
+                <li style="margin: 0 0 8px">
+                  Dosyaları şu alana bırakın: <b>aktarım ekranı</b> veya şu küçük alana bırakın: <b>dosya bırakma alanı</b>. Dosyalar seçili Android cihaza, Windows bilgisayara veya Mac’e gönderilir.
+                </li>
+                <li style="margin: 8px 0">
+                  <b>Yerel ağ üzerinden Windows’tan Windows’a veya Windows’tan Mac’e</b>: Dosyayı tutun, yerleşimde ayarlanan ekran kenarından sürükleyin ve hedefe bırakın.
+                </li>
+                <li style="margin: 8px 0">
+                  <a class="text-link" href="#text-to-pc">Android’den bilgisayara gönderin</a>
+                </li>
+                <li style="margin: 8px 0 0">
+                  Aktarım başlamıyorsa bağlantı durumunu ve seçili cihazı kontrol edin.
+                </li>
+              </ul>
+            </div>
+            <div>
+              <div class="panel tip">
+                <h3>Hızlı gönderim alanı</h3>
+                <ul>
+                  <li>Şu tuşlara basın: <b>Ctrl+Alt+D</b>. Dosya bırakma alanı görünür veya gizlenir.</li>
+                  <li>Konumu ve durumu bilgisayar uygulamasında kaydedilir.</li>
+                </ul>
+              </div>
+              <details class="fold">
+                <summary><span>Hızlı gönderim alanı ekranı</span></summary>
+                <div class="fold-body">
+                  <a href="../assets/guide_quick_drop_send.png" target="_blank" rel="noopener"
+                    ><img
+                      src="../assets/guide_quick_drop_send.png"
+                      alt="Hızlı gönderim alanıyla dosya gönderme"
+                      loading="lazy"
+                      style="border-radius: 12px"
+                  /></a>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCREENSHOT CAPTURE AND SHARING -->
+      <section id="screenshots">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Ekran görüntüsü alın ve gönderin</p>
+            <h2 class="sec">İhtiyacınız olan görüntüyü alın ve istediğiniz yere gönderin.</h2>
+            <p class="sec-lead">
+              Kendi bilgisayarınızın veya o anda denetlediğiniz cihazın ekran görüntüsünü alın. Sonucu önizlemeden kopyalayın, kaydedin veya bağlı cihazın panosuna gönderin.
+            </p>
+          </div>
+          <div class="split lead-left">
+            <div>
+              <div class="panel">
+                <h3>Adım adım ekran görüntüsü alma ve gönderme</h3>
+                <ol>
+                  <li>
+                    Windows’ta şu varsayılan kısayolu kullanın: <b>Ctrl+Alt+S</b>. Başka bir cihazı denetliyorsanız o cihazın, denetlemiyorsanız kendi bilgisayarınızın ekran görüntüsünü alırsınız.
+                  </li>
+                  <li>Bir alan seçmek için sürükleyin veya şu seçeneği seçin: <b>Tam ekran</b> (araç çubuğundan).</li>
+                  <li>
+                    Bilgisayardaki küçük önizleme penceresinde şunu seçin: <b>Kopyala</b> veya <b>Kaydet</b>. Görüntüyü başka bir cihazda kullanmak için şu düğmeyi seçin: <b>Gönder</b> ve alıcı cihazı seçin.
+                  </li>
+                  <li>
+                    Alıcı cihazda, görüntüyü resim yapıştırmayı destekleyen bir uygulamaya yapıştırın.
+                  </li>
+                </ol>
+                <p>
+                  Kısayolu değiştirdiyseniz ayarladığınız tuşları kullanın. Alan seçerken şu tuşa basın:
+                  <b>Esc</b> veya “İptal et”i seçin. Görüntü gönderilmeden seçim kapanır.
+                </p>
+              </div>
+            </div>
+            <figure class="feature-figure">
+              <img
+                class="feature-visual"
+                src="../assets/feature-screenshot-share-photo.webp"
+                alt="Bilgisayarın ekran görüntüsü önizlemesini ve aynı görüntüyü alan Android telefonu gösteren fotoğraf gerçekliğinde kullanım örneği"
+                width="1536"
+                height="1024"
+                loading="lazy"
+              />
+              <figcaption>
+                Yapay zekâyla oluşturulmuş kullanım örneği · Gerçek arayüz uygulama sürümüne göre değişebilir.
+              </figcaption>
+            </figure>
+          </div>
+          <div class="panel tip" style="margin-top: 18px">
+            <h3>Bağlantıyı ve izinleri kontrol edin</h3>
+            <ul>
+              <li>
+                <b>Görüntü göndermek için Wi-Fi veya yerel ağ gerekir</b> ve her iki uygulama da özelliği desteklemelidir. Yalnızca Bluetooth üzerinden bağlı bir cihaz bu aktarımı alamaz.
+              </li>
+              <li>
+                Android ekranının görüntüsünü almak için
+                <b>Android 11 veya üstü ve Erişilebilirlik izni</b> gerekir. Mac ekranının görüntüsünü almak için Ekran Kaydı izni gerekir. Korumalı ekranların görüntüsü alınamayabilir.
+              </li>
+              <li>
+                Android’de görüntü yapıştırmayı destekleyen bir uygulama kullanın. Görüntü alındığında otomatik olarak yapıştırılmaz veya galeriye kaydedilmez.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- MOBILE TO PC -->
+      <section id="text-to-pc">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Mobil cihazdan bilgisayara</p>
+            <h2 class="sec">Telefonunuzdan bilgisayarınıza dosya ve seçili metin gönderin.</h2>
+            <p class="sec-lead">
+              Yerel ağ üzerinden aktarım için mobil uygulamanın ana sayfasından <b>varsayılan bilgisayarı</b> seçin. Eşleştirilmiş ve bağlı olduğunu doğrulayın. Dosyaları Aktarım sekmesinden veya Android paylaşım menüsünden gönderin. Metni ise seçim menüsündeki “OneMouse ile bilgisayara gönder” seçeneğiyle gönderin.
+            </p>
+          </div>
+          <div class="split lead-left">
+            <div class="panel">
+              <h3>Dosya gönderin</h3>
+              <ol>
+                <li>
+                  Mobil uygulamada <b>Aktarım</b> sekmesini açıp şu seçeneğe dokunun: <b>Dosya seç ve bilgisayara gönder</b>.
+                </li>
+                <li>Dosyaları seçtiğinizde geçerli bilgisayara gönderilir.</li>
+                <li>
+                  Fotoğraf veya belge uygulamasında şu seçeneği de kullanabilirsiniz: <b>Paylaş</b> ve OneMouse’u seçin.
+                </li>
+              </ol>
+            </div>
+            <div class="panel">
+              <h3>Metin gönderin</h3>
+              <ol>
+                <li>Android’de metne basılı tutup seçin, ardından şu menüyü açın: <b>Diğer</b>.</li>
+                <li>Şu seçeneğe dokunun: <b>OneMouse ile bilgisayara gönder</b>. Metin bilgisayarın panosuna kopyalanır.</li>
+                <li>
+                  İlk seferde menüde yoksa uygulama yönetiminde OneMouse’u bir kez etkinleştirip metni yeniden seçin.
+                </li>
+              </ol>
+            </div>
+          </div>
+          <div class="panel tip" style="margin-top: 18px">
+            <h3 id="file-receive-folder">Alınan dosyaları bilgisayarda bulun</h3>
+            <p>
+              Bilgisayarda şu bölüme gidin: <b>Ayarlar → Genel → Dosya aktarımı → Alınan dosyaların konumu</b>. Hedefi seçmek için şu seçeneği kullanın:
+              <b>Klasörü değiştir</b>. Hedefi görüntülemek için şu seçeneği kullanın: <b>Klasörü aç</b>. Bu özellik hem ana hem ikincil bilgisayarlarda kullanılabilir.
+            </p>
+            <p>
+              <a href="./help#file-receive-folder-faq">Klasör ayarları ve sorun giderme</a>
+            </p>
+          </div>
+          <details class="fold">
+            <summary>
+              <span>Metin aktarımı ekranlarını görün</span
+              ><small>Android seçim menüsünde “OneMouse ile bilgisayara gönder” özelliğini etkinleştirme ve kullanma.</small>
+            </summary>
+            <div
+              class="fold-body"
+              style="
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                gap: 12px;
+              "
+            >
+              <figure>
+                <img
+                  src="../assets/text_to_pc_step_1.jpg"
+                  alt="Metin seçme ve Diğer menüsünü açma"
+                  loading="lazy"
+                  style="border-radius: 12px"
+                />
+                <figcaption>1. Metni seçin</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="../assets/text_to_pc_step_2.jpg"
+                  alt="Metin seçimi menüsünden uygulama yönetimini açma"
+                  loading="lazy"
+                  style="border-radius: 12px"
+                />
+                <figcaption>2. Uygulama yönetimini açın</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="../assets/text_to_pc_step_3.jpg"
+                  alt="Uygulama yönetiminde OneMouse’u etkinleştirme"
+                  loading="lazy"
+                  style="border-radius: 12px"
+                />
+                <figcaption>3. OneMouse’u etkinleştirin</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="../assets/text_to_pc_step_4.jpg"
+                  alt="Diğer menüsünden “OneMouse ile bilgisayara gönder”i seçme"
+                  loading="lazy"
+                  style="border-radius: 12px"
+                />
+                <figcaption>4. Bilgisayara gönderin</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="../assets/text_to_pc_step_5.jpg"
+                  alt="Metin bilgisayarın panosuna gönderildi"
+                  loading="lazy"
+                  style="border-radius: 12px"
+                />
+                <figcaption>5. Bilgisayarda yapıştırın</figcaption>
+              </figure>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- NOTIFICATIONS -->
+      <section class="section-alt" id="notifications">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Bildirimler ve yanıtlar</p>
+            <h2 class="sec">Telefon bildirimlerini okuyun ve desteklendiğinde yanıtlayın.</h2>
+          </div>
+          <div class="split">
+            <div class="panel">
+              <h3>Bildirim alın ve geçmişi görüntüleyin</h3>
+              <p>
+                Android uygulamasında şu seçeneği etkinleştirin: <b>Bildirimleri bilgisayara gönder</b>. Bildirim erişimine izin verin ve bildirimleri iletilecek uygulamaları seçin. Ana bilgisayarda şu bölümden cihaz bildirimlerini açın:
+                <b>Ayarlar → Bildirimler</b>.
+              </p>
+              <p>. Aynı ekranda geçmiş ve saklama süresi ayarları da görünür.
+                <a href="./help#phone-notifications">Bildirimler hakkında daha fazla bilgi</a>
+              </p>
+            </div>
+            <div class="panel">
+              <h3>Canlı bildirime yanıt verin</h3>
+              <p>
+                <b>Yanıtla</b> düğmesi, hem bilgisayar hem Android yanıtları desteklediğinde ve orijinal telefon bildirimi serbest metinle yanıt vermeye izin verdiğinde görünür. Yanıtınızı yazın ve şu tuşlara basın: <b>Gönder</b> veya
+                <b>Ctrl+Enter</b>. Yanıt telefondaki orijinal uygulama üzerinden gönderilir. (<b>Enter</b> tuşu yeni satır ekler.)
+              </p>
+              <p><a href="./help#notification-reply-faq">Yanıtla düğmesi yok mu veya yanıt gönderilmedi mi?</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUICK CONNECT -->
+      <section id="quick">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Sayısal kısayollar</p>
+            <h2 class="sec">Cihaz listenizdeki numarayla hemen bağlanın.</h2>
+          </div>
+          <div class="split">
+            <div class="panel">
+              <h3>Ctrl + Alt + 1~9</h3>
+              <ul>
+                <li>
+                  Varsayılan olarak, ana bilgisayarın cihaz listesindeki ilk 9 yerel ağ cihazına şu kısayollar atanır:
+                  <b>Ctrl+Alt+1~9</b>. Tuşları değiştirmek için şu bölüme bakın: <a href="#shortcuts">Kısayol ayarları</a>. Buradan tuşları değiştirebilirsiniz.
+                </li>
+                <li>Cihaza bağlanmak için kısayolun ilgili numarasına basın.</li>
+                <li>
+                  Denetlediğiniz cihazın giriş denetimini bırakmak için aynı numarayla kısayola tekrar basın.
+                </li>
+              </ul>
+            </div>
+            <div class="panel tip">
+              <h3>Otomatik yeniden bağlan</h3>
+              <ul>
+                <li>
+                  Bu özellik açıkken, son kullanılan cihaz tekrar göründüğünde veya bağlanmaya hazır tek bir cihaz olduğunda bilgisayar uygulaması otomatik olarak yeniden bağlanır.
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="panel tip" style="margin-top: 18px">
+            <h3 id="device-order">Cihaz sırasını ve kısayol numaralarını değiştirin</h3>
+            <p>
+              Ana bilgisayarda en az iki kayıtlı cihaz görünüyorsa şu yolu açın: <b>Cihaz yönetimi → Liste sırasını düzenle</b>. Tutamacı sürükleyin veya ↑/↓ tuşlarını kullanın. Değişiklikler otomatik kaydedilir. Bitirdiğinizde şu seçeneği seçin: <b>Bitti</b>. Kayıtlı Bluetooth cihazları da bu sırayı izler.
+            </p>
+            <p>
+              <a href="./help#device-order-faq">“Liste sırasını düzenle” seçeneğini bulamıyor musunuz?</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLUETOOTH -->
+      <section class="section-alt" id="bluetooth">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Bluetooth</p>
+            <h2 class="sec">Bluetooth ile bağlanın (beta)</h2>
+            <p class="sec-lead">Ortak Wi-Fi ağına veya Google ile oturum açmaya gerek kalmadan yakındaki cihazları bağlayın.<br>
+              Windows ile Android arasında veya iki Windows bilgisayar arasında fare ve klavye paylaşın, panoyu eşzamanlayın ve dosya aktarın.</p>
+          </div>
+          <div class="split lead-left">
+            <div>
+              <div class="panel" style="margin-bottom: 14px">
+                <h3>Şu durumlarda kullanışlıdır:</h3>
+                <ul>
+                  <li>Bir odada, açık havada veya araçta ortak Wi-Fi ağı yoksa</li>
+                  <li>Misafir Wi-Fi ağı veya güvenlik duvarı cihaz keşfini engelliyorsa</li>
+                  <li>Çoğunlukla klavye ve pano ile basit işler yapıyorsanız</li>
+                </ul>
+              </div>
+              <div class="panel tip">
+                <h3>Bilmeniz gerekenler</h3>
+                <ul>
+                  <li>Bluetooth uzak ekran görüntüsü taşımaz.</li>
+                  <li>
+                    Mac Bluetooth beta aşamasındadır. Uygulama ayarlarından etkinleştirilebilir ve varsayılan olarak kapalıdır. Yerel ağ resmî olarak desteklenir. Mac ekranı veya penceresi yalnızca yerel ağ üzerinden paylaşılabilir.
+                  </li>
+                </ul>
+                <p>
+                  <a class="text-link" href="/tr/help#bluetooth-help">Bluetooth sorunlarını giderme</a>
+                </p>
+              </div>
+            </div>
+            <div>
+              <div class="panel">
+                <h3>Bağlantı adımları</h3>
+                <div class="timeline" style="margin-top: 8px">
+                  <div class="tstep">
+                    <div class="rail"><span class="num">1</span><span class="line"></span></div>
+                    <div class="body" style="padding-bottom: 14px">
+                      <h4>Her iki cihazda da Bluetooth’u açın. Ardından Android için OneMouse’un Ana sayfa sekmesinden Bluetooth’u etkinleştirin. Android 12 veya üstünde istenirse Yakındaki cihazlar iznini verin. Erişilebilirlik ayarlarında OneMouse’u etkinleştirin.</h4>
+                    </div>
+                  </div>
+                  <div class="tstep">
+                    <div class="rail"><span class="num">2</span><span class="line"></span></div>
+                    <div class="body" style="padding-bottom: 14px">
+                      <h4>Telefonunuzu Windows Bluetooth ayarlarında bir kez eşleştirin. Cihazlar zaten eşleştirilmişse bu adımı atlayın.</h4>
+                    </div>
+                  </div>
+                  <div class="tstep">
+                    <div class="rail"><span class="num">3</span><span class="line"></span></div>
+                    <div class="body" style="padding-bottom: 14px">
+                      <h4>Windows için OneMouse’ta Cihaz yönetimi → Diğer bağlantı yöntemleri → Bluetooth bölümünü açıp “Yenile”yi seçin. Telefonunuzun adının yanındaki bağlantı anahtarını açın. Ardından işaretçiyi, yerleşiminize uyan ekran kenarından geçirin.</h4>
+                    </div>
+                  </div>
+                  <div class="tstep">
+                    <div class="rail"><span class="num">4</span></div>
+                    <div class="body" style="padding-bottom: 0">
+                      <h4>Bluetooth üzerinden uzak ekran görüntüsü aktarılmaz.</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <details class="fold bt-hid-setup" id="bluetooth-hid">
+                <summary><span>Bluetooth fare (HID, beta) · Windows → Android</span></summary>
+                <div class="fold-body">
+                  <p>Bu isteğe bağlı mod için OneMouse’u Windows’ta 1.8.2 veya üstüne (Microsoft Store ya da web sitesi yükleyicisi), Android’de ise 1.2.59 veya üstüne güncelleyin. Android, girdilere fiziksel bir Bluetooth fareden gelmiş gibi yanıt verir. Tıklamalar ve sürükleme uygulamaya göre değişebilir. Bazı cihazlar HID’yi desteklemez.</p>
+                  <ol>
+                    <li>Yalnızca ilk kurulumda bilgisayardaki Bluetooth bölümünü açıp HID kurulumu → Bilgisayarı 2 dakika görünür yap seçeneğini seçin. Telefonunuzun Bluetooth ayarlarında bilgisayarı seçin ve iki cihazdaki kodların aynı olduğunu onaylayın.</li>
+                    <li>Telefonunuzdaki Bluetooth ayarlarında bilgisayarın seçeneklerini açıp “Giriş cihazı”nı etkinleştirin. Yalnızca arama ve ses seçeneklerini görüyorsanız aynı adlı diğer kaydı kontrol edin.</li>
+                    <li>Telefonunuzdaki OneMouse’ta Bluetooth’u açın. Ardından bilgisayarda listeyi yenileyin ve bağlanın. Kayıtlı telefonunuzun Bluetooth kaydında ⋯ → Fare modu → Bluetooth fare (HID) yolunu seçin. “HID hazır” yazısını görünce işaretçiyi geçirin.</li>
+                  </ol>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PC TO PC -->
+      <section id="pcpc">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Başka bir bilgisayar</p>
+            <h2 class="sec">Başka bir Windows bilgisayara bağlanın: Cihazlar, bağlantı ve ardından yerleşim.</h2>
+          </div>
+          <div class="split lead-left">
+            <div>
+              <div class="panel">
+                <h3>Bağlanıyor</h3>
+                <ul>
+                  <li>
+                    OneMouse’u iki Windows bilgisayarda da çalıştırın. Aynı Google Hesabıyla oturum açın veya yerel ağda eşleştirmek için bilgisayarları aynı ağa bağlayın.
+                  </li>
+                  <li>
+                    Yerel ağ için şu bölümü açın: <b>Cihaz yönetimi → Diğer bağlantı yöntemleri</b> (denetleyen bilgisayarda). Diğer Windows bilgisayarı seçin, 6 haneli kodunu girin ve şu seçeneği seçin:
+                    <b>Eşleştir</b>. Kodu diğer bilgisayarda şu bölümde bulun:
+                    <b>Cihaz yönetimi → Diğer bağlantı yöntemleri → Bu bilgisayarın QR kodu ve eşleştirme kodu</b>. Yerel ağ eşleştirmesinde oturum açmak gerekmez.
+                  </li>
+                  <li>
+                    Kayıtlı bilgisayarın bağlantı durumunu kontrol edin ve gerekirse şu seçeneği etkinleştirin: <b>Bağlan</b>. Ardından cihazı yerleşim düzenleyicisinde fiziksel konumuyla eşleşecek yere getirin.
+                  </li>
+                  <li>
+                    Diğer bilgisayarı denetlemek için fareyi o yöne hareket ettirin. Dosya paylaşmak için dosyaları ekran kenarından sürükleyin.
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div>
+              <details class="fold" open>
+                <summary><span>Eşleştirme ve yerleşim ekranları</span></summary>
+                <div class="fold-body">
+                  <figure class="feature-figure" style="margin-bottom: 18px">
+                    <a href="../assets/pairing/pc-peer-en.webp" target="_blank" rel="noopener"
+                      ><img
+                        src="../assets/pairing/pc-peer-en.webp"
+                        alt="Diğer Windows bilgisayarın altı haneli eşleştirme kodunun göründüğü güncel Diğer bağlantı yöntemleri ekranı"
+                        width="2240"
+                        height="1800"
+                        loading="lazy"
+                        style="border-radius: 12px"
+                    /></a>
+                    <figcaption>
+                      1. Diğer bilgisayarın altı haneli kodunu girip “Eşleştir”i seçin. Kod ve cihaz adları örnektir.
+                    </figcaption>
+                  </figure>
+                  <figure class="feature-figure">
+                    <a
+                      href="../assets/pairing/pc-peer-position-en.webp"
+                      target="_blank"
+                      rel="noopener"
+                      ><img
+                        src="../assets/pairing/pc-peer-position-en.webp"
+                        alt="Bağlı bir Windows bilgisayarın yerleşiminin ayarlandığı güncel Cihaz yönetimi ekranı"
+                        width="2240"
+                        height="1800"
+                        loading="lazy"
+                        style="border-radius: 12px"
+                    /></a>
+                    <figcaption>
+                      2. Bağlantıyı denetleyin ve diğer bilgisayarı fiziksel konumuyla eşleşecek şekilde yerleştirin.
+                    </figcaption>
+                  </figure>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MAC -->
+      <section class="section-alt" id="mac">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Mac · Genel destek</p>
+            <h2 class="sec">macOS 13+ çalıştıran Apple Silicon Mac’e Windows’tan bağlanın.</h2>
+            <p class="sec-lead">
+              Herkese açık DMG paketini Mac’e yükleyin. Ardından Windows’ta OneMouse üzerinden yerel ağ bağlantısını başlatın ve yönetin. Şu beş adımı izleyin.
+            </p>
+          </div>
+          <div class="split lead-left">
+            <div class="timeline">
+              <div class="tstep">
+                <div class="rail"><span class="num">1</span><span class="line"></span></div>
+                <div class="body">
+                  <h4>Windows ve Mac’i aynı yerel ağa bağlayın</h4>
+                  <p>
+                    Her iki bilgisayarı aynı Wi-Fi ağına veya yerel ağa bağlayıp Windows 10/11 ve Mac’te OneMouse’u çalıştırın. Bağlantılar Windows’tan başlatılır ve yönetilir.
+                  </p>
+                </div>
+              </div>
+              <div class="tstep">
+                <div class="rail"><span class="num">2</span><span class="line"></span></div>
+                <div class="body">
+                  <h4>Mac’te izinleri verin</h4>
+                  <p>
+                    İzin ver <b>Erişilebilirlik</b>. Böylece Mac gelen fare ve klavye girdilerini uygulayabilir. macOS 15+ sürümlerinde cihaz bulmak için şu izni de verin: <b>Yerel Ağ</b>. Bu seçenek macOS 13/14 sürümlerinde görünmeyebilir.
+                  </p>
+                </div>
+              </div>
+              <div class="tstep">
+                <div class="rail"><span class="num">3</span><span class="line"></span></div>
+                <div class="body">
+                  <h4>Windows’ta Mac’i seçin</h4>
+                  <p>Windows uygulamasında Cihazlar bölümünü açıp bulunan Mac’i seçin.</p>
+                </div>
+              </div>
+              <div class="tstep">
+                <div class="rail"><span class="num">4</span><span class="line"></span></div>
+                <div class="body">
+                  <h4>Mac’in 6 haneli kodunu girin</h4>
+                  <p>
+                    Mac’te gösterilen 6 haneli eşleştirme kodunu Windows’a girin ve eşleştirmeyi onaylayın.
+                  </p>
+                </div>
+              </div>
+              <div class="tstep">
+                <div class="rail"><span class="num">5</span></div>
+                <div class="body">
+                  <h4>Mac’in yerleşimini ayarlayın ve işaretçiyi geçirin</h4>
+                  <p>
+                    Yerleşim düzenleyicisinde Mac’i Windows ekranının yanına yerleştirin. Mac’i denetlemek ve her iki yönde dosya ve pano içeriği paylaşmak için işaretçiyi o kenardan geçirin.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="panel tip">
+                <h3>İsteğe bağlı yerel ağ ekran paylaşımı</h3>
+                <p>
+                  Ekran ve Sistem Sesi Kaydı izni yalnızca Mac ekranını Windows’tan görüntülemeyi veya denetlemeyi seçtiğinizde gerekir. OneMouse sistem sesini kaydetmez.
+                </p>
+              </div>
+              <div class="panel" style="margin-top: 14px">
+                <h3>Mac Bluetooth</h3>
+                <p>
+                  Mac Bluetooth beta olarak kullanılabilir. Mac uygulamasının ayarlarından etkinleştirin. Varsayılan olarak kapalıdır. Yerel ağ, resmî olarak desteklenen bağlantı seçeneğidir. Ekran veya pencere paylaşımı yalnızca yerel ağda çalışır.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PERMISSIONS (short summary + link) -->
+      <section id="permissions">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">İzinler</p>
+            <h2 class="sec">Her platform yalnızca kendi özelliklerinin gerektirdiği izinleri ister.</h2>
+            <p class="sec-lead">
+              Android’de giriş için Erişilebilirlik Hizmeti, Mac’te giriş için Erişilebilirlik gerekir. Android veya Mac uzak ekranını görüntülemek için ayrıca ekran yakalama veya kaydı onayı gerekir.
+            </p>
+          </div>
+          <div style="margin-top: 18px">
+            <a class="btn btn-sec sm" href="./technical#permissions"
+              >Platform izinlerinin ayrıntılarını görün</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- SHORTCUTS -->
+      <span id="keyboard-shortcuts" aria-hidden="true"></span>
+      <section id="shortcuts">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <h2 class="sec">Klavye kısayolları ve ne zaman çalıştıkları.</h2>
+            <p class="sec-lead">
+              Aşağıda bilgisayarın varsayılan kısayolları yer alır. Bilgisayarda Ayarlar → Kısayollar bölümünden her tuş bileşimini değiştirebilir, işlemleri tek tek kapatabilir veya tüm kısayolları devre dışı bırakabilirsiniz. Değişiklik yaptıysanız kaydettiğiniz bileşimi kullanın.
+            </p>
+          </div>
+          <h3 id="pc-shortcuts-title">Windows uygulamasının varsayılanları</h3>
+          <div class="table-wrap">
+            <table class="kt" aria-labelledby="pc-shortcuts-title">
+              <thead>
+                <tr>
+                  <th scope="col">Varsayılan kısayol</th>
+                  <th scope="col">İşlem ve koşullar</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>1~9</kbd></td>
+                  <td>
+                    Ana bilgisayarda, bir cihazı denetlemeye başlamak veya denetimi durdurmak için ilgili kısayola basın. Kayıtlı Bluetooth cihazlarında kısayol bağlantıyı kurar veya keser.
+                  </td>
+                </tr>
+                <tr id="shortcuts-next-release" data-shortcut-action="remote-window">
+                  <td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>1~9</kbd></td>
+                  <td>
+                    Ana bilgisayarda aynı cihaz numaralarıyla uzak pencereyi açın veya öne getirin. Kısayola tekrar basmak pencereyi kapatmaz. Bluetooth bağlantıları uzak ekranları desteklemez.
+                  </td>
+                </tr>
+                <tr>
+                  <td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>D</kbd></td>
+                  <td>Hızlı gönderim alanını göster veya gizle.</td>
+                </tr>
+                <tr>
+                  <td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>S</kbd></td>
+                  <td>
+                    Denetlediğiniz Windows bilgisayar, Mac veya Android cihazda bir alan seçip görüntüyü ana bilgisayarda alın. Uzak cihaz denetlenmiyorsa bu bilgisayarın görüntüsü alınır. İki uygulama da özelliği desteklemeli, hedef cihazda ekran yakalama izni verilmelidir.
+                  </td>
+                </tr>
+                <tr>
+                  <td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>V</kbd></td>
+                  <td>
+                    Ana bilgisayar: Bir doğrulama kodu içeren telefon bildirimi bilgisayarda görünürken kodu kopyalayın. Önce telefon bildirimlerini iletmeyi etkinleştirin.
+                  </td>
+                </tr>
+                <tr>
+                  <td><kbd>Ctrl</kbd>+<kbd>V</kbd></td>
+                  <td>
+                    Başka bir bilgisayarda kopyalanan paylaşılan dosyaları alın ve yapıştırın. Bekleyen paylaşılan dosya yoksa normal yapıştırma çalışmaya devam eder.
+                  </td>
+                </tr>
+                <tr>
+                  <td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Backspace</kbd></td>
+                  <td>
+                    Ana bilgisayar: Başka bir cihazı denetlerken işaretçiyi hemen kendi ekranınızın ortasına getirin.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 id="android-shortcuts-title">Android’i doğrudan denetlerken</h3>
+          <p>
+            Bu tuş bileşimleri Android’e gönderilir ve yukarıdaki bilgisayar uygulaması kısayollarından ayrıdır. Metin düzenleme, hedef uygulamanın ve metin alanının desteğine bağlıdır.
+          </p>
+          <div class="table-wrap">
+            <table class="kt" aria-labelledby="android-shortcuts-title">
+              <thead>
+                <tr>
+                  <th scope="col">Varsayılan kısayol</th>
+                  <th scope="col">İşlem ve koşullar</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><kbd>PrintScreen</kbd></td>
+                  <td>
+                    Android 11+: Doğrudan denetim sırasında telefonun ekran görüntüsünü alın ve bilgisayara gönderin. Erişilebilirlik izni gerekir.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↑</kbd> /
+                    <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd>
+                  </td>
+                  <td>
+                    Android ekran parlaklığını artırın veya azaltın. Sistem ayarlarını değiştirme izni gerekir.
+                  </td>
+                </tr>
+                <tr>
+                  <td><kbd>Alt</kbd>+<kbd>↑</kbd> / <kbd>Alt</kbd>+<kbd>↓</kbd></td>
+                  <td>Android medya sesini artırın veya azaltın.</td>
+                </tr>
+                <tr>
+                  <td>
+                    <kbd>Alt</kbd>+<kbd>Tab</kbd> / <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Tab</kbd>
+                  </td>
+                  <td>
+                    Son kullanılan uygulamalar arasında ileri veya geri gidin. Seçili uygulamaya geçmek için Alt tuşunu bırakın.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <kbd>Ctrl</kbd>+<kbd>A</kbd> / <kbd>Ctrl</kbd>+<kbd>C</kbd> /
+                    <kbd>Ctrl</kbd>+<kbd>X</kbd> / <kbd>Ctrl</kbd>+<kbd>V</kbd>
+                  </td>
+                  <td>Desteklenen metin alanında tümünü seçin, kopyalayın, kesin veya yapıştırın.</td>
+                </tr>
+                <tr>
+                  <td>
+                    <kbd>Ctrl</kbd>+<kbd>Insert</kbd> / <kbd>Shift</kbd>+<kbd>Insert</kbd> /
+                    <kbd>Shift</kbd>+<kbd>Delete</kbd>
+                  </td>
+                  <td>Desteklenen metin alanında kopyalayın, yapıştırın veya kesin.</td>
+                </tr>
+                <tr>
+                  <td><kbd>Ctrl</kbd>+<kbd>Z</kbd></td>
+                  <td>Desteklenen uygulama ve metin alanlarında son işlemi geri alın.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="panel">
+            <h3>Windows klavyesiyle Mac’i denetleme</h3>
+            <p>
+              Varsayılan Windows kısayol eşlemesi, Ctrl tuşunu Command ve Alt tuşunu Option olarak gönderir. Mac uygulamasının klavye ayarlarında yerel Mac tuş eşlemesine geçebilirsiniz. Yukarıda listelenen Windows uygulaması kısayollarında Ctrl tuşu değişmez.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap ft">
+        <span>© 2026 OneMouse</span>
+        <a
+          class="ato-badge"
+          href="https://alternativeto.net/software/onemouse/about/?utm_source=badge&amp;utm_medium=referral"
+          target="_blank"
+          rel="noopener"
+          ><img
+            src="https://alternativeto.net/static/badges/badge-compact-color.svg"
+            alt="OneMouse | AlternativeTo"
+            width="171"
+            height="55"
+            loading="lazy"
+        /></a>
+        <span class="links"
+          ><a href="./compare">Karşılaştır</a><a href="./technical">Teknoloji ve Güvenlik</a
+          ><a href="./privacy">Gizlilik Politikası</a><a href="./terms">Hizmet Koşulları</a
+          ><a href="./licenses">Açık Kaynak Lisansları</a></span
+        >
+      </div>
+    </footer>
+  </body>
+</html>

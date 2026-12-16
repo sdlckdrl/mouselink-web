@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="it">
+<head>
+    <title>Assistenza | OneMouse — Risoluzione dei problemi su Android, Windows e Mac</title>
+    <meta
+      name="description"
+      content="Risolvi i problemi di connessione di OneMouse da Windows verso Android, un altro PC Windows o un Mac con Apple Silicon e macOS 13 o successivo. Trova indicazioni per rilevamento, abbinamento, input e trasferimento file."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="canonical" href="https://onemouse.pages.dev/it/help" />
+    <link rel="alternate" hreflang="ko" href="https://onemouse.pages.dev/help">
+<link rel="alternate" hreflang="en" href="https://onemouse.pages.dev/en/help">
+<link rel="alternate" hreflang="ja" href="https://onemouse.pages.dev/ja/help">
+<link rel="alternate" hreflang="zh" href="https://onemouse.pages.dev/zh/help">
+<link rel="alternate" hreflang="es" href="https://onemouse.pages.dev/es/help">
+<link rel="alternate" hreflang="pt-BR" href="https://onemouse.pages.dev/pt-br/help">
+<link rel="alternate" hreflang="de" href="https://onemouse.pages.dev/de/help">
+<link rel="alternate" hreflang="zh-TW" href="https://onemouse.pages.dev/zh-tw/help">
+<link rel="alternate" hreflang="fr" href="https://onemouse.pages.dev/fr/help">
+<link rel="alternate" hreflang="id" href="https://onemouse.pages.dev/id/help">
+<link rel="alternate" hreflang="ru" href="https://onemouse.pages.dev/ru/help">
+<link rel="alternate" hreflang="it" href="https://onemouse.pages.dev/it/help">
+<link rel="alternate" hreflang="tr" href="https://onemouse.pages.dev/tr/help">
+<link rel="alternate" hreflang="vi" href="https://onemouse.pages.dev/vi/help">
+<link rel="alternate" hreflang="x-default" href="https://onemouse.pages.dev/help">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <meta name="theme-color" content="#f5f8fa">
+
+
+  <style>
+    :root{color-scheme:light;--bg:var(--preview-bg);--panel:var(--preview-panel);--line:var(--preview-line);--text:var(--preview-ink);--muted:var(--preview-muted);--mint:var(--preview-accent);--focus:#08729d;font-family:system-ui,-apple-system,"Malgun Gothic",sans-serif}
+    *{box-sizing:border-box}
+    html,body{margin:0;background:var(--bg);color:var(--text)}
+    a{color:var(--mint);text-underline-offset:.2em}
+    :focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+    p,li{line-height:1.65}
+    h1,h2,h3,p{margin-top:0}
+    .wrap{width:min(1120px,calc(100% - 2.5rem));margin-inline:auto}
+    .skip{position:absolute;transform:translateY(-120%);padding:.8rem;background:var(--bg);z-index:1}
+    .skip:focus{transform:none}
+    header{border-bottom:1px solid var(--line);background:#fff}
+    .top{display:flex;align-items:center;justify-content:space-between;gap:.5rem 2rem;flex-wrap:wrap;padding-block:.55rem}
+    .brand{display:inline-flex;align-items:center;gap:.55rem;font-weight:850;color:var(--text);text-decoration:none;min-height:44px}
+    .mark{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:var(--mint);color:#fff}
+    nav{display:flex;gap:.15rem 1rem;flex-wrap:wrap}
+    nav a{font-size:.96rem;color:var(--muted);display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+    nav a[aria-current],nav a:hover{color:var(--mint);text-decoration:underline}
+    main{padding-block:clamp(2.25rem,7vw,5rem) 3rem}
+    .hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:1rem 2.5rem;align-items:end;margin-bottom:2.35rem}
+    h1{font-size:clamp(2.15rem,5.3vw,4.25rem);line-height:1.12;letter-spacing:-.055em;word-break:keep-all;margin-bottom:1rem}
+    h2{font-size:clamp(1.25rem,2.5vw,1.64rem);letter-spacing:-.035em}
+    h3{font-size:1.05rem;margin-bottom:.45rem}
+    .eyebrow{display:block;font-size:.9rem;font-weight:800;color:var(--mint);margin-bottom:.6rem}
+    .hero p,.muted,.steps li{color:var(--muted)}
+    .hero p{margin-bottom:0}
+    .rescue{border:1px solid #a9c9bd;border-radius:16px;padding:1rem 1.15rem;background:#e6f5f1}
+    .rescue h2{font-size:1.05rem;margin-bottom:.5rem}
+    .rescue p{font-size:.94rem}
+    kbd{display:inline-block;border:1px solid #7b918d;border-radius:5px;padding:.2em .35em;font:700 .9em ui-monospace,monospace;color:#194b43;white-space:nowrap}
+    .jump{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;margin-bottom:2rem}
+    .jump a{display:flex;align-items:center;justify-content:space-between;gap:.45rem;padding:.72rem .8rem;min-height:55px;color:var(--text);text-decoration:none;font-weight:700;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+    .jump a:hover{border-color:var(--mint)} .arrow{color:var(--mint)}
+    .solutions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;align-items:start}
+    .issue{scroll-margin-top:1.25rem;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.15rem}
+    .issue:target{border-color:var(--mint)}
+    .issue h2{margin-bottom:.6rem;word-break:keep-all}
+    .steps{padding-left:1.35em;margin:.25rem 0 .85rem}
+    .steps li+li{margin-top:.35rem}.steps strong{color:var(--text)}
+    details{border-top:1px solid var(--line);padding-top:.2rem}
+    summary{cursor:pointer;color:var(--mint);padding:.65rem .2rem;min-height:44px;font-weight:750}
+    details p{margin-bottom:.55rem}.links a{display:inline-block;padding:.4rem .25rem .4rem 0;margin-right:.5rem}
+    .more{margin-top:2rem;border-top:1px solid var(--line);padding-top:1.2rem}
+    footer{border-top:1px solid var(--line);padding:1rem 0 1.5rem;color:var(--muted)}
+    footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.2rem 1rem}
+    @media(max-width:730px){.hero,.solutions{grid-template-columns:1fr}.jump{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{align-items:start}.top{column-gap:1rem}}
+    @media(max-width:410px){.wrap{width:calc(100% - 1.5rem)}.jump{grid-template-columns:1fr}.issue{padding:1rem}.top nav{gap:0 .75rem}}
+      [data-legacy-link]{display:none}
+    [data-legacy-link]:target{display:block;margin:1rem 0 1.75rem;padding:1rem 1.15rem;border:1px solid var(--preview-line);border-left:4px solid var(--preview-accent);border-radius:12px;background:var(--preview-panel);scroll-margin-top:1.5rem}
+    [data-legacy-link] h2{font-size:1.2rem;margin:0 0 .45rem}
+    [data-legacy-link] p{margin:.4rem 0}
+    [data-legacy-link] a{font-weight:700}
+  </style>
+<link rel="icon" href="/assets/preview/onemouse-android-icon.png" type="image/png" sizes="240x240">
+<link rel="stylesheet" href="/assets/preview/one-preview.css?v=light1">
+<style>.topic-language-links{padding:7px 0;display:flex;gap:8px;flex-wrap:wrap;width:min(980px,calc(100% - 36px));margin:auto;font-size:.9rem}.topic-language-links [aria-current]{font-weight:750}</style><link rel="stylesheet" href="/css/official-footer.css?v=1">
+<link rel="stylesheet" href="/css/official-language-picker.css?v=1">
+<script src="/js/official-language-picker.js?v=1" defer></script>
+
+<style>
+.return-keys{display:inline-flex;align-items:center;gap:.18rem;white-space:nowrap;vertical-align:middle}
+.return-keys kbd,kbd.return-key{display:inline-block;white-space:nowrap;background:#174c91;color:#fff;border:1px solid #10376b;border-radius:.32rem;padding:.15rem .36rem;font:750 .79rem/1.35 system-ui,sans-serif;box-shadow:0 1px #10376b}
+</style>
+<style>
+.support-faq{margin-top:2rem;scroll-margin-top:1rem}
+.support-faq h2{margin-bottom:.35rem}
+.support-faq nav{display:block;margin:1rem 0 1.25rem}
+.support-faq nav ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;list-style:none;margin:0;padding:0}
+.support-faq nav a{display:flex;align-items:center;justify-content:space-between;gap:.4rem;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--mint);font-weight:720;padding:.65rem .85rem;line-height:1.4;height:100%;min-height:48px}
+.support-faq nav a::after{content:"↓";flex:none}
+.support-faq nav a:hover,.support-faq nav a:focus-visible{text-decoration:underline;border-color:var(--mint)}
+.support-faq .panel{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:.7rem 1.05rem;margin-bottom:.8rem;scroll-margin-top:1rem}
+.support-faq .panel h3{margin:.35rem 0 .6rem}
+.support-faq details{padding:0;scroll-margin-top:1rem}
+.support-faq details summary{padding:.72rem .15rem;color:var(--text)}
+.support-faq details summary:hover,.support-faq details[open] summary{color:var(--mint)}
+.support-faq .fold-body{padding:.05rem .15rem .7rem}
+.support-faq .fold-body p{color:var(--muted);max-width:75ch}
+.faq-support-links{border-top:1px solid var(--line);margin-top:1.2rem;padding-top:.9rem}
+.faq-support-links h2{font-size:1.05rem;margin-bottom:.2rem}
+@media(max-width:680px){.support-faq nav ul{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="/css/faq-images.css">
+<script src="/js/faq-image-viewer.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="preview-header"><div class="preview-frame">
+  <a class="preview-brand" href="/it/" aria-label="Pagina iniziale di OneMouse"><span class="preview-mark" aria-hidden="true"><img src="/assets/preview/onemouse-android-icon.png" alt="" width="33" height="33"></span>OneMouse</a>
+  <nav class="preview-nav" aria-label="Navigazione di OneMouse"><a href="/it/">Home</a><a href="/it/features">Funzionalità</a><a href="/it/guide">Guida alla connessione</a><a href="/it/help" aria-current="page">Assistenza</a><a href="/it/contact">Contatta l’assistenza</a><a href="/it/download">Scarica</a></nav>
+
+  <div class="one-language-select"><label class="one-language-label" for="one-language-picker">Lingua</label><select id="one-language-picker" data-language-picker data-current-language="it" hidden><option value="ko" lang="ko" data-language-route="/help" data-fragments="account-connect-help alerts alerts-title android-input-help bluetooth-help connection-drops connection-symptoms contact cursor cursor-not-crossing cursor-title default-pc-faq device-order-faq discovery discovery-title drops drops-title faq faq-account-devices faq-android-input faq-connections faq-cursor-return faq-device-reset faq-gestures faq-guest-wifi faq-image-viewer faq-mac-input faq-mac-screen faq-sharing faq-title file-receive-folder-faq firewall-help jump-title mac-help mac-input-help mac-screen-help main more-title mouse-gestures-faq mouse-gestures-history mouse-gestures-minimize mouse-gestures-scroll notification-history notification-reply-faq order phone-notifications quick-help remote remote-control-help remote-title rescue-title screen-sleep screenshot-preview-faq sharing sharing-title windows-remote-gestures-faq">한국어</option><option value="en" lang="en" data-language-route="/en/help" data-fragments="account-connect-help alerts alerts-title android-input-help bluetooth-help connection-drops connection-symptoms contact cursor cursor-not-crossing cursor-title default-pc-faq device-order-faq discovery discovery-title drops drops-title faq faq-account-devices faq-android-input faq-connections faq-cursor-return faq-device-reset faq-gestures faq-guest-wifi faq-image-viewer faq-mac-input faq-mac-screen faq-sharing faq-title file-receive-folder-faq firewall-help jump-title mac mac-help mac-input-help mac-screen-help main more-title mouse-gestures-faq mouse-gestures-history mouse-gestures-minimize mouse-gestures-scroll notification-history notification-reply-faq order phone-notifications quick-help remote remote-control-help remote-title rescue-title screen-sleep screenshot-preview-faq sharing sharing-title windows-remote-gestures-faq">English</option><option value="ja" lang="ja" data-language-route="/ja/help" data-fragments="account-connect-help alerts alerts-title android-input-help bluetooth-help connection-drops connection-symptoms contact cursor cursor-not-crossing cursor-title default-pc-faq device-order-faq discovery discovery-title drops drops-title faq faq-account-devices faq-android-input faq-connections faq-cursor-return faq-device-reset faq-gestures faq-guest-wifi faq-image-viewer faq-mac-input faq-mac-screen faq-sharing faq-title file-receive-folder-faq firewall-help jump-title mac mac-help mac-input-help mac-screen-help main more-title mouse-gestures-faq mouse-gestures-history mouse-gestures-minimize mouse-gestures-scroll notification-history notification-reply-faq order phone-notifications quick-help remote remote-control-help remote-title rescue-title screen-sleep screenshot-preview-faq sharing sharing-title windows-remote-gestures-faq">日本語</option><option value="zh" lang="zh" data-language-route="/zh/help" data-fragments="account-connect-help alerts alerts-title android-input-help bluetooth-help connection-drops connection-symptoms contact cursor cursor-not-crossing cursor-title default-pc-faq device-order-faq discovery discovery-title drops drops-title faq faq-account-devices faq-android-input faq-connections faq-cursor-return faq-device-reset faq-gestures faq-guest-wifi faq-image-viewer faq-mac-input faq-mac-screen faq-sharing faq-title file-receive-folder-faq firewall-help jump-title mac mac-help mac-input-help mac-screen-help main more-title mouse-gestures-faq mouse-gestures-history mouse-gestures-minimize mouse-gestures-scroll notification-history notification-reply-faq order phone-notifications quick-help remote remote-control-help remote-title rescue-title screen-sleep screenshot-preview-faq sharing sharing-title windows-remote-gestures-faq">简体中文</option><option value="es" lang="es" data-language-route="/es/help" data-fragments="account-connect-help alerts alerts-title android-input-help bluetooth-help connection-drops connection-symptoms contact cursor cursor-not-crossing cursor-title default-pc-faq device-order-faq discovery discovery-title drops drops-title faq faq-account-devices faq-android-input faq-connections faq-cursor-return faq-device-reset faq-gestures faq-guest-wifi faq-image-viewer faq-mac-input faq-mac-screen faq-sharing faq-title file-receive-folder-faq firewall-help jump-title mac mac-help mac-input-help mac-screen-help main more-title mouse-gestures-faq mouse-gestures-history mouse-gestures-minimize mouse-gestures-scroll notification-history notification-reply-faq order phone-notifications quick-help remote remote-control-help remote-title rescue-title screen-sleep screenshot-preview-faq sharing sharing-title windows-remote-gestures-faq">Español</option><option value="pt-BR" lang="pt-BR" data-language-route="/pt-br/help" data-fragments="account-connect-help alerts alerts-title android-input-help bluetooth-help connection-drops connection-symptoms contact cursor cursor-not-crossing cursor-title default-pc-faq device-order-faq discovery discovery-title drops drops-title faq faq-account-devices faq-android-input faq-connections faq-cursor-return faq-device-reset faq-gestures faq-guest-wifi faq-image-viewer faq-mac-input faq-mac-screen faq-sharing faq-title file-receive-folder-faq firewall-help jump-title mac mac-help mac-input-help mac-screen-help main more-title mouse-gestures-faq mouse-gestures-history mouse-gestures-minimize mouse-gestures-scroll notification-history notification-reply-faq order phone-notifications quick-help remote remote-control-help remote-title rescue-title screen-sleep screenshot-preview-faq sharing sharing-title windows-remote-gestures-faq">Português (Brasil)</option><option value="de" lang="de" data-language-route="/de/help" data-fragments="account-connect-help alerts alerts-title android-input-help bluetooth-help connection-drops connection-symptoms contact cursor cursor-not-crossing cursor-title default-pc-faq device-order-faq discovery discovery-title drops drops-title faq faq-account-devices faq-android-input faq-connections faq-cursor-return faq-device-reset faq-gestures faq-guest-wifi faq-image-viewer faq-mac-input faq-mac-screen faq-sharing faq-title file-receive-folder-faq firewall-help jump-title mac mac-help mac-input-help mac-screen-help main more-title mouse-gestures-faq mouse-gestures-history mouse-gestures-minimize mouse-gestures-scroll notification-history notification-reply-faq order phone-notifications quick-help remote remote-control-help remote-title rescue-title screen-sleep screenshot-preview-faq sharing sharing-title windows-remote-gestures-faq">Deutsch</option><option value="zh-TW" lang="zh-TW" data-language-route="/zh-tw/help" data-fragments="account-connect-help alerts alerts-title android-input-help bluetooth-help connection-drops connection-symptoms contact cursor cursor-not-crossing cursor-title default-pc-faq device-order-faq discovery discovery-title drops drops-title faq faq-account-devices faq-android-input faq-connections faq-cursor-return faq-device-reset faq-gestures faq-guest-wifi faq-image-viewer faq-mac-input faq-mac-screen faq-sharing faq-title file-receive-folder-faq firewall-help jump-title mac mac-help mac-input-help mac-screen-help main more-title mouse-gestures-faq mouse-gestures-history mouse-gestures-minimize mouse-gestures-scroll notification-history notification-reply-faq order phone-notifications quick-help remote remote-control-help remote-title rescue-title screen-sleep screenshot-preview-faq sharing sharing-title windows-remote-gestures-faq">繁體中文</option><option value="fr" lang="fr" data-language-route="/fr/help" data-fragments="account-connect-help alerts alerts-title android-input-help bluetooth-help connection-drops connection-symptoms contact cursor cursor-not-crossing cursor-title default-pc-faq device-order-faq discovery discovery-title drops drops-title faq faq-account-devices faq-android-input faq-connections faq-cursor-return faq-device-reset faq-gestures faq-guest-wifi faq-image-viewer faq-mac-input faq-mac-screen faq-sharing faq-title file-receive-folder-faq firewall-help jump-title mac mac-help mac-input-help mac-screen-help main more-title mouse-gestures-faq mouse-gestures-history mouse-gestures-minimize mouse-gestures-scroll notification-history notification-reply-faq order phone-notifications quick-help remote remote-control-help remote-title rescue-title screen-sleep screenshot-preview-faq sharing sharing-title windows-remote-gestures-faq">Français</option><option value="id" lang="id" data-language-route="/id/help" data-fragments="account-connect-help alerts alerts-title android-input-help bluetooth-help connection-drops connection-symptoms contact cursor cursor-not-crossing cursor-title default-pc-faq device-order-faq discovery discovery-title drops drops-title faq faq-account-devices faq-android-input faq-connections faq-cursor-return faq-device-reset faq-gestures faq-guest-wifi faq-image-viewer faq-mac-input faq-mac-screen faq-sharing faq-title file-receive-folder-faq firewall-help jump-title mac mac-help mac-input-help mac-screen-help main more-title mouse-gestures-faq mouse-gestures-history mouse-gestures-minimize mouse-gestures-scroll notification-history notification-reply-faq order phone-notifications quick-help remote remote-control-help remote-title rescue-title screen-sleep screenshot-preview-faq sharing sharing-title windows-remote-gestures-faq">Bahasa Indonesia</option><option value="ru" lang="ru" data-language-route="/ru/help" data-fragments="account-connect-help alerts alerts-title android-input-help bluetooth-help connection-drops connection-symptoms contact cursor cursor-not-crossing cursor-title default-pc-faq device-order-faq discovery discovery-title drops drops-title faq faq-account-devices faq-android-input faq-connections faq-cursor-return faq-device-reset faq-gestures faq-guest-wifi faq-image-viewer faq-mac-input faq-mac-screen faq-sharing faq-title file-receive-folder-faq firewall-help jump-title mac mac-help mac-input-help mac-screen-help main more-title mouse-gestures-faq mouse-gestures-history mouse-gestures-minimize mouse-gestures-scroll notification-history notification-reply-faq order phone-notifications quick-help remote remote-control-help remote-title rescue-title screen-sleep screenshot-preview-faq sharing sharing-title windows-remote-gestures-faq">Русский</option><option value="it" lang="it" data-language-route="/it/help" data-fragments="account-connect-help alerts alerts-title android-input-help bluetooth-help connection-drops connection-symptoms contact cursor cursor-not-crossing cursor-title default-pc-faq device-order-faq discovery discovery-title drops drops-title faq faq-account-devices faq-android-input faq-connections faq-cursor-return faq-device-reset faq-gestures faq-guest-wifi faq-image-viewer faq-mac-input faq-mac-screen faq-sharing faq-title file-receive-folder-faq firewall-help jump-title mac mac-help mac-input-help mac-screen-help main more-title mouse-gestures-faq mouse-gestures-history mouse-gestures-minimize mouse-gestures-scroll notification-history notification-reply-faq order phone-notifications quick-help remote remote-control-help remote-title rescue-title screen-sleep screenshot-preview-faq sharing sharing-title windows-remote-gestures-faq" selected>Italiano</option><option value="tr" lang="tr" data-language-route="/tr/help" data-fragments="account-connect-help alerts alerts-title android-input-help bluetooth-help connection-drops connection-symptoms contact cursor cursor-not-crossing cursor-title default-pc-faq device-order-faq discovery discovery-title drops drops-title faq faq-account-devices faq-android-input faq-connections faq-cursor-return faq-device-reset faq-gestures faq-guest-wifi faq-image-viewer faq-mac-input faq-mac-screen faq-sharing faq-title file-receive-folder-faq firewall-help jump-title mac mac-help mac-input-help mac-screen-help main more-title mouse-gestures-faq mouse-gestures-history mouse-gestures-minimize mouse-gestures-scroll notification-history notification-reply-faq order phone-notifications quick-help remote remote-control-help remote-title rescue-title screen-sleep screenshot-preview-faq sharing sharing-title windows-remote-gestures-faq">Türkçe</option><option value="vi" lang="vi" data-language-route="/vi/help" data-fragments="account-connect-help alerts alerts-title android-input-help bluetooth-help connection-drops connection-symptoms contact cursor cursor-not-crossing cursor-title default-pc-faq device-order-faq discovery discovery-title drops drops-title faq faq-account-devices faq-android-input faq-connections faq-cursor-return faq-device-reset faq-gestures faq-guest-wifi faq-image-viewer faq-mac-input faq-mac-screen faq-sharing faq-title file-receive-folder-faq firewall-help jump-title mac mac-help mac-input-help mac-screen-help main more-title mouse-gestures-faq mouse-gestures-history mouse-gestures-minimize mouse-gestures-scroll notification-history notification-reply-faq order phone-notifications quick-help remote remote-control-help remote-title rescue-title screen-sleep screenshot-preview-faq sharing sharing-title windows-remote-gestures-faq">Tiếng Việt</option></select><noscript><nav class="one-language-fallback" aria-label="Lingua"><a href="/help" lang="ko" hreflang="ko">한국어</a><a href="/en/help" lang="en" hreflang="en">English</a><a href="/ja/help" lang="ja" hreflang="ja">日本語</a><a href="/zh/help" lang="zh" hreflang="zh">简体中文</a><a href="/es/help" lang="es" hreflang="es">Español</a><a href="/pt-br/help" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/de/help" lang="de" hreflang="de">Deutsch</a><a href="/zh-tw/help" lang="zh-TW" hreflang="zh-TW">繁體中文</a><a href="/fr/help" lang="fr" hreflang="fr">Français</a><a href="/id/help" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/ru/help" lang="ru" hreflang="ru">Русский</a><span lang="it" aria-current="true">Italiano</span><a href="/tr/help" lang="tr" hreflang="tr">Türkçe</a><a href="/vi/help" lang="vi" hreflang="vi">Tiếng Việt</a></nav></noscript></div>
+</div></header>
+<main class="wrap" id="main">
+  <div class="hero">
+    <div>
+      <span class="eyebrow">OneMouse · Assistenza</span>
+      <h1>Che problema riscontri?</h1>
+      <p>Scegli il problema che riscontri. Fai alcune verifiche rapide prima di effettuare l’accesso o registrare di nuovo i dispositivi.</p>
+    </div>
+    <aside class="rescue" aria-labelledby="rescue-title">
+      <h2 id="rescue-title">Non riesci a riportare il puntatore al PC?</h2>
+      <p>Su Windows, premi <span class="return-keys"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Backspace</kbd></span>. È la scorciatoia predefinita per tornare al PC. Se è disattivata, riporta il puntatore oltre il bordo opposto dello schermo connesso. <a href="/it/features#shortcut-return">Verifica quando funziona la scorciatoia</a></p>
+    </aside>
+  </div>
+    <section id="quick-help" data-legacy-link aria-label="Soluzioni rapide"><h2>Soluzioni rapide</h2><p>Consulta l’assistenza dettagliata su questo argomento.</p><p><a href="/it/help-reference#quick-help">Apri l’assistenza dettagliata</a></p></section>
+    <section id="android-input-help" data-legacy-link aria-label="I dispositivi sono connessi ma l’input non funziona?"><h2>I dispositivi sono connessi ma l’input non funziona?</h2><p>Consulta le istruzioni rapide o apri l’assistenza dettagliata su questo argomento.</p><p><a href="#cursor">Vedi le istruzioni rapide</a> · <a href="/it/help-reference#android-input-help">Apri l’assistenza dettagliata</a></p></section>
+    <section id="connection-symptoms" data-legacy-link aria-label="Verifica i problemi di connessione"><h2>Verifica i problemi di connessione</h2><p>Consulta l’assistenza dettagliata su questo argomento.</p><p><a href="/it/help-reference#connection-symptoms">Apri l’assistenza dettagliata</a></p></section>
+    <section id="cursor-not-crossing" data-legacy-link aria-label="I dispositivi sono connessi, ma il puntatore non passa al telefono"><h2>I dispositivi sono connessi, ma il puntatore non passa al telefono</h2><p>Consulta le istruzioni rapide o apri l’assistenza dettagliata su questo argomento.</p><p><a href="#cursor">Vedi le istruzioni rapide</a> · <a href="/it/help-reference#cursor-not-crossing">Apri l’assistenza dettagliata</a></p></section>
+    <section id="account-connect-help" data-legacy-link aria-label="Un dispositivo non compare nel mio account Google o non si connette"><h2>Un dispositivo non compare nel mio account Google o non si connette</h2><p>Consulta l’assistenza dettagliata su questo argomento.</p><p><a href="/it/help-reference#account-connect-help">Apri l’assistenza dettagliata</a></p></section>
+    <section id="remote-control-help" data-legacy-link aria-label="Vedo lo schermo del PC sul telefono, ma non riesco a controllarlo"><h2>Vedo lo schermo del PC sul telefono, ma non riesco a controllarlo</h2><p>Consulta l’assistenza dettagliata su questo argomento.</p><p><a href="/it/help-reference#remote-control-help">Apri l’assistenza dettagliata</a></p></section>
+    <section id="order" data-legacy-link aria-label="Lista di controllo per la connessione"><h2>Lista di controllo per la connessione</h2><p>Consulta l’assistenza dettagliata su questo argomento.</p><p><a href="/it/help-reference#order">Apri l’assistenza dettagliata</a></p></section>
+    <section id="mac-help" data-legacy-link aria-label="Risolvi i problemi di connessione di un Mac"><h2>Risolvi i problemi di connessione di un Mac</h2><p>Consulta l’assistenza dettagliata su questo argomento.</p><p><a href="/it/help-reference#mac">Apri l’assistenza dettagliata</a></p></section>
+    <section id="mac" data-legacy-link aria-label="Risolvi i problemi di connessione di un Mac"><h2>Risolvi i problemi di connessione di un Mac</h2><p>Consulta l’assistenza dettagliata su questo argomento.</p><p><a href="/it/help-reference#mac">Apri l’assistenza dettagliata</a></p></section>
+    <section id="mac-input-help" data-legacy-link aria-label="Il Mac è connesso, ma l’input di mouse e tastiera non funziona."><h2>Il Mac è connesso, ma l’input di mouse e tastiera non funziona.</h2><p>Consulta l’assistenza dettagliata su questo argomento.</p><p><a href="/it/help-reference#mac-input-help">Apri l’assistenza dettagliata</a></p></section>
+    <section id="mac-screen-help" data-legacy-link aria-label="Lo schermo del Mac è nero nella finestra di controllo remoto di Windows."><h2>Lo schermo del Mac è nero nella finestra di controllo remoto di Windows.</h2><p>Consulta l’assistenza dettagliata su questo argomento.</p><p><a href="/it/help-reference#mac-screen-help">Apri l’assistenza dettagliata</a></p></section>
+    <section id="phone-notifications" data-legacy-link aria-label="Se le notifiche del telefono non compaiono sul PC."><h2>Se le notifiche del telefono non compaiono sul PC.</h2><p>Consulta le istruzioni rapide o apri l’assistenza dettagliata su questo argomento.</p><p><a href="#alerts">Vedi le istruzioni rapide</a> · <a href="/it/help-reference#phone-notifications">Apri l’assistenza dettagliata</a></p></section>
+    <section id="notification-history" data-legacy-link aria-label="Cronologia ed eliminazione delle notifiche"><h2>Cronologia ed eliminazione delle notifiche</h2><p>Consulta l’assistenza dettagliata su questo argomento.</p><p><a href="/it/help-reference#notification-history">Apri l’assistenza dettagliata</a></p></section>
+  <section aria-labelledby="jump-title">
+    <h2 id="jump-title">Trova il problema che riscontri</h2>
+    <nav class="jump" aria-label="Trova il problema che riscontri">
+      <a href="#discovery">Non vedo un dispositivo <span class="arrow" aria-hidden="true">↓</span></a>
+      <a href="#cursor">Il puntatore non passa <span class="arrow" aria-hidden="true">↓</span></a>
+      <a href="#drops">La connessione continua a interrompersi <span class="arrow" aria-hidden="true">↓</span></a>
+      <a href="#sharing">File, copia o screenshot non funzionano <span class="arrow" aria-hidden="true">↓</span></a>
+      <a href="#remote">Lo schermo remoto non si apre o è nero <span class="arrow" aria-hidden="true">↓</span></a>
+      <a href="#alerts">Le notifiche del telefono non appaiono <span class="arrow" aria-hidden="true">↓</span></a>
+    </nav>
+  </section>
+  <div class="solutions">
+    <section class="issue" id="discovery" aria-labelledby="discovery-title">
+      <h2 id="discovery-title">Non vedo il mio dispositivo</h2>
+      <ol class="steps">
+        <li><strong>Apri OneMouse</strong> su entrambi i dispositivi.</li>
+        <li>Per l’abbinamento tramite QR o codice, verifica che entrambi i dispositivi usino lo <strong>stesso router</strong>. Va bene anche un PC connesso via cavo allo stesso router.</li>
+        <li>Per le connessioni tramite account Google, verifica che entrambi i dispositivi (Windows, Mac o Android) siano <strong>connessi con lo stesso account</strong> e online. Poi aggiorna l’elenco dei dispositivi.</li>
+      </ol>
+      <details><summary>Mac, Bluetooth (beta) o Wi-Fi pubblico</summary>
+        <p class="muted">Su Mac, verifica l’autorizzazione Rete locale se l’opzione compare. Per Bluetooth (beta), controlla che sia acceso e connesso su entrambi i dispositivi. Le reti Wi-Fi aziendali o per ospiti possono bloccare le comunicazioni tra dispositivi anche sulla stessa rete.</p>
+        <div class="links"><a href="/it/guide#mac">Guida alla connessione del Mac</a><a href="/it/guide#windows-bluetooth">Connessione Bluetooth su Windows (beta)</a><a href="/it/guide#connect-bluetooth">Connessione Bluetooth su Android (beta)</a><a href="/it/guide#mac-bluetooth">Connessione Bluetooth su Mac (beta)</a><a href="/it/guide#connect-account">Connettiti con un account Google</a></div>
+      </details>
+    </section>
+    <section class="issue" id="cursor" aria-labelledby="cursor-title">
+      <h2 id="cursor-title">I miei dispositivi sono connessi, ma il puntatore non passa</h2>
+      <ol class="steps">
+        <li>Su Android, vai a Impostazioni → Accessibilità → App installate e verifica che <strong>OneMouse</strong> sia attivo.</li>
+        <li>Verifica che la disposizione dei dispositivi su Windows corrisponda alle <strong>posizioni fisiche sulla scrivania</strong>.</li>
+        <li>Il bordo dello schermo potrebbe essere attivo solo in parte. Sposta il puntatore attraverso il <strong>punto di ingresso</strong> indicato nella disposizione.</li>
+      </ol>
+      <details><summary>Il Mac è connesso ma i clic non funzionano</summary>
+        <p class="muted">Controlla l’autorizzazione Accessibilità per OneMouse sul Mac. Se l’hai appena concessa, chiudi e riapri l’app per Mac.</p>
+        <div class="links"><a href="/it/features#permissions">A cosa servono le autorizzazioni del Mac</a><a href="/it/guide#android">Configura l’input di Android</a><a href="/it/features#position">Visualizza la disposizione dei dispositivi</a></div>
+      </details>
+    </section>
+    <section class="issue" id="drops" aria-labelledby="drops-title">
+      <h2 id="drops-title">La mia connessione continua a interrompersi</h2>
+      <ol class="steps">
+        <li>Se si interrompe <strong>solo quando lo schermo si spegne</strong>, controlla le impostazioni di batteria e risparmio energetico di Android.</li>
+        <li>Se <strong>funziona a casa ma si interrompe altrove</strong>, controlla se la rete Wi-Fi aziendale o per ospiti blocca la comunicazione tra i dispositivi.</li>
+        <li>Per Bluetooth (beta), controlla prima lo stato della connessione su entrambi i dispositivi.</li>
+      </ol>
+      <details><summary>Verifiche per metodo di connessione</summary>
+        <div class="links"><a href="/it/compatibility#connection-types">Prova un altro metodo di connessione</a><a href="/it/compatibility#support">Dispositivi compatibili con Bluetooth (beta)</a></div>
+      </details>
+    </section>
+    <section class="issue" id="sharing" aria-labelledby="sharing-title">
+      <h2 id="sharing-title">File, copia o screenshot non funzionano</h2>
+      <ol class="steps">
+        <li>Controlla che entrambe le app siano connesse e di aver scelto il <strong>dispositivo ricevente</strong>.</li>
+        <li>Per inviare un file tra gli schermi, disponi i dispositivi connessi, trascina il file oltre il bordo e <strong>rilascialo sullo schermo di destinazione</strong>.</li>
+        <li>Se hai ricevuto uno screenshot, apri un’<strong>app che supporta l’inserimento di immagini</strong> e incollalo lì.</li>
+      </ol>
+      <details><summary>Cartelle di ricezione e requisiti per gli screenshot</summary>
+        <p class="muted">I metodi di trasferimento e i dispositivi supportati dipendono dalla versione dell’app e dal tipo di connessione. Incollare uno screenshot come immagine e salvarlo come file sono operazioni diverse.</p>
+        <div class="links"><a href="/it/features#files">File e appunti</a><a href="/it/features#file-receive-folder">Trova la cartella dei file ricevuti sul PC</a><a href="/it/features#screenshots">Acquisisci e invia screenshot</a></div>
+      </details>
+    </section>
+    <section class="issue" id="remote" aria-labelledby="remote-title">
+      <h2 id="remote-title">Lo schermo remoto non si apre o è nero</h2>
+      <ol class="steps">
+        <li>Se sul telefono compare lo schermo del PC ma non riesci a controllarlo, verifica che <strong>Sola visualizzazione</strong> sia disattivata.</li>
+        <li>Quando apri lo schermo Android sul PC, accetta la <strong>richiesta di acquisizione dello schermo</strong> sul telefono.</li>
+        <li>Se lo schermo del Mac appare nero sul PC, controlla sul Mac <strong>l’autorizzazione Registrazione schermo</strong>.</li>
+      </ol>
+      <details><summary>Schermi remoti e autorizzazioni</summary>
+        <div class="links"><a href="/it/features#mobile-pc-remote">Configura il controllo del PC dal telefono</a><a href="/it/features#remote">Apri lo schermo Android sul PC</a><a href="/it/features#permissions">Controlla l’autorizzazione Registrazione schermo del Mac</a></div>
+      </details>
+    </section>
+    <section class="issue" id="alerts" aria-labelledby="alerts-title">
+      <h2 id="alerts-title">Non vedo le notifiche del telefono</h2>
+      <ol class="steps">
+        <li>Verifica le autorizzazioni di OneMouse, in particolare l’<strong>accesso alle notifiche</strong> nelle Impostazioni di Android.</li>
+        <li>In OneMouse, controlla <strong>Invia notifiche al PC</strong> sul telefono e <strong>Mostra notifiche dei dispositivi</strong> sul PC.</li>
+        <li>Assicurati che l’app desiderata sia nell’elenco delle app autorizzate a inviare notifiche.</li>
+      </ol>
+      <details><summary>Risposte alle notifiche, codici di verifica e cronologia</summary>
+        <div class="links"><a href="/it/features#notifications">Notifiche, risposte e codici di verifica</a></div>
+      </details>
+    </section>
+  </div>
+      <section class="support-faq" id="faq" aria-labelledby="faq-title">
+          <div class="sec-head">
+            <h2 class="sec" id="faq-title">Domande frequenti</h2>
+            <p class="muted">Scegli un argomento per trovare una soluzione per la funzionalità che stai usando.</p>
+            <nav aria-label="Argomenti delle domande frequenti"><ul><li><a href="#faq-connections">Connessioni e input</a></li><li><a href="#faq-sharing">Notifiche, file e screenshot</a></li><li><a href="#faq-gestures">Gesti del mouse e finestre remote</a></li></ul></nav>
+          </div>
+          <div class="panel" id="faq-connections">
+            <h3>Connessioni e input</h3>
+            <details class="fold" id="faq-account-devices">
+              <summary><span>I miei dispositivi usano lo stesso account Google. Perché ne manca uno?</span></summary>
+              <div class="fold-body"><p>Apri OneMouse su entrambi i dispositivi, verifica che siano online e che usino lo stesso account Google, poi aggiorna l’elenco. Se il dispositivo appare ma il puntatore non passa, controlla separatamente la connessione e la disposizione dei dispositivi. <a class="text-link" href="/it/guide#connect-account">Configurazione dell’account Google</a></p></div>
+            </details>
+            <details class="fold" id="connection-drops">
+              <summary><span>Perché la connessione continua a interrompersi?</span></summary>
+              <div class="fold-body"><p>Con lo schermo acceso, verifica che entrambi i dispositivi siano ancora sulla rete prevista e se il problema si verifica solo con un determinato router. Se la connessione si interrompe solo quando lo schermo si spegne, controlla le impostazioni energetiche di Android: l’intervallo di tempo da solo non identifica la causa. <a class="text-link" href="/it/guide#quick">Riconnessione automatica via LAN</a></p></div>
+            </details>
+            <details class="fold" id="firewall-help">
+              <summary><span>Perché il telefono vede il PC, ma il PC non trova il telefono?</span></summary>
+              <div class="fold-body"><p>Per il rilevamento sulla LAN, verifica che entrambe le app OneMouse siano aperte e connesse tramite lo stesso router. Verifica se Windows Firewall consente OneMouse su quella rete attendibile. Lascia attivo il firewall e mantieni pubbliche le reti pubbliche.</p></div>
+            </details>
+            <details class="fold" id="faq-guest-wifi">
+              <summary><span>Perché l’abbinamento funziona a casa ma non sul Wi-Fi aziendale o per ospiti?</span></summary>
+              <div class="fold-body"><p>Alcune reti bloccano il traffico tra dispositivi, anche se la rete Wi-Fi ha lo stesso nome. Il fatto che un dispositivo compaia con lo stesso account Google non garantisce che tutte le funzionalità funzionino su quella rete. Prova una rete attendibile che consente ai dispositivi di comunicare oppure Bluetooth (beta), se la coppia di dispositivi è supportata.</p></div>
+            </details>
+            <details class="fold" id="faq-android-input">
+              <summary><span>Il dispositivo risulta connesso. Perché mouse e tastiera non funzionano su Android?</span></summary>
+              <div class="fold-body"><p>Su Android, vai a Impostazioni → Accessibilità → App installate e controlla OneMouse. Se è attivo ma il servizio è disconnesso, disattivalo e riattivalo. Nella disposizione sul PC, controlla che il puntatore attraversi l’area di ingresso indicata. <a class="text-link" href="/it/guide#android">Configura l’input di Android</a> · <a class="text-link" href="#faq-device-reset">Scopri come reimpostare e riconnettere</a></p></div>
+            </details>
+            <details class="fold" id="faq-device-reset">
+              <summary><span>Come reimposto le connessioni dei dispositivi?</span></summary>
+              <div class="fold-body">
+                <p>Reimposta i dispositivi solo se il problema persiste dopo aver aggiornato e riaperto OneMouse. Se il problema riguarda un solo dispositivo, prova prima a rimuoverlo da Gestione dispositivi e ad abbinarlo di nuovo.</p>
+                <ol>
+                  <li><strong>OneMouse per Windows:</strong> Impostazioni → Avanzate → Reimposta dispositivi. L’operazione rimuove gli abbinamenti, le voci nell’elenco dei dispositivi, le posizioni e i nomi personalizzati salvati sul PC. Le impostazioni generali e i file ricevuti vengono conservati.</li>
+                  <li><strong>Android:</strong> Impostazioni del telefono → App → OneMouse → Spazio di archiviazione → Cancella dati (o Cancella spazio di archiviazione). Questa operazione cancella le impostazioni locali e gli abbinamenti di OneMouse. I nomi dei menu variano in base al dispositivo. Riapri l’app e riattiva il servizio Accessibilità di OneMouse.</li>
+                </ol>
+                <div class="faq-shots">
+                  <figure class="faq-shot">
+                    <button type="button" data-faq-shot disabled aria-haspopup="dialog" aria-label="Ingrandisci l’immagine: se il problema riguarda un solo dispositivo"><img loading="lazy" decoding="async" src="/assets/preview/guide/windows-device-management-entry-ko.webp" width="960" height="630" alt="Una versione precedente dell’app per Windows in coreano con Gestione dispositivi selezionato nella barra laterale sinistra"></button>
+                    <figcaption><span class="shot-label">Screenshot dell’app · Versione precedente</span><strong>Se il problema riguarda un solo dispositivo</strong>Apri Gestione dispositivi nella barra laterale a sinistra e abbina di nuovo solo quel dispositivo. Lo screenshot mostra l’interfaccia in coreano.</figcaption>
+                  </figure>
+                  <figure class="faq-shot">
+                    <button type="button" data-faq-shot disabled aria-haspopup="dialog" aria-label="Ingrandisci l’immagine: Windows, reimposta tutti i dispositivi salvati"><img loading="lazy" decoding="async" src="/assets/preview/guide/faq-windows-reset-en.svg" width="540" height="214" alt="Scheda Avanzate con il riquadro Reimposta dispositivi e il relativo pulsante sulla destra"></button>
+                    <figcaption><span class="shot-label">Ricostruzione dell’interfaccia dell’app</span><strong>Windows: reimposta tutti i dispositivi salvati</strong>Apri Impostazioni → Avanzate e scorri fino a Reimposta dispositivi.</figcaption>
+                  </figure>
+                  <figure class="faq-shot">
+                    <button type="button" data-faq-shot disabled aria-haspopup="dialog" aria-label="Ingrandisci l’immagine: Android, cancella i dati dell’app OneMouse"><img loading="lazy" decoding="async" src="/assets/preview/guide/faq-android-storage-en.svg" width="540" height="214" alt="Illustrazione di Spazio di archiviazione e cache per OneMouse, con Cancella spazio di archiviazione accanto a Svuota cache"></button>
+                    <figcaption><span class="shot-label">Esempio di schermata delle impostazioni Android</span><strong>Android: cancella i dati dell’app OneMouse</strong>Scegli Cancella spazio di archiviazione o Cancella dati. Svuota cache non cancella questi dati.</figcaption>
+                  </figure>
+                </div>
+                <p>Riconnessione: <a class="text-link" href="/it/guide#android">Abbina tramite QR o codice usando lo stesso router</a> · <a class="text-link" href="/it/guide#connect-account">Connettiti con lo stesso account Google</a></p>
+                <p>Se il puntatore passa ma non riesci ancora a fare clic o scrivere, verifica la versione esatta di OneMouse installata su Windows e Android.</p>
+              </div>
+            </details>
+            <details class="fold" id="faq-mac-input">
+              <summary><span>Il Mac compare, ma perché non riesco a fare clic o a scrivere?</span></summary>
+              <div class="fold-body"><p>Sul Mac, apri Impostazioni di Sistema → Privacy e Sicurezza → Accessibilità e controlla OneMouse. Dopo aver concesso l’accesso, riapri OneMouse, sposta il puntatore sul Mac e prova a scrivere in un campo di testo semplice. <a class="text-link" href="/it/features#permissions">Autorizzazioni del Mac</a></p></div>
+            </details>
+            <details class="fold" id="faq-mac-screen">
+              <summary><span>Perché lo schermo o la finestra del Mac appaiono neri?</span></summary>
+              <div class="fold-body"><p>Sul Mac, controlla che OneMouse abbia l’autorizzazione Registrazione schermo (Registrazione schermo e audio di sistema su alcune versioni di macOS). Se hai modificato l’autorizzazione, riapri l’app se macOS lo chiede, poi avvia di nuovo la condivisione. <a class="text-link" href="/it/features#permissions">Autorizzazione Registrazione schermo sul Mac</a></p></div>
+            </details>
+            <details class="fold" id="faq-cursor-return">
+              <summary><span>Come riporto il puntatore al PC?</span></summary>
+              <div class="fold-body"><p>Su Windows, la scorciatoia di emergenza predefinita è <kbd class="return-key">Ctrl + Alt + Backspace</kbd>. Se l’hai cambiata, usa quella salvata. Se è disattivata, sposta il puntatore oltre il bordo di ritorno. <a class="text-link" href="/it/features#shortcut-return">Impostazioni della scorciatoia di ritorno</a></p></div>
+            </details>
+            <details class="fold" id="screen-sleep">
+              <summary><span>Perché la connessione cade solo quando lo schermo Android si spegne?</span></summary>
+              <div class="fold-body"><p>Verifica se Android limita l’uso della batteria in background per OneMouse. Sui telefoni che lo consentono, prova a impostare l’uso senza limitazioni per OneMouse. Nomi delle opzioni e comportamento variano a seconda del produttore.</p></div>
+            </details>
+            <details class="fold" id="bluetooth-help">
+              <summary><span>Perché il telefono abbinato non compare in OneMouse? (Bluetooth beta)</span></summary>
+              <div class="fold-body">
+                <p>Verifica che il Bluetooth nella scheda Home di OneMouse sul telefono sia in attesa di una connessione dal PC. Se hai una versione precedente senza questo interruttore, avvia la modalità Bluetooth dalle impostazioni.</p>
+                <p>Aggiorna l’elenco Bluetooth sul PC. Se hai già aggiunto il telefono, attiva la connessione Bluetooth tra i dispositivi registrati. Lascia disattivata l’opzione Ricevi l’input Bluetooth su questo PC quando controlli il telefono dal PC.</p>
+                <p><a class="text-link" href="/it/guide#connect-bluetooth">Abbinamento Bluetooth e configurazione facoltativa del mouse HID (beta)</a> · <a class="text-link" href="/it/compatibility#support">Combinazioni di dispositivi supportate</a></p>
+              </div>
+            </details>
+            <details class="fold" id="device-order-faq">
+              <summary><span>Perché non riesco a riordinare i dispositivi su Windows?</span></summary>
+              <div class="fold-body"><p>Sul PC principale, apri Gestione dispositivi → Modifica ordine dell’elenco. Devono essere visibili almeno due dispositivi registrati, compresi quelli Bluetooth. Il riordino cambia le scorciatoie numeriche senza modificare la disposizione degli schermi. <a class="text-link" href="/it/guide#device-order">Guida all’ordine dei dispositivi</a></p></div>
+            </details>
+          </div>
+          <div class="panel" id="faq-sharing">
+            <h3>Notifiche, file e screenshot</h3>
+            <details class="fold" id="notification-reply-faq">
+              <summary><span>Perché non riesco a rispondere a una notifica dal PC?</span></summary>
+              <div class="fold-body"><p>Verifica che la notifica Android originale consenta di rispondere e sia ancora attiva. Sul PC principale, usa la notifica in arrivo anziché una voce nella cronologia. Le notifiche nascoste o sensibili non sono idonee. Se scade il tempo per rispondere, controlla nell’app originale prima di riprovare. Le versioni per PC e Android devono supportare le risposte. «Inoltrato all’app sul telefono» indica che la risposta è arrivata all’app di origine, senza confermare la consegna al destinatario. <a class="text-link" href="/it/features#notifications">Impostazioni di notifiche e risposte</a></p></div>
+            </details>
+            <details class="fold" id="default-pc-faq">
+              <summary><span>Perché un file condiviso dal telefono non arriva al PC?</span></summary>
+              <div class="fold-body"><p>Se il Bluetooth è attivo, il PC connesso ha la precedenza. Altrimenti, verifica che il PC predefinito per Wi-Fi o LAN in OneMouse su Android sia abbinato, disponibile e impostato come PC principale. Se non è disponibile, seleziona un altro PC abbinato idoneo nella schermata di condivisione dei file. <a class="text-link" href="/it/features#text-to-pc">Invia file e testo dal telefono</a></p></div>
+            </details>
+            <details class="fold" id="file-receive-folder-faq">
+              <summary><span>Dove vengono salvati i file ricevuti su Windows?</span></summary>
+              <div class="fold-body"><p>In OneMouse, apri Impostazioni → Generali → Trasferimento file e controlla la cartella dei file ricevuti. Se non si apre, prova una cartella con permessi di scrittura su un’unità connessa. Cambiare cartella non sposta i file già ricevuti. Gli screenshot hanno una posizione di salvataggio separata. <a class="text-link" href="/it/features#file-receive-folder">Cambia la cartella dei file ricevuti</a></p></div>
+            </details>
+            <details class="fold" id="screenshot-preview-faq">
+              <summary><span>Perché l’anteprima dello screenshot si chiude o il puntatore non torna al PC?</span></summary>
+              <div class="fold-body"><p>Se la funzione è supportata da entrambi i dispositivi, l’acquisizione può lasciare il puntatore sul dispositivo controllato. Riporta il puntatore al PC per usare l’anteprima. Quando copi o salvi l’immagine, l’anteprima si chiude. Se annulli il salvataggio o si verifica un errore, l’anteprima resta aperta.</p></div>
+            </details>
+          </div>
+          <div class="panel" id="faq-gestures">
+            <h3>Gesti del mouse e finestre remote</h3>
+            <details class="fold" id="windows-remote-gestures-faq">
+              <summary><span>Perché i gesti del browser non funzionano in una finestra remota su Windows?</span></summary>
+              <div class="fold-body"><p>Il trascinamento con il tasto destro in una finestra remota di Windows viene inoltrato al dispositivo remoto. Attiva il supporto dei gesti nel browser di destinazione, se disponibile. Questi gesti sono distinti da quelli di OneMouse per il controllo diretto di Android. <a class="text-link" href="/it/features#remote">Guida alla finestra remota</a></p></div>
+            </details>
+            <details class="fold" id="mouse-gestures-faq">
+              <summary><span>Come faccio un gesto del mouse di OneMouse su Android?</span></summary>
+              <div class="fold-body"><p>In OneMouse su Android, apri Impostazioni → Digitazione e appunti, attiva Gesti del mouse e abilita l’app che vuoi usare. Sposta il puntatore del PC su Android, tieni premuto il tasto destro, traccia il gesto e rilascia. I gesti non si applicano alle schermate di sistema e delle autorizzazioni di Android, né a Windows, Mac o alle finestre separate di visualizzazione remota. <a class="text-link" href="/it/features#mouse-gestures">Guida ai gesti del mouse</a></p></div>
+            </details>
+            <details class="fold" id="mouse-gestures-history">
+              <summary><span>Perché Avanti e Ricarica non funzionano in alcune app Android?</span></summary>
+              <div class="fold-body"><p>Avanti riapre una pagina dopo che hai usato Indietro e non passa al contenuto successivo di un feed. Ricarica dipende da un comando compatibile del browser: potrebbe non essere disponibile in alcune schermate, anche nelle app abilitate.</p></div>
+            </details>
+            <details class="fold" id="mouse-gestures-minimize">
+              <summary><span>Tracciare verso il basso e poi verso destra chiude l’app Android?</span></summary>
+              <div class="fold-body"><p>No. Traccia verso il basso, poi gira a destra prima di rilasciare. Il gesto torna a Home lasciando aperta l’app o la scheda. Verso l’alto e poi a destra apre le app recenti. Un tratto in diagonale è un gesto diverso.</p></div>
+            </details>
+            <details class="fold" id="mouse-gestures-scroll">
+              <summary><span>Come controllo o interrompo un gesto di scorrimento su Android?</span></summary>
+              <div class="fold-body"><p>Traccia verso l’alto o il basso nell’area dei contenuti, poi rilascia il tasto destro del mouse. Durante il tracciamento, la pagina rimane ferma. Un tratto più lungo di solito fa scorrere di più, con distanze che variano in base all’app. La freccia e l’indicatore verticale mostrano la direzione e l’intensità del tratto, non la posizione nel documento. Lo scorrimento prolungato dura fino a 8 schermate o 10 secondi. Un clic, un nuovo gesto, il passaggio a un’altra app o la fine del controllo annullano lo scorrimento restante. Il solo movimento del puntatore non lo interrompe.</p></div>
+            </details>
+          </div>
+      </section>
+  <section class="faq-support-links" aria-labelledby="more-title">
+    <h2 id="more-title">Guide alla configurazione</h2>
+    <div class="links"><a href="/it/guide">Guida alla connessione</a><a href="/it/features#permissions">Autorizzazioni per dispositivo</a></div>
+  </section>
+  <p id="contact" class="faq-support-links"><a href="/it/contact">Contatta l’assistenza</a></p>
+</main>
+<footer class="preview-footer official-footer"><div class="preview-frame">
+  <div class="official-footer-credit"><span>© 2026 OneMouse</span><a class="ato-badge" href="https://alternativeto.net/software/onemouse/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="OneMouse | AlternativeTo" width="171" height="55" loading="lazy"></a></div>
+  <nav class="preview-refs" aria-label="Risorse"><a href="/it/contact">Contatta l’assistenza</a><a href="/it/compare">Confronta le app</a><a href="/it/technical">Tecnologia e sicurezza</a><a href="/it/privacy">Informativa sulla privacy</a><a href="/it/terms">Condizioni d’uso</a><a href="/it/licenses">Licenze open source</a></nav>
+</div></footer>
+<dialog id="faq-image-viewer" class="shot-dialog" aria-label="Ingrandisci immagine">
+  <button type="button" aria-label="Chiudi immagine" autofocus>×</button>
+  <img alt="" hidden>
+  <p role="status" hidden>Impossibile caricare questa immagine.</p>
+</dialog>
+<script>
+(() => {
+  const faq = document.getElementById('faq');
+  function revealFAQ() {
+    if (!/^#[a-z0-9-]+$/.test(location.hash)) return;
+    const question = document.getElementById(location.hash.slice(1));
+    if (question?.tagName !== 'DETAILS' || !faq.contains(question)) return;
+    question.open = true;
+  }
+  revealFAQ();
+  window.addEventListener('hashchange', revealFAQ);
+})();
+</script>
+</body>
+</html>

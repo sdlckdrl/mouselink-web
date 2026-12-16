@@ -8,7 +8,7 @@ from collections import Counter
 from html.parser import HTMLParser
 from unittest.mock import patch
 
-from test_web_locales import Page, resolve
+from test_web_locales import LANGS as EXPECTED_LANGS, Page, resolve
 from scripts import generate_full_web_locales as generator
 from scripts.generate_full_web_locales import (
     HOST, LANGS, NEW, INDEXABLE, STATIC_INDEXABLE, REFERENCE, ROUTES, ROOT, PICK,
@@ -72,7 +72,8 @@ class FullLocaleTests(unittest.TestCase):
                         if asset.startswith('/js/'):
                             self.assertTrue((ROOT/asset[1:]).is_file(),asset)
 
-    def test_ten_reciprocal_languages_and_indexability(self):
+    def test_reciprocal_languages_and_indexability(self):
+        self.assertEqual(EXPECTED_LANGS, {lang: addr(lang, 'index').removeprefix('/') for lang in LANGS})
         loc=[e.text for e in ElementTree.parse(ROOT/'sitemap.xml').iter() if e.tag.endswith('}loc')]
         self.assertEqual(len(loc),len(set(loc)))
         headers=(ROOT/'_headers').read_text(encoding='utf8')
@@ -97,6 +98,36 @@ class FullLocaleTests(unittest.TestCase):
                     if page in INDEXABLE+STATIC_INDEXABLE:
                         self.assertIn(HOST+addr(lang,page),loc)
         self.assertEqual(set(loc), {HOST+addr(lang,page) for lang in LANGS for page in INDEXABLE+STATIC_INDEXABLE})
+
+    def test_regional_open_graph_locale_for_added_languages(self):
+        source = '<html lang="en"><head><meta property="og:locale" content="en_US"></head></html>'
+        expected = {'ru': 'ru_RU', 'it': 'it_IT', 'tr': 'tr_TR', 'vi': 'vi_VN'}
+        with patch.object(generator, 'raw_base', return_value=source):
+            for language, regional in expected.items():
+                with self.subTest(language=language):
+                    page = Page(render(language, 'index', {}))
+                    self.assertEqual(page.tags['html'][0]['lang'], language)
+                    self.assertEqual([regional], [meta['content'] for meta in page.tags['meta']
+                                                  if meta.get('property') == 'og:locale'])
+
+    def test_accessibility_labels_distinguish_mac_and_android_in_russian(self):
+        guide = generator.source('ru', 'guide')
+        for section in ('mac-access', 'account-mac'):
+            self.assertIn('Универсальный доступ', guide.split(f'id="{section}"', 1)[1].split('</p>', 1)[0])
+        self.assertIn('Специальные возможности', guide.split('id="android-access"', 1)[1].split('</p>', 1)[0])
+
+    def test_localized_contact_draft(self):
+        english = Page(generator.source('en', 'contact')).tags['form'][0]
+        for lang in LANGS:
+            with self.subTest(lang=lang):
+                html = generator.source(lang, 'contact')
+                form = Page(html).tags['form'][0]
+                for name in ('data-subject', 'data-empty', 'data-long', 'data-manual', 'data-copied'):
+                    self.assertTrue(form[name].strip())
+                    if lang != 'en':
+                        self.assertNotEqual(form[name], english[name])
+                template = re.search(r'<textarea id="contact-message"[^>]*>(.*?)</textarea>', html, re.S)[1]
+                self.assertRegex(template.strip(), r'^[^\n]+\n[^\n]+\n\n[^\n]+$')
 
     def test_generated_pages_link_to_local_contact(self):
         catalog={k:{lang:k for lang in NEW} for k in collect('privacy')}

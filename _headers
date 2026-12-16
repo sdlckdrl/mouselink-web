@@ -60,4 +60,28 @@
 /id/help-reference
   X-Robots-Tag: noindex, follow
 
+/ru/guide-reference
+  X-Robots-Tag: noindex, follow
+
+/ru/help-reference
+  X-Robots-Tag: noindex, follow
+
+/it/guide-reference
+  X-Robots-Tag: noindex, follow
+
+/it/help-reference
+  X-Robots-Tag: noindex, follow
+
+/tr/guide-reference
+  X-Robots-Tag: noindex, follow
+
+/tr/help-reference
+  X-Robots-Tag: noindex, follow
+
+/vi/guide-reference
+  X-Robots-Tag: noindex, follow
+
+/vi/help-reference
+  X-Robots-Tag: noindex, follow
+
 # End additional localized reference pages.

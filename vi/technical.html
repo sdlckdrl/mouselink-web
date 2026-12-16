@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kỹ thuật và bảo mật | OneMouse cho Android, Windows và Mac</title>
+    <meta
+      name="description"
+      content="Cách OneMouse kết nối Windows, Android, PC Windows khác và máy Mac dùng Apple Silicon chạy macOS 13 trở lên, gồm các quyền, luồng dữ liệu cục bộ và phạm vi hỗ trợ."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="stylesheet" href="../css/onemouse.css" />
+    <link rel="canonical" href="https://onemouse.pages.dev/vi/technical" />
+    <link rel="alternate" hreflang="ko" href="https://onemouse.pages.dev/technical">
+<link rel="alternate" hreflang="en" href="https://onemouse.pages.dev/en/technical">
+<link rel="alternate" hreflang="ja" href="https://onemouse.pages.dev/ja/technical">
+<link rel="alternate" hreflang="zh" href="https://onemouse.pages.dev/zh/technical">
+<link rel="alternate" hreflang="es" href="https://onemouse.pages.dev/es/technical">
+<link rel="alternate" hreflang="pt-BR" href="https://onemouse.pages.dev/pt-br/technical">
+<link rel="alternate" hreflang="de" href="https://onemouse.pages.dev/de/technical">
+<link rel="alternate" hreflang="zh-TW" href="https://onemouse.pages.dev/zh-tw/technical">
+<link rel="alternate" hreflang="fr" href="https://onemouse.pages.dev/fr/technical">
+<link rel="alternate" hreflang="id" href="https://onemouse.pages.dev/id/technical">
+<link rel="alternate" hreflang="ru" href="https://onemouse.pages.dev/ru/technical">
+<link rel="alternate" hreflang="it" href="https://onemouse.pages.dev/it/technical">
+<link rel="alternate" hreflang="tr" href="https://onemouse.pages.dev/tr/technical">
+<link rel="alternate" hreflang="vi" href="https://onemouse.pages.dev/vi/technical">
+<link rel="alternate" hreflang="x-default" href="https://onemouse.pages.dev/technical">
+  <link rel="icon" href="/assets/preview/onemouse-android-icon.png" type="image/png" sizes="240x240">
+<link rel="stylesheet" href="/assets/preview/one-preview.css?v=light1">
+<meta name="theme-color" content="#f5f8fa">
+
+<style>
+:root{color-scheme:light;--paper:var(--preview-bg);--paper2:#eaf3f4;--card:var(--preview-panel);--ink:var(--preview-ink);--muted:var(--preview-muted);--line:var(--preview-line);--line-soft:#eaf1f4;--coral-deep:var(--preview-accent);--coral:#68a892;--blue:#224d96;--shadow-soft:0 9px 20px -18px #152c4055;--shadow:0 16px 32px -25px #152c4070}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--preview-bg);color:var(--preview-ink);font:1rem/1.68 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-wrap:anywhere}
+html:lang(ko) body{word-break:keep-all}
+.legal-skip{position:absolute;top:6px;left:8px;z-index:4;transform:translateY(-180%);padding:.55rem .8rem;border-radius:.45rem;color:white;background:var(--preview-accent)}
+.legal-skip:focus{transform:none}
+#legal-content{padding:0 0 3rem}
+#legal-content .wrap{width:min(880px,calc(100% - 36px));margin-inline:auto}
+#legal-content.main-grid-aligned .wrap:not(.narrow){width:min(1070px,calc(100% - 36px))}
+#legal-content .phero{padding:clamp(32px,6vw,68px) 0 1.45rem}
+#legal-content .ey{padding:0;background:none;color:var(--preview-accent);font-size:.9rem;font-weight:800;letter-spacing:.02em;margin:0 0 .4rem}
+#legal-content h1{font-size:clamp(2rem,5vw,3.55rem);font-weight:800;letter-spacing:-.045em;margin:0;line-height:1.14}
+#legal-content h2{font-size:clamp(1.15rem,3vw,1.55rem);line-height:1.3;letter-spacing:-.025em;margin:0 0 .6rem}
+#legal-content .lead{font-size:1.06rem;margin:.85rem 0 .65rem}
+#legal-content .lead,#legal-content .policy-date{color:var(--preview-muted)}
+#legal-content .policy-date{font-size:.9rem;margin:.55rem 0 0}
+#legal-content .legal{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+#legal-content .phero+section{padding-top:0}
+#legal-content .lcard p,#legal-content .lcard ul,#legal-content .lcard ol{font-size:inherit;color:inherit}
+#legal-content .lcard{background:var(--preview-panel);border:1px solid var(--preview-line);border-radius:14px;padding:clamp(16px,3vw,25px);scroll-margin-top:1rem}
+#legal-content .lcard p,#legal-content .lcard ul,#legal-content .lcard ol{margin:.3rem 0 .65rem}
+#legal-content .lcard li+li{margin-top:.4rem}
+#legal-content .num{display:inline-block;font-size:.84em;color:var(--preview-accent);margin-inline-end:.4em}
+#legal-content a,.legal-languages a{color:var(--preview-accent);text-decoration:underline;text-underline-offset:.2em}
+#legal-content a:focus-visible,.legal-languages a:focus-visible{outline:3px solid var(--preview-accent);outline-offset:3px}
+.legal-languages{width:min(880px,calc(100% - 36px));display:flex;flex-wrap:wrap;gap:.3rem .95rem;margin:.75rem auto 0;color:var(--preview-muted);font-size:.85rem}
+.legal-languages a,.legal-languages span{display:inline-flex;align-items:center;min-height:36px}
+.legal-languages [aria-current]{font-weight:800;color:var(--preview-ink)}
+.preview-footer a[aria-current]{font-weight:800;color:var(--preview-accent)}
+.preview-footer .ato-badge img{display:block;max-width:100%;object-fit:contain}
+</style>
+
+<link rel="stylesheet" href="/css/official-footer.css?v=1">
+<link rel="stylesheet" href="/css/official-language-picker.css?v=1">
+<script src="/js/official-language-picker.js?v=1" defer></script>
+</head>
+  <body>
+    <a class="legal-skip" href="#legal-content">Chuyển đến nội dung</a>
+<header class="preview-header"><div class="preview-frame">
+  <a class="preview-brand" href="/vi/" aria-label="Trang chủ OneMouse"><span class="preview-mark" aria-hidden="true"><img src="/assets/preview/onemouse-android-icon.png" alt="" width="33" height="33"></span>OneMouse</a>
+  <nav class="preview-nav" aria-label="Trình đơn chính"><a href="/vi/">Trang chủ</a><a href="/vi/features">Tính năng</a><a href="/vi/guide">Hướng dẫn thiết lập</a><a href="/vi/help">Trợ giúp</a><a href="/vi/contact">Liên hệ hỗ trợ</a><a href="/vi/download">Tải xuống</a></nav>
+
+  <div class="one-language-select"><label class="one-language-label" for="one-language-picker">Ngôn ngữ</label><select id="one-language-picker" data-language-picker data-current-language="vi" hidden><option value="ko" lang="ko" data-language-route="/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">한국어</option><option value="en" lang="en" data-language-route="/en/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">English</option><option value="ja" lang="ja" data-language-route="/ja/technical" data-fragments="data-flow handling legal-content network permissions roles scope updates updates-history-note">日本語</option><option value="zh" lang="zh" data-language-route="/zh/technical" data-fragments="data-flow handling legal-content network permissions roles scope updates updates-history-note">简体中文</option><option value="es" lang="es" data-language-route="/es/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Español</option><option value="pt-BR" lang="pt-BR" data-language-route="/pt-br/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Português (Brasil)</option><option value="de" lang="de" data-language-route="/de/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Deutsch</option><option value="zh-TW" lang="zh-TW" data-language-route="/zh-tw/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">繁體中文</option><option value="fr" lang="fr" data-language-route="/fr/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Français</option><option value="id" lang="id" data-language-route="/id/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Bahasa Indonesia</option><option value="ru" lang="ru" data-language-route="/ru/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Русский</option><option value="it" lang="it" data-language-route="/it/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Italiano</option><option value="tr" lang="tr" data-language-route="/tr/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Türkçe</option><option value="vi" lang="vi" data-language-route="/vi/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note" selected>Tiếng Việt</option></select><noscript><nav class="one-language-fallback" aria-label="Ngôn ngữ"><a href="/technical" lang="ko" hreflang="ko">한국어</a><a href="/en/technical" lang="en" hreflang="en">English</a><a href="/ja/technical" lang="ja" hreflang="ja">日本語</a><a href="/zh/technical" lang="zh" hreflang="zh">简体中文</a><a href="/es/technical" lang="es" hreflang="es">Español</a><a href="/pt-br/technical" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/de/technical" lang="de" hreflang="de">Deutsch</a><a href="/zh-tw/technical" lang="zh-TW" hreflang="zh-TW">繁體中文</a><a href="/fr/technical" lang="fr" hreflang="fr">Français</a><a href="/id/technical" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/ru/technical" lang="ru" hreflang="ru">Русский</a><a href="/it/technical" lang="it" hreflang="it">Italiano</a><a href="/tr/technical" lang="tr" hreflang="tr">Türkçe</a><span lang="vi" aria-current="true">Tiếng Việt</span></nav></noscript></div>
+</div></header>
+
+
+    <main id="legal-content" class="main-grid-aligned">
+      <section class="phero wrap">
+        <p class="ey">Kỹ thuật và bảo mật</p>
+        <h1 class="page">Kết nối và bảo mật</h1>
+        <p class="lead">
+          Cách xử lý dữ liệu và các quyền cần thiết. Để thiết lập, xem <a class="text-link" href="./guide" style="color: var(--coral-deep); font-weight: 700">Hướng dẫn sử dụng</a>.
+        </p>
+        <nav class="toc" aria-label="Trên trang này">
+          <a href="#data-flow">Ưu tiên kết nối cục bộ</a>
+          <a href="#permissions">Quyền</a>
+          <a href="#handling">Xử lý dữ liệu</a>
+          <a href="#network">Mạng</a>
+          <a href="#scope">Phạm vi hỗ trợ</a>
+          <a href="#updates">Nhật ký cập nhật</a>
+        </nav>
+      </section>
+
+      <!-- LOCAL FIRST -->
+      <section id="data-flow">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Ưu tiên kết nối cục bộ</p>
+            <h2 class="sec">Dữ liệu truyền trực tiếp giữa các thiết bị đã kết nối.</h2>
+          </div>
+          <p class="sec-lead" style="max-width: 64ch">Thao tác chuột và bàn phím, tệp và dữ liệu bảng nhớ tạm được truyền trực tiếp giữa các thiết bị đã kết nối. Kết nối LAN dùng chung mạng cục bộ (có dây hoặc Wi-Fi). Liên kết tài khoản Google dùng dịch vụ tài khoản cho danh sách thiết bị và tín hiệu kết nối, không tải thao tác hay tệp lên dịch vụ.</p>
+        </div>
+      </section>
+
+      <!-- PERMISSIONS -->
+      <section class="section-alt" id="permissions">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Quyền</p>
+            <h2 class="sec">Chỉ các quyền thực sự cần cho từng tính năng.</h2>
+            <p class="sec-lead">Android có thể yêu cầu một số quyền khi mở ứng dụng. Xem yêu cầu theo tính năng bên dưới, chẳng hạn như Trợ năng và chụp màn hình.</p>
+          </div>
+          <div class="cards">
+            <article class="card accent">
+              <p class="card-lbl">Bắt buộc</p>
+              <h3>Dịch vụ trợ năng</h3>
+              <p>
+                Cần Dịch vụ trợ năng để điều khiển Android bằng chuột và bàn phím PC cũng như xử lý thao tác từ xa và tác vụ liên quan đến màn hình. Các tính năng cốt lõi của OneMouse phụ thuộc vào dịch vụ này.
+              </p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">Khi bắt đầu điều khiển từ xa</p>
+              <h3>Phê duyệt chụp màn hình</h3>
+              <p>
+                Phê duyệt qua hộp thoại hệ thống Android khi mở cửa sổ điều khiển điện thoại từ xa. Một số nội dung như màn hình bảo mật có thể không hiển thị.
+              </p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">Khi ứng dụng yêu cầu</p>
+              <h3>Thiết bị Wi-Fi ở gần</h3>
+              <p>Trên Android 13 trở lên, ứng dụng có thể yêu cầu quyền Thiết bị Wi-Fi ở gần và quyền thông báo khi mở lần đầu. Trên Android 12 trở lên, chế độ Bluetooth có thể yêu cầu riêng quyền Thiết bị ở gần.</p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">Khi dịch vụ khởi động</p>
+              <h3>Thông báo</h3>
+              <p>Dùng để hiển thị trạng thái kết nối trong nền. Chỉ yêu cầu khi cần.</p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">Khi chỉnh độ sáng</p>
+              <h3>Thay đổi cài đặt hệ thống</h3>
+              <p>
+                Cần cấp một lần khi bạn chỉnh độ sáng màn hình điện thoại bằng Alt+Shift+↑/↓ lần đầu.
+              </p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">Khuyến nghị</p>
+              <h3>Ngoại lệ tối ưu hóa pin</h3>
+              <p>
+                Khuyến nghị để tăng độ ổn định nếu kết nối bị ngắt sau khi màn hình tắt. Không bắt buộc.
+              </p>
+            </article>
+            <article class="card accent">
+              <p class="card-lbl">Mac · chỉ macOS 15 trở lên</p>
+              <h3>Mạng cục bộ</h3>
+              <p>
+                Cho phép máy Mac tìm PC Windows trên macOS 15 trở lên. macOS 13/14 có thể không hiển thị quyền này và ứng dụng không yêu cầu quyền đó khi chạy.
+              </p>
+            </article>
+            <article class="card accent">
+              <p class="card-lbl">Bắt buộc trên Mac</p>
+              <h3>Trợ năng</h3>
+              <p>
+                Cho phép máy Mac thực hiện thao tác chuột và bàn phím nhận từ Windows. Nhận thao tác cơ bản không cần quyền Giám sát đầu vào.
+              </p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">Chỉ khi chia sẻ màn hình Mac</p>
+              <h3>Ghi màn hình và âm thanh hệ thống</h3>
+              <p>
+                Chỉ dùng khi chia sẻ màn hình máy Mac với Windows. OneMouse không thu âm thanh hệ thống.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- DATA HANDLING -->
+      <section id="handling">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Xử lý dữ liệu</p>
+            <h2 class="sec">Xử lý dữ liệu</h2>
+          </div>
+          <div class="panel">
+            <ul>
+              <li>Ghép nối LAN/Bluetooth không cần đăng nhập. Tùy chọn liên kết tài khoản Google dùng dịch vụ tài khoản cho danh sách thiết bị và tín hiệu kết nối. Xem <a class="text-link" href="./privacy#google-account">cách xử lý dữ liệu tài khoản</a>.</li>
+              <li>
+                Tệp bạn gửi không lưu trên máy chủ mà được chuyển thẳng đến thiết bị bạn chọn.
+              </li>
+              <li>
+                <b>Dữ liệu trợ năng không bao giờ được dùng để quảng cáo hay thu thập nội dung màn hình.</b> Dữ liệu này chỉ dùng cho các tính năng đã nêu, như chuyển thao tác và điều khiển từ xa.
+              </li>
+              <li>Gửi tệp bằng cách chọn thiết bị hoặc kéo tệp đến đó. Khi bật chia sẻ bảng nhớ tạm, bạn không cần chọn đích mỗi lần sao chép văn bản.</li>
+              <li>
+                Ứng dụng Mac lưu khóa phiên ghép nối trong Chuỗi khóa macOS. Xóa ghép nối sẽ xóa kết nối tin cậy.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- NETWORK -->
+      <section class="section-alt" id="network">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Mạng</p>
+            <h2 class="sec">Điều kiện mạng</h2>
+          </div>
+          <div class="split">
+            <div class="panel tip">
+              <h3>Thiết lập khuyến nghị</h3>
+              <ul>
+                <li>Cùng mạng Wi-Fi trên bộ định tuyến cá nhân (2,4 hoặc 5 GHz đều được)</li>
+                <li>Mạng cho phép các thiết bị liên lạc với nhau</li>
+                <li>Tường lửa Windows cho phép kết nối đến OneMouse</li>
+                <li>Trên macOS 15 trở lên, cấp quyền Mạng cục bộ cho OneMouse trên máy Mac</li>
+              </ul>
+            </div>
+            <div class="panel">
+              <h3>Thiết lập có hạn chế</h3>
+              <ul>
+                <li>Wi-Fi khách hoặc doanh nghiệp cách ly các thiết bị</li>
+                <li>Chặn kết nối đến trên mạng được đánh dấu “Công cộng”</li>
+                <li>Trong các trường hợp này, dùng kết nối Bluetooth trực tiếp hoặc điểm truy cập cá nhân</li>
+              </ul>
+            </div>
+          </div>
+          <p class="sec-lead" style="margin-top: 16px">Các thiết bị phải liên lạc trực tiếp được với nhau.</p>
+        </div>
+      </section>
+
+      <!-- SCOPE -->
+      <section id="scope">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Phạm vi hỗ trợ</p>
+            <h2 class="sec">Nền tảng và kết nối được hỗ trợ</h2>
+          </div>
+          <div class="panel">
+            <ul>
+              <li>Windows 10 hoặc 11 (x64): kết nối với PC Windows khác, Android hoặc máy Mac.</li>
+              <li>Android 8.0 trở lên: điện thoại và máy tính bảng có thể nhận thao tác chuột và bàn phím từ Windows. Mở màn hình Windows từ xa trên Android là tính năng riêng.</li>
+              <li>Máy Mac dùng Apple Silicon chạy macOS 13 trở lên: kết nối với Windows qua LAN, tài khoản Google hoặc Bluetooth (thử nghiệm). Cũng có thể thiết lập gửi thao tác chuột và bàn phím từ Mac sang Windows qua Bluetooth.</li>
+              <li>Bluetooth là tùy chọn thử nghiệm cho các cặp thiết bị hỗ trợ, không cần Wi-Fi hay đăng nhập Google. Bluetooth không truyền video từ xa. Để xem màn hình hoặc cửa sổ Mac từ Windows, dùng cùng mạng cục bộ và cấp quyền Ghi màn hình trên máy Mac.</li>
+              <li>Chưa chính thức hỗ trợ kết nối USB/ADB.</li>
+            </ul>
+            <p><a class="text-link" href="/vi/guide">Hướng dẫn kết nối theo thiết bị</a></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- UPDATES -->
+      <section class="section-alt" id="updates">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Cập nhật</p>
+            <h2 class="sec">Nhật ký cập nhật gần đây.</h2>
+            <p class="sec-lead" id="updates-history-note">Kế hoạch phát hành trong các mục cũ phản ánh tình trạng tại thời điểm viết.</p>
+          </div>
+          <h3>Cập nhật ứng dụng</h3>
+          <div class="log">
+            <div class="log-item">
+              <time datetime="2026-12-15">2026.12.15</time>
+              <div>
+                <p><b><a href="https://github.com/sdlckdrl/mouselink-web/releases/tag/v1.8.2">Windows 1.8.2</a></b></p>
+                <p>Với chế độ HID (thử nghiệm), thiết bị Android hỗ trợ nhận dạng chuột PC là chuột Bluetooth. Giờ bạn có thể đặt quyền điều khiển từ xa theo từng thiết bị. Thanh công cụ từ xa gọn hơn.</p>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-11-24">2026.11.24</time>
+              <div>
+                <p><b><a href="https://github.com/sdlckdrl/mouselink-web/releases/tag/v1.7.1">Windows 1.7.1</a></b></p>
+                <p>Phát hành trình cài đặt tiêu chuẩn Windows 10/11 x64 (EXE).</p>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-11-19">2026.11.19</time>
+              <div>
+                <p><b><a href="https://github.com/sdlckdrl/mouselink-web/releases/tag/v1.7.0">Windows 1.7.0</a></b></p>
+                <p>Công bố trình cài đặt Windows 10/11 x64. Mục này nói về tệp EXE có trên trang web.</p>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-11-18">2026.11.18</time>
+              <div>
+                <p><b><a href="https://play.google.com/store/apps/details?id=com.mouselink.app">Android · Google Play</a></b></p>
+                <ul style="margin: 8px 0 0; padding-left: 18px">
+                  <li>Chuột chuyển sang trạng thái chờ và hoạt động trở lại ổn định hơn khi khóa hoặc mở khóa điện thoại.</li>
+                  <li>Ứng dụng đồng bộ trạng thái với PC ổn định hơn khi điện thoại thức dậy, mở khóa hoặc đổi mạng.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-11-17">2026.11.17</time>
+              <div>
+                <p><b><a href="https://github.com/sdlckdrl/mouselink-web/releases/tag/mac-v1.6.8">macOS 1.6.8 · Apple Silicon</a></b></p>
+                <ul style="margin: 8px 0 0; padding-left: 18px">
+                  <li>Nhấn Control+Option+S để chụp một phần màn hình Mac. Khi điều khiển Windows qua Bluetooth (thử nghiệm), bạn có thể chọn vùng trên Windows và xem trước trên máy Mac.</li>
+                  <li>Sau khi hết thời gian chờ, có thể thử tìm lại qua Bluetooth từ hàng thiết bị. Các nút chụp và xem trước có độ tương phản cao hơn.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-10-10">2026.10.10</time>
+              <div>
+                <p><b>Windows 1.5.4</b></p>
+                <ul style="margin: 8px 0 0; padding-left: 18px">
+                  <li>
+                    <p>
+                      Sắp xếp danh sách thiết bị mạng cục bộ (LAN) của PC chính bằng cách kéo hoặc dùng nút lên/xuống. Thứ tự tự động lưu và được dùng để gán số phím tắt kết nối và mở cửa sổ từ xa.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Trả lời trực tiếp từ thông báo trên PC. Cả ứng dụng PC và Android đều cần bản hỗ trợ trả lời và thông báo gốc trên điện thoại phải có thao tác trả lời.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Cải thiện thao tác kéo bằng chuột phải trong cửa sổ từ xa trên Windows cho các tính năng và tiện ích cử chỉ trình duyệt hiện có.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Sửa lỗi vô tình gửi tệp thực thi OneMouse đến điện thoại khi tự khởi động.
+                    </p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-08">2026.08</time>
+              <p>
+                <b>Hỗ trợ công khai macOS 13 trở lên</b> — hiện có bản DMG công khai cho máy Mac dùng Apple Silicon. Kết nối và bố trí máy Mac từ Windows để tiếp tục sử dụng chuột, bàn phím, tệp và bảng nhớ tạm.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-08">2026.08</time>
+              <p>
+                <b
+                  >Dự kiến cho bản Windows tiếp theo: kéo tệp và quay về ổn định hơn</b
+                >
+                — đồng bộ con trỏ và trạng thái kéo khi giữ tệp đi qua ranh giới PC và Mac, quay lại trước khi thả, hoàn tất truyền hoặc hủy.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-08">2026.08</time>
+              <p>
+                <b
+                  >Dự kiến cho bản Windows và Android tiếp theo: ổn định hướng điện thoại và chuyển giữa nhiều thiết bị</b
+                >
+                — một điện thoại sẽ không còn liên tục đổi giữa ngang và dọc trong bố trí. Vị trí con trỏ và trạng thái kết nối sẽ ổn định khi chuyển nhiều lần giữa các thiết bị.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-07">2026.07</time>
+              <p>
+                <b>Bố trí thiết bị thông minh hơn</b> · <b>Xem toàn bộ bố trí trên PC khác</b> — thiết bị không còn chồng lên nhau. Khi kéo một thiết bị vào giữa hai thiết bị khác, nó sẽ tự khớp vị trí. Khi di chuyển thiết bị làm mốc, các thiết bị còn lại tự bám lại vào PC Windows. PC thứ hai kết nối qua Bluetooth hoặc Wi-Fi cũng hiện đầy đủ bố trí của PC Windows.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-07">2026.07</time>
+              <p>
+                <b>Giữ màn hình bật khi kết nối · giảm sáng khi không dùng</b> — màn hình điện thoại luôn bật khi kết nối và giảm sáng lúc không dùng để tiết kiệm pin, kể cả khi kết nối nhiều thiết bị cùng lúc.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-07">2026.07</time>
+              <p>
+                <b>Xem vị trí thiết bị khác từ điện thoại</b> ·
+                <b>bố trí nối tiếp (một hàng)</b> — trên điện thoại, bạn có thể xem bố trí các thiết bị đã kết nối khác và xếp PC, điện thoại rồi PC thành một hàng.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-07">2026.07</time>
+              <p>
+                <b>Hiệu ứng chuyển con trỏ giữa thiết bị</b> ·
+                <b>Ctrl+Alt+Backspace để đưa về giữa</b> — hiệu ứng mượt khi con trỏ chuyển giữa các thiết bị. Nếu không thấy con trỏ, đưa con trỏ về giữa màn hình.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-07">2026.07</time>
+              <p>
+                <b>Nhấn Enter để gửi trong ứng dụng nhắn tin</b> — trong ứng dụng nhắn tin, nhấn Enter trên bàn phím PC để gửi và Shift+Enter để xuống dòng.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-06">2026.06</time>
+              <p>
+                <b>Kết nối Bluetooth trực tiếp</b> · <b>Bluetooth giữa hai PC</b> — kết nối với điện thoại hoặc PC khác không cần bộ định tuyến Wi-Fi để trao đổi thao tác, dữ liệu bảng nhớ tạm và tệp.
+              </p>
+            </div>
+          </div>
+          <div class="lcard website-update" style="margin-top: 1.25rem">
+            <h3>Cập nhật trang web</h3>
+            <p><time datetime="2026-11-20">2026.11.20</time></p>
+            <p><a href="/vi/compare">So sánh ứng dụng</a> giờ hiển thị các công cụ cạnh nhau và <a href="/vi/help#faq">Trợ giúp</a> giờ tổng hợp các câu hỏi thường gặp. Đây là thay đổi trên trang web, không phải bản phát hành ứng dụng.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="preview-footer official-footer"><div class="preview-frame">
+  <div class="official-footer-credit"><span>© 2026 OneMouse</span><a class="ato-badge" href="https://alternativeto.net/software/onemouse/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="OneMouse | AlternativeTo" width="171" height="55" loading="lazy"></a></div>
+  <nav class="preview-refs" aria-label="Tài nguyên"><a href="/vi/compare">So sánh ứng dụng</a><a href="/vi/technical">Công nghệ và bảo mật</a><a href="/vi/privacy">Chính sách quyền riêng tư</a><a href="/vi/terms">Điều khoản sử dụng</a><a href="/vi/licenses">Giấy phép nguồn mở</a></nav>
+</div></footer>
+  </body>
+</html>

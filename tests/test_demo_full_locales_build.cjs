@@ -2,7 +2,7 @@
 // Run: node --expose-internals tests/test_demo_full_locales_build.cjs [--write|--keys]
 // Use Acorn bundled with Node. No packages, translation services or network calls.
 const fs=require('fs'), path=require('path'), acorn=require('internal/deps/acorn/acorn/dist/acorn');
-const root=path.resolve(__dirname,'..'), dir=path.join(root,'js'), locales=['pt-br','de','zh-tw','fr','id'];
+const root=path.resolve(__dirname,'..'), dir=path.join(root,'js'), locales=['pt-br','de','zh-tw','fr','id','ru','it','tr','vi'];
 const files=['onemouse-demos','onemouse-race'];
 const tables={'guide-handoff.js':['languages'],'guide-handoff-workspace.js':['copy','transfer'],'preview-file-demo.js':['messages'],'preview-cursor-mode.js':['labels']};
 function parse(s){return acorn.parse(s,{ecmaVersion:'latest'})}

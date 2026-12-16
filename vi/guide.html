@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hướng dẫn | OneMouse — Kết nối Android, PC Windows và máy Mac</title>
+    <meta
+      name="description"
+      content="Thiết lập OneMouse và tìm hiểu cách chụp và chia sẻ ảnh màn hình, điều khiển PC từ Android, truyền tệp và dữ liệu bảng nhớ tạm, kết nối Bluetooth."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="canonical" href="https://onemouse.pages.dev/vi/guide" />
+    <link rel="alternate" hreflang="ko" href="https://onemouse.pages.dev/guide">
+<link rel="alternate" hreflang="en" href="https://onemouse.pages.dev/en/guide">
+<link rel="alternate" hreflang="ja" href="https://onemouse.pages.dev/ja/guide">
+<link rel="alternate" hreflang="zh" href="https://onemouse.pages.dev/zh/guide">
+<link rel="alternate" hreflang="es" href="https://onemouse.pages.dev/es/guide">
+<link rel="alternate" hreflang="pt-BR" href="https://onemouse.pages.dev/pt-br/guide">
+<link rel="alternate" hreflang="de" href="https://onemouse.pages.dev/de/guide">
+<link rel="alternate" hreflang="zh-TW" href="https://onemouse.pages.dev/zh-tw/guide">
+<link rel="alternate" hreflang="fr" href="https://onemouse.pages.dev/fr/guide">
+<link rel="alternate" hreflang="id" href="https://onemouse.pages.dev/id/guide">
+<link rel="alternate" hreflang="ru" href="https://onemouse.pages.dev/ru/guide">
+<link rel="alternate" hreflang="it" href="https://onemouse.pages.dev/it/guide">
+<link rel="alternate" hreflang="tr" href="https://onemouse.pages.dev/tr/guide">
+<link rel="alternate" hreflang="vi" href="https://onemouse.pages.dev/vi/guide">
+<link rel="alternate" hreflang="x-default" href="https://onemouse.pages.dev/guide">
+  <meta name="theme-color" content="#f5f8fa">
+<style>
+:root{color-scheme:light;--bg:var(--preview-bg);--surface:var(--preview-panel);--ink:var(--preview-ink);--muted:var(--preview-muted);--mint:var(--preview-accent);--line:var(--preview-line);--radius:18px}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}a{color:var(--mint);text-underline-offset:.2em}a:focus-visible,summary:focus-visible{outline:3px solid var(--mint);outline-offset:4px}a,summary{touch-action:manipulation}.wrap{width:min(980px,calc(100% - 36px));margin-inline:auto}.top{border-bottom:1px solid var(--preview-line)}.top .wrap,.foot .wrap{min-height:62px;display:flex;gap:14px;justify-content:space-between;align-items:center;flex-wrap:wrap}.top a,.foot a{color:var(--ink)}.brand{display:inline-flex;align-items:center;gap:.59rem;font-size:1.12rem;font-weight:850;text-decoration:none;letter-spacing:-.035em}.mark{display:grid;place-items:center;width:32px;height:32px;background:var(--mint);color:#fff;border-radius:10px}.mark svg{width:18px}.top-links{display:flex;gap:12px;font-size:.9rem}.skip{position:absolute;left:12px;top:-160px;background:var(--mint);color:#fff;padding:9px;border-radius:8px;z-index:3}.skip:focus{top:8px}.hero{padding:44px 0 27px;background:radial-gradient(ellipse at 79% 0%,#e3f4f1 0,transparent 67%)}.tag{display:inline-flex;gap:8px;align-items:center;font-size:.82rem;letter-spacing:.04em;color:var(--mint);font-weight:800;margin:0 0 10px}.tag em{font-style:normal;color:var(--muted);border:1px solid #afc3ce;border-radius:999px;padding:1px 7px}.hero h1{font-size:clamp(2.05rem,6vw,3.66rem);line-height:1.14;letter-spacing:-.062em;margin:0}.hero p:not(.tag){color:var(--muted);margin:14px 0 18px;max-width:42ch}.device-nav{display:grid;gap:7px;grid-template-columns:1fr}.device-nav a{display:flex;min-height:46px;align-items:center;gap:10px;border-radius:11px;border:1px solid #7b929f;background:#fff;color:var(--ink);text-decoration:none;padding:8px 11px;font-size:.95rem;font-weight:760}.device-nav a[aria-current]{border-color:var(--mint);background:var(--preview-soft);color:#115c4d}.device-nav a:hover{border-color:var(--preview-accent)}.device-nav .number{display:inline-grid;place-items:center;min-width:27px;height:27px;border-radius:50%;background:#e7eef4;color:#2d4960;font-size:.76rem}.device-nav a[aria-current] .number{color:#fff;background:var(--mint)}.body{padding:20px 0 56px}.panel{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:17px;margin-bottom:20px;scroll-margin-top:14px}.panel h2,.section h2{font-size:clamp(1.55rem,4vw,2.18rem);line-height:1.22;letter-spacing:-.045em;margin:0 0 10px}.pill{display:inline-block;border-radius:999px;padding:2px 9px;color:var(--mint);background:var(--preview-soft);font-size:.84rem;font-weight:800;margin:0 0 9px}.panel p{color:var(--muted);margin:0 0 12px}.steps{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:11px;counter-reset:guide}.steps>li{min-width:0;counter-increment:guide;position:relative;border:1px solid var(--preview-line);border-radius:12px;padding:15px 13px 10px 44px;background:#f8fbfc}.steps>li::before{content:counter(guide);display:grid;place-items:center;position:absolute;left:11px;top:14px;width:24px;height:24px;border-radius:50%;background:var(--preview-soft);color:#115c4d;font-weight:800;font-size:.79rem}.steps h3{font-size:1.08rem;line-height:1.35;margin:0 0 6px;letter-spacing:-.025em}.steps p{font-size:.95rem;margin-bottom:9px}.path{color:var(--ink);font-weight:690}.shot{margin:10px 0 7px}.shot a{display:block;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#e9f1f4;line-height:0}.shot img{width:100%;height:auto;max-height:230px;display:block;object-fit:contain}.shot figcaption{font-size:.82rem;color:var(--muted);margin-top:4px}.split-shot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.tip{color:#194b43;background:#e6f5f1;border-left:3px solid var(--mint);border-radius:8px;padding:9px 11px;margin:12px 0;font-size:.9rem}.tip a{white-space:normal}.panel details{border-top:1px solid var(--line);margin-top:15px;padding:10px 0 0}.panel summary{font-weight:770;cursor:pointer;min-height:44px;display:list-item;padding:6px 0;color:var(--ink)}.panel details p{font-size:.94rem}.section{margin:34px 0 0;padding-top:23px;border-top:1px solid var(--line)}.group{display:grid;gap:9px}.card{border:1px solid var(--line);border-radius:11px;padding:12px;background:#fff}.card h3{margin:0 0 5px;font-size:1rem}.card p{color:var(--muted);font-size:.9rem;margin:0 0 6px}.card a{font-weight:700}.section>p{color:var(--muted);font-size:.92rem}.foot{border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;padding-block:7px}.foot nav{display:flex;gap:13px;flex-wrap:wrap}
+@media(min-width:500px){.device-nav{grid-template-columns:repeat(3,minmax(0,1fr))}.device-nav a{justify-content:center;padding-inline:6px}}
+@media(min-width:680px){.hero{padding-block:63px 34px}.panel{padding:25px}.steps,.group{grid-template-columns:repeat(2,minmax(0,1fr))}.shot img{max-height:250px}}
+@media(min-width:850px){.group{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.steps>li,.panel .group .card{display:flex;flex-direction:column}
+.steps>li>.shot,.steps>li>.split-shot,.panel .group .card .shot{margin-top:auto;padding-top:8px}
+.shot a{position:relative;aspect-ratio:16/10;display:block}
+.shot img{position:absolute;inset:0;width:100%;height:100%;max-height:none;min-height:0;object-fit:contain}
+.split-shot .shot a{aspect-ratio:8/10}
+.shot--diagram a{background:#edf4f6}
+.shot--example a{background:#eef4ff}
+.shot--access-entry a{aspect-ratio:3/1}
+.shot--screen-recording a{aspect-ratio:15/7}
+.access-flow{display:grid;gap:8px;margin-top:4px}
+.access-flow .shot{margin:0}
+.access-flow .shot a{aspect-ratio:15/7;background:#eff3fa}
+.access-flow .shot-label{margin-right:.25rem}
+@media(min-width:560px){.access-flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.shot--example .shot-label{background:#e7efff;color:#244683}
+.shot--detail a{aspect-ratio:3/1;background:#f2f6fa}
+.panel details .shot--detail{max-width:640px}
+.shot-label{display:inline-block;margin-inline-end:.4rem;padding:.02rem .35rem;background:#e4eef3;color:#345264;border-radius:.25rem;font-size:.72rem;font-weight:760}
+.shot--diagram .shot-label{background:#e2f2ec;color:#196254}
+.panel details>.shot,.panel details #connect-bluetooth .shot{max-width:540px}
+#mac-bluetooth li strong{display:block}
+#alternatives h3{margin:.35rem 0 .65rem;font-size:1rem;text-wrap:balance}
+#alternatives ol,#windows-bluetooth ol,#mac-bluetooth ul{padding-inline-start:1.4rem;line-height:1.65}
+#alternatives li+li,#windows-bluetooth li+li,#mac-bluetooth li+li{margin-top:.65rem}
+#alternatives li::marker,#windows-bluetooth li::marker,#mac-bluetooth li::marker{color:var(--mint);font-weight:700}
+#alternatives:lang(ko),#windows-bluetooth:lang(ko),#mac-bluetooth:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:410px){.steps>li{padding:13px 10px 10px 36px}.steps>li::before{left:7px}.shot-label{font-size:.68rem}}
+
+.shot-dialog{padding:0;border:0;background:transparent;color:white;max-width:calc(100vw - 24px);max-height:calc(100dvh - 72px);overflow:visible}
+.shot-dialog::backdrop{background:rgba(9,18,33,.91)}
+.shot-dialog img{display:block;width:auto;height:auto;min-width:0;max-width:min(1100px,calc(100vw - 24px));max-height:calc(100dvh - 84px);object-fit:contain;border-radius:8px;background:#f1f5f9}
+.shot-dialog p{margin:0;padding:14px;text-align:center;background:#17243b;border-radius:8px}
+.shot-dialog button{position:fixed;z-index:1;top:max(8px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));width:44px;height:44px;display:grid;place-items:center;padding:0;border:1px solid #8091a8;border-radius:50%;background:#17243b;color:#fff;font:400 27px/1 system-ui;cursor:pointer}
+.shot-dialog button:focus-visible{outline:3px solid #9bc4ff;outline-offset:2px}.shot-dialog:not([open]){display:none}.shot-dialog [hidden]{display:none}
+html:has(.shot-dialog[open]){overflow:hidden;overscroll-behavior:none}
+a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
+
+.pairing-flow{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.pairing-flow .shot{margin:0}
+.pairing-flow .shot a{aspect-ratio:8/5}
+.guide-checks{list-style:none;counter-reset:cursor-check;margin:12px 0 10px;padding:0;display:grid;gap:8px}
+.guide-checks li{counter-increment:cursor-check;border:1px solid var(--line);border-radius:10px;background:#f8fbfc;padding:8px 10px;display:flex;align-items:baseline;gap:8px;font-size:.93rem;color:var(--muted)}
+.guide-checks li::before{content:counter(cursor-check);display:grid;place-items:center;flex:none;width:21px;height:21px;border-radius:50%;background:var(--preview-soft);color:#115c4d;font-size:.74rem;font-weight:780}
+.guide-checks li strong{color:var(--ink)}
+#cursor-check h2{font-size:clamp(1.17rem,3vw,1.5rem);margin-bottom:6px}
+#cursor-check p{margin-bottom:0}
+@media(min-width:560px){.pairing-flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:680px){
+  .guide-checks{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+    [data-legacy-link]{display:none}
+    [data-legacy-link]:target{display:block;margin:1rem 0 1.75rem;padding:1rem 1.15rem;border:1px solid var(--preview-line);border-left:4px solid var(--preview-accent);border-radius:12px;background:var(--preview-panel);scroll-margin-top:1.5rem}
+    [data-legacy-link] h2{font-size:1.2rem;margin:0 0 .45rem}
+    [data-legacy-link] p{margin:.4rem 0}
+    [data-legacy-link] a{font-weight:700}
+  </style>
+<link rel="icon" href="/assets/preview/onemouse-android-icon.png" type="image/png" sizes="240x240">
+<link rel="stylesheet" href="/assets/preview/one-preview.css?v=light1">
+<style>.topic-language-links{padding:7px 0;display:flex;gap:8px;flex-wrap:wrap;width:min(980px,calc(100% - 36px));margin:auto;font-size:.9rem}.topic-language-links [aria-current]{font-weight:750}</style>
+<style>
+.guide-languages{display:flex;flex-wrap:wrap;gap:.45rem .85rem;margin:1.1rem 0 0;font-size:.9rem}.guide-languages a{color:var(--ink)}
+.guide-full{margin:1.7rem 0;scroll-margin-top:1.5rem}.guide-full>.wrap{width:100%}
+.guide-full h3{margin:1.1rem 0 .35rem}.guide-full .panel{padding:1rem;margin:0;background:#f8fbfc}
+.guide-full .split{display:grid;gap:.75rem;margin-block:.85rem}.guide-full figure{min-width:0;margin:0}
+.guide-full figure img{display:block;width:100%;height:auto;max-height:360px;object-fit:contain}
+.guide-full figcaption{font-size:.87rem;color:var(--muted);margin-top:.3rem}
+.guide-full .table-wrap{overflow:auto}.guide-full table{border-collapse:collapse;width:100%;min-width:280px;font-size:.94rem}.guide-full td,.guide-full th{text-align:start;vertical-align:top;padding:.65rem .55rem;border-bottom:1px solid var(--line)}.guide-full th{background:#f0f6f8}.guide-full kbd{display:inline-block;padding:.02em .28em;border:1px solid var(--line);border-radius:.25em}.guide-full summary small{font-weight:400;margin-inline-start:.5em}
+.guide-full [id]{scroll-margin-top:1.5rem}
+@media(min-width:640px){.guide-full .split{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<link rel="stylesheet" href="/css/official-footer.css?v=1">
+<style>
+.text-transfer-walkthrough{margin:16px 0;scroll-margin-top:12px}
+.text-transfer-walkthrough h3{margin:0 0 4px;line-height:1.4}
+.text-transfer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.text-transfer-grid .shot{min-width:0;margin:0}
+.text-transfer-grid .shot a{aspect-ratio:9/15;background:#edf4fb}
+.text-transfer-grid .shot img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:contain}
+.text-transfer-grid .shot figcaption{margin-top:4px}
+@media(min-width:820px){.text-transfer-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style><link rel="stylesheet" href="/css/official-language-picker.css?v=1">
+<script src="/js/official-language-picker.js?v=1" defer></script>
+<style>
+/* Keep each physical key chord intact, even when listed alongside alternatives. */
+#shortcuts .kt th:first-child,#shortcuts .kt td:first-child{width:27%;min-width:14.6rem}
+#shortcuts .key-chord{display:inline-flex;align-items:center;gap:.14rem;white-space:nowrap;overflow-wrap:normal;word-break:normal;vertical-align:middle}
+#shortcuts .key-chord kbd{display:inline-block;white-space:nowrap;padding:.15rem .36rem;border:1px solid #7ba8de;border-radius:.32rem;background:#e6f1ff;color:#123f77;font:750 .79rem/1.35 system-ui,sans-serif;box-shadow:0 1px #7ba8de}
+#shortcuts .key-chord--priority kbd{background:#174c91;color:#fff;border-color:#10376b;box-shadow:0 1px #10376b}
+@media(max-width:600px){
+  #shortcuts .table-wrap{overflow:visible}
+  #shortcuts .kt{display:block;min-width:0}
+  #shortcuts .kt thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  #shortcuts .kt tbody{display:grid;gap:8px}
+  #shortcuts .kt tbody tr{display:grid;padding:8px 10px;gap:4px;background:#f6fafc;border:1px solid var(--line);border-radius:8px}
+  #shortcuts .kt tbody td{min-width:0;width:auto;padding:1px 0;border:0}
+  #shortcuts .kt tbody td:first-child{min-width:0;width:auto}
+}
+</style>
+<link rel="stylesheet" href="/css/guide-handoff.css?v=static-layout">
+<script defer src="/js/guide-handoff-capture.js"></script>
+<script defer src="/js/guide-handoff-workspace.js?v=locales14"></script>
+<script defer src="/js/guide-handoff.js?v=locales14"></script>
+<link rel="stylesheet" href="/css/auxiliary-monitor.css">
+</head>
+<body>
+<a class="skip" href="#main">Chuyển đến nội dung</a>
+<header class="preview-header"><div class="preview-frame">
+  <a class="preview-brand" href="/vi/" aria-label="Trang chủ OneMouse"><span class="preview-mark" aria-hidden="true"><img src="/assets/preview/onemouse-android-icon.png" alt="" width="33" height="33"></span>OneMouse</a>
+  <nav class="preview-nav" aria-label="Điều hướng chính"><a href="/vi/">Trang chủ</a><a href="/vi/features">Tính năng</a><a href="/vi/guide" aria-current="page">Hướng dẫn thiết lập</a><a href="/vi/help">Trợ giúp</a><a href="/vi/contact">Liên hệ hỗ trợ</a><a href="/vi/download">Tải xuống</a></nav>
+
+  <div class="one-language-select"><label class="one-language-label" for="one-language-picker">Ngôn ngữ</label><select id="one-language-picker" data-language-picker data-current-language="vi" hidden><option value="ko" lang="ko" data-language-route="/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">한국어</option><option value="en" lang="en" data-language-route="/en/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">English</option><option value="ja" lang="ja" data-language-route="/ja/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">日本語</option><option value="zh" lang="zh" data-language-route="/zh/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">简体中文</option><option value="es" lang="es" data-language-route="/es/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">Español</option><option value="pt-BR" lang="pt-BR" data-language-route="/pt-br/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">Português (Brasil)</option><option value="de" lang="de" data-language-route="/de/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">Deutsch</option><option value="zh-TW" lang="zh-TW" data-language-route="/zh-tw/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">繁體中文</option><option value="fr" lang="fr" data-language-route="/fr/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">Français</option><option value="id" lang="id" data-language-route="/id/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">Bahasa Indonesia</option><option value="ru" lang="ru" data-language-route="/ru/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">Русский</option><option value="it" lang="it" data-language-route="/it/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">Italiano</option><option value="tr" lang="tr" data-language-route="/tr/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">Türkçe</option><option value="vi" lang="vi" data-language-route="/vi/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title" selected>Tiếng Việt</option></select><noscript><nav class="one-language-fallback" aria-label="Ngôn ngữ"><a href="/guide" lang="ko" hreflang="ko">한국어</a><a href="/en/guide" lang="en" hreflang="en">English</a><a href="/ja/guide" lang="ja" hreflang="ja">日本語</a><a href="/zh/guide" lang="zh" hreflang="zh">简体中文</a><a href="/es/guide" lang="es" hreflang="es">Español</a><a href="/pt-br/guide" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/de/guide" lang="de" hreflang="de">Deutsch</a><a href="/zh-tw/guide" lang="zh-TW" hreflang="zh-TW">繁體中文</a><a href="/fr/guide" lang="fr" hreflang="fr">Français</a><a href="/id/guide" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/ru/guide" lang="ru" hreflang="ru">Русский</a><a href="/it/guide" lang="it" hreflang="it">Italiano</a><a href="/tr/guide" lang="tr" hreflang="tr">Türkçe</a><span lang="vi" aria-current="true">Tiếng Việt</span></nav></noscript></div>
+</div></header>
+<main id="main">
+  <div class="hero"><div class="wrap">
+    <p class="tag">Hướng dẫn thiết lập OneMouse</p>
+    <h1>Bạn muốn kết nối thiết bị nào?</h1>
+    <p>Bắt đầu trên PC Windows có chuột và bàn phím. Để kết nối qua mạng cục bộ, chọn thiết bị bên dưới. Bạn cũng có thể chọn phương thức kết nối khác. <a href="#connect-account">Tài khoản Google</a> · <a href="#bluetooth">Kết nối qua Bluetooth không cần Wi-Fi (thử nghiệm)</a></p>
+    <nav class="device-nav" aria-label="Thiết bị cần kết nối">
+      <a href="#android" data-device="android"><span class="number" aria-hidden="true">01</span> Điện thoại hoặc máy tính bảng Android</a>
+      <a href="#mac" data-device="mac"><span class="number" aria-hidden="true">02</span>Mac</a>
+      <a href="#windows" data-device="windows"><span class="number" aria-hidden="true">03</span> PC Windows khác</a>
+    </nav>
+
+  </div></div>
+  <div class="body wrap">
+    <p class="tip">Một số ảnh minh họa dùng giao diện tiếng Hàn. Tên trình đơn có thể khác trong ngôn ngữ của bạn.</p>
+    <section id="position" data-legacy-link aria-label="Bố trí thiết bị và điểm chuyển con trỏ"><h2>Bố trí thiết bị và điểm chuyển con trỏ</h2><p>Xem các bước chi tiết trong hướng dẫn hiện tại.</p><p><a href="/vi/guide-reference#position">Đọc toàn bộ hướng dẫn</a></p></section>
+    <section id="remote" data-legacy-link aria-label="Mở màn hình từ xa"><h2>Mở màn hình từ xa</h2><p>Xem các bước chi tiết trong hướng dẫn hiện tại.</p><p><a href="/vi/guide-reference#remote">Đọc toàn bộ hướng dẫn</a></p></section>
+    <section id="windows-remote" data-legacy-link aria-label="Dùng cửa sổ điều khiển từ xa trên Windows"><h2>Dùng cửa sổ điều khiển từ xa trên Windows</h2><p>Xem các bước chi tiết trong hướng dẫn hiện tại.</p><p><a href="/vi/guide-reference#windows-remote">Đọc toàn bộ hướng dẫn</a></p></section>
+    <section id="mobile-pc-remote" data-legacy-link aria-label="Điều khiển PC từ điện thoại"><h2>Điều khiển PC từ điện thoại</h2><p>Xem các bước chi tiết trong hướng dẫn hiện tại.</p><p><a href="/vi/guide-reference#mobile-pc-remote">Đọc toàn bộ hướng dẫn</a></p></section>
+    <section id="remote-gesture-examples" data-legacy-link aria-label="Cử chỉ điều khiển từ xa"><h2>Cử chỉ điều khiển từ xa</h2><p>Xem các bước chi tiết trong hướng dẫn hiện tại.</p><p><a href="/vi/guide-reference#remote-gesture-examples">Đọc toàn bộ hướng dẫn</a></p></section>
+    <section id="mouse-gestures" data-legacy-link aria-label="Cử chỉ chuột"><h2>Cử chỉ chuột</h2><p>Xem các bước chi tiết trong hướng dẫn hiện tại.</p><p><a href="/vi/guide-reference#mouse-gestures">Đọc toàn bộ hướng dẫn</a></p></section>
+    <section id="mouse-gestures-title" data-legacy-link aria-label="Cử chỉ chuột"><h2>Cử chỉ chuột</h2><p>Xem các bước chi tiết trong hướng dẫn hiện tại.</p><p><a href="/vi/guide-reference#mouse-gestures-title">Đọc toàn bộ hướng dẫn</a></p></section>
+    <section id="files" data-legacy-link aria-label="Tệp và bảng nhớ tạm"><h2>Tệp và bảng nhớ tạm</h2><p>Xem các bước chi tiết trong hướng dẫn hiện tại.</p><p><a href="/vi/guide-reference#files">Đọc toàn bộ hướng dẫn</a></p></section>
+    <section id="screenshots" data-legacy-link aria-label="Chụp và gửi ảnh màn hình"><h2>Chụp và gửi ảnh màn hình</h2><p>Xem các bước chi tiết trong hướng dẫn hiện tại.</p><p><a href="/vi/guide-reference#screenshots">Đọc toàn bộ hướng dẫn</a></p></section>
+    <section id="notifications" data-legacy-link aria-label="Thông báo điện thoại và trả lời"><h2>Thông báo điện thoại và trả lời</h2><p>Xem các bước chi tiết trong hướng dẫn hiện tại.</p><p><a href="/vi/guide-reference#notifications">Đọc toàn bộ hướng dẫn</a></p></section>
+    <section id="bluetooth" data-legacy-link aria-label="Kết nối qua Bluetooth (thử nghiệm)"><h2>Kết nối qua Bluetooth (thử nghiệm)</h2><p>Kết nối các thiết bị ở gần mà không cần chung mạng Wi-Fi hay đăng nhập Google.</p><p><a href="#connect-bluetooth">Android</a> · <a href="#windows-bluetooth">PC Windows</a> · <a href="#mac-bluetooth">Mac</a> · <a href="/vi/guide-reference#bluetooth">Đọc toàn bộ hướng dẫn</a></p></section>
+    <section id="permissions" data-legacy-link aria-label="Quyền theo thiết bị"><h2>Quyền theo thiết bị</h2><p>Xem các bước chi tiết trong hướng dẫn hiện tại.</p><p><a href="/vi/guide-reference#permissions">Đọc toàn bộ hướng dẫn</a></p></section>
+    <section class="panel" id="android" data-device-panel aria-labelledby="android-title">
+      <p class="pill">Khuyến nghị · kết nối qua cùng bộ định tuyến</p>
+      <span id="start" aria-hidden="true"></span>
+      <span id="connect-wifi" aria-hidden="true"></span>
+      <h2 id="android-title" tabindex="-1">Kết nối điện thoại hoặc máy tính bảng Android</h2>
+      <p>Dùng mã QR hoặc mã sáu chữ số. PC có dây vẫn kết nối được nếu dùng chung bộ định tuyến. Bạn không cần đăng nhập Google. <a href="#connect-account">Kết nối bằng tài khoản Google</a> · <a href="#connect-bluetooth">Kết nối qua Bluetooth (thử nghiệm)</a></p>
+      <ol class="steps">
+        <li id="android-access"><h3>Mở ứng dụng và bật Trợ năng trên Android</h3><p>Trên Windows và Android, <a href="/vi/#get">cài đặt OneMouse</a> và kết nối qua cùng bộ định tuyến. Trên điện thoại, làm theo các bước sau để bật dịch vụ của OneMouse trong mục <strong>Trợ năng</strong>. Ví dụ dùng thiết bị Galaxy. Tên trình đơn có thể khác tùy thiết bị và phiên bản Android.</p>
+          <figure class="shot shot--example shot--access-entry"><a href="/assets/preview/guide/android-access-entry-example.svg" aria-label="Phóng to thẻ yêu cầu Trợ năng trên Trang chủ OneMouse cho Android"><img src="/assets/preview/guide/android-access-entry-example.svg" width="480" height="161" alt="Thẻ yêu cầu Trợ năng trên Trang chủ OneMouse cho Android" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Minh họa màn hình ứng dụng</span> ① Chạm vào thẻ này nếu có. Nếu không, mở Trợ năng trong cài đặt điện thoại.</figcaption></figure>
+          <div class="access-flow"><figure class="shot shot--example"><a href="/assets/preview/guide/galaxy-accessibility-installed-apps-example.svg" aria-label="Phóng to danh sách Ứng dụng đã cài đặt trong Trợ năng trên Galaxy có One Mouse"><img src="/assets/preview/guide/galaxy-accessibility-installed-apps-example.svg" width="480" height="224" alt="One Mouse được tô sáng trong danh sách Ứng dụng đã cài đặt của Trợ năng trên Galaxy" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Màn hình Galaxy minh họa</span> ② Chọn One Mouse trong Ứng dụng đã cài đặt.</figcaption></figure><figure class="shot shot--example"><a href="/assets/preview/guide/galaxy-accessibility-onemouse-switch-example.svg" aria-label="Phóng to màn hình Trợ năng của One Mouse trên Galaxy với công tắc trên cùng đã bật"><img src="/assets/preview/guide/galaxy-accessibility-onemouse-switch-example.svg" width="480" height="224" alt="Công tắc trên cùng của One Mouse trong cài đặt Trợ năng trên Galaxy" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Màn hình Galaxy minh họa</span> ③ Bật công tắc trên cùng và chọn Cho phép nếu được yêu cầu xác nhận.</figcaption></figure></div></li>
+        <li><h3>Tìm mã QR hoặc mã sáu chữ số trên Windows</h3><p><span class="path">Quản lý thiết bị → Cách kết nối khác → Mã QR và mã ghép nối của PC này</span>.</p>
+          <figure class="shot"><a href="/assets/pairing/pc-code-en.webp" aria-label="Phóng to ví dụ mã QR và mã ghép nối trên Windows"><img src="/assets/pairing/pc-code-en.webp" width="888" height="742" alt="Hộp thoại mã QR và mã ghép nối sáu chữ số của OneMouse trên Windows" loading="lazy"></a><figcaption><span class="shot-label">Màn hình ứng dụng minh họa</span> Dùng mã trên PC của bạn, không dùng mã minh họa.</figcaption></figure></li>
+        <li class="guide-connect-step"><h3>Nhập mã hoặc quét mã QR trên Android</h3><p><span class="path">Trang chủ → Cách kết nối khác → Thêm bằng mã QR hoặc mã ghép nối</span>. <strong>Mã số</strong> cho phép nhập mã. Hoặc dùng <strong>Quét mã QR → Mở camera</strong> để quét màn hình PC. <a href="/assets/preview/guide/android-bluetooth-entry-ko.webp">Vị trí mục Thêm bằng mã QR hoặc mã ghép nối</a></p>
+          <div class="split-shot">
+            <figure class="shot"><a href="/assets/pairing/android-code-en.webp" aria-label="Phóng to ví dụ mã số trên Android"><img src="/assets/pairing/android-code-en.webp" width="1080" height="2400" alt="Thẻ Mã số trong OneMouse cho Android" loading="lazy"></a><figcaption><span class="shot-label">Màn hình ứng dụng minh họa</span> Mã sáu chữ số</figcaption></figure>
+            <figure class="shot"><a href="/assets/pairing/android-qr-en.webp" aria-label="Phóng to ví dụ quét mã QR trên Android"><img src="/assets/pairing/android-qr-en.webp" width="1080" height="2400" alt="Thẻ quét mã QR trong OneMouse cho Android" loading="lazy"></a><figcaption><span class="shot-label">Màn hình ứng dụng minh họa</span> Mã QR</figcaption></figure>
+          </div></li>
+        <li id="android-handoff" data-handoff="android"><h3>Bố trí thiết bị rồi chuyển con trỏ sang</h3><p>Trên Trang chủ Android, kiểm tra <strong>PC đã đăng ký</strong> để xem kết nối. Trên Windows, đặt điện thoại hoặc máy tính bảng ở đúng phía như ngoài thực tế, rồi di chuyển con trỏ qua điểm chuyển trên cạnh đó.</p>
+          <details class="handoff-original"><summary>Xem ví dụ bố trí</summary><figure class="shot"><a href="/assets/pairing/pc-position-en.webp" aria-label="Phóng to ví dụ bố trí thiết bị Android"><img src="/assets/pairing/pc-position-en.webp" width="2240" height="1800" alt="Thiết bị Android ở bên phải PC trong OneMouse trên Windows" loading="lazy"></a><figcaption><span class="shot-label">Màn hình ứng dụng minh họa</span> Di chuyển con trỏ về phía thiết bị.</figcaption></figure></details></li>
+      </ol>
+      <details id="alternatives"><summary>Kết nối qua Bluetooth (thử nghiệm)</summary>
+        <div id="connect-bluetooth">
+          <h3>Chế độ mặc định của OneMouse · Windows → Android</h3>
+          <p>Không cần Wi-Fi, đăng nhập Google hay mã ghép nối OneMouse. Chỉ cần ba bước sau để dùng chế độ mặc định.</p>
+          <ol>
+            <li>Bật Bluetooth trên cả hai thiết bị và bật Bluetooth trong thẻ Trang chủ của OneMouse cho Android. Trên Android 12 trở lên, cấp quyền Thiết bị ở gần nếu được hỏi. Bật OneMouse trong cài đặt Trợ năng.</li>
+            <li>Ghép nối với điện thoại một lần trong cài đặt Bluetooth của Windows. Bỏ qua nếu đã ghép nối.</li>
+            <li>Trong OneMouse cho Windows, mở Quản lý thiết bị → Cách kết nối khác → Bluetooth và chọn Làm mới. Bật kết nối cạnh tên điện thoại rồi di chuyển con trỏ qua cạnh màn hình tương ứng với bố trí của bạn.</li>
+          </ol>
+          <p>Không thể truyền video từ xa qua Bluetooth. <a href="/vi/compatibility#support">Các cặp thiết bị được hỗ trợ</a></p>
+        </div>
+        <details class="bt-hid-setup" id="bluetooth-hid">
+          <summary><span>Chuột Bluetooth (HID, thử nghiệm) · Windows → Android</span></summary>
+          <div>
+            <p>Để dùng chế độ tùy chọn này, cập nhật OneMouse lên bản 1.8.2 trở lên trên Windows (Microsoft Store hoặc trình cài đặt từ trang web) và 1.2.59 trở lên trên Android. Android xử lý thao tác như với chuột Bluetooth thật. Thao tác bấm và kéo có thể khác nhau tùy ứng dụng. Một số thiết bị không hỗ trợ HID.</p>
+            <ol>
+              <li>Chỉ khi thiết lập lần đầu, mở mục Bluetooth trên PC và chọn Thiết lập HID → Cho phép tìm thấy PC trong 2 phút. Chọn PC trong cài đặt Bluetooth trên điện thoại rồi xác nhận mã trên hai thiết bị trùng nhau.</li>
+              <li>Mở cài đặt của PC trên điện thoại và bật Thiết bị đầu vào. Nếu chỉ có cuộc gọi và âm thanh, hãy kiểm tra mục khác cùng tên.</li>
+              <li>Bật Bluetooth trong OneMouse trên điện thoại rồi làm mới danh sách và kết nối trên PC. Trong mục Bluetooth của điện thoại đã đăng ký, chọn ⋯ → Chế độ chuột → Chuột Bluetooth (HID). Khi thấy HID sẵn sàng, di chuyển con trỏ sang.</li>
+            </ol>
+          </div>
+        </details>
+      </details>
+    </section>
+    <section class="panel" id="mac" data-device-panel aria-labelledby="mac-title">
+      <p class="pill">Khuyến nghị · kết nối trên cùng mạng</p>
+      <h2 id="mac-title" tabindex="-1">Kết nối máy Mac từ Windows</h2>
+      <p>Dùng máy Mac có Apple Silicon chạy macOS 13 trở lên. Để kết nối mà không đăng nhập, kết nối hai thiết bị với cùng mạng Wi-Fi hoặc LAN qua cùng bộ định tuyến. <a href="#connect-account">Kết nối máy Mac bằng tài khoản Google</a> · <a href="#mac-bluetooth">Kết nối qua Bluetooth (thử nghiệm)</a></p>
+      <ol class="steps">
+        <li id="mac-access"><h3>Mở OneMouse và cấp quyền Trợ năng trên máy Mac</h3><p><a href="/vi/#get">Cài đặt OneMouse</a> rồi mở trên cả Windows và Mac. Để nhận thao tác chuột và bàn phím từ Windows, hãy cấp quyền <strong>Trợ năng</strong> trên máy Mac. Bố cục có thể khác tùy phiên bản macOS.</p>
+          <figure class="shot shot--example"><a href="/assets/preview/guide/mac-app-permissions-ko.svg" aria-label="Phóng to mục Quyền trên macOS trong thẻ Nâng cao của Cài đặt OneMouse trên máy Mac"><img src="/assets/preview/guide/mac-app-permissions-ko.svg" width="800" height="466" alt="Quyền trên macOS trong thẻ Nâng cao của Cài đặt OneMouse trên máy Mac" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Minh họa màn hình ứng dụng</span> ① Trong OneMouse, vào Cài đặt → Nâng cao → Quyền trên macOS và bấm nút cạnh Trợ năng.</figcaption></figure>
+          <div class="access-flow"><figure class="shot shot--example"><a href="/assets/preview/guide/macos-privacy-accessibility-example.svg" aria-label="Phóng to mục Trợ năng thuộc Quyền riêng tư &amp; Bảo mật trong Cài đặt hệ thống trên máy Mac"><img src="/assets/preview/guide/macos-privacy-accessibility-example.svg" width="480" height="224" alt="Trợ năng trong Quyền riêng tư &amp; Bảo mật thuộc Cài đặt hệ thống trên máy Mac" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Màn hình macOS minh họa</span> ② Mở Trợ năng trong Quyền riêng tư &amp; Bảo mật.</figcaption></figure><figure class="shot shot--example"><a href="/assets/preview/guide/macos-accessibility-onemouse-switch-example.svg" aria-label="Phóng to cài đặt Trợ năng trên máy Mac khi đã bật OneMouse"><img src="/assets/preview/guide/macos-accessibility-onemouse-switch-example.svg" width="480" height="224" alt="OneMouse đã bật trong cài đặt Trợ năng trên máy Mac" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Màn hình macOS minh họa</span> ③ Bật OneMouse trong danh sách.</figcaption></figure></div>
+          <p>Nếu thiếu OneMouse, bấm <strong>+</strong> để thêm ứng dụng đã cài đặt. Trên macOS 15 trở lên, hãy cấp thêm quyền truy cập <strong>mạng cục bộ</strong> nếu được hỏi.</p></li>
+        <li id="mac-pairing"><h3>Tìm mã sáu chữ số trên máy Mac</h3><p>Trong OneMouse trên máy Mac, mở <span class="path">Thiết bị → Cách kết nối khác → Hiển thị mã ghép nối của máy Mac này</span> để xem mã.</p>
+          <figure class="shot shot--example"><a href="/assets/preview/guide/mac-app-pairing-ko.svg" aria-label="Phóng to hộp thoại Mã ghép nối của máy Mac này"><img src="/assets/preview/guide/mac-app-pairing-ko.svg" width="800" height="482" alt="Hộp thoại Mã ghép nối của máy Mac này trong OneMouse" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Minh họa màn hình ứng dụng</span> ① Tìm mã sáu chữ số trên máy Mac của bạn.</figcaption></figure></li>
+        <li class="guide-connect-step"><h3>Chọn và kết nối với máy Mac từ Windows</h3><p>Trong OneMouse trên Windows, mở rộng <span class="path">Quản lý thiết bị → Cách kết nối khác</span>. Trong mục Cùng Wi-Fi · Ghép nối, nhập mã sáu chữ số cạnh máy Mac rồi chọn <strong>Ghép nối</strong>. Dùng mã hiển thị trên máy Mac của bạn, không dùng mã minh họa.</p>
+          <figure class="shot shot--example"><a href="/assets/preview/guide/windows-mac-pairing-entry-example-ko.svg" aria-label="Phóng to ví dụ nhập mã ghép nối máy Mac trên Windows"><img src="/assets/preview/guide/windows-mac-pairing-entry-example-ko.svg" width="800" height="482" alt="Chọn máy Mac và nhập mã sáu chữ số trong Quản lý thiết bị của OneMouse trên Windows" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Minh họa màn hình ứng dụng</span> ② Nhập mã đó trên Windows.</figcaption></figure></li>
+        <li id="mac-handoff" data-handoff="mac"><h3>Bố trí thiết bị rồi chuyển con trỏ sang</h3><p>Ở màn hình bố trí trên Windows, đặt máy Mac đúng vị trí thực rồi di chuyển con trỏ đến cạnh tương ứng.</p>
+          <details class="handoff-original"><summary>Xem ví dụ bố trí</summary><figure class="shot shot--example"><a href="/assets/preview/guide/windows-mac-layout-en.svg"><img src="/assets/preview/guide/windows-mac-layout-en.svg" width="800" height="460" alt="Trình chỉnh sửa bố trí trên Windows với máy Mac ở bên phải" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Giao diện ứng dụng mô phỏng</span>Trình chỉnh sửa bố trí trên Windows với máy Mac ở bên phải</figcaption></figure></details></li>
+      </ol>
+      <div class="tip"><strong>Không tìm thấy máy Mac?</strong> Đảm bảo hai thiết bị dùng chung mạng và kiểm tra xem macOS có yêu cầu quyền truy cập mạng cục bộ không. <a href="/vi/help#connection-symptoms">Khắc phục sự cố kết nối máy Mac</a></div>
+      <details id="mac-bluetooth">
+        <summary>Kết nối PC Windows và máy Mac · Bluetooth (thử nghiệm)</summary>
+        <p>Ghép nối trong cài đặt Bluetooth của hệ thống. Trên cả hai thiết bị, mở OneMouse rồi vào Quản lý thiết bị → Cách kết nối khác → Bluetooth.</p>
+        <ul>
+          <li><strong>Windows → Mac</strong> Bật “Nhận thao tác qua Bluetooth trên máy Mac này” trên máy Mac rồi chọn máy Mac trong OneMouse trên Windows.</li>
+          <li><strong>Mac → Windows</strong> Bật “Nhận thao tác qua Bluetooth trên PC này” trên Windows. Trên máy Mac, tắt nhận thao tác và chọn PC trong danh sách.</li>
+        </ul>
+        <p>Trên máy Mac, cấp quyền Trợ năng để nhận thao tác. Để gửi thao tác, cấp thêm quyền Giám sát đầu vào. Bluetooth hỗ trợ chuột và bàn phím, đồng bộ văn bản trong bảng nhớ tạm, truyền tệp và thư mục.</p>
+        <p>Không thể truyền video từ xa qua Bluetooth.</p>
+        <figure class="shot shot--example"><a href="/assets/preview/guide/mac-app-bluetooth-ko.svg" aria-label="Kết nối PC Windows và máy Mac · Bluetooth (thử nghiệm)"><img src="/assets/preview/guide/mac-app-bluetooth-ko.svg" width="800" height="520" alt="Kết nối PC Windows và máy Mac · Bluetooth (thử nghiệm)" loading="lazy" decoding="async"></a><figcaption>Phiên bản cũ · Trong ứng dụng hiện tại, chỉ bật nhận thao tác trên thiết bị bạn muốn điều khiển.</figcaption></figure>
+      </details>
+      <details id="mac-screen-recording"><summary>Tôi có cần cho phép ghi màn hình không?</summary>
+        <p><strong>Không cần nếu chỉ dùng chung chuột và bàn phím.</strong> Nếu muốn xem màn hình hoặc cửa sổ Mac từ Windows hay chụp màn hình bằng OneMouse trên máy Mac, hãy cấp quyền trên <strong>máy Mac đó</strong>.</p>
+        <p>Trên máy Mac, mở <span class="path">Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật → Ghi màn hình và âm thanh hệ thống</span> rồi bật OneMouse. Tên tùy chọn có thể khác tùy phiên bản macOS. <a href="/vi/guide-reference#windows-remote">Hướng dẫn xem màn hình từ xa</a></p>
+        <figure class="shot shot--example shot--screen-recording"><a href="/assets/preview/guide/macos-screen-recording-onemouse-switch-example.svg" aria-label="Phóng to quyền ghi màn hình trên máy Mac khi đã bật OneMouse"><img src="/assets/preview/guide/macos-screen-recording-onemouse-switch-example.svg" width="480" height="224" alt="OneMouse đã bật trong Ghi màn hình và âm thanh hệ thống trên máy Mac" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Màn hình macOS minh họa</span> Bật OneMouse trên máy Mac có màn hình bạn muốn chụp.</figcaption></figure>
+      </details>
+    </section>
+    <section class="panel" id="windows" data-device-panel aria-labelledby="windows-title">
+      <p class="pill">Khuyến nghị · ghép nối trên cùng mạng bằng mã sáu chữ số</p>
+      <span id="pcpc" aria-hidden="true"></span>
+      <h2 id="windows-title" tabindex="-1">Kết nối PC Windows khác</h2>
+      <p>Bắt đầu trên PC có chuột và bàn phím. Nếu hai PC dùng chung bộ định tuyến, bạn có thể kết nối bằng mã mà không cần đăng nhập. <a href="#connect-account">Kết nối PC khác bằng tài khoản Google</a> · <a href="#windows-bluetooth">Kết nối qua Bluetooth (thử nghiệm)</a></p>
+      <ol class="steps">
+        <li><h3>Mở OneMouse và Quản lý thiết bị trên cả hai PC</h3><p>Trên cả hai PC Windows dùng chung bộ định tuyến, <a href="/vi/#get">cài đặt OneMouse</a> rồi mở ứng dụng. Trong trình đơn bên trái, chọn <strong>Quản lý thiết bị</strong>.</p>
+          <figure class="shot shot--example"><a href="/assets/preview/guide/windows-device-management-entry-ko.webp" aria-label="Phóng to mục Quản lý thiết bị bên trái trong OneMouse trên Windows"><img src="/assets/preview/guide/windows-device-management-entry-ko.webp" width="960" height="630" alt="Đã chọn Quản lý thiết bị trong trình đơn bên trái của OneMouse trên Windows" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Ứng dụng thực tế · phiên bản cũ</span> Mở Quản lý thiết bị từ trình đơn bên trái.</figcaption></figure></li>
+        <li><h3>Tìm mã sáu chữ số trên PC kia</h3><p>Trên PC bạn muốn điều khiển, mở <span class="path">Quản lý thiết bị → Cách kết nối khác → Mã QR và mã ghép nối của PC này</span> và tìm mã sáu chữ số.</p>
+          <figure class="shot"><a href="/assets/pairing/pc-code-en.webp" aria-label="Phóng to mã QR và mã ghép nối sáu chữ số trên PC Windows kia"><img src="/assets/pairing/pc-code-en.webp" width="888" height="742" alt="Mã QR và mã ghép nối sáu chữ số trên PC Windows kia" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Màn hình ứng dụng minh họa</span> Mở hộp thoại này trên PC bạn muốn điều khiển. Số hiển thị chỉ là ví dụ.</figcaption></figure></li>
+        <li class="guide-connect-step"><h3>Chọn PC kia và kết nối</h3><p>Trên PC của bạn, dùng <span class="path">Quản lý thiết bị → Cách kết nối khác</span> để chọn PC kia và nhập mã. Kiểm tra kết nối và bật công tắc nếu cần.</p>
+          <figure class="shot"><a href="/assets/pairing/pc-peer-en.webp" aria-label="Phóng to ví dụ nhập mã ghép nối của PC khác"><img src="/assets/pairing/pc-peer-en.webp" width="2240" height="1800" alt="Nhập mã sáu chữ số của PC khác từ Windows" loading="lazy"></a><figcaption><span class="shot-label">Màn hình ứng dụng minh họa</span> Tên và mã hiển thị chỉ là ví dụ.</figcaption></figure></li>
+        <li id="windows-handoff" data-handoff="windows"><h3>Bố trí thiết bị rồi chuyển con trỏ sang</h3><p>Trong trình chỉnh sửa bố trí, đặt PC kia đúng vị trí thực rồi di chuyển con trỏ đến cạnh màn hình đó.</p>
+          <details class="handoff-original"><summary>Xem ví dụ bố trí</summary><figure class="shot"><a href="/assets/pairing/pc-peer-position-en.webp" aria-label="Phóng to ví dụ bố trí hai PC Windows"><img src="/assets/pairing/pc-peer-position-en.webp" width="2240" height="1800" alt="Bố trí PC Windows khác trong Quản lý thiết bị trên Windows" loading="lazy"></a><figcaption><span class="shot-label">Màn hình ứng dụng minh họa</span> Khớp với vị trí thực của các thiết bị.</figcaption></figure></details></li>
+      </ol>
+      <details id="windows-bluetooth">
+        <summary>Kết nối hai PC Windows · Bluetooth (thử nghiệm)</summary>
+        <ol>
+          <li>Ghép nối hai PC trong cài đặt Bluetooth của Windows. Trên cả hai PC, mở OneMouse rồi vào Quản lý thiết bị → Cách kết nối khác → Bluetooth.</li>
+          <li>Trên PC bạn muốn điều khiển, bật “Nhận thao tác qua Bluetooth trên PC này”.</li>
+          <li>Trên PC có chuột, để chế độ nhận thao tác ở trạng thái tắt. Làm mới danh sách, bật công tắc cạnh PC kia rồi bố trí các thiết bị.</li>
+        </ol>
+        <p>Không thể truyền video từ xa qua Bluetooth.</p>
+        <figure class="shot shot--example"><a href="/assets/preview/guide/windows-bluetooth-setup-en.svg"><img src="/assets/preview/guide/windows-bluetooth-setup-en.svg" width="800" height="460" alt="Kết nối hai PC Windows · Bluetooth (thử nghiệm)" loading="lazy" decoding="async"></a><figcaption>Phiên bản cũ · Trong ứng dụng hiện tại, chỉ bật nhận thao tác trên thiết bị bạn muốn điều khiển.</figcaption></figure>
+      </details>
+      <div class="tip"><strong>Không tìm thấy PC kia?</strong> Chỉ kết nối LAN yêu cầu hai PC dùng chung mạng. Với Bluetooth, kiểm tra ghép nối hệ thống, chế độ nhận trên PC nhận và công tắc kết nối trên PC gửi. <a href="/vi/help#connection-symptoms">Khắc phục sự cố kết nối</a></div>
+    </section>
+    <section class="panel" id="cursor-check" aria-labelledby="cursor-check-title">
+      <h2 id="cursor-check-title">Đã kết nối nhưng con trỏ không chuyển sang?</h2>
+      <ol class="guide-checks">
+        <li><span><strong>Bố trí:</strong> Đảm bảo bố trí thiết bị trên Windows khớp với vị trí thực của chúng.</span></li>
+        <li><span><strong>Điểm chuyển:</strong> Di chuyển con trỏ qua đoạn cạnh màn hình được đánh dấu trong bố trí.</span></li>
+        <li><span><strong>Quyền trên thiết bị nhận:</strong> Kiểm tra quyền Trợ năng của OneMouse trên Android hoặc Trợ năng trên máy Mac.</span></li>
+      </ol>
+      <p><a href="/vi/help#cursor-not-crossing">Khắc phục sự cố con trỏ</a></p>
+    </section>
+    <section class="panel" id="quick" aria-labelledby="lan-reconnect-title">
+      <h2 id="lan-reconnect-title">Kết nối LAN · Tự động kết nối lại</h2>
+      <p>Khi bật Tự động kết nối lại, ứng dụng PC kết nối khi thiết bị kết nối gần nhất xuất hiện trở lại hoặc khi chỉ có một thiết bị sẵn sàng kết nối.</p>
+    </section>
+    <section class="panel" id="connect-account" aria-labelledby="account-title">
+      <p class="pill">Tùy chọn · thay cho mã QR hoặc mã ghép nối</p>
+      <h2 id="account-title">Tìm thiết bị bằng tài khoản Google</h2>
+      <p>Có trong OneMouse trên Windows, Mac và Android. Cập nhật cả hai ứng dụng, kết nối cả hai thiết bị với Internet và đăng nhập bằng <strong>cùng tài khoản Google</strong>.</p>
+      <div class="group">
+        <article class="card" id="account-windows"><h3>Windows ↔ Windows</h3><p>Trên cả hai PC, mở <strong>Quản lý thiết bị</strong> và đăng nhập. Trên máy tính có chuột, chọn PC kia và bật công tắc kết nối nếu cần.</p>
+          <figure class="shot shot--detail"><a href="/assets/preview/guide/windows-google-account-entry-ko.webp" aria-label="Phóng to thẻ tài khoản Google và nút Đăng nhập bằng Google trong Quản lý thiết bị của OneMouse trên Windows"><img src="/assets/preview/guide/windows-google-account-entry-ko.webp" width="2240" height="526" alt="Thẻ tài khoản Google và nút Đăng nhập bằng Google trong Quản lý thiết bị của OneMouse trên Windows" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Ứng dụng thực tế · phiên bản cũ</span> Chọn Đăng nhập bằng Google trong Quản lý thiết bị.</figcaption></figure></article>
+        <article class="card" id="account-mac"><h3>Windows → Mac</h3><p>Mở <strong>Quản lý thiết bị</strong> trên Windows và <strong>Quản lý thiết bị</strong> trên máy Mac rồi đăng nhập. Chọn máy Mac trong danh sách thiết bị trên Windows và kết nối. <a href="/assets/preview/guide/windows-google-account-entry-ko.webp">Nơi đăng nhập trên Windows</a> · Để nhận thao tác trên máy Mac, cấp quyền <strong>Trợ năng</strong>.</p>
+          <figure class="shot shot--example"><a href="/assets/preview/guide/mac-app-account-ko.svg" aria-label="Phóng to nút Đăng nhập bằng Google trong Quản lý thiết bị của OneMouse trên máy Mac"><img src="/assets/preview/guide/mac-app-account-ko.svg" width="800" height="424" alt="Nút Đăng nhập bằng Google trong Quản lý thiết bị của OneMouse trên máy Mac" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Minh họa màn hình ứng dụng</span> Chọn Đăng nhập bằng Google trên máy Mac.</figcaption></figure></article>
+        <article class="card" id="account-android"><h3>Windows → Android</h3><p>Mở <strong>Quản lý thiết bị</strong> trên Windows và dùng Trang chủ OneMouse trên Android để đăng nhập. Trong mục <strong>PC đã đăng ký</strong> trên điện thoại, chọn PC để kết nối rồi bật tính năng Android sau: <strong>Trợ năng</strong>.</p>
+          <figure class="shot shot--detail"><a href="/assets/preview/guide/android-account-home-ko.webp" aria-label="Phóng to nút Đăng nhập bằng Google và mục PC đã đăng ký trên Trang chủ OneMouse cho Android"><img src="/assets/preview/guide/android-account-home-ko.webp" width="1048" height="223" alt="Nút Đăng nhập bằng Google và mục PC đã đăng ký trên Trang chủ OneMouse cho Android" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Ứng dụng thực tế · phiên bản cũ</span> Đăng nhập trên Trang chủ rồi chọn PC trong mục PC đã đăng ký.</figcaption></figure></article>
+      </div>
+      <div class="tip"><a href="/vi/help#account-connect-help">Không tìm thấy thiết bị?</a></div>
+    </section>
+    <section class="panel guide-full" id="text-to-pc">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Từ điện thoại đến PC</p>
+            <h2 class="sec">Gửi tệp và văn bản đã chọn từ điện thoại đến PC.</h2>
+            <p class="sec-lead">
+              Khi truyền qua LAN, chọn <b>PC mặc định</b> trên màn hình chính của ứng dụng điện thoại và kiểm tra xem đã ghép nối và kết nối chưa. Gửi tệp từ thẻ Truyền hoặc trình đơn chia sẻ của Android. Gửi văn bản qua OneMouse đến PC trong trình đơn chọn.
+            </p>
+          </div>
+          <section class="text-transfer-walkthrough" aria-labelledby="text-transfer-title">
+            <h3 id="text-transfer-title">Gửi văn bản: hướng dẫn bằng hình ảnh</h3><p>Chọn ảnh để phóng to. Trước tiên, kiểm tra kết nối với PC trong OneMouse trên điện thoại. Một số ảnh chụp Android dùng giao diện tiếng Hàn.</p>
+            <div class="text-transfer-grid"><figure class="shot"><a href="/assets/text_to_pc_step_1.jpg" data-text-shot aria-label="Phóng to: 1. Chạm giữ để chọn văn bản rồi mở Thêm (⋮)."><img src="/assets/text_to_pc_step_1.jpg" width="1080" height="2371" alt="1. Chạm giữ để chọn văn bản rồi mở Thêm (⋮)." loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Ảnh chụp màn hình Android</span>1. Chạm giữ để chọn văn bản rồi mở Thêm (⋮).</figcaption></figure><figure class="shot"><a href="/assets/text_to_pc_step_4.jpg" data-text-shot aria-label="Phóng to: 2. Chọn OneMouse đến PC."><img src="/assets/text_to_pc_step_4.jpg" width="1080" height="2371" alt="2. Chọn OneMouse đến PC." loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Ảnh chụp màn hình Android</span>2. Chọn OneMouse đến PC.</figcaption></figure><figure class="shot"><a href="/assets/text_to_pc_step_5.jpg" data-text-shot aria-label="Phóng to: 3. Kiểm tra thông báo xác nhận đã gửi văn bản đến bảng nhớ tạm của PC."><img src="/assets/text_to_pc_step_5.jpg" width="1080" height="2371" alt="3. Kiểm tra thông báo xác nhận đã gửi văn bản đến bảng nhớ tạm của PC." loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Ảnh chụp màn hình Android</span>3. Kiểm tra thông báo xác nhận đã gửi văn bản đến bảng nhớ tạm của PC.</figcaption></figure><figure class="shot"><a href="/assets/preview/guide/windows-text-paste-example.svg" data-text-shot aria-label="Phóng to: 4. Trên Windows, mở Notepad hoặc ứng dụng khác rồi nhấn Ctrl+V để dán."><img src="/assets/preview/guide/windows-text-paste-example.svg" width="480" height="520" alt="4. Trên Windows, mở Notepad hoặc ứng dụng khác rồi nhấn Ctrl+V để dán." loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Ví dụ trên Windows</span>4. Trên Windows, mở Notepad hoặc ứng dụng khác rồi nhấn Ctrl+V để dán.</figcaption></figure></div>
+            <details class="text-transfer-fix"><summary>Không thấy OneMouse đến PC trong trình đơn?</summary><div class="text-transfer-grid"><figure class="shot"><a href="/assets/text_to_pc_step_2.jpg" data-text-shot aria-label="Phóng to: A. Mở Quản lý ứng dụng từ trình đơn Thêm."><img src="/assets/text_to_pc_step_2.jpg" width="1080" height="2371" alt="A. Mở Quản lý ứng dụng từ trình đơn Thêm." loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Ảnh chụp màn hình Android</span>A. Mở Quản lý ứng dụng từ trình đơn Thêm.</figcaption></figure><figure class="shot"><a href="/assets/text_to_pc_step_3.jpg" data-text-shot aria-label="Phóng to: B. Bật OneMouse rồi chọn lại văn bản."><img src="/assets/text_to_pc_step_3.jpg" width="1080" height="2481" alt="B. Bật OneMouse rồi chọn lại văn bản." loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Ảnh chụp màn hình Android</span>B. Bật OneMouse rồi chọn lại văn bản.</figcaption></figure></div></details>
+          </section>
+          <div class="split lead-left">
+            <div class="panel">
+              <h3>Gửi tệp</h3>
+              <ol>
+                <li>
+                  Trong ứng dụng điện thoại, mở thẻ <b>Truyền</b> rồi chạm vào <b>Chọn tệp và gửi đến PC</b>.
+                </li>
+                <li>Chọn tệp để gửi đến PC đang chọn.</li>
+                <li>
+                  Trong ứng dụng ảnh hoặc tài liệu, bạn cũng có thể chọn <b>Chia sẻ</b> rồi chọn OneMouse.
+                </li>
+              </ol>
+            </div>
+            <div class="panel">
+              <h3>Gửi văn bản</h3>
+              <ol>
+                <li>Nhấn giữ và chọn văn bản trên Android rồi mở <b>Thêm</b>.</li>
+                <li>Chạm vào <b>OneMouse đến PC</b> để sao chép vào bảng nhớ tạm của PC.</li>
+                <li>
+                  Nếu lần đầu không thấy tùy chọn này, hãy bật OneMouse một lần trong Quản lý ứng dụng rồi chọn lại.
+                </li>
+              </ol>
+            </div>
+          </div>
+          <div class="panel tip" style="margin-top: 18px">
+            <h3 id="file-receive-folder">Tìm tệp đã nhận trên PC</h3>
+            <p>
+              Trên PC, vào <b>Cài đặt → Chung → Truyền tệp → Vị trí tệp đã nhận</b>, dùng
+              <b>Đổi thư mục</b> để chọn nơi lưu và <b>Mở thư mục</b> để xem. Có thể dùng trên cả PC chính và PC phụ.
+            </p>
+            <p>
+              <a href="/vi/help#file-receive-folder-faq">Cài đặt thư mục và khắc phục sự cố</a>
+            </p>
+          </div>
+
+        </div>
+      </section>
+<span id="keyboard-shortcuts" aria-hidden="true"></span>
+<section class="panel guide-full" id="shortcuts">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <h2 class="sec">Phím tắt và điều kiện sử dụng.</h2>
+            <p class="sec-lead">
+              Đây là các phím tắt PC mặc định. Trong Cài đặt → Phím tắt trên PC, bạn có thể đổi từng tổ hợp, tắt từng thao tác hoặc tắt toàn bộ phím tắt. Nếu đã thay đổi, hãy dùng tổ hợp đã lưu.
+            </p>
+          </div>
+          <h3 id="pc-shortcuts-title">Mặc định của ứng dụng Windows</h3>
+          <p id="device-order"><strong>Thứ tự thiết bị và phím tắt số:</strong> Khi PC chính hiển thị ít nhất hai thiết bị đã đăng ký, mở <strong>Quản lý thiết bị → Chỉnh sửa thứ tự danh sách</strong>. Tính cả thiết bị Bluetooth đã đăng ký. Phím tắt số theo thứ tự danh sách.</p>
+          <div class="table-wrap">
+            <table role="table" class="kt" aria-labelledby="pc-shortcuts-title">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col">Phím tắt mặc định</th>
+                  <th role="columnheader" scope="col">Thao tác và điều kiện</th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <td role="cell"><span class="key-chord"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>1~9</kbd></span></td>
+                  <td role="cell">
+                    Trên PC chính, nhấn phím tắt của thiết bị để bắt đầu hoặc dừng điều khiển. Với thiết bị Bluetooth đã đăng ký, phím tắt dùng để kết nối hoặc ngắt kết nối.
+                  </td>
+                </tr>
+                <tr role="row" id="shortcuts-next-release" data-shortcut-action="remote-window">
+                  <td role="cell"><span class="key-chord"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>1~9</kbd></span></td>
+                  <td role="cell">
+                    Trên PC chính, dùng cùng số thiết bị để mở cửa sổ từ xa hoặc đưa lên trước. Nhấn lại phím tắt không đóng cửa sổ. Kết nối Bluetooth không hỗ trợ màn hình từ xa.
+                  </td>
+                </tr>
+                <tr role="row">
+                  <td role="cell"><span class="key-chord"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>D</kbd></span></td>
+                  <td role="cell">Hiện / ẩn vùng Quick Drop.</td>
+                </tr>
+                <tr role="row">
+                  <td role="cell"><span class="key-chord"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>S</kbd></span></td>
+                  <td role="cell">
+                    Chọn một vùng trên PC Windows, máy Mac hoặc thiết bị Android đang điều khiển và nhận ảnh trên PC chính. Nếu không điều khiển thiết bị nào, chụp trên PC này. Cả hai ứng dụng phải hỗ trợ và thiết bị đích cần quyền chụp màn hình.
+                  </td>
+                </tr>
+                <tr role="row">
+                  <td role="cell"><span class="key-chord"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>V</kbd></span></td>
+                  <td role="cell">
+                    PC chính: sao chép mã xác minh khi thông báo điện thoại đang hiển thị trên PC. Hãy bật chuyển tiếp thông báo điện thoại trước.
+                  </td>
+                </tr>
+                <tr role="row">
+                  <td role="cell"><span class="key-chord"><kbd>Ctrl</kbd>+<kbd>V</kbd></span></td>
+                  <td role="cell">
+                    Nhận và dán tệp chia sẻ đã sao chép trên PC khác. Khi không có tệp chờ, vẫn có thể dán bình thường.
+                  </td>
+                </tr>
+                <tr role="row">
+                  <td role="cell"><span class="key-chord key-chord--priority"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Backspace</kbd></span></td>
+                  <td role="cell">
+                    PC chính: đưa ngay con trỏ về giữa màn hình của bạn khi đang điều khiển thiết bị khác.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 id="android-shortcuts-title">Khi điều khiển trực tiếp Android</h3>
+          <p>
+            Đây là các tổ hợp phím gửi đến Android, độc lập với cài đặt phím tắt ứng dụng PC ở trên. Việc sửa văn bản phụ thuộc vào ứng dụng và trường nhập liệu đích.
+          </p>
+          <div class="table-wrap">
+            <table role="table" class="kt" aria-labelledby="android-shortcuts-title">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col">Phím tắt mặc định</th>
+                  <th role="columnheader" scope="col">Thao tác và điều kiện</th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <td role="cell"><span class="key-chord"><kbd>PrintScreen</kbd></span></td>
+                  <td role="cell">
+                    Android 11 trở lên: chụp màn hình điện thoại khi điều khiển trực tiếp và gửi đến PC. Cần quyền Trợ năng.
+                  </td>
+                </tr>
+                <tr role="row">
+                  <td role="cell">
+                    <span class="key-chord"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↑</kbd></span> /
+                    <span class="key-chord"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd></span>
+                  </td>
+                  <td role="cell">
+                    Tăng / giảm độ sáng màn hình Android. Cần quyền thay đổi cài đặt hệ thống.
+                  </td>
+                </tr>
+                <tr role="row">
+                  <td role="cell"><span class="key-chord"><kbd>Alt</kbd>+<kbd>↑</kbd></span> / <span class="key-chord"><kbd>Alt</kbd>+<kbd>↓</kbd></span></td>
+                  <td role="cell">Tăng / giảm âm lượng nội dung nghe nhìn trên Android.</td>
+                </tr>
+                <tr role="row">
+                  <td role="cell">
+                    <span class="key-chord"><kbd>Alt</kbd>+<kbd>Tab</kbd></span> / <span class="key-chord"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Tab</kbd></span>
+                  </td>
+                  <td role="cell">
+                    Chuyển ứng dụng gần đây / duyệt theo chiều ngược lại. Thả Alt để vào ứng dụng đã chọn.
+                  </td>
+                </tr>
+                <tr role="row">
+                  <td role="cell">
+                    <span class="key-chord"><kbd>Ctrl</kbd>+<kbd>A</kbd></span> / <span class="key-chord"><kbd>Ctrl</kbd>+<kbd>C</kbd></span> /
+                    <span class="key-chord"><kbd>Ctrl</kbd>+<kbd>X</kbd></span> / <span class="key-chord"><kbd>Ctrl</kbd>+<kbd>V</kbd></span>
+                  </td>
+                  <td role="cell">Chọn tất cả / sao chép / cắt / dán trong trường văn bản được hỗ trợ.</td>
+                </tr>
+                <tr role="row">
+                  <td role="cell">
+                    <span class="key-chord"><kbd>Ctrl</kbd>+<kbd>Insert</kbd></span> / <span class="key-chord"><kbd>Shift</kbd>+<kbd>Insert</kbd></span> /
+                    <span class="key-chord"><kbd>Shift</kbd>+<kbd>Delete</kbd></span>
+                  </td>
+                  <td role="cell">Sao chép / dán / cắt trong trường văn bản được hỗ trợ.</td>
+                </tr>
+                <tr role="row">
+                  <td role="cell"><span class="key-chord"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span></td>
+                  <td role="cell">Hoàn tác trong ứng dụng và trường văn bản hỗ trợ.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="panel">
+            <h3>Dùng bàn phím Windows để điều khiển máy Mac</h3>
+            <p>
+              Theo cách gán phím Windows mặc định, Ctrl được gửi dưới dạng Command và Alt dưới dạng Option. Bạn có thể chuyển sang cách gán phím bổ trợ gốc của Mac trong cài đặt bàn phím của ứng dụng Mac. Các phím tắt ứng dụng Windows ở trên vẫn dùng Ctrl, không thay bằng Command.
+            </p>
+          </div>
+        </div>
+      </section>
+    <section class="panel" id="auxiliary-monitor" aria-labelledby="auxiliary-monitor-title">
+      <h2 id="auxiliary-monitor-title">Kết nối màn hình phụ từ Windows hoặc Mac</h2>
+      <p>Thiết bị hỗ trợ: truyền từ Windows hoặc Mac sang Android, PC Windows khác hoặc máy Mac. Cả hai thiết bị cần bản OneMouse hỗ trợ tính năng này.</p>
+      <ol>
+        <li>Mở OneMouse trên cả hai thiết bị và kết nối chúng trên cùng một mạng.</li>
+        <li>Trên máy tính chia sẻ màn hình, mở Quản lý thiết bị và bấm biểu tượng màn hình cạnh thiết bị kia.</li>
+        <li>Khi màn hình phụ mở ra, kéo cửa sổ tài liệu hoặc trình duyệt sang đó.</li>
+      </ol>
+      <details>
+        <summary>Trước lần kết nối đầu tiên</summary>
+        <p>Nếu chia sẻ từ Windows, PC chính cần trình điều khiển màn hình ảo. Làm theo chỉ dẫn trong ứng dụng. Một số phiên bản cho phép cài đặt ngay trong ứng dụng, số khác yêu cầu cài đặt riêng.</p>
+        <p>Nếu chia sẻ từ máy Mac, cấp quyền ghi màn hình cho OneMouse khi macOS yêu cầu. Nếu Android nhận màn hình, hãy mở khóa và giữ OneMouse mở.</p>
+      </details>
+    </section>
+    <section class="section" id="next" aria-labelledby="next-title">
+      <h2 id="next-title">Thử sau khi kết nối</h2>
+      <div class="group">
+        <article class="card"><h3>Gửi tệp</h3><p>Thả tệp vào màn hình truyền tệp hoặc vùng Quick Drop để gửi.</p><a href="/vi/guide-reference#files">Hướng dẫn truyền tệp</a></article>
+        <article class="card"><h3>Dán văn bản đã sao chép</h3><p>Dán văn bản bạn đã sao chép trên thiết bị khác qua kết nối được hỗ trợ.</p><a href="/vi/guide-reference#files">Hướng dẫn về tệp và bảng nhớ tạm</a></article>
+        <article class="card"><h3>Chỉ chụp phần cần thiết</h3><p>Dùng phím tắt mặc định <strong>Ctrl+Alt+S</strong> để bắt đầu. Xem hướng dẫn để biết yêu cầu theo thiết bị nhận và loại kết nối.</p><a href="/vi/guide-reference#screenshots">Hướng dẫn chụp và chia sẻ ảnh màn hình</a></article>
+      </div>
+      <p><a href="#shortcuts">Xem thêm phím tắt</a> · <a href="/vi/help">Mở Trợ giúp</a></p>
+      <p>Để kết nối thiết bị, hãy <a href="/vi/#get">cài đặt OneMouse</a> trên cả hai.</p>
+    </section>
+  </div>
+</main>
+<footer class="preview-footer official-footer"><div class="preview-frame">
+  <div class="official-footer-credit"><span>© 2026 OneMouse</span><a class="ato-badge" href="https://alternativeto.net/software/onemouse/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="OneMouse | AlternativeTo" width="171" height="55" loading="lazy"></a></div>
+  <nav class="preview-refs" aria-label="Tài nguyên"><a href="/vi/compare">So sánh ứng dụng</a><a href="/vi/technical">Công nghệ và bảo mật</a><a href="/vi/privacy">Chính sách quyền riêng tư</a><a href="/vi/terms">Điều khoản sử dụng</a><a href="/vi/licenses">Giấy phép nguồn mở</a></nav>
+</div></footer>
+<dialog id="guide-image-viewer" class="shot-dialog" aria-label="Ảnh hướng dẫn đã phóng to">
+  <button type="button" aria-label="Đóng ảnh" autofocus>×</button>
+  <img alt="" hidden>
+  <p role="status" hidden></p>
+</dialog>
+<script>
+(() => {
+  const links = [...document.querySelectorAll('[data-device]')];
+  const panels = [...document.querySelectorAll('[data-device-panel]')];
+  function showDevice(id) {
+    const target = panels.find(panel => panel.id === id);
+    if (!target) return false;
+    panels.forEach(panel => { panel.hidden = panel !== target; });
+    links.forEach(link => {
+      if (link.dataset.device === id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+    return true;
+  }
+  function applyHash() {
+    const id = location.hash.slice(1).toLowerCase();
+    if (['start','connect-wifi','pcpc'].includes(id)) {
+      showDevice(id === 'pcpc' ? 'windows' : 'android');
+      document.getElementById(id).scrollIntoView({block:'start'});
+      return true;
+    }
+    if (id === 'connect-account' || ['account-windows','account-mac','account-android'].includes(id)) {
+      if (panels.every(panel => !panel.hidden)) showDevice('android');
+      document.getElementById(id).scrollIntoView({block:'start'});
+      return true;
+    }
+    if (id === 'android-access') return showDevice('android');
+    if (['mac-access','mac-pairing','mac-handoff','android-handoff','windows-handoff'].includes(id)) {
+      showDevice(id.split('-')[0]);
+      document.getElementById(id).scrollIntoView({block:'start'});
+      return true;
+    }
+    if (['windows-bluetooth','mac-bluetooth','mac-screen-recording'].includes(id)) {
+      showDevice(id === 'windows-bluetooth' ? 'windows' : 'mac');
+      const disclosure = document.getElementById(id);
+      disclosure.open = true;
+      disclosure.scrollIntoView({block:'start'});
+      return true;
+    }
+    if (['connect-bluetooth','alternatives','bluetooth-hid'].includes(id)) {
+      showDevice('android');
+      document.getElementById('alternatives').open = true;
+      if (id === 'bluetooth-hid') document.getElementById(id).open = true;
+      document.getElementById(id).scrollIntoView({block:'start'});
+      return true;
+    }
+    return showDevice(id);
+  }
+  if (!applyHash()) showDevice('android');
+  window.addEventListener('hashchange', () => {
+    if (!location.hash) showDevice('android');
+    else applyHash();
+  });
+  links.forEach(link => link.addEventListener('click', e => {
+    if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    showDevice(link.dataset.device);
+  }));
+
+  const viewer = document.getElementById('guide-image-viewer');
+  if (typeof viewer.showModal === 'function') {
+    const image = viewer.querySelector('img');
+    const close = viewer.querySelector('button');
+    const status = viewer.querySelector('[role="status"]');
+    const imageLinks = [...document.querySelectorAll('a[href^="/assets/pairing/"], a[href^="/assets/preview/guide/"], a[data-text-shot]')]
+      .filter(link => /\.(?:svg|webp|png|jpe?g)$/i.test(link.pathname));
+    let opener = null;
+    let startedOnBackdrop = false;
+    for (const link of imageLinks) {
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.addEventListener('click', event => {
+        if (event.defaultPrevented || event.button !== 0 || viewer.open) return;
+        event.preventDefault();
+        opener = link;
+        startedOnBackdrop = false;
+        const thumb = link.querySelector('img') || imageLinks.find(other => other.href === link.href && other.querySelector('img'))?.querySelector('img');
+        image.alt = thumb?.alt || link.textContent.trim();
+        status.textContent = 'Đang tải ảnh…';
+        status.hidden = false;
+        image.hidden = true;
+        viewer.showModal();
+        image.src = link.href;
+      });
+    }
+    image.addEventListener('load', () => {
+      if (!viewer.open) return;
+      image.hidden = false;
+      status.hidden = true;
+    });
+    image.addEventListener('error', () => {
+      if (!viewer.open) return;
+      image.hidden = true;
+      status.textContent = 'Không thể tải ảnh.';
+      status.hidden = false;
+    });
+    close.addEventListener('click', () => viewer.close());
+    viewer.addEventListener('pointerdown', event => { startedOnBackdrop = event.target === viewer; });
+    viewer.addEventListener('click', event => {
+      if (startedOnBackdrop && event.target === viewer) viewer.close();
+      startedOnBackdrop = false;
+    });
+    viewer.addEventListener('close', () => {
+      if (viewer.open) return;
+      image.removeAttribute('src');
+      image.hidden = true;
+      status.hidden = true;
+      opener?.focus({preventScroll:true});
+      opener = null;
+    });
+  }
+})();
+</script>
+</body>
+</html>

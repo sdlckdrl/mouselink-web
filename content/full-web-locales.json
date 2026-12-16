@@ -1,10 +1,24 @@
 {
- "\u0001/en/help#account-connect-help\">Can't find a device?": {
-  "pt-BR": "Não é possível encontrar um dispositivo?",
-  "de": "/en/help#account-connect-help\">Kann man kein Gerät finden?\"",
-  "zh-TW": "QQ/ en/ help# account- connect- help\" >找不到裝置嗎 ?",
-  "fr": "Vous n'avez pas trouvé d'appareil ?",
-  "id": "/ en / help # account-connect-help \"> Tidak dapat menemukan perangkat?"
+ "Accessibility (macOS)": {
+  "pt-BR": "Acessibilidade",
+  "de": "Bedienungshilfen",
+  "zh-TW": "輔助使用",
+  "fr": "Accessibilité",
+  "id": "Aksesibilitas"
+ },
+ "OneMouse, MouseLink, share mouse, software KVM, virtual KVM, KVM switch software, control Android from PC, control Mac from Windows, Windows Mac mouse sharing, PC to PC mouse, keyboard sharing, Wi-Fi file transfer, clipboard sync, Bluetooth mouse sharing": {
+  "pt-BR": "OneMouse, MouseLink, compartilhar mouse, KVM por software, KVM virtual, comutador KVM, controlar Android pelo PC, controlar Mac pelo Windows, compartilhar mouse entre Windows e Mac, mouse entre PCs, compartilhar teclado, transferir arquivos por Wi-Fi, sincronizar área de transferência, compartilhar mouse por Bluetooth",
+  "de": "OneMouse, MouseLink, Maus teilen, Software-KVM, virtuelles KVM, KVM-Switch-Software, Android vom PC steuern, Mac von Windows steuern, Maus für Windows und Mac, Maus für mehrere PCs, Tastatur teilen, Dateiübertragung per WLAN, Zwischenablage synchronisieren, Maus über Bluetooth teilen",
+  "zh-TW": "OneMouse, MouseLink, 共用滑鼠, 軟體 KVM, 虛擬 KVM, KVM 切換軟體, 從電腦控制 Android, 從 Windows 控制 Mac, Windows 與 Mac 共用滑鼠, 多台電腦共用滑鼠, 共用鍵盤, Wi-Fi 檔案傳輸, 剪貼簿同步, 藍牙滑鼠共用",
+  "fr": "OneMouse, MouseLink, partage de souris, KVM logiciel, KVM virtuel, commutateur KVM logiciel, contrôler Android depuis un PC, contrôler un Mac depuis Windows, partager une souris entre Windows et Mac, souris pour plusieurs PC, partage de clavier, transfert de fichiers par Wi-Fi, synchronisation du presse-papiers, partage de souris par Bluetooth",
+  "id": "OneMouse, MouseLink, berbagi mouse, KVM perangkat lunak, KVM virtual, perangkat lunak sakelar KVM, kendalikan Android dari PC, kendalikan Mac dari Windows, berbagi mouse Windows dan Mac, mouse antar-PC, berbagi keyboard, transfer file melalui Wi-Fi, sinkronisasi papan klip, berbagi mouse melalui Bluetooth"
+ },
+ "Can't find a device?": {
+  "pt-BR": "Não consegue encontrar um dispositivo?",
+  "de": "Gerät nicht gefunden?",
+  "zh-TW": "找不到裝置嗎？",
+  "fr": "Vous ne trouvez pas un appareil ?",
+  "id": "Tidak dapat menemukan perangkat?"
  },
  ") and choose a recipient. You can also drag files across the screen edge to a supported Windows PC or Mac. On Android, use the Transfer tab or OneMouse in the share menu.": {
   "pt-BR": ") e escolha um destinatário. Você também pode arrastar arquivos através da borda da tela para um PC ou Mac compatível com Windows. No Android, use a guia Transferência ou OneMouse no menu de compartilhamento.",

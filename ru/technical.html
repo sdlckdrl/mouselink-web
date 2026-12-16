@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Технологии и безопасность | OneMouse для Android, Windows и Mac</title>
+    <meta
+      name="description"
+      content="Как OneMouse подключает Windows к Android, другому ПК с Windows и Mac с Apple Silicon и macOS 13+, какие используются разрешения, как передаются данные и что поддерживается."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="stylesheet" href="../css/onemouse.css" />
+    <link rel="canonical" href="https://onemouse.pages.dev/ru/technical" />
+    <link rel="alternate" hreflang="ko" href="https://onemouse.pages.dev/technical">
+<link rel="alternate" hreflang="en" href="https://onemouse.pages.dev/en/technical">
+<link rel="alternate" hreflang="ja" href="https://onemouse.pages.dev/ja/technical">
+<link rel="alternate" hreflang="zh" href="https://onemouse.pages.dev/zh/technical">
+<link rel="alternate" hreflang="es" href="https://onemouse.pages.dev/es/technical">
+<link rel="alternate" hreflang="pt-BR" href="https://onemouse.pages.dev/pt-br/technical">
+<link rel="alternate" hreflang="de" href="https://onemouse.pages.dev/de/technical">
+<link rel="alternate" hreflang="zh-TW" href="https://onemouse.pages.dev/zh-tw/technical">
+<link rel="alternate" hreflang="fr" href="https://onemouse.pages.dev/fr/technical">
+<link rel="alternate" hreflang="id" href="https://onemouse.pages.dev/id/technical">
+<link rel="alternate" hreflang="ru" href="https://onemouse.pages.dev/ru/technical">
+<link rel="alternate" hreflang="it" href="https://onemouse.pages.dev/it/technical">
+<link rel="alternate" hreflang="tr" href="https://onemouse.pages.dev/tr/technical">
+<link rel="alternate" hreflang="vi" href="https://onemouse.pages.dev/vi/technical">
+<link rel="alternate" hreflang="x-default" href="https://onemouse.pages.dev/technical">
+  <link rel="icon" href="/assets/preview/onemouse-android-icon.png" type="image/png" sizes="240x240">
+<link rel="stylesheet" href="/assets/preview/one-preview.css?v=light1">
+<meta name="theme-color" content="#f5f8fa">
+
+<style>
+:root{color-scheme:light;--paper:var(--preview-bg);--paper2:#eaf3f4;--card:var(--preview-panel);--ink:var(--preview-ink);--muted:var(--preview-muted);--line:var(--preview-line);--line-soft:#eaf1f4;--coral-deep:var(--preview-accent);--coral:#68a892;--blue:#224d96;--shadow-soft:0 9px 20px -18px #152c4055;--shadow:0 16px 32px -25px #152c4070}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--preview-bg);color:var(--preview-ink);font:1rem/1.68 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-wrap:anywhere}
+html:lang(ko) body{word-break:keep-all}
+.legal-skip{position:absolute;top:6px;left:8px;z-index:4;transform:translateY(-180%);padding:.55rem .8rem;border-radius:.45rem;color:white;background:var(--preview-accent)}
+.legal-skip:focus{transform:none}
+#legal-content{padding:0 0 3rem}
+#legal-content .wrap{width:min(880px,calc(100% - 36px));margin-inline:auto}
+#legal-content.main-grid-aligned .wrap:not(.narrow){width:min(1070px,calc(100% - 36px))}
+#legal-content .phero{padding:clamp(32px,6vw,68px) 0 1.45rem}
+#legal-content .ey{padding:0;background:none;color:var(--preview-accent);font-size:.9rem;font-weight:800;letter-spacing:.02em;margin:0 0 .4rem}
+#legal-content h1{font-size:clamp(2rem,5vw,3.55rem);font-weight:800;letter-spacing:-.045em;margin:0;line-height:1.14}
+#legal-content h2{font-size:clamp(1.15rem,3vw,1.55rem);line-height:1.3;letter-spacing:-.025em;margin:0 0 .6rem}
+#legal-content .lead{font-size:1.06rem;margin:.85rem 0 .65rem}
+#legal-content .lead,#legal-content .policy-date{color:var(--preview-muted)}
+#legal-content .policy-date{font-size:.9rem;margin:.55rem 0 0}
+#legal-content .legal{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+#legal-content .phero+section{padding-top:0}
+#legal-content .lcard p,#legal-content .lcard ul,#legal-content .lcard ol{font-size:inherit;color:inherit}
+#legal-content .lcard{background:var(--preview-panel);border:1px solid var(--preview-line);border-radius:14px;padding:clamp(16px,3vw,25px);scroll-margin-top:1rem}
+#legal-content .lcard p,#legal-content .lcard ul,#legal-content .lcard ol{margin:.3rem 0 .65rem}
+#legal-content .lcard li+li{margin-top:.4rem}
+#legal-content .num{display:inline-block;font-size:.84em;color:var(--preview-accent);margin-inline-end:.4em}
+#legal-content a,.legal-languages a{color:var(--preview-accent);text-decoration:underline;text-underline-offset:.2em}
+#legal-content a:focus-visible,.legal-languages a:focus-visible{outline:3px solid var(--preview-accent);outline-offset:3px}
+.legal-languages{width:min(880px,calc(100% - 36px));display:flex;flex-wrap:wrap;gap:.3rem .95rem;margin:.75rem auto 0;color:var(--preview-muted);font-size:.85rem}
+.legal-languages a,.legal-languages span{display:inline-flex;align-items:center;min-height:36px}
+.legal-languages [aria-current]{font-weight:800;color:var(--preview-ink)}
+.preview-footer a[aria-current]{font-weight:800;color:var(--preview-accent)}
+.preview-footer .ato-badge img{display:block;max-width:100%;object-fit:contain}
+</style>
+
+<link rel="stylesheet" href="/css/official-footer.css?v=1">
+<link rel="stylesheet" href="/css/official-language-picker.css?v=1">
+<script src="/js/official-language-picker.js?v=1" defer></script>
+</head>
+  <body>
+    <a class="legal-skip" href="#legal-content">Перейти к содержимому</a>
+<header class="preview-header"><div class="preview-frame">
+  <a class="preview-brand" href="/ru/" aria-label="Главная страница OneMouse"><span class="preview-mark" aria-hidden="true"><img src="/assets/preview/onemouse-android-icon.png" alt="" width="33" height="33"></span>OneMouse</a>
+  <nav class="preview-nav" aria-label="Главное меню"><a href="/ru/">Главная</a><a href="/ru/features">Возможности</a><a href="/ru/guide">Руководство по настройке</a><a href="/ru/help">Помощь</a><a href="/ru/contact">Связаться с поддержкой</a><a href="/ru/download">Скачать</a></nav>
+
+  <div class="one-language-select"><label class="one-language-label" for="one-language-picker">Язык</label><select id="one-language-picker" data-language-picker data-current-language="ru" hidden><option value="ko" lang="ko" data-language-route="/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">한국어</option><option value="en" lang="en" data-language-route="/en/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">English</option><option value="ja" lang="ja" data-language-route="/ja/technical" data-fragments="data-flow handling legal-content network permissions roles scope updates updates-history-note">日本語</option><option value="zh" lang="zh" data-language-route="/zh/technical" data-fragments="data-flow handling legal-content network permissions roles scope updates updates-history-note">简体中文</option><option value="es" lang="es" data-language-route="/es/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Español</option><option value="pt-BR" lang="pt-BR" data-language-route="/pt-br/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Português (Brasil)</option><option value="de" lang="de" data-language-route="/de/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Deutsch</option><option value="zh-TW" lang="zh-TW" data-language-route="/zh-tw/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">繁體中文</option><option value="fr" lang="fr" data-language-route="/fr/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Français</option><option value="id" lang="id" data-language-route="/id/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Bahasa Indonesia</option><option value="ru" lang="ru" data-language-route="/ru/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note" selected>Русский</option><option value="it" lang="it" data-language-route="/it/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Italiano</option><option value="tr" lang="tr" data-language-route="/tr/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Türkçe</option><option value="vi" lang="vi" data-language-route="/vi/technical" data-fragments="data-flow handling legal-content network permissions scope updates updates-history-note">Tiếng Việt</option></select><noscript><nav class="one-language-fallback" aria-label="Язык"><a href="/technical" lang="ko" hreflang="ko">한국어</a><a href="/en/technical" lang="en" hreflang="en">English</a><a href="/ja/technical" lang="ja" hreflang="ja">日本語</a><a href="/zh/technical" lang="zh" hreflang="zh">简体中文</a><a href="/es/technical" lang="es" hreflang="es">Español</a><a href="/pt-br/technical" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/de/technical" lang="de" hreflang="de">Deutsch</a><a href="/zh-tw/technical" lang="zh-TW" hreflang="zh-TW">繁體中文</a><a href="/fr/technical" lang="fr" hreflang="fr">Français</a><a href="/id/technical" lang="id" hreflang="id">Bahasa Indonesia</a><span lang="ru" aria-current="true">Русский</span><a href="/it/technical" lang="it" hreflang="it">Italiano</a><a href="/tr/technical" lang="tr" hreflang="tr">Türkçe</a><a href="/vi/technical" lang="vi" hreflang="vi">Tiếng Việt</a></nav></noscript></div>
+</div></header>
+
+
+    <main id="legal-content" class="main-grid-aligned">
+      <section class="phero wrap">
+        <p class="ey">Технологии и безопасность</p>
+        <h1 class="page">Подключение и безопасность</h1>
+        <p class="lead">
+          Как обрабатываются данные и какие нужны разрешения. Инструкции по настройке см. в разделе <a class="text-link" href="./guide" style="color: var(--coral-deep); font-weight: 700">Руководство пользователя</a>.
+        </p>
+        <nav class="toc" aria-label="На этой странице">
+          <a href="#data-flow">Прямое подключение</a>
+          <a href="#permissions">Разрешения</a>
+          <a href="#handling">Обработка данных</a>
+          <a href="#network">Сеть</a>
+          <a href="#scope">Поддерживаемые функции</a>
+          <a href="#updates">Журнал обновлений</a>
+        </nav>
+      </section>
+
+      <!-- LOCAL FIRST -->
+      <section id="data-flow">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Приоритет локального подключения</p>
+            <h2 class="sec">Данные передаются напрямую между подключёнными устройствами.</h2>
+          </div>
+          <p class="sec-lead" style="max-width: 64ch">Ввод мыши и клавиатуры, файлы и содержимое буфера обмена передаются напрямую между подключёнными устройствами. Подключение LAN использует общую локальную сеть по кабелю или Wi-Fi. При привязке аккаунта Google служба аккаунтов обрабатывает списки устройств и сигналы для установления связи. Ввод и файлы через неё не передаются.</p>
+        </div>
+      </section>
+
+      <!-- PERMISSIONS -->
+      <section class="section-alt" id="permissions">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Разрешения</p>
+            <h2 class="sec">Только разрешения, необходимые для работы функции.</h2>
+            <p class="sec-lead">Android может запрашивать некоторые разрешения при запуске приложения. Ниже указаны требования для отдельных функций, в том числе для специальных возможностей и захвата экрана.</p>
+          </div>
+          <div class="cards">
+            <article class="card accent">
+              <p class="card-lbl">Обязательно</p>
+              <h3>Служба специальных возможностей</h3>
+              <p>
+                Чтобы управлять Android мышью и клавиатурой ПК, обрабатывать удалённый ввод и выполнять действия с экраном, требуется служба специальных возможностей. От неё зависят основные функции OneMouse.
+              </p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">При запуске удалённого управления</p>
+              <h3>Разрешение на захват экрана</h3>
+              <p>
+                При открытии окна удалённого управления мобильным устройством Android показывает системный запрос. Некоторые данные, например содержимое защищённых экранов, могут не отображаться.
+              </p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">Когда приложение запрашивает доступ</p>
+              <h3>Устройства Wi-Fi поблизости</h3>
+              <p>На Android 13 и выше при первом запуске приложение может запросить доступ к устройствам Wi-Fi поблизости и разрешение на уведомления. На Android 12 и выше режим Bluetooth может отдельно запрашивать доступ к устройствам поблизости.</p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">При запуске службы</p>
+              <h3>Уведомления</h3>
+              <p>Используются для отображения состояния фонового подключения. Разрешение запрашивается только при необходимости.</p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">При настройке яркости</p>
+              <h3>Изменение системных настроек</h3>
+              <p>
+                Требуется один раз при первой регулировке яркости мобильного экрана с помощью Alt+Shift+↑/↓.
+              </p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">Рекомендуется</p>
+              <h3>Исключение из оптимизации батареи</h3>
+              <p>
+                Рекомендуется для стабильной работы, если подключение прерывается после отключения экрана. Разрешение необязательно.
+              </p>
+            </article>
+            <article class="card accent">
+              <p class="card-lbl">Mac · только macOS 15+</p>
+              <h3>Локальная сеть</h3>
+              <p>
+                Позволяет Mac находить ПК с Windows в macOS 15+. В macOS 13/14 это разрешение может не отображаться, и приложение его не требует.
+              </p>
+            </article>
+            <article class="card accent">
+              <p class="card-lbl">Обязательно для Mac</p>
+              <h3>Универсальный доступ</h3>
+              <p>
+                Позволяет Mac обрабатывать ввод мыши и клавиатуры с Windows. Для обычного приёма ввода мониторинг ввода не требуется.
+              </p>
+            </article>
+            <article class="card">
+              <p class="card-lbl">Только при трансляции экрана Mac</p>
+              <h3>Запись экрана и системного звука</h3>
+              <p>
+                Используется только при трансляции экрана Mac на Windows. OneMouse не записывает системный звук.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- DATA HANDLING -->
+      <section id="handling">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Обработка данных</p>
+            <h2 class="sec">Обработка данных</h2>
+          </div>
+          <div class="panel">
+            <ul>
+              <li>Для сопряжения по локальной сети или Bluetooth вход в аккаунт не требуется. При необязательной привязке аккаунта Google служба аккаунтов получает списки устройств и сигналы для установления связи. См. <a class="text-link" href="./privacy#google-account">обработку данных аккаунта</a>.</li>
+              <li>
+                Файлы передаются прямо на выбранное устройство и не хранятся на сервере.
+              </li>
+              <li>
+                <b>Данные специальных возможностей не используются ни для рекламы, ни для сбора изображений экрана.</b> Они нужны только для указанных функций, таких как передача ввода и удалённое управление.
+              </li>
+              <li>Отправляйте файлы, выбирая устройство или перетаскивая файлы на него. Если включён общий буфер обмена, при копировании текста не нужно каждый раз выбирать получателя.</li>
+              <li>
+                Приложение Mac хранит ключ сопряжённого сеанса в Связке ключей macOS. Удаление сопряжения отменяет доверенное подключение.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- NETWORK -->
+      <section class="section-alt" id="network">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Сеть</p>
+            <h2 class="sec">Требования к сети</h2>
+          </div>
+          <div class="split">
+            <div class="panel tip">
+              <h3>Рекомендуемая настройка</h3>
+              <ul>
+                <li>Одна сеть Wi-Fi на личном маршрутизаторе (2,4 или 5 ГГц)</li>
+                <li>Сеть, разрешающая обмен данными между устройствами</li>
+                <li>Разрешение на входящие подключения для OneMouse в брандмауэре Windows</li>
+                <li>Доступ OneMouse к локальной сети на Mac под управлением macOS 15+</li>
+              </ul>
+            </div>
+            <div class="panel">
+              <h3>Настройка с ограничениями</h3>
+              <ul>
+                <li>Изоляция клиентов в гостевой или корпоративной сети Wi-Fi</li>
+                <li>Блокировка входящих подключений в сети с профилем «Общедоступная»</li>
+                <li>В таких случаях используйте прямое подключение Bluetooth или личную точку доступа</li>
+              </ul>
+            </div>
+          </div>
+          <p class="sec-lead" style="margin-top: 16px">Устройства должны иметь возможность обмениваться данными напрямую.</p>
+        </div>
+      </section>
+
+      <!-- SCOPE -->
+      <section id="scope">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Поддержка</p>
+            <h2 class="sec">Поддерживаемые платформы и подключения</h2>
+          </div>
+          <div class="panel">
+            <ul>
+              <li>Windows 10 или 11 (x64): подключение к другому ПК с Windows, Android или Mac.</li>
+              <li>Android 8.0 или выше: телефоны и планшеты могут принимать ввод мыши и клавиатуры с Windows. Открытие удалённого экрана Windows на Android — отдельная функция.</li>
+              <li>Mac с Apple Silicon и macOS 13 или выше: подключение к Windows по локальной сети, через аккаунт Google или Bluetooth (бета). Передачу ввода мыши и клавиатуры с Mac на Windows тоже можно настроить по Bluetooth.</li>
+              <li>Bluetooth доступен в бета-режиме для поддерживаемых пар устройств без Wi-Fi и входа в Google. Удалённое видео по Bluetooth не передаётся. Чтобы просматривать экран или окно Mac с Windows, подключите устройства к одной локальной сети и выдайте разрешение на запись экрана на Mac.</li>
+              <li>Подключения по USB/ADB официально не поддерживаются.</li>
+            </ul>
+            <p><a class="text-link" href="/ru/guide">Руководства по подключению для разных устройств</a></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- UPDATES -->
+      <section class="section-alt" id="updates">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <p class="ey">Обновления</p>
+            <h2 class="sec">Журнал недавних обновлений.</h2>
+            <p class="sec-lead" id="updates-history-note">Упоминания будущих выпусков в более ранних записях отражают статус на момент их составления.</p>
+          </div>
+          <h3>Обновления приложений</h3>
+          <div class="log">
+            <div class="log-item">
+              <time datetime="2026-12-15">2026.12.15</time>
+              <div>
+                <p><b><a href="https://github.com/sdlckdrl/mouselink-web/releases/tag/v1.8.2">Windows 1.8.2</a></b></p>
+                <p>В режиме HID (бета) совместимые устройства Android распознают мышь ПК как мышь Bluetooth. Теперь можно настроить разрешения на удалённое управление отдельно для каждого устройства. Панель инструментов удалённого управления занимает меньше места.</p>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-11-24">2026.11.24</time>
+              <div>
+                <p><b><a href="https://github.com/sdlckdrl/mouselink-web/releases/tag/v1.7.1">Windows 1.7.1</a></b></p>
+                <p>Выпущен стандартный установщик (EXE) для Windows 10/11 x64.</p>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-11-19">2026.11.19</time>
+              <div>
+                <p><b><a href="https://github.com/sdlckdrl/mouselink-web/releases/tag/v1.7.0">Windows 1.7.0</a></b></p>
+                <p>Опубликован установщик для Windows 10/11 x64. В этой записи речь идёт об EXE с сайта.</p>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-11-18">2026.11.18</time>
+              <div>
+                <p><b><a href="https://play.google.com/store/apps/details?id=com.mouselink.app">Android · Google Play</a></b></p>
+                <ul style="margin: 8px 0 0; padding-left: 18px">
+                  <li>Ввод мышью теперь стабильнее работает при переходе в режим ожидания и выходе из него во время блокировки или разблокировки телефона.</li>
+                  <li>Приложение надёжнее синхронизирует состояние с ПК, когда телефон выходит из режима ожидания, разблокируется или переключается на другую сеть.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-11-17">2026.11.17</time>
+              <div>
+                <p><b><a href="https://github.com/sdlckdrl/mouselink-web/releases/tag/mac-v1.6.8">macOS 1.6.8 · Apple Silicon</a></b></p>
+                <ul style="margin: 8px 0 0; padding-left: 18px">
+                  <li>Нажмите Control+Option+S, чтобы захватить часть экрана Mac. При управлении Windows по Bluetooth (бета) можно выбрать область на Windows и открыть её предпросмотр на Mac.</li>
+                  <li>После истечения времени ожидания можно повторить поиск по Bluetooth из строки устройства. Повышена контрастность кнопок захвата и предпросмотра.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-10-10">2026.10.10</time>
+              <div>
+                <p><b>Windows 1.5.4</b></p>
+                <ul style="margin: 8px 0 0; padding-left: 18px">
+                  <li>
+                    <p>
+                      Меняйте порядок устройств локальной сети на основном ПК перетаскиванием или кнопками вверх и вниз. Порядок сохраняется автоматически и определяет номера в сочетаниях клавиш для подключения и открытия окон удалённого экрана.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Отвечайте прямо из уведомлений ПК. Нужны версии приложений для ПК и Android с поддержкой ответов, а в исходном уведомлении телефона должна быть кнопка ответа.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Улучшена передача перетаскивания правой кнопкой в окнах удалённого экрана Windows для существующих жестов и расширений браузера.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Устранена случайная отправка исполняемого файла OneMouse на телефон при автозапуске.
+                    </p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-08">2026.08</time>
+              <p>
+                <b>Общедоступная поддержка macOS 13+</b> — для Mac с Apple Silicon доступен общедоступный DMG. Подключите Mac с Windows и настройте его положение, чтобы пользоваться мышью, клавиатурой, обменом файлами и буфером обмена.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-08">2026.08</time>
+              <p>
+                <b
+                  >В следующем выпуске Windows: более стабильное перетаскивание файлов и возврат</b
+                >
+                — при переносе файла между ПК и Mac, возврате до отпускания файла, завершении передачи или отмене положение курсора и состояние перетаскивания останутся согласованными.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-08">2026.08</time>
+              <p>
+                <b
+                  >В следующих выпусках Windows и Android: стабильная ориентация телефона и переходы между несколькими устройствами</b
+                >
+                — телефон больше не будет самопроизвольно менять альбомную и книжную ориентацию на схеме устройств, а позиция курсора и состояние подключения будут сохраняться при повторных переходах между несколькими устройствами.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-07">2026.07</time>
+              <p>
+                <b>Улучшено расположение устройств</b> · <b>Вся схема устройств на другом ПК</b> — устройства больше не перекрываются, а при перетаскивании между двумя другими устройство занимает место между ними. Если переместить опорное устройство, остальные снова примкнут к ПК с Windows. Второй ПК, подключённый по Bluetooth или Wi-Fi, тоже показывает полную схему устройств ПК с Windows.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-07">2026.07</time>
+              <p>
+                <b>Экран остаётся включённым при подключении · затемнение при бездействии</b> — экран телефона остаётся включённым при подключении и затемняется при бездействии для экономии заряда. Это работает и при одновременном подключении нескольких устройств.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-07">2026.07</time>
+              <p>
+                <b>Расположение других устройств на мобильном устройстве</b> ·
+                <b>расположение цепочкой (в один ряд)</b> — на телефоне можно посмотреть, как расположены другие подключённые устройства, и выстроить ПК, телефон и ещё один ПК в один ряд.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-07">2026.07</time>
+              <p>
+                <b>Эффект перехода курсора между устройствами</b> ·
+                <b>Ctrl+Alt+Backspace для возврата в центр</b> — курсор плавно переходит между устройствами. Если вы потеряли его из виду, верните его в центр монитора.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-07">2026.07</time>
+              <p>
+                <b>Отправка в мессенджерах по Enter</b> — в мессенджерах нажимайте Enter на клавиатуре ПК для отправки, а Shift+Enter — для перехода на новую строку.
+              </p>
+            </div>
+            <div class="log-item">
+              <time datetime="2026-06">2026.06</time>
+              <p>
+                <b>Прямое подключение по Bluetooth</b> · <b>Bluetooth между ПК</b> — подключайтесь к телефону или другому ПК без маршрутизатора Wi-Fi для передачи ввода, буфера обмена и файлов.
+              </p>
+            </div>
+          </div>
+          <div class="lcard website-update" style="margin-top: 1.25rem">
+            <h3>Обновления сайта</h3>
+            <p><time datetime="2026-11-20">2026.11.20</time></p>
+            <p><a href="/ru/compare">Сравнение приложений</a> теперь показывает инструменты рядом, а <a href="/ru/help#faq">Помощь</a> собирает ответы на частые вопросы в одном месте. Эти изменения относятся к сайту.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="preview-footer official-footer"><div class="preview-frame">
+  <div class="official-footer-credit"><span>© 2026 OneMouse</span><a class="ato-badge" href="https://alternativeto.net/software/onemouse/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="OneMouse | AlternativeTo" width="171" height="55" loading="lazy"></a></div>
+  <nav class="preview-refs" aria-label="Ресурсы"><a href="/ru/compare">Сравнение приложений</a><a href="/ru/technical">Технологии и безопасность</a><a href="/ru/privacy">Политика конфиденциальности</a><a href="/ru/terms">Условия использования</a><a href="/ru/licenses">Лицензии открытого ПО</a></nav>
+</div></footer>
+  </body>
+</html>

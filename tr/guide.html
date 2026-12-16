@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kılavuz | OneMouse — Android, Windows PC ve Mac’i bağlayın</title>
+    <meta
+      name="description"
+      content="OneMouse’u kurun. Ekran görüntüsü alıp paylaşmayı, Android’den bilgisayarı uzaktan denetlemeyi, dosya ve pano aktarımını ve Bluetooth bağlantılarını öğrenin."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="canonical" href="https://onemouse.pages.dev/tr/guide" />
+    <link rel="alternate" hreflang="ko" href="https://onemouse.pages.dev/guide">
+<link rel="alternate" hreflang="en" href="https://onemouse.pages.dev/en/guide">
+<link rel="alternate" hreflang="ja" href="https://onemouse.pages.dev/ja/guide">
+<link rel="alternate" hreflang="zh" href="https://onemouse.pages.dev/zh/guide">
+<link rel="alternate" hreflang="es" href="https://onemouse.pages.dev/es/guide">
+<link rel="alternate" hreflang="pt-BR" href="https://onemouse.pages.dev/pt-br/guide">
+<link rel="alternate" hreflang="de" href="https://onemouse.pages.dev/de/guide">
+<link rel="alternate" hreflang="zh-TW" href="https://onemouse.pages.dev/zh-tw/guide">
+<link rel="alternate" hreflang="fr" href="https://onemouse.pages.dev/fr/guide">
+<link rel="alternate" hreflang="id" href="https://onemouse.pages.dev/id/guide">
+<link rel="alternate" hreflang="ru" href="https://onemouse.pages.dev/ru/guide">
+<link rel="alternate" hreflang="it" href="https://onemouse.pages.dev/it/guide">
+<link rel="alternate" hreflang="tr" href="https://onemouse.pages.dev/tr/guide">
+<link rel="alternate" hreflang="vi" href="https://onemouse.pages.dev/vi/guide">
+<link rel="alternate" hreflang="x-default" href="https://onemouse.pages.dev/guide">
+  <meta name="theme-color" content="#f5f8fa">
+<style>
+:root{color-scheme:light;--bg:var(--preview-bg);--surface:var(--preview-panel);--ink:var(--preview-ink);--muted:var(--preview-muted);--mint:var(--preview-accent);--line:var(--preview-line);--radius:18px}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}a{color:var(--mint);text-underline-offset:.2em}a:focus-visible,summary:focus-visible{outline:3px solid var(--mint);outline-offset:4px}a,summary{touch-action:manipulation}.wrap{width:min(980px,calc(100% - 36px));margin-inline:auto}.top{border-bottom:1px solid var(--preview-line)}.top .wrap,.foot .wrap{min-height:62px;display:flex;gap:14px;justify-content:space-between;align-items:center;flex-wrap:wrap}.top a,.foot a{color:var(--ink)}.brand{display:inline-flex;align-items:center;gap:.59rem;font-size:1.12rem;font-weight:850;text-decoration:none;letter-spacing:-.035em}.mark{display:grid;place-items:center;width:32px;height:32px;background:var(--mint);color:#fff;border-radius:10px}.mark svg{width:18px}.top-links{display:flex;gap:12px;font-size:.9rem}.skip{position:absolute;left:12px;top:-160px;background:var(--mint);color:#fff;padding:9px;border-radius:8px;z-index:3}.skip:focus{top:8px}.hero{padding:44px 0 27px;background:radial-gradient(ellipse at 79% 0%,#e3f4f1 0,transparent 67%)}.tag{display:inline-flex;gap:8px;align-items:center;font-size:.82rem;letter-spacing:.04em;color:var(--mint);font-weight:800;margin:0 0 10px}.tag em{font-style:normal;color:var(--muted);border:1px solid #afc3ce;border-radius:999px;padding:1px 7px}.hero h1{font-size:clamp(2.05rem,6vw,3.66rem);line-height:1.14;letter-spacing:-.062em;margin:0}.hero p:not(.tag){color:var(--muted);margin:14px 0 18px;max-width:42ch}.device-nav{display:grid;gap:7px;grid-template-columns:1fr}.device-nav a{display:flex;min-height:46px;align-items:center;gap:10px;border-radius:11px;border:1px solid #7b929f;background:#fff;color:var(--ink);text-decoration:none;padding:8px 11px;font-size:.95rem;font-weight:760}.device-nav a[aria-current]{border-color:var(--mint);background:var(--preview-soft);color:#115c4d}.device-nav a:hover{border-color:var(--preview-accent)}.device-nav .number{display:inline-grid;place-items:center;min-width:27px;height:27px;border-radius:50%;background:#e7eef4;color:#2d4960;font-size:.76rem}.device-nav a[aria-current] .number{color:#fff;background:var(--mint)}.body{padding:20px 0 56px}.panel{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:17px;margin-bottom:20px;scroll-margin-top:14px}.panel h2,.section h2{font-size:clamp(1.55rem,4vw,2.18rem);line-height:1.22;letter-spacing:-.045em;margin:0 0 10px}.pill{display:inline-block;border-radius:999px;padding:2px 9px;color:var(--mint);background:var(--preview-soft);font-size:.84rem;font-weight:800;margin:0 0 9px}.panel p{color:var(--muted);margin:0 0 12px}.steps{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:11px;counter-reset:guide}.steps>li{min-width:0;counter-increment:guide;position:relative;border:1px solid var(--preview-line);border-radius:12px;padding:15px 13px 10px 44px;background:#f8fbfc}.steps>li::before{content:counter(guide);display:grid;place-items:center;position:absolute;left:11px;top:14px;width:24px;height:24px;border-radius:50%;background:var(--preview-soft);color:#115c4d;font-weight:800;font-size:.79rem}.steps h3{font-size:1.08rem;line-height:1.35;margin:0 0 6px;letter-spacing:-.025em}.steps p{font-size:.95rem;margin-bottom:9px}.path{color:var(--ink);font-weight:690}.shot{margin:10px 0 7px}.shot a{display:block;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#e9f1f4;line-height:0}.shot img{width:100%;height:auto;max-height:230px;display:block;object-fit:contain}.shot figcaption{font-size:.82rem;color:var(--muted);margin-top:4px}.split-shot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.tip{color:#194b43;background:#e6f5f1;border-left:3px solid var(--mint);border-radius:8px;padding:9px 11px;margin:12px 0;font-size:.9rem}.tip a{white-space:normal}.panel details{border-top:1px solid var(--line);margin-top:15px;padding:10px 0 0}.panel summary{font-weight:770;cursor:pointer;min-height:44px;display:list-item;padding:6px 0;color:var(--ink)}.panel details p{font-size:.94rem}.section{margin:34px 0 0;padding-top:23px;border-top:1px solid var(--line)}.group{display:grid;gap:9px}.card{border:1px solid var(--line);border-radius:11px;padding:12px;background:#fff}.card h3{margin:0 0 5px;font-size:1rem}.card p{color:var(--muted);font-size:.9rem;margin:0 0 6px}.card a{font-weight:700}.section>p{color:var(--muted);font-size:.92rem}.foot{border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;padding-block:7px}.foot nav{display:flex;gap:13px;flex-wrap:wrap}
+@media(min-width:500px){.device-nav{grid-template-columns:repeat(3,minmax(0,1fr))}.device-nav a{justify-content:center;padding-inline:6px}}
+@media(min-width:680px){.hero{padding-block:63px 34px}.panel{padding:25px}.steps,.group{grid-template-columns:repeat(2,minmax(0,1fr))}.shot img{max-height:250px}}
+@media(min-width:850px){.group{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.steps>li,.panel .group .card{display:flex;flex-direction:column}
+.steps>li>.shot,.steps>li>.split-shot,.panel .group .card .shot{margin-top:auto;padding-top:8px}
+.shot a{position:relative;aspect-ratio:16/10;display:block}
+.shot img{position:absolute;inset:0;width:100%;height:100%;max-height:none;min-height:0;object-fit:contain}
+.split-shot .shot a{aspect-ratio:8/10}
+.shot--diagram a{background:#edf4f6}
+.shot--example a{background:#eef4ff}
+.shot--access-entry a{aspect-ratio:3/1}
+.shot--screen-recording a{aspect-ratio:15/7}
+.access-flow{display:grid;gap:8px;margin-top:4px}
+.access-flow .shot{margin:0}
+.access-flow .shot a{aspect-ratio:15/7;background:#eff3fa}
+.access-flow .shot-label{margin-right:.25rem}
+@media(min-width:560px){.access-flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.shot--example .shot-label{background:#e7efff;color:#244683}
+.shot--detail a{aspect-ratio:3/1;background:#f2f6fa}
+.panel details .shot--detail{max-width:640px}
+.shot-label{display:inline-block;margin-inline-end:.4rem;padding:.02rem .35rem;background:#e4eef3;color:#345264;border-radius:.25rem;font-size:.72rem;font-weight:760}
+.shot--diagram .shot-label{background:#e2f2ec;color:#196254}
+.panel details>.shot,.panel details #connect-bluetooth .shot{max-width:540px}
+#mac-bluetooth li strong{display:block}
+#alternatives h3{margin:.35rem 0 .65rem;font-size:1rem;text-wrap:balance}
+#alternatives ol,#windows-bluetooth ol,#mac-bluetooth ul{padding-inline-start:1.4rem;line-height:1.65}
+#alternatives li+li,#windows-bluetooth li+li,#mac-bluetooth li+li{margin-top:.65rem}
+#alternatives li::marker,#windows-bluetooth li::marker,#mac-bluetooth li::marker{color:var(--mint);font-weight:700}
+#alternatives:lang(ko),#windows-bluetooth:lang(ko),#mac-bluetooth:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:410px){.steps>li{padding:13px 10px 10px 36px}.steps>li::before{left:7px}.shot-label{font-size:.68rem}}
+
+.shot-dialog{padding:0;border:0;background:transparent;color:white;max-width:calc(100vw - 24px);max-height:calc(100dvh - 72px);overflow:visible}
+.shot-dialog::backdrop{background:rgba(9,18,33,.91)}
+.shot-dialog img{display:block;width:auto;height:auto;min-width:0;max-width:min(1100px,calc(100vw - 24px));max-height:calc(100dvh - 84px);object-fit:contain;border-radius:8px;background:#f1f5f9}
+.shot-dialog p{margin:0;padding:14px;text-align:center;background:#17243b;border-radius:8px}
+.shot-dialog button{position:fixed;z-index:1;top:max(8px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));width:44px;height:44px;display:grid;place-items:center;padding:0;border:1px solid #8091a8;border-radius:50%;background:#17243b;color:#fff;font:400 27px/1 system-ui;cursor:pointer}
+.shot-dialog button:focus-visible{outline:3px solid #9bc4ff;outline-offset:2px}.shot-dialog:not([open]){display:none}.shot-dialog [hidden]{display:none}
+html:has(.shot-dialog[open]){overflow:hidden;overscroll-behavior:none}
+a[aria-haspopup="dialog"]:has(img){cursor:zoom-in}
+
+.pairing-flow{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.pairing-flow .shot{margin:0}
+.pairing-flow .shot a{aspect-ratio:8/5}
+.guide-checks{list-style:none;counter-reset:cursor-check;margin:12px 0 10px;padding:0;display:grid;gap:8px}
+.guide-checks li{counter-increment:cursor-check;border:1px solid var(--line);border-radius:10px;background:#f8fbfc;padding:8px 10px;display:flex;align-items:baseline;gap:8px;font-size:.93rem;color:var(--muted)}
+.guide-checks li::before{content:counter(cursor-check);display:grid;place-items:center;flex:none;width:21px;height:21px;border-radius:50%;background:var(--preview-soft);color:#115c4d;font-size:.74rem;font-weight:780}
+.guide-checks li strong{color:var(--ink)}
+#cursor-check h2{font-size:clamp(1.17rem,3vw,1.5rem);margin-bottom:6px}
+#cursor-check p{margin-bottom:0}
+@media(min-width:560px){.pairing-flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:680px){
+  .guide-checks{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+    [data-legacy-link]{display:none}
+    [data-legacy-link]:target{display:block;margin:1rem 0 1.75rem;padding:1rem 1.15rem;border:1px solid var(--preview-line);border-left:4px solid var(--preview-accent);border-radius:12px;background:var(--preview-panel);scroll-margin-top:1.5rem}
+    [data-legacy-link] h2{font-size:1.2rem;margin:0 0 .45rem}
+    [data-legacy-link] p{margin:.4rem 0}
+    [data-legacy-link] a{font-weight:700}
+  </style>
+<link rel="icon" href="/assets/preview/onemouse-android-icon.png" type="image/png" sizes="240x240">
+<link rel="stylesheet" href="/assets/preview/one-preview.css?v=light1">
+<style>.topic-language-links{padding:7px 0;display:flex;gap:8px;flex-wrap:wrap;width:min(980px,calc(100% - 36px));margin:auto;font-size:.9rem}.topic-language-links [aria-current]{font-weight:750}</style>
+<style>
+.guide-languages{display:flex;flex-wrap:wrap;gap:.45rem .85rem;margin:1.1rem 0 0;font-size:.9rem}.guide-languages a{color:var(--ink)}
+.guide-full{margin:1.7rem 0;scroll-margin-top:1.5rem}.guide-full>.wrap{width:100%}
+.guide-full h3{margin:1.1rem 0 .35rem}.guide-full .panel{padding:1rem;margin:0;background:#f8fbfc}
+.guide-full .split{display:grid;gap:.75rem;margin-block:.85rem}.guide-full figure{min-width:0;margin:0}
+.guide-full figure img{display:block;width:100%;height:auto;max-height:360px;object-fit:contain}
+.guide-full figcaption{font-size:.87rem;color:var(--muted);margin-top:.3rem}
+.guide-full .table-wrap{overflow:auto}.guide-full table{border-collapse:collapse;width:100%;min-width:280px;font-size:.94rem}.guide-full td,.guide-full th{text-align:start;vertical-align:top;padding:.65rem .55rem;border-bottom:1px solid var(--line)}.guide-full th{background:#f0f6f8}.guide-full kbd{display:inline-block;padding:.02em .28em;border:1px solid var(--line);border-radius:.25em}.guide-full summary small{font-weight:400;margin-inline-start:.5em}
+.guide-full [id]{scroll-margin-top:1.5rem}
+@media(min-width:640px){.guide-full .split{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<link rel="stylesheet" href="/css/official-footer.css?v=1">
+<style>
+.text-transfer-walkthrough{margin:16px 0;scroll-margin-top:12px}
+.text-transfer-walkthrough h3{margin:0 0 4px;line-height:1.4}
+.text-transfer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.text-transfer-grid .shot{min-width:0;margin:0}
+.text-transfer-grid .shot a{aspect-ratio:9/15;background:#edf4fb}
+.text-transfer-grid .shot img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:contain}
+.text-transfer-grid .shot figcaption{margin-top:4px}
+@media(min-width:820px){.text-transfer-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style><link rel="stylesheet" href="/css/official-language-picker.css?v=1">
+<script src="/js/official-language-picker.js?v=1" defer></script>
+<style>
+/* Keep each physical key chord intact, even when listed alongside alternatives. */
+#shortcuts .kt th:first-child,#shortcuts .kt td:first-child{width:27%;min-width:14.6rem}
+#shortcuts .key-chord{display:inline-flex;align-items:center;gap:.14rem;white-space:nowrap;overflow-wrap:normal;word-break:normal;vertical-align:middle}
+#shortcuts .key-chord kbd{display:inline-block;white-space:nowrap;padding:.15rem .36rem;border:1px solid #7ba8de;border-radius:.32rem;background:#e6f1ff;color:#123f77;font:750 .79rem/1.35 system-ui,sans-serif;box-shadow:0 1px #7ba8de}
+#shortcuts .key-chord--priority kbd{background:#174c91;color:#fff;border-color:#10376b;box-shadow:0 1px #10376b}
+@media(max-width:600px){
+  #shortcuts .table-wrap{overflow:visible}
+  #shortcuts .kt{display:block;min-width:0}
+  #shortcuts .kt thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  #shortcuts .kt tbody{display:grid;gap:8px}
+  #shortcuts .kt tbody tr{display:grid;padding:8px 10px;gap:4px;background:#f6fafc;border:1px solid var(--line);border-radius:8px}
+  #shortcuts .kt tbody td{min-width:0;width:auto;padding:1px 0;border:0}
+  #shortcuts .kt tbody td:first-child{min-width:0;width:auto}
+}
+</style>
+<link rel="stylesheet" href="/css/guide-handoff.css?v=static-layout">
+<script defer src="/js/guide-handoff-capture.js"></script>
+<script defer src="/js/guide-handoff-workspace.js?v=locales14"></script>
+<script defer src="/js/guide-handoff.js?v=locales14"></script>
+<link rel="stylesheet" href="/css/auxiliary-monitor.css">
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="preview-header"><div class="preview-frame">
+  <a class="preview-brand" href="/tr/" aria-label="OneMouse ana sayfası"><span class="preview-mark" aria-hidden="true"><img src="/assets/preview/onemouse-android-icon.png" alt="" width="33" height="33"></span>OneMouse</a>
+  <nav class="preview-nav" aria-label="Ana gezinme menüsü"><a href="/tr/">Ana sayfa</a><a href="/tr/features">Özellikler</a><a href="/tr/guide" aria-current="page">Kurulum kılavuzu</a><a href="/tr/help">Yardım</a><a href="/tr/contact">Destek ekibine ulaşın</a><a href="/tr/download">İndir</a></nav>
+
+  <div class="one-language-select"><label class="one-language-label" for="one-language-picker">Dil</label><select id="one-language-picker" data-language-picker data-current-language="tr" hidden><option value="ko" lang="ko" data-language-route="/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">한국어</option><option value="en" lang="en" data-language-route="/en/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">English</option><option value="ja" lang="ja" data-language-route="/ja/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">日本語</option><option value="zh" lang="zh" data-language-route="/zh/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">简体中文</option><option value="es" lang="es" data-language-route="/es/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">Español</option><option value="pt-BR" lang="pt-BR" data-language-route="/pt-br/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">Português (Brasil)</option><option value="de" lang="de" data-language-route="/de/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">Deutsch</option><option value="zh-TW" lang="zh-TW" data-language-route="/zh-tw/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">繁體中文</option><option value="fr" lang="fr" data-language-route="/fr/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">Français</option><option value="id" lang="id" data-language-route="/id/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">Bahasa Indonesia</option><option value="ru" lang="ru" data-language-route="/ru/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">Русский</option><option value="it" lang="it" data-language-route="/it/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">Italiano</option><option value="tr" lang="tr" data-language-route="/tr/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title" selected>Türkçe</option><option value="vi" lang="vi" data-language-route="/vi/guide" data-fragments="account-android account-mac account-title account-windows alternatives android android-access android-handoff android-shortcuts-title android-title auxiliary-monitor auxiliary-monitor-title bluetooth bluetooth-hid connect-account connect-bluetooth connect-wifi cursor-check cursor-check-title device-order file-receive-folder files guide-image-viewer keyboard-shortcuts lan-reconnect-title mac mac-access mac-bluetooth mac-handoff mac-pairing mac-screen-recording mac-title main mobile-pc-remote mouse-gestures mouse-gestures-title next next-title notifications pc-shortcuts-title pcpc permissions position quick remote remote-gesture-examples screenshots shortcuts shortcuts-next-release start text-to-pc text-transfer-title windows windows-bluetooth windows-handoff windows-remote windows-title">Tiếng Việt</option></select><noscript><nav class="one-language-fallback" aria-label="Dil"><a href="/guide" lang="ko" hreflang="ko">한국어</a><a href="/en/guide" lang="en" hreflang="en">English</a><a href="/ja/guide" lang="ja" hreflang="ja">日本語</a><a href="/zh/guide" lang="zh" hreflang="zh">简体中文</a><a href="/es/guide" lang="es" hreflang="es">Español</a><a href="/pt-br/guide" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/de/guide" lang="de" hreflang="de">Deutsch</a><a href="/zh-tw/guide" lang="zh-TW" hreflang="zh-TW">繁體中文</a><a href="/fr/guide" lang="fr" hreflang="fr">Français</a><a href="/id/guide" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/ru/guide" lang="ru" hreflang="ru">Русский</a><a href="/it/guide" lang="it" hreflang="it">Italiano</a><span lang="tr" aria-current="true">Türkçe</span><a href="/vi/guide" lang="vi" hreflang="vi">Tiếng Việt</a></nav></noscript></div>
+</div></header>
+<main id="main">
+  <div class="hero"><div class="wrap">
+    <p class="tag">OneMouse kurulum kılavuzu</p>
+    <h1>Hangi cihazı bağlamak istiyorsunuz?</h1>
+    <p>Fare ve klavyenizin bağlı olduğu Windows bilgisayardan başlayın. Yerel ağ bağlantısı için aşağıdan bir cihaz seçin. Başka bir bağlantı yöntemi de seçebilirsiniz. <a href="#connect-account">Google Hesabı</a> · <a href="#bluetooth">Bluetooth ile Wi-Fi olmadan bağlanın (beta)</a></p>
+    <nav class="device-nav" aria-label="Bağlanılacak cihaz">
+      <a href="#android" data-device="android"><span class="number" aria-hidden="true">01</span> Android telefon veya tablet</a>
+      <a href="#mac" data-device="mac"><span class="number" aria-hidden="true">02</span>Mac</a>
+      <a href="#windows" data-device="windows"><span class="number" aria-hidden="true">03</span> Başka bir Windows bilgisayar</a>
+    </nav>
+
+  </div></div>
+  <div class="body wrap">
+    <p class="tip">Bazı örnek ekran görüntülerinde arayüz Korecedir. Menü adları dilinize göre değişebilir.</p>
+    <section id="position" data-legacy-link aria-label="Cihaz yerleşimi ve işaretçi geçiş noktaları"><h2>Cihaz yerleşimi ve işaretçi geçiş noktaları</h2><p>Ayrıntılı adımlar için güncel kılavuza bakın.</p><p><a href="/tr/guide-reference#position">Kılavuzun tamamını okuyun</a></p></section>
+    <section id="remote" data-legacy-link aria-label="Uzak ekranı açın"><h2>Uzak ekranı açın</h2><p>Ayrıntılı adımlar için güncel kılavuza bakın.</p><p><a href="/tr/guide-reference#remote">Kılavuzun tamamını okuyun</a></p></section>
+    <section id="windows-remote" data-legacy-link aria-label="Windows’ta uzaktan denetim penceresini kullanma"><h2>Windows’ta uzaktan denetim penceresini kullanma</h2><p>Ayrıntılı adımlar için güncel kılavuza bakın.</p><p><a href="/tr/guide-reference#windows-remote">Kılavuzun tamamını okuyun</a></p></section>
+    <section id="mobile-pc-remote" data-legacy-link aria-label="Bilgisayarı telefonunuzdan denetleyin"><h2>Bilgisayarı telefonunuzdan denetleyin</h2><p>Ayrıntılı adımlar için güncel kılavuza bakın.</p><p><a href="/tr/guide-reference#mobile-pc-remote">Kılavuzun tamamını okuyun</a></p></section>
+    <section id="remote-gesture-examples" data-legacy-link aria-label="Uzaktan denetim hareketleri"><h2>Uzaktan denetim hareketleri</h2><p>Ayrıntılı adımlar için güncel kılavuza bakın.</p><p><a href="/tr/guide-reference#remote-gesture-examples">Kılavuzun tamamını okuyun</a></p></section>
+    <section id="mouse-gestures" data-legacy-link aria-label="Fare hareketleri"><h2>Fare hareketleri</h2><p>Ayrıntılı adımlar için güncel kılavuza bakın.</p><p><a href="/tr/guide-reference#mouse-gestures">Kılavuzun tamamını okuyun</a></p></section>
+    <section id="mouse-gestures-title" data-legacy-link aria-label="Fare hareketleri"><h2>Fare hareketleri</h2><p>Ayrıntılı adımlar için güncel kılavuza bakın.</p><p><a href="/tr/guide-reference#mouse-gestures-title">Kılavuzun tamamını okuyun</a></p></section>
+    <section id="files" data-legacy-link aria-label="Dosyalar ve pano"><h2>Dosyalar ve pano</h2><p>Ayrıntılı adımlar için güncel kılavuza bakın.</p><p><a href="/tr/guide-reference#files">Kılavuzun tamamını okuyun</a></p></section>
+    <section id="screenshots" data-legacy-link aria-label="Ekran görüntüsü alın ve gönderin"><h2>Ekran görüntüsü alın ve gönderin</h2><p>Ayrıntılı adımlar için güncel kılavuza bakın.</p><p><a href="/tr/guide-reference#screenshots">Kılavuzun tamamını okuyun</a></p></section>
+    <section id="notifications" data-legacy-link aria-label="Telefon bildirimleri ve yanıtları"><h2>Telefon bildirimleri ve yanıtları</h2><p>Ayrıntılı adımlar için güncel kılavuza bakın.</p><p><a href="/tr/guide-reference#notifications">Kılavuzun tamamını okuyun</a></p></section>
+    <section id="bluetooth" data-legacy-link aria-label="Bluetooth ile bağlanın (beta)"><h2>Bluetooth ile bağlanın (beta)</h2><p>Ortak Wi-Fi ağına veya Google ile oturum açmaya gerek kalmadan yakındaki cihazları bağlayın.</p><p><a href="#connect-bluetooth">Android</a> · <a href="#windows-bluetooth">Windows bilgisayar</a> · <a href="#mac-bluetooth">Mac</a> · <a href="/tr/guide-reference#bluetooth">Kılavuzun tamamını okuyun</a></p></section>
+    <section id="permissions" data-legacy-link aria-label="Cihaza göre izinler"><h2>Cihaza göre izinler</h2><p>Ayrıntılı adımlar için güncel kılavuza bakın.</p><p><a href="/tr/guide-reference#permissions">Kılavuzun tamamını okuyun</a></p></section>
+    <section class="panel" id="android" data-device-panel aria-labelledby="android-title">
+      <p class="pill">Önerilen · Aynı yönlendirici üzerinden bağlanın</p>
+      <span id="start" aria-hidden="true"></span>
+      <span id="connect-wifi" aria-hidden="true"></span>
+      <h2 id="android-title" tabindex="-1">Android telefon veya tablet bağlayın</h2>
+      <p>QR kodu veya altı haneli kod kullanın. Kablolu bilgisayar da aynı yönlendiriciyi kullanıyorsa bağlanabilir. Google ile oturum açmanız gerekmez. <a href="#connect-account">Google Hesabıyla bağlanın</a> · <a href="#connect-bluetooth">Bluetooth ile bağlanın (beta)</a></p>
+      <ol class="steps">
+        <li id="android-access"><h3>Uygulamayı açın ve Android Erişilebilirlik özelliğini etkinleştirin</h3><p>Windows ve Android’de <a href="/tr/#get">OneMouse’u yükleyin</a> ve aynı yönlendirici üzerinden bağlanın. Telefonunuzda OneMouse için şu hizmeti etkinleştirin: <strong>Erişilebilirlik</strong>. Aşağıdaki adımları izleyin. Örnekte Galaxy cihazı kullanılır. Menü adları cihaza ve Android sürümüne göre değişebilir.</p>
+          <figure class="shot shot--example shot--access-entry"><a href="/assets/preview/guide/android-access-entry-example.svg" aria-label="Android OneMouse ana sayfasındaki “Erişilebilirlik izni gerekli” kartını büyüt"><img src="/assets/preview/guide/android-access-entry-example.svg" width="480" height="161" alt="Android OneMouse ana sayfasındaki “Erişilebilirlik izni gerekli” kartı" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Uygulama ekranı çizimi</span> ① Bu kart görünüyorsa dokunun. Görünmüyorsa telefonunuzun ayarlarında Erişilebilirlik’i açın.</figcaption></figure>
+          <div class="access-flow"><figure class="shot shot--example"><a href="/assets/preview/guide/galaxy-accessibility-installed-apps-example.svg" aria-label="Galaxy’de One Mouse’un gösterildiği Erişilebilirlik → Yüklü uygulamalar ekranını büyüt"><img src="/assets/preview/guide/galaxy-accessibility-installed-apps-example.svg" width="480" height="224" alt="Galaxy’de Erişilebilirlik → Yüklü uygulamalar listesinde vurgulanan One Mouse" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Galaxy ekran örneği</span> ② Yüklü uygulamalar altında One Mouse’u seçin.</figcaption></figure><figure class="shot shot--example"><a href="/assets/preview/guide/galaxy-accessibility-onemouse-switch-example.svg" aria-label="Galaxy’de üst anahtarı açık olan One Mouse Erişilebilirlik ekranını büyüt"><img src="/assets/preview/guide/galaxy-accessibility-onemouse-switch-example.svg" width="480" height="224" alt="Galaxy Erişilebilirlik ayarlarında One Mouse için üst anahtar" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Galaxy ekran örneği</span> ③ Üstteki anahtarı açın. Onay istenirse “İzin ver”i seçin.</figcaption></figure></div></li>
+        <li><h3>Windows’ta QR kodunu veya altı haneli kodu bulun</h3><p><span class="path">Cihazlar → Diğer bağlantı yöntemleri → Bu bilgisayarın QR kodu ve eşleştirme kodu</span>.</p>
+          <figure class="shot"><a href="/assets/pairing/pc-code-en.webp" aria-label="Windows QR ve eşleştirme kodu örneğini büyüt"><img src="/assets/pairing/pc-code-en.webp" width="888" height="742" alt="Windows OneMouse QR kodu ve altı haneli eşleştirme kodu penceresi" loading="lazy"></a><figcaption><span class="shot-label">Uygulama ekranı örneği</span> Kendi bilgisayarınızda gösterilen kodu kullanın.</figcaption></figure></li>
+        <li class="guide-connect-step"><h3>Android’de kodu girin veya QR kodunu tarayın</h3><p><span class="path">Ana sayfa → Diğer bağlantı yöntemleri → QR koduyla veya eşleştirme koduyla bilgisayar ekle</span>. <strong>Sayısal kod</strong> seçeneğinde kodu girebilirsiniz. Bilgisayar ekranını taramak için <strong>QR kodunu tara → Kamerayı aç</strong> yolunu kullanın. <a href="/assets/preview/guide/android-bluetooth-entry-ko.webp">QR koduyla veya eşleştirme koduyla bilgisayar ekleme seçeneğini nerede bulabilirsiniz?</a></p>
+          <div class="split-shot">
+            <figure class="shot"><a href="/assets/pairing/android-code-en.webp" aria-label="Android sayısal kod örneğini büyüt"><img src="/assets/pairing/android-code-en.webp" width="1080" height="2400" alt="Android OneMouse sayısal kod sekmesi" loading="lazy"></a><figcaption><span class="shot-label">Uygulama ekranı örneği</span> Altı haneli kod</figcaption></figure>
+            <figure class="shot"><a href="/assets/pairing/android-qr-en.webp" aria-label="Android QR kodu tarama örneğini büyüt"><img src="/assets/pairing/android-qr-en.webp" width="1080" height="2400" alt="Android OneMouse QR kodu tarama sekmesi" loading="lazy"></a><figcaption><span class="shot-label">Uygulama ekranı örneği</span> QR kodu</figcaption></figure>
+          </div></li>
+        <li id="android-handoff" data-handoff="android"><h3>Cihazları yerleştirin ve işaretçiyi geçirin</h3><p>Android ana sayfasında, <strong>Kayıtlı bilgisayarlar</strong> bölümünde bağlantıyı kontrol edin. Windows’ta telefonu veya tableti gerçekte durduğu kenara yerleştirin ve işaretçiyi o kenardaki geçiş noktasından geçirin.</p>
+          <details class="handoff-original"><summary>Yerleşim örneğini görüntüle</summary><figure class="shot"><a href="/assets/pairing/pc-position-en.webp" aria-label="Android cihaz yerleşimi örneğini büyüt"><img src="/assets/pairing/pc-position-en.webp" width="2240" height="1800" alt="Windows OneMouse’ta bilgisayarın sağına yerleştirilen Android cihaz" loading="lazy"></a><figcaption><span class="shot-label">Uygulama ekranı örneği</span> İşaretçiyi cihaza doğru hareket ettirin.</figcaption></figure></details></li>
+      </ol>
+      <details id="alternatives"><summary>Bluetooth ile bağlanın (beta)</summary>
+        <div id="connect-bluetooth">
+          <h3>OneMouse varsayılanı · Windows → Android</h3>
+          <p>Wi-Fi, Google ile oturum açma veya OneMouse eşleştirme kodu gerekmez. Varsayılan mod için şu üç adım yeterlidir.</p>
+          <ol>
+            <li>Her iki cihazda da Bluetooth’u açın. Ardından Android için OneMouse’un Ana sayfa sekmesinden Bluetooth’u etkinleştirin. Android 12 veya üstünde istenirse Yakındaki cihazlar iznini verin. Erişilebilirlik ayarlarında OneMouse’u etkinleştirin.</li>
+            <li>Telefonunuzu Windows Bluetooth ayarlarında bir kez eşleştirin. Cihazlar zaten eşleştirilmişse bu adımı atlayın.</li>
+            <li>Windows için OneMouse’ta Cihaz yönetimi → Diğer bağlantı yöntemleri → Bluetooth bölümünü açıp “Yenile”yi seçin. Telefonunuzun adının yanındaki bağlantı anahtarını açın. Ardından işaretçiyi, yerleşiminize uyan ekran kenarından geçirin.</li>
+          </ol>
+          <p>Bluetooth üzerinden uzak ekran görüntüsü aktarılmaz. <a href="/tr/compatibility#support">Desteklenen cihaz eşleşmeleri</a></p>
+        </div>
+        <details class="bt-hid-setup" id="bluetooth-hid">
+          <summary><span>Bluetooth fare (HID, beta) · Windows → Android</span></summary>
+          <div>
+            <p>Bu isteğe bağlı mod için OneMouse’u Windows’ta 1.8.2 veya üstüne (Microsoft Store ya da web sitesi yükleyicisi), Android’de ise 1.2.59 veya üstüne güncelleyin. Android, girdilere fiziksel bir Bluetooth fareden gelmiş gibi yanıt verir. Tıklamalar ve sürükleme uygulamaya göre değişebilir. Bazı cihazlar HID’yi desteklemez.</p>
+            <ol>
+              <li>Yalnızca ilk kurulumda bilgisayardaki Bluetooth bölümünü açıp HID kurulumu → Bilgisayarı 2 dakika görünür yap seçeneğini seçin. Telefonunuzun Bluetooth ayarlarında bilgisayarı seçin ve iki cihazdaki kodların aynı olduğunu onaylayın.</li>
+              <li>Telefonunuzdaki Bluetooth ayarlarında bilgisayarın seçeneklerini açıp “Giriş cihazı”nı etkinleştirin. Yalnızca arama ve ses seçeneklerini görüyorsanız aynı adlı diğer kaydı kontrol edin.</li>
+              <li>Telefonunuzdaki OneMouse’ta Bluetooth’u açın. Ardından bilgisayarda listeyi yenileyin ve bağlanın. Kayıtlı telefonunuzun Bluetooth kaydında ⋯ → Fare modu → Bluetooth fare (HID) yolunu seçin. “HID hazır” yazısını görünce işaretçiyi geçirin.</li>
+            </ol>
+          </div>
+        </details>
+      </details>
+    </section>
+    <section class="panel" id="mac" data-device-panel aria-labelledby="mac-title">
+      <p class="pill">Önerilen · Aynı ağ üzerinden bağlanın</p>
+      <h2 id="mac-title" tabindex="-1">Windows’tan Mac’e bağlanın</h2>
+      <p>macOS 13 veya üstünü çalıştıran Apple Silicon bir Mac kullanın. Oturum açmadan bağlanmak için iki cihazı aynı yönlendirici üzerinden aynı Wi-Fi ağına veya yerel ağa bağlayın. <a href="#connect-account">Mac’e Google Hesabıyla bağlanın</a> · <a href="#mac-bluetooth">Bluetooth ile bağlanın (beta)</a></p>
+      <ol class="steps">
+        <li id="mac-access"><h3>Mac’te OneMouse’u açın ve Erişilebilirlik izni verin</h3><p><a href="/tr/#get">OneMouse’u yükleyin</a> ve hem Windows’ta hem Mac’te açın. Windows’tan fare ve klavye girişi almak için Mac’te şu izni verin: <strong>Erişilebilirlik</strong>. Ekran düzeni macOS sürümüne göre değişebilir.</p>
+          <figure class="shot shot--example"><a href="/assets/preview/guide/mac-app-permissions-ko.svg" aria-label="Mac’te OneMouse Ayarları’nın Gelişmiş sekmesindeki macOS izinlerini büyüt"><img src="/assets/preview/guide/mac-app-permissions-ko.svg" width="800" height="466" alt="Mac’te OneMouse Ayarları’nın Gelişmiş sekmesindeki macOS izinleri" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Uygulama ekranı çizimi</span> ① OneMouse’ta Ayarlar → Gelişmiş → macOS izinleri bölümüne gidin ve Erişilebilirlik’in yanındaki düğmeye tıklayın.</figcaption></figure>
+          <div class="access-flow"><figure class="shot shot--example"><a href="/assets/preview/guide/macos-privacy-accessibility-example.svg" aria-label="Mac Sistem Ayarları’nda Gizlilik ve Güvenlik bölümündeki Erişilebilirlik’i büyüt"><img src="/assets/preview/guide/macos-privacy-accessibility-example.svg" width="480" height="224" alt="Mac Sistem Ayarları’nda Gizlilik ve Güvenlik bölümündeki Erişilebilirlik" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">macOS ekran örneği</span> ② Gizlilik ve Güvenlik bölümünde Erişilebilirlik’i açın.</figcaption></figure><figure class="shot shot--example"><a href="/assets/preview/guide/macos-accessibility-onemouse-switch-example.svg" aria-label="OneMouse’un etkin olduğu Mac Erişilebilirlik ayarlarını büyüt"><img src="/assets/preview/guide/macos-accessibility-onemouse-switch-example.svg" width="480" height="224" alt="Mac Erişilebilirlik ayarlarında OneMouse etkin" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">macOS ekran örneği</span> ③ Listede OneMouse’u etkinleştirin.</figcaption></figure></div>
+          <p>OneMouse görünmüyorsa şu düğmeye tıklayın: <strong>+</strong>. Böylece yüklü uygulamayı ekleyebilirsiniz. macOS 15 veya üstünde istenirse şu erişime de izin verin: <strong>Yerel Ağ</strong>.</p></li>
+        <li id="mac-pairing"><h3>Mac’te altı haneli kodu bulun</h3><p>Mac’te OneMouse’ta şu yolu açın: <span class="path">Cihazlar → Diğer bağlantı yöntemleri → Bu Mac’in eşleştirme kodunu göster</span>. Burada kodu görebilirsiniz.</p>
+          <figure class="shot shot--example"><a href="/assets/preview/guide/mac-app-pairing-ko.svg" aria-label="“Bu Mac’in eşleştirme kodu” penceresini büyüt"><img src="/assets/preview/guide/mac-app-pairing-ko.svg" width="800" height="482" alt="OneMouse’ta “Bu Mac’in eşleştirme kodu” penceresi" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Uygulama ekranı çizimi</span> ① Mac’inizde altı haneli kodu bulun.</figcaption></figure></li>
+        <li class="guide-connect-step"><h3>Windows’ta Mac’i seçin ve bağlanın</h3><p>Windows’ta OneMouse’ta şu bölümü genişletin: <span class="path">Cihazlar → Diğer bağlantı yöntemleri</span>. “Aynı Wi-Fi · Eşleştirme” bölümünde, Mac’inizin yanındaki alana altı haneli kodu girin. Ardından şu seçeneği seçin: <strong>Eşleştir</strong>. Kendi Mac’inizde gösterilen kodu kullanın.</p>
+          <figure class="shot shot--example"><a href="/assets/preview/guide/windows-mac-pairing-entry-example-ko.svg" aria-label="Mac eşleştirme kodunun girildiği Windows örneğini büyüt"><img src="/assets/preview/guide/windows-mac-pairing-entry-example-ko.svg" width="800" height="482" alt="Windows OneMouse’ta Cihazlar bölümünde Mac seçme ve altı haneli kodunu girme" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Uygulama ekranı çizimi</span> ② Kodu Windows’ta girin.</figcaption></figure></li>
+        <li id="mac-handoff" data-handoff="mac"><h3>Cihazları yerleştirin ve işaretçiyi geçirin</h3><p>Windows yerleşim ekranında Mac’i gerçekte durduğu yere yerleştirin. Ardından işaretçiyi ilgili kenara doğru hareket ettirin.</p>
+          <details class="handoff-original"><summary>Yerleşim örneğini görüntüle</summary><figure class="shot shot--example"><a href="/assets/preview/guide/windows-mac-layout-en.svg"><img src="/assets/preview/guide/windows-mac-layout-en.svg" width="800" height="460" alt="Mac’in sağa yerleştirildiği Windows yerleşim düzenleyicisi" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Uygulama arayüzü canlandırması</span>Mac’in sağa yerleştirildiği Windows yerleşim düzenleyicisi</figcaption></figure></details></li>
+      </ol>
+      <div class="tip"><strong>Mac’inizi bulamıyor musunuz?</strong> Cihazların aynı ağda olduğunu doğrulayın ve macOS’un Yerel Ağ erişim izni isteyip istemediğini kontrol edin. <a href="/tr/help#connection-symptoms">Mac bağlantı sorunlarını giderin</a></div>
+      <details id="mac-bluetooth">
+        <summary>Windows bilgisayar ve Mac bağlayın · Bluetooth (beta)</summary>
+        <p>Cihazları sistemin Bluetooth ayarlarında eşleştirin. Her iki cihazda da OneMouse’u açıp Cihaz yönetimi → Diğer bağlantı yöntemleri → Bluetooth bölümüne gidin.</p>
+        <ul>
+          <li><strong>Windows → Mac</strong> Mac’te “Bu Mac’te Bluetooth girişi al”ı açın. Ardından Windows’ta OneMouse’tan Mac’i seçin.</li>
+          <li><strong>Mac → Windows</strong> Windows’ta “Bu bilgisayarda Bluetooth girişi al”ı açın. Mac’te giriş almayı kapatıp listeden bilgisayarı seçin.</li>
+        </ul>
+        <p>Mac’te giriş almak için Erişilebilirlik izni verin. Giriş göndermek için Girdi İzleme izni de verin. Bluetooth fare ve klavye girişini, metin panosu eşzamanlamasını ve dosya ile klasör aktarımını destekler.</p>
+        <p>Bluetooth üzerinden uzak ekran görüntüsü aktarılmaz.</p>
+        <figure class="shot shot--example"><a href="/assets/preview/guide/mac-app-bluetooth-ko.svg" aria-label="Windows bilgisayar ve Mac bağlayın · Bluetooth (beta)"><img src="/assets/preview/guide/mac-app-bluetooth-ko.svg" width="800" height="520" alt="Windows bilgisayar ve Mac bağlayın · Bluetooth (beta)" loading="lazy" decoding="async"></a><figcaption>Önceki sürüm · Güncel uygulamada giriş almayı yalnızca denetlemek istediğiniz cihazda açın.</figcaption></figure>
+      </details>
+      <details id="mac-screen-recording"><summary>Ekran kaydına da izin vermeli miyim?</summary>
+        <p><strong>Yalnızca fare ve klavye paylaşımı için gerekmez.</strong> Windows’tan Mac ekranını veya penceresini görüntülemek ya da Mac’te OneMouse ile ekran görüntüsü almak için ekran kaydına şu cihazda izin verin: <strong>ilgili Mac</strong>.</p>
+        <p>Mac’te şu bölümü açın: <span class="path">Sistem Ayarları → Gizlilik ve Güvenlik → Ekran ve Sistem Sesi Kaydı</span> ve OneMouse’u etkinleştirin. Seçeneğin adı macOS sürümüne göre değişebilir. <a href="/tr/guide-reference#windows-remote">Uzak ekran kılavuzu</a></p>
+        <figure class="shot shot--example shot--screen-recording"><a href="/assets/preview/guide/macos-screen-recording-onemouse-switch-example.svg" aria-label="OneMouse’un etkin olduğu Mac ekran kaydı iznini büyüt"><img src="/assets/preview/guide/macos-screen-recording-onemouse-switch-example.svg" width="480" height="224" alt="Mac Ekran ve Sistem Sesi Kaydı bölümünde OneMouse etkin" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">macOS ekran örneği</span> Ekran görüntüsünü almak istediğiniz Mac’te OneMouse’u etkinleştirin.</figcaption></figure>
+      </details>
+    </section>
+    <section class="panel" id="windows" data-device-panel aria-labelledby="windows-title">
+      <p class="pill">Önerilen · Aynı ağda altı haneli kodla eşleştirin</p>
+      <span id="pcpc" aria-hidden="true"></span>
+      <h2 id="windows-title" tabindex="-1">Başka bir Windows bilgisayarı bağlayın</h2>
+      <p>Fare ve klavyenin bağlı olduğu bilgisayardan başlayın. İki bilgisayar aynı yönlendiriciyi kullanıyorsa oturum açmadan kodla bağlanabilirsiniz. <a href="#connect-account">Başka bir bilgisayara Google Hesabıyla bağlanın</a> · <a href="#windows-bluetooth">Bluetooth ile bağlanın (beta)</a></p>
+      <ol class="steps">
+        <li><h3>İki bilgisayarda da OneMouse’u ve Cihazlar bölümünü açın</h3><p>Aynı yönlendiriciye bağlı iki Windows bilgisayarda da <a href="/tr/#get">OneMouse’u yükleyin</a> ve uygulamayı açın. Soldaki menüden şu bölümü seçin: <strong>Cihazlar</strong>.</p>
+          <figure class="shot shot--example"><a href="/assets/preview/guide/windows-device-management-entry-ko.webp" aria-label="Windows OneMouse’un solundaki Cihazlar menüsünü büyüt"><img src="/assets/preview/guide/windows-device-management-entry-ko.webp" width="960" height="630" alt="Windows OneMouse’un sol menüsünde Cihazlar seçili" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Gerçek uygulama · Önceki sürüm</span> Soldaki menüden Cihazlar bölümünü açın.</figcaption></figure></li>
+        <li><h3>Diğer bilgisayarda altı haneli kodu bulun</h3><p>Denetlemek istediğiniz bilgisayarda şu bölümü açın: <span class="path">Cihazlar → Diğer bağlantı yöntemleri → Bu bilgisayarın QR kodu ve eşleştirme kodu</span> ve altı haneli kodu bulun.</p>
+          <figure class="shot"><a href="/assets/pairing/pc-code-en.webp" aria-label="Diğer Windows bilgisayarın QR kodunu ve altı haneli eşleştirme kodunu büyüt"><img src="/assets/pairing/pc-code-en.webp" width="888" height="742" alt="Diğer Windows bilgisayarın QR kodu ve altı haneli eşleştirme kodu" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Uygulama ekranı örneği</span> Bu pencereyi denetlemek istediğiniz bilgisayarda açın. Gösterilen numara örnektir.</figcaption></figure></li>
+        <li class="guide-connect-step"><h3>Diğer bilgisayarı seçip bağlanın</h3><p>Kendi bilgisayarınızda şu yolu kullanın: <span class="path">Cihazlar → Diğer bağlantı yöntemleri</span>. Diğer bilgisayarı seçip kodu girin. Bağlantıyı denetleyin ve gerekirse bağlantı anahtarını açın.</p>
+          <figure class="shot"><a href="/assets/pairing/pc-peer-en.webp" aria-label="Diğer bilgisayarın eşleştirme kodunu girme örneğini büyüt"><img src="/assets/pairing/pc-peer-en.webp" width="2240" height="1800" alt="Windows’ta başka bir bilgisayar için altı haneli kod giriliyor" loading="lazy"></a><figcaption><span class="shot-label">Uygulama ekranı örneği</span> Gösterilen ad ve kod örnektir.</figcaption></figure></li>
+        <li id="windows-handoff" data-handoff="windows"><h3>Cihazları yerleştirin ve işaretçiyi geçirin</h3><p>Yerleşim düzenleyicisinde diğer bilgisayarı gerçekte durduğu yere yerleştirin. Ardından işaretçiyi o ekran kenarına doğru hareket ettirin.</p>
+          <details class="handoff-original"><summary>Yerleşim örneğini görüntüle</summary><figure class="shot"><a href="/assets/pairing/pc-peer-position-en.webp" aria-label="Windows’tan Windows’a yerleşim örneğini büyüt"><img src="/assets/pairing/pc-peer-position-en.webp" width="2240" height="1800" alt="Windows Cihazlar bölümünde başka bir Windows bilgisayarın yerleşimini ayarlama" loading="lazy"></a><figcaption><span class="shot-label">Uygulama ekranı örneği</span> Cihazları gerçek konumlarına göre yerleştirin.</figcaption></figure></details></li>
+      </ol>
+      <details id="windows-bluetooth">
+        <summary>İki Windows bilgisayarı bağlayın · Bluetooth (beta)</summary>
+        <ol>
+          <li>Bilgisayarları Windows Bluetooth ayarlarında eşleştirin. İki bilgisayarda da OneMouse’u açıp Cihaz yönetimi → Diğer bağlantı yöntemleri → Bluetooth bölümüne gidin.</li>
+          <li>Denetlemek istediğiniz bilgisayarda “Bu bilgisayarda Bluetooth girişi al”ı açın.</li>
+          <li>Farenin bağlı olduğu bilgisayarda giriş almayı kapalı bırakın. Listeyi yenileyin, diğer bilgisayarın yanındaki anahtarı açın ve cihazları yerleştirin.</li>
+        </ol>
+        <p>Bluetooth üzerinden uzak ekran görüntüsü aktarılmaz.</p>
+        <figure class="shot shot--example"><a href="/assets/preview/guide/windows-bluetooth-setup-en.svg"><img src="/assets/preview/guide/windows-bluetooth-setup-en.svg" width="800" height="460" alt="İki Windows bilgisayarı bağlayın · Bluetooth (beta)" loading="lazy" decoding="async"></a><figcaption>Önceki sürüm · Güncel uygulamada giriş almayı yalnızca denetlemek istediğiniz cihazda açın.</figcaption></figure>
+      </details>
+      <div class="tip"><strong>Diğer bilgisayarı bulamıyor musunuz?</strong> İki bilgisayarın aynı ağda olması yalnızca yerel ağ bağlantısı için gerekir. Bluetooth için sistemdeki eşleştirmeyi, alıcı bilgisayardaki giriş alma modunu ve gönderen bilgisayardaki bağlantı anahtarını kontrol edin. <a href="/tr/help#connection-symptoms">Bağlantı sorunlarını giderin</a></div>
+    </section>
+    <section class="panel" id="cursor-check" aria-labelledby="cursor-check-title">
+      <h2 id="cursor-check-title">Cihaz bağlı ama işaretçi geçmiyor mu?</h2>
+      <ol class="guide-checks">
+        <li><span><strong>Yerleşim:</strong> Windows’taki cihaz yerleşiminin cihazlarınızın fiziksel konumlarına uyduğunu doğrulayın.</span></li>
+        <li><span><strong>Geçiş noktası:</strong> İşaretçiyi yerleşimde işaretli ekran kenarı bölümünden geçirin.</span></li>
+        <li><span><strong>Alıcı cihazdaki izinler:</strong> Android’de OneMouse Erişilebilirlik hizmetini veya Mac’te Erişilebilirlik iznini kontrol edin.</span></li>
+      </ol>
+      <p><a href="/tr/help#cursor-not-crossing">İşaretçi sorunlarını giderin</a></p>
+    </section>
+    <section class="panel" id="quick" aria-labelledby="lan-reconnect-title">
+      <h2 id="lan-reconnect-title">Yerel ağ bağlantısı · Otomatik yeniden bağlanma</h2>
+      <p>Otomatik yeniden bağlanma açıkken, son bağlanılan cihaz yeniden görünürse veya bağlanmaya hazır yalnızca bir cihaz varsa bilgisayar uygulaması bağlanır.</p>
+    </section>
+    <section class="panel" id="connect-account" aria-labelledby="account-title">
+      <p class="pill">İsteğe bağlı · QR kodu veya eşleştirme kodu yerine</p>
+      <h2 id="account-title">Cihazlarınızı Google Hesabıyla bulun</h2>
+      <p>Windows, Mac ve Android için OneMouse’ta kullanılabilir. İki uygulamayı da güncelleyin, cihazları internete bağlayın ve şu hesapla oturum açın: <strong>aynı Google Hesabı</strong>.</p>
+      <div class="group">
+        <article class="card" id="account-windows"><h3>Windows ↔ Windows</h3><p>İki bilgisayarda da şu bölümü açın: <strong>Cihazlar</strong> ve oturum açın. Farenin bağlı olduğu bilgisayarda diğer bilgisayarı seçin ve gerekirse bağlantı anahtarını açın.</p>
+          <figure class="shot shot--detail"><a href="/assets/preview/guide/windows-google-account-entry-ko.webp" aria-label="Windows OneMouse’ta Cihazlar bölümündeki Google Hesabı kartını ve “Google ile oturum aç” düğmesini büyüt"><img src="/assets/preview/guide/windows-google-account-entry-ko.webp" width="2240" height="526" alt="Windows OneMouse’ta Cihazlar bölümündeki Google Hesabı kartı ve “Google ile oturum aç” düğmesi" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Gerçek uygulama · Önceki sürüm</span> Cihazlar bölümünde “Google ile oturum aç”ı seçin.</figcaption></figure></article>
+        <article class="card" id="account-mac"><h3>Windows → Mac</h3><p>Şu bölümü açın: <strong>Cihazlar</strong> (Windows’ta). Mac’te de şu bölümü açın: <strong>Cihazlar</strong> (Mac’te). Ardından oturum açın. Windows cihaz listesinde Mac’i seçip bağlanın. <a href="/assets/preview/guide/windows-google-account-entry-ko.webp">Windows’ta nerede oturum açılır?</a> · Mac’inizde giriş almak için şu izni verin: <strong>Erişilebilirlik</strong>.</p>
+          <figure class="shot shot--example"><a href="/assets/preview/guide/mac-app-account-ko.svg" aria-label="Mac OneMouse’ta Cihazlar bölümündeki “Google ile oturum aç” düğmesini büyüt"><img src="/assets/preview/guide/mac-app-account-ko.svg" width="800" height="424" alt="Mac OneMouse’ta Cihazlar bölümündeki “Google ile oturum aç” düğmesi" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Uygulama ekranı çizimi</span> Mac’inizde “Google ile oturum aç”ı seçin.</figcaption></figure></article>
+        <article class="card" id="account-android"><h3>Windows → Android</h3><p>Şu bölümü açın: <strong>Cihazlar</strong> (Windows’ta). Android’de OneMouse ana sayfasından oturum açın. Telefonunuzda şu bölümü açın: <strong>Kayıtlı bilgisayarlar</strong>. Buradan bilgisayarınızı seçip bağlanın, ardından Android’de şu izni etkinleştirin: <strong>Erişilebilirlik</strong>.</p>
+          <figure class="shot shot--detail"><a href="/assets/preview/guide/android-account-home-ko.webp" aria-label="Android OneMouse ana sayfasındaki “Google ile oturum aç” düğmesini ve Kayıtlı bilgisayarlar bölümünü büyüt"><img src="/assets/preview/guide/android-account-home-ko.webp" width="1048" height="223" alt="Android OneMouse ana sayfasında “Google ile oturum aç” düğmesi ve Kayıtlı bilgisayarlar bölümü" loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Gerçek uygulama · Önceki sürüm</span> Ana sayfada oturum açın ve Kayıtlı bilgisayarlar bölümünden bilgisayarınızı seçin.</figcaption></figure></article>
+      </div>
+      <div class="tip"><a href="/tr/help#account-connect-help">Cihazı bulamıyor musunuz?</a></div>
+    </section>
+    <section class="panel guide-full" id="text-to-pc">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="ey">Mobil cihazdan bilgisayara</p>
+            <h2 class="sec">Telefonunuzdan bilgisayarınıza dosya ve seçili metin gönderin.</h2>
+            <p class="sec-lead">
+              Yerel ağ üzerinden aktarım için mobil uygulamanın ana sayfasından <b>varsayılan bilgisayarı</b> seçin. Eşleştirilmiş ve bağlı olduğunu doğrulayın. Dosyaları Aktarım sekmesinden veya Android paylaşım menüsünden gönderin. Metni ise seçim menüsündeki “OneMouse ile bilgisayara gönder” seçeneğiyle gönderin.
+            </p>
+          </div>
+          <section class="text-transfer-walkthrough" aria-labelledby="text-transfer-title">
+            <h3 id="text-transfer-title">Metin gönderme: Görsel adımlar</h3><p>Büyütmek için görseli seçin. Önce telefonunuzdaki OneMouse’ta bilgisayarın bağlı olduğunu kontrol edin. Bazı Android ekran görüntülerinde arayüz Korecedir.</p>
+            <div class="text-transfer-grid"><figure class="shot"><a href="/assets/text_to_pc_step_1.jpg" data-text-shot aria-label="Büyüt: 1. Metni seçmek için basılı tutun, ardından “Diğer”i (⋮) açın."><img src="/assets/text_to_pc_step_1.jpg" width="1080" height="2371" alt="1. Metni seçmek için basılı tutun, ardından “Diğer”i (⋮) açın." loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Android ekran görüntüsü</span>1. Metni seçmek için basılı tutun, ardından “Diğer”i (⋮) açın.</figcaption></figure><figure class="shot"><a href="/assets/text_to_pc_step_4.jpg" data-text-shot aria-label="Büyüt: 2. “OneMouse ile bilgisayara gönder”i seçin."><img src="/assets/text_to_pc_step_4.jpg" width="1080" height="2371" alt="2. “OneMouse ile bilgisayara gönder”i seçin." loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Android ekran görüntüsü</span>2. “OneMouse ile bilgisayara gönder”i seçin.</figcaption></figure><figure class="shot"><a href="/assets/text_to_pc_step_5.jpg" data-text-shot aria-label="Büyüt: 3. Metnin bilgisayar panosuna gönderildiğini doğrulayan bildirimi kontrol edin."><img src="/assets/text_to_pc_step_5.jpg" width="1080" height="2371" alt="3. Metnin bilgisayar panosuna gönderildiğini doğrulayan bildirimi kontrol edin." loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Android ekran görüntüsü</span>3. Metnin bilgisayar panosuna gönderildiğini doğrulayan bildirimi kontrol edin.</figcaption></figure><figure class="shot"><a href="/assets/preview/guide/windows-text-paste-example.svg" data-text-shot aria-label="Büyüt: 4. Windows’ta Not Defteri’ni veya başka bir uygulamayı açın ve Ctrl+V ile yapıştırın."><img src="/assets/preview/guide/windows-text-paste-example.svg" width="480" height="520" alt="4. Windows’ta Not Defteri’ni veya başka bir uygulamayı açın ve Ctrl+V ile yapıştırın." loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Windows örneği</span>4. Windows’ta Not Defteri’ni veya başka bir uygulamayı açın ve Ctrl+V ile yapıştırın.</figcaption></figure></div>
+            <details class="text-transfer-fix"><summary>Menüde “OneMouse ile bilgisayara gönder” görünmüyor mu?</summary><div class="text-transfer-grid"><figure class="shot"><a href="/assets/text_to_pc_step_2.jpg" data-text-shot aria-label="Büyüt: A. “Diğer” menüsünden “Uygulama yönetimi”ni açın."><img src="/assets/text_to_pc_step_2.jpg" width="1080" height="2371" alt="A. “Diğer” menüsünden “Uygulama yönetimi”ni açın." loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Android ekran görüntüsü</span>A. “Diğer” menüsünden “Uygulama yönetimi”ni açın.</figcaption></figure><figure class="shot"><a href="/assets/text_to_pc_step_3.jpg" data-text-shot aria-label="Büyüt: B. OneMouse’u etkinleştirip metni yeniden seçin."><img src="/assets/text_to_pc_step_3.jpg" width="1080" height="2481" alt="B. OneMouse’u etkinleştirip metni yeniden seçin." loading="lazy" decoding="async"></a><figcaption><span class="shot-label">Android ekran görüntüsü</span>B. OneMouse’u etkinleştirip metni yeniden seçin.</figcaption></figure></div></details>
+          </section>
+          <div class="split lead-left">
+            <div class="panel">
+              <h3>Dosya gönderin</h3>
+              <ol>
+                <li>
+                  Mobil uygulamada <b>Aktarım</b> sekmesini açıp şu seçeneğe dokunun: <b>Dosya seç ve bilgisayara gönder</b>.
+                </li>
+                <li>Dosyaları seçtiğinizde geçerli bilgisayara gönderilir.</li>
+                <li>
+                  Fotoğraf veya belge uygulamasında şu seçeneği de kullanabilirsiniz: <b>Paylaş</b> ve OneMouse’u seçin.
+                </li>
+              </ol>
+            </div>
+            <div class="panel">
+              <h3>Metin gönderin</h3>
+              <ol>
+                <li>Android’de metne basılı tutup seçin, ardından şu menüyü açın: <b>Diğer</b>.</li>
+                <li>Şu seçeneğe dokunun: <b>OneMouse ile bilgisayara gönder</b>. Metin bilgisayarın panosuna kopyalanır.</li>
+                <li>
+                  İlk seferde menüde yoksa uygulama yönetiminde OneMouse’u bir kez etkinleştirip metni yeniden seçin.
+                </li>
+              </ol>
+            </div>
+          </div>
+          <div class="panel tip" style="margin-top: 18px">
+            <h3 id="file-receive-folder">Alınan dosyaları bilgisayarda bulun</h3>
+            <p>
+              Bilgisayarda şu bölüme gidin: <b>Ayarlar → Genel → Dosya aktarımı → Alınan dosyaların konumu</b>. Hedefi seçmek için şu seçeneği kullanın:
+              <b>Klasörü değiştir</b>. Hedefi görüntülemek için şu seçeneği kullanın: <b>Klasörü aç</b>. Bu özellik hem ana hem ikincil bilgisayarlarda kullanılabilir.
+            </p>
+            <p>
+              <a href="/tr/help#file-receive-folder-faq">Klasör ayarları ve sorun giderme</a>
+            </p>
+          </div>
+
+        </div>
+      </section>
+<span id="keyboard-shortcuts" aria-hidden="true"></span>
+<section class="panel guide-full" id="shortcuts">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <h2 class="sec">Klavye kısayolları ve ne zaman çalıştıkları.</h2>
+            <p class="sec-lead">
+              Aşağıda bilgisayarın varsayılan kısayolları yer alır. Bilgisayarda Ayarlar → Kısayollar bölümünden her tuş bileşimini değiştirebilir, işlemleri tek tek kapatabilir veya tüm kısayolları devre dışı bırakabilirsiniz. Değişiklik yaptıysanız kaydettiğiniz bileşimi kullanın.
+            </p>
+          </div>
+          <h3 id="pc-shortcuts-title">Windows uygulamasının varsayılanları</h3>
+          <p id="device-order"><strong>Cihaz sırası ve kısayol numaraları:</strong> Ana bilgisayarda en az iki kayıtlı cihaz görünüyorsa şu yolu açın: <strong>Cihaz yönetimi → Liste sırasını düzenle</strong>. Kayıtlı Bluetooth cihazları da sayılır. Numaralı kısayollar liste sırasını izler.</p>
+          <div class="table-wrap">
+            <table role="table" class="kt" aria-labelledby="pc-shortcuts-title">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col">Varsayılan kısayol</th>
+                  <th role="columnheader" scope="col">İşlem ve koşullar</th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <td role="cell"><span class="key-chord"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>1~9</kbd></span></td>
+                  <td role="cell">
+                    Ana bilgisayarda, bir cihazı denetlemeye başlamak veya denetimi durdurmak için ilgili kısayola basın. Kayıtlı Bluetooth cihazlarında kısayol bağlantıyı kurar veya keser.
+                  </td>
+                </tr>
+                <tr role="row" id="shortcuts-next-release" data-shortcut-action="remote-window">
+                  <td role="cell"><span class="key-chord"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>1~9</kbd></span></td>
+                  <td role="cell">
+                    Ana bilgisayarda aynı cihaz numaralarıyla uzak pencereyi açın veya öne getirin. Kısayola tekrar basmak pencereyi kapatmaz. Bluetooth bağlantıları uzak ekranları desteklemez.
+                  </td>
+                </tr>
+                <tr role="row">
+                  <td role="cell"><span class="key-chord"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>D</kbd></span></td>
+                  <td role="cell">Hızlı gönderim alanını göster veya gizle.</td>
+                </tr>
+                <tr role="row">
+                  <td role="cell"><span class="key-chord"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>S</kbd></span></td>
+                  <td role="cell">
+                    Denetlediğiniz Windows bilgisayar, Mac veya Android cihazda bir alan seçip görüntüyü ana bilgisayarda alın. Uzak cihaz denetlenmiyorsa bu bilgisayarın görüntüsü alınır. İki uygulama da özelliği desteklemeli, hedef cihazda ekran yakalama izni verilmelidir.
+                  </td>
+                </tr>
+                <tr role="row">
+                  <td role="cell"><span class="key-chord"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>V</kbd></span></td>
+                  <td role="cell">
+                    Ana bilgisayar: Bir doğrulama kodu içeren telefon bildirimi bilgisayarda görünürken kodu kopyalayın. Önce telefon bildirimlerini iletmeyi etkinleştirin.
+                  </td>
+                </tr>
+                <tr role="row">
+                  <td role="cell"><span class="key-chord"><kbd>Ctrl</kbd>+<kbd>V</kbd></span></td>
+                  <td role="cell">
+                    Başka bir bilgisayarda kopyalanan paylaşılan dosyaları alın ve yapıştırın. Bekleyen paylaşılan dosya yoksa normal yapıştırma çalışmaya devam eder.
+                  </td>
+                </tr>
+                <tr role="row">
+                  <td role="cell"><span class="key-chord key-chord--priority"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Backspace</kbd></span></td>
+                  <td role="cell">
+                    Ana bilgisayar: Başka bir cihazı denetlerken işaretçiyi hemen kendi ekranınızın ortasına getirin.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 id="android-shortcuts-title">Android’i doğrudan denetlerken</h3>
+          <p>
+            Bu tuş bileşimleri Android’e gönderilir ve yukarıdaki bilgisayar uygulaması kısayollarından ayrıdır. Metin düzenleme, hedef uygulamanın ve metin alanının desteğine bağlıdır.
+          </p>
+          <div class="table-wrap">
+            <table role="table" class="kt" aria-labelledby="android-shortcuts-title">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col">Varsayılan kısayol</th>
+                  <th role="columnheader" scope="col">İşlem ve koşullar</th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <td role="cell"><span class="key-chord"><kbd>PrintScreen</kbd></span></td>
+                  <td role="cell">
+                    Android 11+: Doğrudan denetim sırasında telefonun ekran görüntüsünü alın ve bilgisayara gönderin. Erişilebilirlik izni gerekir.
+                  </td>
+                </tr>
+                <tr role="row">
+                  <td role="cell">
+                    <span class="key-chord"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↑</kbd></span> /
+                    <span class="key-chord"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd></span>
+                  </td>
+                  <td role="cell">
+                    Android ekran parlaklığını artırın veya azaltın. Sistem ayarlarını değiştirme izni gerekir.
+                  </td>
+                </tr>
+                <tr role="row">
+                  <td role="cell"><span class="key-chord"><kbd>Alt</kbd>+<kbd>↑</kbd></span> / <span class="key-chord"><kbd>Alt</kbd>+<kbd>↓</kbd></span></td>
+                  <td role="cell">Android medya sesini artırın veya azaltın.</td>
+                </tr>
+                <tr role="row">
+                  <td role="cell">
+                    <span class="key-chord"><kbd>Alt</kbd>+<kbd>Tab</kbd></span> / <span class="key-chord"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Tab</kbd></span>
+                  </td>
+                  <td role="cell">
+                    Son kullanılan uygulamalar arasında ileri veya geri gidin. Seçili uygulamaya geçmek için Alt tuşunu bırakın.
+                  </td>
+                </tr>
+                <tr role="row">
+                  <td role="cell">
+                    <span class="key-chord"><kbd>Ctrl</kbd>+<kbd>A</kbd></span> / <span class="key-chord"><kbd>Ctrl</kbd>+<kbd>C</kbd></span> /
+                    <span class="key-chord"><kbd>Ctrl</kbd>+<kbd>X</kbd></span> / <span class="key-chord"><kbd>Ctrl</kbd>+<kbd>V</kbd></span>
+                  </td>
+                  <td role="cell">Desteklenen metin alanında tümünü seçin, kopyalayın, kesin veya yapıştırın.</td>
+                </tr>
+                <tr role="row">
+                  <td role="cell">
+                    <span class="key-chord"><kbd>Ctrl</kbd>+<kbd>Insert</kbd></span> / <span class="key-chord"><kbd>Shift</kbd>+<kbd>Insert</kbd></span> /
+                    <span class="key-chord"><kbd>Shift</kbd>+<kbd>Delete</kbd></span>
+                  </td>
+                  <td role="cell">Desteklenen metin alanında kopyalayın, yapıştırın veya kesin.</td>
+                </tr>
+                <tr role="row">
+                  <td role="cell"><span class="key-chord"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span></td>
+                  <td role="cell">Desteklenen uygulama ve metin alanlarında son işlemi geri alın.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="panel">
+            <h3>Windows klavyesiyle Mac’i denetleme</h3>
+            <p>
+              Varsayılan Windows kısayol eşlemesi, Ctrl tuşunu Command ve Alt tuşunu Option olarak gönderir. Mac uygulamasının klavye ayarlarında yerel Mac tuş eşlemesine geçebilirsiniz. Yukarıda listelenen Windows uygulaması kısayollarında Ctrl tuşu değişmez.
+            </p>
+          </div>
+        </div>
+      </section>
+    <section class="panel" id="auxiliary-monitor" aria-labelledby="auxiliary-monitor-title">
+      <h2 id="auxiliary-monitor-title">Windows veya Mac’ten ikinci bir ekran bağlayın</h2>
+      <p>Desteklenen cihazlar: Windows veya Mac’ten Android’e, başka bir Windows bilgisayara veya Mac’e ekran gönderin. Her iki cihazda da bu özelliği destekleyen bir OneMouse sürümü bulunmalıdır.</p>
+      <ol>
+        <li>Her iki cihazda da OneMouse’u açın ve cihazları aynı ağ üzerinden bağlayın.</li>
+        <li>Ekranını paylaşan bilgisayarda Cihaz yönetimi’ni açın ve diğer cihazın yanındaki ekran simgesine tıklayın.</li>
+        <li>İkinci ekran açıldığında bir belgeyi veya tarayıcı penceresini oraya sürükleyin.</li>
+      </ol>
+      <details>
+        <summary>İlk bağlantıdan önce</summary>
+        <p>Windows’tan ekran paylaşıyorsanız ana bilgisayara sanal ekran sürücüsü gerekir. Uygulamadaki talimatları izleyin. Bazı sürümler sürücüyü uygulama içinden yükler, bazılarında ayrı kurulum gerekir.</p>
+        <p>Mac’ten ekran paylaşıyorsanız macOS istediğinde OneMouse’a ekran kaydı izni verin. Ekranı alan cihaz Android ise kilidini açın ve OneMouse’u açık bırakın.</p>
+      </details>
+    </section>
+    <section class="section" id="next" aria-labelledby="next-title">
+      <h2 id="next-title">Bağlandıktan sonra bunları deneyin</h2>
+      <div class="group">
+        <article class="card"><h3>Dosya gönderin</h3><p>Dosya göndermek için aktarım ekranına veya Hızlı gönderim alanına bırakın.</p><a href="/tr/guide-reference#files">Dosya aktarımı kılavuzu</a></article>
+        <article class="card"><h3>Kopyalanan metni yapıştırın</h3><p>Başka bir cihazda kopyaladığınız metni desteklenen bir bağlantı üzerinden yapıştırın.</p><a href="/tr/guide-reference#files">Dosya ve pano kılavuzu</a></article>
+        <article class="card"><h3>Yalnızca ihtiyacınız olan alanı yakalayın</h3><p>Varsayılan kısayolu kullanın: <strong>Ctrl+Alt+S</strong>. Alıcı cihaza ve bağlantı türüne göre gereksinimler için kılavuza bakın.</p><a href="/tr/guide-reference#screenshots">Ekran görüntüsü alma ve paylaşma kılavuzu</a></article>
+      </div>
+      <p><a href="#shortcuts">Diğer kısayolları görün</a> · <a href="/tr/help">Yardım’ı aç</a></p>
+      <p>Cihazlarınızı bağlamak için ikisine de <a href="/tr/#get">OneMouse’u yükleyin</a>.</p>
+    </section>
+  </div>
+</main>
+<footer class="preview-footer official-footer"><div class="preview-frame">
+  <div class="official-footer-credit"><span>© 2026 OneMouse</span><a class="ato-badge" href="https://alternativeto.net/software/onemouse/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="OneMouse | AlternativeTo" width="171" height="55" loading="lazy"></a></div>
+  <nav class="preview-refs" aria-label="Kaynaklar"><a href="/tr/compare">Uygulamaları karşılaştırın</a><a href="/tr/technical">Teknoloji ve güvenlik</a><a href="/tr/privacy">Gizlilik politikası</a><a href="/tr/terms">Kullanım koşulları</a><a href="/tr/licenses">Açık kaynak lisansları</a></nav>
+</div></footer>
+<dialog id="guide-image-viewer" class="shot-dialog" aria-label="Büyütülmüş kılavuz görseli">
+  <button type="button" aria-label="Görseli kapat" autofocus>×</button>
+  <img alt="" hidden>
+  <p role="status" hidden></p>
+</dialog>
+<script>
+(() => {
+  const links = [...document.querySelectorAll('[data-device]')];
+  const panels = [...document.querySelectorAll('[data-device-panel]')];
+  function showDevice(id) {
+    const target = panels.find(panel => panel.id === id);
+    if (!target) return false;
+    panels.forEach(panel => { panel.hidden = panel !== target; });
+    links.forEach(link => {
+      if (link.dataset.device === id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+    return true;
+  }
+  function applyHash() {
+    const id = location.hash.slice(1).toLowerCase();
+    if (['start','connect-wifi','pcpc'].includes(id)) {
+      showDevice(id === 'pcpc' ? 'windows' : 'android');
+      document.getElementById(id).scrollIntoView({block:'start'});
+      return true;
+    }
+    if (id === 'connect-account' || ['account-windows','account-mac','account-android'].includes(id)) {
+      if (panels.every(panel => !panel.hidden)) showDevice('android');
+      document.getElementById(id).scrollIntoView({block:'start'});
+      return true;
+    }
+    if (id === 'android-access') return showDevice('android');
+    if (['mac-access','mac-pairing','mac-handoff','android-handoff','windows-handoff'].includes(id)) {
+      showDevice(id.split('-')[0]);
+      document.getElementById(id).scrollIntoView({block:'start'});
+      return true;
+    }
+    if (['windows-bluetooth','mac-bluetooth','mac-screen-recording'].includes(id)) {
+      showDevice(id === 'windows-bluetooth' ? 'windows' : 'mac');
+      const disclosure = document.getElementById(id);
+      disclosure.open = true;
+      disclosure.scrollIntoView({block:'start'});
+      return true;
+    }
+    if (['connect-bluetooth','alternatives','bluetooth-hid'].includes(id)) {
+      showDevice('android');
+      document.getElementById('alternatives').open = true;
+      if (id === 'bluetooth-hid') document.getElementById(id).open = true;
+      document.getElementById(id).scrollIntoView({block:'start'});
+      return true;
+    }
+    return showDevice(id);
+  }
+  if (!applyHash()) showDevice('android');
+  window.addEventListener('hashchange', () => {
+    if (!location.hash) showDevice('android');
+    else applyHash();
+  });
+  links.forEach(link => link.addEventListener('click', e => {
+    if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    showDevice(link.dataset.device);
+  }));
+
+  const viewer = document.getElementById('guide-image-viewer');
+  if (typeof viewer.showModal === 'function') {
+    const image = viewer.querySelector('img');
+    const close = viewer.querySelector('button');
+    const status = viewer.querySelector('[role="status"]');
+    const imageLinks = [...document.querySelectorAll('a[href^="/assets/pairing/"], a[href^="/assets/preview/guide/"], a[data-text-shot]')]
+      .filter(link => /\.(?:svg|webp|png|jpe?g)$/i.test(link.pathname));
+    let opener = null;
+    let startedOnBackdrop = false;
+    for (const link of imageLinks) {
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.addEventListener('click', event => {
+        if (event.defaultPrevented || event.button !== 0 || viewer.open) return;
+        event.preventDefault();
+        opener = link;
+        startedOnBackdrop = false;
+        const thumb = link.querySelector('img') || imageLinks.find(other => other.href === link.href && other.querySelector('img'))?.querySelector('img');
+        image.alt = thumb?.alt || link.textContent.trim();
+        status.textContent = 'Görsel yükleniyor…';
+        status.hidden = false;
+        image.hidden = true;
+        viewer.showModal();
+        image.src = link.href;
+      });
+    }
+    image.addEventListener('load', () => {
+      if (!viewer.open) return;
+      image.hidden = false;
+      status.hidden = true;
+    });
+    image.addEventListener('error', () => {
+      if (!viewer.open) return;
+      image.hidden = true;
+      status.textContent = 'Görsel yüklenemedi.';
+      status.hidden = false;
+    });
+    close.addEventListener('click', () => viewer.close());
+    viewer.addEventListener('pointerdown', event => { startedOnBackdrop = event.target === viewer; });
+    viewer.addEventListener('click', event => {
+      if (startedOnBackdrop && event.target === viewer) viewer.close();
+      startedOnBackdrop = false;
+    });
+    viewer.addEventListener('close', () => {
+      if (viewer.open) return;
+      image.removeAttribute('src');
+      image.hidden = true;
+      status.hidden = true;
+      opener?.focus({preventScroll:true});
+      opener = null;
+    });
+  }
+})();
+</script>
+</body>
+</html>

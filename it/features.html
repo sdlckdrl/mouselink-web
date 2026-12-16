@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="description" content="Scopri OneMouse: condivisione dell’input, file, screenshot e schermi remoti.">
+<meta name="theme-color" content="#f5f8fa">
+<title>Funzionalità · OneMouse</title>
+<link rel="icon" href="/assets/preview/onemouse-android-icon.png" type="image/png" sizes="240x240">
+<link rel="stylesheet" href="/assets/preview/one-preview.css?v=light1">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--preview-bg);color:var(--preview-ink);color-scheme:light;font:1rem/1.65 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--preview-accent);text-underline-offset:.2em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--preview-accent);outline-offset:3px}
+.layout{width:min(1020px,calc(100% - 36px));margin-inline:auto}
+.skip{position:absolute;left:12px;top:-80px;z-index:3;background:var(--preview-accent);color:#fff;padding:7px}.skip:focus{top:7px}
+main [id]{scroll-margin-top:1rem}
+.hero{padding-block:clamp(2.2rem,7vw,5.4rem) clamp(1.75rem,5vw,4rem);background:linear-gradient(145deg,#f0f8f5,var(--preview-bg) 70%)}
+.hero-grid{display:grid;align-items:center;gap:clamp(1.5rem,5vw,4rem)}
+.eyebrow{margin:0 0 .6rem;color:var(--preview-accent);font-size:.9rem;font-weight:800}
+h1,h2,h3{line-height:1.25;letter-spacing:-.04em}h1{font-size:clamp(2rem,4.8vw,3.35rem);margin:0;line-height:1.14}h2{font-size:clamp(1.55rem,3vw,2.15rem);margin:0 0 .45rem}h3{font-size:1.08rem;margin:1rem 0 .25rem}
+.lede{max-width:38ch;font-size:clamp(1.05rem,1.8vw,1.2rem);color:var(--preview-muted);margin:1rem 0 1.15rem}
+.primary{display:inline-flex;min-height:44px;align-items:center;padding:.55rem .85rem;border-radius:.55rem;background:var(--preview-accent);color:#fff;font-weight:750;text-decoration:none}.primary:hover{background:var(--preview-accent-hover)}
+.kvm-more{padding-block:.5rem 1.5rem}.kvm-more p,.panel p,.panel dd{margin:.35rem 0 .7rem;color:var(--preview-muted)}
+.examples{padding-block:1.25rem 1.8rem}.examples h2{margin-bottom:.9rem}
+.example-grid{display:grid;gap:1.2rem}
+.example{min-width:0;border:1px solid var(--preview-line);background:var(--preview-panel);border-radius:.8rem;overflow:hidden}
+.example>figure{margin:0}.example>figure>img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block;background:#e5eff1}
+.example>figure>figcaption{font-size:.8rem;color:var(--preview-muted);padding:.45rem .9rem 0}
+.example-copy{padding:.1rem .9rem 1rem}.example-copy h3{margin:.35rem 0}.example-copy p{margin:0 0 .5rem;color:var(--preview-muted)}
+@media(min-width:920px){.example-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.overview{padding-block:1.55rem 3.5rem}.overview>p{margin:0 0 1.15rem;color:var(--preview-muted)}
+.feature-list{border-top:1px solid var(--preview-line)}
+.feature{border-bottom:1px solid var(--preview-line)}
+.feature>summary{position:relative;list-style:none;padding:.85rem 2.6rem .85rem 0;min-height:60px;cursor:pointer}
+.feature>summary::-webkit-details-marker{display:none}.feature>summary:hover .feature-name{text-decoration:underline;text-underline-offset:.18em}.feature>summary::after{content:'';position:absolute;top:1.5rem;right:.5rem;width:.65rem;height:.65rem;border-right:2px solid var(--preview-accent);border-bottom:2px solid var(--preview-accent);transform:rotate(45deg)}.feature[open]>summary::after{transform:rotate(225deg);top:1.75rem}.feature-name{display:block;color:var(--preview-ink);font-size:1.13rem;font-weight:800}.feature-desc{display:block;color:var(--preview-muted);font-weight:400}
+.panel{padding:0 0 1.15rem;max-width:72ch}
+.subfeature{margin-top:.55rem;border-top:1px solid var(--preview-line)}.subfeature>summary{min-height:44px;padding:.55rem 0;font-weight:740;cursor:pointer}.subfeature p{margin:.45rem 0 .65rem;color:var(--preview-muted)}
+.key-list{display:grid;gap:.45rem;margin:.25rem 0 1rem}.key-list div{padding:.42rem 0;border-bottom:1px solid var(--preview-line)}.key-list dt{font-weight:780}.key-list dd{margin:0}
+.fine{font-size:.9rem}.panel [id]:target,.subfeature:target{outline:2px solid #a2c9bb;outline-offset:2px;border-radius:.25rem}
+@media(min-width:770px){.hero-grid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}.key-list div{display:grid;align-items:baseline;grid-template-columns:13rem minmax(0,1fr);gap:1rem}}
+.gesture-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}.gesture-card{min-width:0;background:#fff;border:1px solid #afc1cc;border-radius:10px;padding:8px}.gesture-card svg{display:block;width:min(100%,102px);margin:0 auto 6px;background:#0d1728;border-radius:7px}.gesture-card h4{margin:2px 0;font-size:.97rem}.gesture-card p{margin:3px 0;font-size:.83rem;line-height:1.35}.gesture-card .gesture-dir{color:#126051;font-weight:850}.gesture-edge,.gesture-head{fill:none;stroke:#69efc3;stroke-width:3.3;stroke-linecap:round;stroke-linejoin:round}.gesture-head{stroke:#c2ffed}.gesture-start{fill:#effffc;stroke:#103e3b;stroke-width:1.5}.gesture-card svg text{font:800 11px system-ui,sans-serif;fill:#f0f6ff;text-anchor:middle;paint-order:stroke;stroke:#0d1728;stroke-width:2.6px}.gesture-legend{color:var(--preview-muted);font-size:.86rem}.gesture-legend span{color:#204a44}.touch-cues{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0;padding:0}.touch-cues span{display:flex;align-items:center;gap:3px;font-size:.82rem;color:#254958;padding:3px 5px;border:1px solid #91acb9;border-radius:5px}.touch-cues b{color:var(--preview-accent);font-size:1.25em}@media(min-width:710px){.gesture-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* Narrower reading column and clearer disclosure boundaries. */
+.overview h2{margin-bottom:.4rem}.overview>p{margin-block:0 1.35rem}
+.feature-list{display:grid;gap:.5rem;border-top:0}
+.feature{min-width:0;background:var(--preview-panel);border:1px solid var(--preview-line);border-radius:.65rem}
+.feature[open]{border-color:#a7c6bf}
+.feature>summary{padding:.7rem 2.8rem .7rem 1rem;min-height:62px;border-radius:.65rem}
+.feature>summary::after{top:calc(50% - .38rem);right:1.1rem}
+.feature>summary:hover{background:#edf7f4}.feature[open]>summary{background:#eef7f4;border-bottom:1px solid #c8e3da;border-radius:.65rem .65rem 0 0}
+.feature-name{color:var(--preview-ink);line-height:1.35}.feature-desc{margin-top:.12rem;line-height:1.4}
+.feature>.panel{max-width:none;padding:.65rem 1rem .9rem}
+.reference-heading{margin:1.4rem 0 .55rem;color:var(--preview-muted);font-size:.95rem}
+.key-groups{display:grid;gap:.8rem;margin:.6rem 0 .8rem}
+.key-group h3{font-size:.9rem;color:#304c5d;margin:0 0 .4rem}
+.key-list{margin:0;gap:0}
+.key-list div{display:grid;grid-template-columns:minmax(0,1fr);gap:.28rem;padding:.54rem .07rem;align-items:baseline;border-bottom:1px solid var(--preview-line)}
+.key-list dt{color:var(--preview-ink);font-weight:700}.key-list dd{font-size:.79rem;color:var(--preview-muted);line-height:1.9}
+.key-chord{display:inline-flex;align-items:center;gap:.18rem;white-space:nowrap;overflow-wrap:normal;word-break:normal;vertical-align:middle}
+.key-list .key-chord kbd{display:inline-block;white-space:nowrap;padding:.15rem .36rem;border:1px solid #7ba8de;border-radius:.32rem;background:#e6f1ff;color:#123f77;font:750 .79rem/1.35 system-ui,sans-serif;box-shadow:0 1px #7ba8de}
+.key-list .key-chord--priority kbd{background:#174c91;color:#fff;border-color:#10376b;box-shadow:0 1px #10376b}
+.moved-quick-note:not(:target){display:none}
+@media(min-width:580px){.key-list div{grid-template-columns:minmax(0,1fr) auto;gap:1rem}}
+@media(max-width:579px){.feature>summary{padding-inline-start:.85rem}.feature>.panel{padding-inline:.85rem}}
+
+.example-actions{display:flex;align-items:center;gap:.55rem 1rem;flex-wrap:wrap;padding-top:.3rem}
+
+.capture-card-interactive{padding:.65rem .6rem .35rem;min-width:0;background:#f3f7fa;border-bottom:1px solid var(--preview-line);scroll-margin-top:14px}
+.capture-card-interactive:empty{aspect-ratio:3/2}
+@media(min-width:650px){.example-grid>.example,.screen-stories .story{align-self:start}.screen-stories .story figure{aspect-ratio:3/2}}
+.race-card-interactive{padding:.65rem .6rem .45rem;min-width:0;background:#f3f7fa;border-bottom:1px solid var(--preview-line)}.race-card-interactive:empty{aspect-ratio:1199/675}.race-card-interactive noscript img{display:block;width:100%;height:auto}
+.file-demo-shell{min-width:0}.file-demo-shell:empty{aspect-ratio:3/2}.file-demo-shell noscript img{width:100%;height:auto;display:block;border-radius:.8rem}.file-demo-link{margin:.6rem 0 0}
+.android-desk-shell{min-width:0}.android-desk-shell:empty{aspect-ratio:3/2}.android-desk-shell noscript img{display:block;width:100%;height:auto;border-radius:.8rem}.android-desk-links{margin:.6rem 0 0}
+.tablet-gesture-shell{min-width:0}.tablet-gesture-shell:empty{aspect-ratio:3/2}.tablet-gesture-shell noscript img{display:block;width:100%;height:auto;border-radius:.8rem}.tablet-gesture-link{margin:.6rem 0 0}
+/* Two columns only where each interactive desktop remains usable. */
+.demo-showcase .example-grid{align-items:start}
+.demo-showcase .demo-visual{padding:.6rem;background:#f1f6f8;min-width:0;border-bottom:1px solid var(--preview-line)}
+.demo-showcase :is(.capture-card-interactive,.race-card-interactive){padding:0;border:0;background:none}
+.demo-showcase .race-scene{border-radius:.65rem}
+.demo-showcase .example-copy{padding:.85rem .95rem 1rem}
+.demo-showcase .example-copy .demo-app-tag{margin:0 0 .25rem;color:#345669;font-size:.79rem;font-weight:770;letter-spacing:.01em}
+.demo-showcase .example-copy h3{margin:0 0 .35rem;font-size:1.12rem}
+.demo-showcase .example-actions{padding-top:.15rem;font-size:.88rem}
+.demo-showcase :is(.demo-how,.om-capture-caption,.om-file-hint,.om-android-hint,.tg-note){
+  margin:.4rem .1rem 0;color:#36596b;font-size:.82rem;line-height:1.45
+}
+.demo-examples-note{color:#36596b;font-size:.82rem;margin:-.34rem 0 .9rem}
+</style>
+<link rel="stylesheet" href="/assets/preview/capture-demo.css?v=virtual-save1">
+<link rel="stylesheet" href="/assets/preview/race-card.css?v=allpad1">
+<link rel="stylesheet" href="/assets/preview/file-demo.css?v=move1">
+<link rel="stylesheet" href="/assets/preview/android-demo.css?v=compact2">
+<link rel="stylesheet" href="/assets/preview/tablet-gesture-demo.css?v=cursor2">
+<link rel="stylesheet" href="/assets/preview/layout-demo.css?v=native1">
+<style>.topic-language-links{padding:7px 0;display:flex;gap:8px;flex-wrap:wrap;width:min(980px,calc(100% - 36px));margin:auto;font-size:.9rem}.topic-language-links [aria-current]{font-weight:750}</style><link rel="canonical" href="https://onemouse.pages.dev/it/features">
+<link rel="alternate" hreflang="ko" href="https://onemouse.pages.dev/features">
+<link rel="alternate" hreflang="en" href="https://onemouse.pages.dev/en/features">
+<link rel="alternate" hreflang="ja" href="https://onemouse.pages.dev/ja/features">
+<link rel="alternate" hreflang="zh" href="https://onemouse.pages.dev/zh/features">
+<link rel="alternate" hreflang="es" href="https://onemouse.pages.dev/es/features">
+<link rel="alternate" hreflang="pt-BR" href="https://onemouse.pages.dev/pt-br/features">
+<link rel="alternate" hreflang="de" href="https://onemouse.pages.dev/de/features">
+<link rel="alternate" hreflang="zh-TW" href="https://onemouse.pages.dev/zh-tw/features">
+<link rel="alternate" hreflang="fr" href="https://onemouse.pages.dev/fr/features">
+<link rel="alternate" hreflang="id" href="https://onemouse.pages.dev/id/features">
+<link rel="alternate" hreflang="ru" href="https://onemouse.pages.dev/ru/features">
+<link rel="alternate" hreflang="it" href="https://onemouse.pages.dev/it/features">
+<link rel="alternate" hreflang="tr" href="https://onemouse.pages.dev/tr/features">
+<link rel="alternate" hreflang="vi" href="https://onemouse.pages.dev/vi/features">
+<link rel="alternate" hreflang="x-default" href="https://onemouse.pages.dev/features">
+<link rel="stylesheet" href="/css/official-footer.css?v=1">
+<link rel="stylesheet" href="/css/official-language-picker.css?v=1">
+<script src="/js/official-language-picker.js?v=1" defer></script>
+<link rel="stylesheet" href="/assets/preview/cursor-mode.css?v=1">
+<link rel="stylesheet" href="/css/second-monitor-demo.css?v=5">
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="preview-header"><div class="preview-frame">
+  <a class="preview-brand" href="/it/" aria-label="Home di OneMouse"><span class="preview-mark" aria-hidden="true"><img src="/assets/preview/onemouse-android-icon.png" alt="" width="33" height="33"></span>OneMouse</a>
+  <nav class="preview-nav" aria-label="Navigazione principale"><a href="/it/">Home</a><a href="/it/features" aria-current="page">Funzionalità</a><a href="/it/guide">Guida alla connessione</a><a href="/it/help">Assistenza</a><a href="/it/contact">Contatta l’assistenza</a><a href="/it/download">Download</a></nav>
+
+  <div class="one-language-select"><label class="one-language-label" for="one-language-picker">Lingua</label><select id="one-language-picker" data-language-picker data-current-language="it" hidden><option value="ko" lang="ko" data-language-route="/features" data-fragments="alert-title android-desk-demo android-desk-demo-title capture-example-title examples-title feature-capture-demo feature-jump feature-race-demo file-receive-folder file-transfer-demo file-transfer-title files keys-title kvm-title layout-demo layout-demo-help layout-demo-title main mobile-pc-remote mouse-gestures notifications perm-title permissions position quick race-example-title remote remote-gamepad remote-gesture-examples remote-title screenshots second-monitor-setup share-title shortcut-return shortcuts shortcuts-lan shortcuts-quick tablet-display tablet-display-how tablet-display-title tablet-gesture-demo tablet-gesture-demo-title text-to-pc windows-remote">한국어</option><option value="en" lang="en" data-language-route="/en/features" data-fragments="alert-title android-desk-demo android-desk-demo-title capture-example-title examples-title feature-capture-demo feature-jump feature-race-demo file-receive-folder file-transfer-demo file-transfer-title files keys-title kvm-title layout-demo layout-demo-help layout-demo-title main mobile-pc-remote mouse-gestures notifications perm-title permissions position quick race-example-title remote remote-gamepad remote-gesture-examples remote-title screenshots second-monitor-setup share-title shortcut-return shortcuts shortcuts-lan shortcuts-quick tablet-display tablet-display-how tablet-display-title tablet-gesture-demo tablet-gesture-demo-title text-to-pc windows-remote">English</option><option value="ja" lang="ja" data-language-route="/ja/features" data-fragments="alert-title android-desk-demo android-desk-demo-title capture-example-title examples-title feature-capture-demo feature-jump feature-race-demo file-receive-folder file-transfer-demo file-transfer-title files keys-title kvm-title layout-demo layout-demo-help layout-demo-title main mobile-pc-remote mouse-gestures notifications perm-title permissions position quick race-example-title remote remote-gamepad remote-gesture-examples remote-title screenshots second-monitor-setup share-title shortcut-return shortcuts shortcuts-lan shortcuts-quick tablet-display tablet-display-how tablet-display-title tablet-gesture-demo tablet-gesture-demo-title text-to-pc windows-remote">日本語</option><option value="zh" lang="zh" data-language-route="/zh/features" data-fragments="alert-title android-desk-demo android-desk-demo-title capture-example-title examples-title feature-capture-demo feature-jump feature-race-demo file-receive-folder file-transfer-demo file-transfer-title files keys-title kvm-title layout-demo layout-demo-help layout-demo-title main mobile-pc-remote mouse-gestures notifications perm-title permissions position quick race-example-title remote remote-gamepad remote-gesture-examples remote-title screenshots second-monitor-setup share-title shortcut-return shortcuts shortcuts-lan shortcuts-quick tablet-display tablet-display-how tablet-display-title tablet-gesture-demo tablet-gesture-demo-title text-to-pc windows-remote">简体中文</option><option value="es" lang="es" data-language-route="/es/features" data-fragments="alert-title android-desk-demo android-desk-demo-title capture-example-title examples-title feature-capture-demo feature-jump feature-race-demo file-receive-folder file-transfer-demo file-transfer-title files keys-title kvm-title layout-demo layout-demo-help layout-demo-title main mobile-pc-remote mouse-gestures notifications perm-title permissions position quick race-example-title remote remote-gamepad remote-gesture-examples remote-title screenshots second-monitor-setup share-title shortcut-return shortcuts shortcuts-lan shortcuts-quick tablet-display tablet-display-how tablet-display-title tablet-gesture-demo tablet-gesture-demo-title text-to-pc windows-remote">Español</option><option value="pt-BR" lang="pt-BR" data-language-route="/pt-br/features" data-fragments="alert-title android-desk-demo android-desk-demo-title capture-example-title examples-title feature-capture-demo feature-jump feature-race-demo file-receive-folder file-transfer-demo file-transfer-title files keys-title kvm-title layout-demo layout-demo-help layout-demo-title main mobile-pc-remote mouse-gestures notifications perm-title permissions position quick race-example-title remote remote-gamepad remote-gesture-examples remote-title screenshots second-monitor-setup share-title shortcut-return shortcuts shortcuts-lan shortcuts-quick tablet-display tablet-display-how tablet-display-title tablet-gesture-demo tablet-gesture-demo-title text-to-pc windows-remote">Português (Brasil)</option><option value="de" lang="de" data-language-route="/de/features" data-fragments="alert-title android-desk-demo android-desk-demo-title capture-example-title examples-title feature-capture-demo feature-jump feature-race-demo file-receive-folder file-transfer-demo file-transfer-title files keys-title kvm-title layout-demo layout-demo-help layout-demo-title main mobile-pc-remote mouse-gestures notifications perm-title permissions position quick race-example-title remote remote-gamepad remote-gesture-examples remote-title screenshots second-monitor-setup share-title shortcut-return shortcuts shortcuts-lan shortcuts-quick tablet-display tablet-display-how tablet-display-title tablet-gesture-demo tablet-gesture-demo-title text-to-pc windows-remote">Deutsch</option><option value="zh-TW" lang="zh-TW" data-language-route="/zh-tw/features" data-fragments="alert-title android-desk-demo android-desk-demo-title capture-example-title examples-title feature-capture-demo feature-jump feature-race-demo file-receive-folder file-transfer-demo file-transfer-title files keys-title kvm-title layout-demo layout-demo-help layout-demo-title main mobile-pc-remote mouse-gestures notifications perm-title permissions position quick race-example-title remote remote-gamepad remote-gesture-examples remote-title screenshots second-monitor-setup share-title shortcut-return shortcuts shortcuts-lan shortcuts-quick tablet-display tablet-display-how tablet-display-title tablet-gesture-demo tablet-gesture-demo-title text-to-pc windows-remote">繁體中文</option><option value="fr" lang="fr" data-language-route="/fr/features" data-fragments="alert-title android-desk-demo android-desk-demo-title capture-example-title examples-title feature-capture-demo feature-jump feature-race-demo file-receive-folder file-transfer-demo file-transfer-title files keys-title kvm-title layout-demo layout-demo-help layout-demo-title main mobile-pc-remote mouse-gestures notifications perm-title permissions position quick race-example-title remote remote-gamepad remote-gesture-examples remote-title screenshots second-monitor-setup share-title shortcut-return shortcuts shortcuts-lan shortcuts-quick tablet-display tablet-display-how tablet-display-title tablet-gesture-demo tablet-gesture-demo-title text-to-pc windows-remote">Français</option><option value="id" lang="id" data-language-route="/id/features" data-fragments="alert-title android-desk-demo android-desk-demo-title capture-example-title examples-title feature-capture-demo feature-jump feature-race-demo file-receive-folder file-transfer-demo file-transfer-title files keys-title kvm-title layout-demo layout-demo-help layout-demo-title main mobile-pc-remote mouse-gestures notifications perm-title permissions position quick race-example-title remote remote-gamepad remote-gesture-examples remote-title screenshots second-monitor-setup share-title shortcut-return shortcuts shortcuts-lan shortcuts-quick tablet-display tablet-display-how tablet-display-title tablet-gesture-demo tablet-gesture-demo-title text-to-pc windows-remote">Bahasa Indonesia</option><option value="ru" lang="ru" data-language-route="/ru/features" data-fragments="alert-title android-desk-demo android-desk-demo-title capture-example-title examples-title feature-capture-demo feature-jump feature-race-demo file-receive-folder file-transfer-demo file-transfer-title files keys-title kvm-title layout-demo layout-demo-help layout-demo-title main mobile-pc-remote mouse-gestures notifications perm-title permissions position quick race-example-title remote remote-gamepad remote-gesture-examples remote-title screenshots second-monitor-setup share-title shortcut-return shortcuts shortcuts-lan shortcuts-quick tablet-display tablet-display-how tablet-display-title tablet-gesture-demo tablet-gesture-demo-title text-to-pc windows-remote">Русский</option><option value="it" lang="it" data-language-route="/it/features" data-fragments="alert-title android-desk-demo android-desk-demo-title capture-example-title examples-title feature-capture-demo feature-jump feature-race-demo file-receive-folder file-transfer-demo file-transfer-title files keys-title kvm-title layout-demo layout-demo-help layout-demo-title main mobile-pc-remote mouse-gestures notifications perm-title permissions position quick race-example-title remote remote-gamepad remote-gesture-examples remote-title screenshots second-monitor-setup share-title shortcut-return shortcuts shortcuts-lan shortcuts-quick tablet-display tablet-display-how tablet-display-title tablet-gesture-demo tablet-gesture-demo-title text-to-pc windows-remote" selected>Italiano</option><option value="tr" lang="tr" data-language-route="/tr/features" data-fragments="alert-title android-desk-demo android-desk-demo-title capture-example-title examples-title feature-capture-demo feature-jump feature-race-demo file-receive-folder file-transfer-demo file-transfer-title files keys-title kvm-title layout-demo layout-demo-help layout-demo-title main mobile-pc-remote mouse-gestures notifications perm-title permissions position quick race-example-title remote remote-gamepad remote-gesture-examples remote-title screenshots second-monitor-setup share-title shortcut-return shortcuts shortcuts-lan shortcuts-quick tablet-display tablet-display-how tablet-display-title tablet-gesture-demo tablet-gesture-demo-title text-to-pc windows-remote">Türkçe</option><option value="vi" lang="vi" data-language-route="/vi/features" data-fragments="alert-title android-desk-demo android-desk-demo-title capture-example-title examples-title feature-capture-demo feature-jump feature-race-demo file-receive-folder file-transfer-demo file-transfer-title files keys-title kvm-title layout-demo layout-demo-help layout-demo-title main mobile-pc-remote mouse-gestures notifications perm-title permissions position quick race-example-title remote remote-gamepad remote-gesture-examples remote-title screenshots second-monitor-setup share-title shortcut-return shortcuts shortcuts-lan shortcuts-quick tablet-display tablet-display-how tablet-display-title tablet-gesture-demo tablet-gesture-demo-title text-to-pc windows-remote">Tiếng Việt</option></select><noscript><nav class="one-language-fallback" aria-label="Lingua"><a href="/features" lang="ko" hreflang="ko">한국어</a><a href="/en/features" lang="en" hreflang="en">English</a><a href="/ja/features" lang="ja" hreflang="ja">日本語</a><a href="/zh/features" lang="zh" hreflang="zh">简体中文</a><a href="/es/features" lang="es" hreflang="es">Español</a><a href="/pt-br/features" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/de/features" lang="de" hreflang="de">Deutsch</a><a href="/zh-tw/features" lang="zh-TW" hreflang="zh-TW">繁體中文</a><a href="/fr/features" lang="fr" hreflang="fr">Français</a><a href="/id/features" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/ru/features" lang="ru" hreflang="ru">Русский</a><span lang="it" aria-current="true">Italiano</span><a href="/tr/features" lang="tr" hreflang="tr">Türkçe</a><a href="/vi/features" lang="vi" hreflang="vi">Tiếng Việt</a></nav></noscript></div>
+</div></header>
+<main id="main">
+<section class="hero" id="position" aria-labelledby="kvm-title">
+  <div class="layout hero-grid">
+    <div>
+      <p class="eyebrow">Funzionalità di OneMouse</p>
+      <h1 id="kvm-title">Usa un solo mouse e una sola tastiera per tutti i tuoi dispositivi.</h1>
+      <p class="lede">Sposta il puntatore oltre il bordo dello schermo Windows per fare clic e scrivere su un dispositivo Android, un Mac o un altro PC Windows nelle vicinanze. Ogni dispositivo continua a usare il proprio schermo.</p>
+      <a class="primary" href="/it/guide">Connetti i miei dispositivi</a>
+    </div>
+    <div class="layout-demo" id="layout-demo" data-layout-demo>
+      <div class="layout-window">
+        <aside class="layout-sidebar" aria-hidden="true">
+          <div class="layout-app-brand"><img src="/assets/preview/onemouse-android-icon.png" alt="" width="22" height="22"><strong>OneMouse</strong></div>
+          <div class="layout-app-nav">
+            <span><b>⌂</b><span>Panoramica</span></span>
+            <span class="is-selected"><b>▦</b><span>Disposizione dei dispositivi</span></span>
+            <span><b>⇄</b><span>Trasferimento file</span></span>
+            <span><b>▤</b><span>Gestione dispositivi</span></span>
+            <span><b>⚙</b><span>Impostazioni</span></span>
+          </div>
+        </aside>
+        <div class="layout-app-main">
+          <div class="layout-demo-top">
+            <div><h2 id="layout-demo-title">Disposizione dei dispositivi</h2><p>Scegli dove il puntatore passa da uno schermo all’altro.</p></div>
+            <button type="button" class="layout-demo-reset" data-layout-reset>Reimposta disposizione</button>
+          </div>
+          <div class="layout-native-panel">
+            <p class="layout-panel-title">Disposizione dei dispositivi / Ingresso del puntatore</p>
+      <div class="layout-board" data-layout-board tabindex="0" role="group" aria-labelledby="layout-demo-title" aria-describedby="layout-demo-help">
+        <svg class="layout-lines" data-layout-lines viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="layout-device" data-layout-device="pc"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4M8 21h8"/></svg>Il mio PC</div>
+        <button type="button" class="layout-device" data-layout-device="mac"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v11M3 17h18l-1 3H4z"/></svg>Mac</button>
+        <button type="button" class="layout-device" data-layout-device="phone"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg>Telefono</button>
+        <button type="button" class="layout-device" data-layout-device="tablet"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M18.5 11v2"/></svg>Tablet</button>
+        <span class="layout-cursor" data-layout-cursor data-device="pc" aria-hidden="true" hidden><svg viewBox="0 0 24 30" width="24" height="30" aria-hidden="true" focusable="false"><path class="layout-cursor-arrow" d="M1 1L22 19 13 18.4 17 26 13.6 28 9.3 20.3 3 27Z" fill="#fff" stroke="#142a43" stroke-width="2" stroke-linejoin="round"/><circle class="layout-cursor-dot" cx="12" cy="15" r="7.5" fill="#fff" stroke="#142a43" stroke-width="2"/></svg></span>
+      </div>
+          </div>
+        </div>
+      </div>
+      <p class="layout-demo-help" id="layout-demo-help">Trascina un dispositivo per agganciarlo a un bordo del PC. Poi sposta il puntatore dal PC verso quel dispositivo.</p>
+      <p class="layout-demo-sr" role="status" aria-atomic="true" data-layout-status></p>
+      <noscript><p class="layout-demo-help">Attiva JavaScript per provare a disporre i dispositivi.</p></noscript>
+      <a class="layout-demo-shot" href="/assets/pairing/pc-position-ko.webp">Guarda una schermata dell’app (in coreano)</a>
+    </div>
+  </div>
+</section>
+<div class="layout kvm-more">
+  <p><strong>Per iniziare:</strong> Connetti i dispositivi nell’app e disponili come sulla scrivania. Sposta il puntatore attraverso il bordo attivo mostrato nell’app. <a href="/it/help#cursor">Se il puntatore non passa</a></p>
+  <p id="quick" class="moved-quick-note">Consulta la guida alla connessione per configurare l’ordine dei dispositivi e la riconnessione automatica. <a href="/it/guide#quick">Apri la guida alla connessione</a></p>
+</div>
+<section class="layout examples demo-showcase" aria-labelledby="examples-title">
+  <h2 id="examples-title">Prova sullo schermo</h2>
+<p class="demo-examples-note">Questi esempi interattivi usano immagini generate dall’IA e non si connettono ai tuoi dispositivi.</p>
+  <div class="example-grid">
+    <article class="example" aria-labelledby="capture-example-title">
+      <div class="demo-visual">
+        <div class="capture-card-interactive" id="feature-capture-demo" data-capture-inline aria-label="Prova ad acquisire il monitor nell’immagine">
+          <noscript><p>Attiva JavaScript per provare ad acquisire lo schermo di esempio.</p></noscript>
+        </div>
+      </div>
+      <div class="example-copy">
+        <p class="demo-app-tag">Funzionalità dell’app · Wi-Fi o LAN</p>
+        <h3 id="capture-example-title">Acquisisci solo quello che ti serve</h3>
+        <p>Copia l’area acquisita sul PC o inviala a un dispositivo connesso.</p>
+        <div class="example-actions"><a href="#screenshots">Come acquisire e inviare</a></div>
+      </div>
+    </article>
+    <article class="example" aria-labelledby="race-example-title">
+      <div class="demo-visual">
+        <div class="race-card-interactive" id="feature-race-demo" data-race-inline aria-label="Demo di gioco remoto su PC e telefono simulati">
+          <noscript><img src="/assets/preview/remote-racing-example.webp" width="1199" height="675" loading="lazy" decoding="async" alt="Un gioco di corse visualizzato su Windows e su un telefono Android"></noscript>
+        </div>
+        <p class="demo-how">Scegli un gioco sul PC. Lo stesso gioco appare sul telefono e sul monitor.</p>
+      </div>
+      <div class="example-copy">
+        <p class="demo-app-tag">Funzionalità dell’app · Android → Windows</p>
+        <h3 id="race-example-title">Controlla un PC Windows dal telefono</h3>
+        <p>Apri sul telefono lo schermo di un PC connesso e controllalo con il tocco o con un controller.</p>
+        <div class="example-actions"><a href="#mobile-pc-remote">Come aprire lo schermo del PC</a> <a href="/it/remote#try-remote">Prova tutti e tre i giochi</a></div>
+      </div>
+    </article>
+    <article class="example file-demo-story" id="file-transfer-demo" aria-labelledby="file-transfer-title">
+      <div class="demo-visual">
+        <div class="file-demo-shell" data-file-inline aria-label="Simulazione del trasferimento di file in entrambe le direzioni tra Windows e Mac">
+          <noscript><img src="/assets/preview/file-transfer-desk.webp" width="1536" height="1024" alt="Monitor Windows e Mac su una scrivania luminosa"><p>Attiva JavaScript per trascinare i file di esempio.</p></noscript>
+        </div>
+      </div>
+      <div class="example-copy">
+        <p class="demo-app-tag">Funzionalità dell’app · Windows → Mac</p>
+        <h3 id="file-transfer-title">Trascina i file sull’altro schermo</h3>
+        <p>Con le connessioni supportate, trascina un file oltre il bordo dello schermo per inviarlo a un altro dispositivo.</p>
+        <div class="example-actions"><a href="#files">Come inviare file</a></div>
+      </div>
+    </article>
+    <article class="example" id="android-desk-demo" aria-labelledby="android-desk-demo-title">
+      <div class="demo-visual">
+        <div class="android-desk-shell" data-android-demo aria-label="Demo di notifiche e appunti tra Windows e Android">
+          <noscript><img src="/assets/preview/android-notification-desk.webp" width="1536" height="1024" alt="Monitor Windows e telefono Android visti di lato"><p>Attiva JavaScript per provare questa demo.</p></noscript>
+        </div>
+      </div>
+      <div class="example-copy">
+        <p class="demo-app-tag">Funzionalità dell’app · Android ↔ Windows</p>
+        <h3 id="android-desk-demo-title">Notifiche del telefono e testo copiato sul PC</h3>
+        <p>Visualizza le notifiche del telefono sul PC. Con le connessioni supportate, puoi incollare il testo copiato sull’altro dispositivo.</p>
+        <div class="example-actions"><a href="#notifications">Impostazioni delle notifiche del telefono</a><a href="#text-to-pc">Come copiare e incollare</a></div>
+      </div>
+    </article>
+    <article class="example" id="tablet-gesture-demo" aria-labelledby="tablet-gesture-demo-title">
+      <div class="demo-visual">
+        <div class="tablet-gesture-shell" data-tablet-gesture-demo aria-label="Prova i gesti sul tablet Android con il mouse o con il pulsante del tasto destro">
+          <noscript><img src="/assets/preview/android-tablet-gesture-desk.webp" width="1536" height="1024" alt="Schermo Windows e tablet Android in orizzontale su una scrivania di legno"><p>Attiva JavaScript per provare i gesti.</p></noscript>
+        </div>
+      </div>
+      <div class="example-copy">
+        <p class="demo-app-tag">Funzionalità dell’app · Gesti del mouse su Android</p>
+        <h3 id="tablet-gesture-demo-title">Traccia i gesti nel browser del tablet</h3>
+        <p>Sposta il puntatore su Android, poi torna indietro o scorri la pagina con il mouse.</p>
+        <div class="example-actions"><a href="#mouse-gestures">Come usare i gesti</a></div>
+      </div>
+    </article>
+    <article class="example om-extend-demo" id="tablet-display" aria-labelledby="tablet-display-title">
+      <div class="demo-visual">
+        <div class="om-extend" data-extend-demo data-split="La finestra del documento occupa entrambi gli schermi." data-enabled="false" data-start="Usa come secondo monitor" data-stop="Disattiva secondo monitor" data-to-tablet="Sposta la finestra sul tablet" data-to-pc="Sposta la finestra sul PC" data-initial="Attiva il secondo monitor nell’app per PC." data-connected="Connesso. Sposta il puntatore o la finestra del documento sul tablet." data-pc-cursor="Puntatore: PC" data-tablet-cursor="Puntatore: tablet" data-pc-window="La finestra del documento è sul PC." data-tablet-window="La finestra del documento è stata spostata sul tablet.">
+          <div class="om-extend-stage" aria-describedby="tablet-display-how">
+            <div class="om-extend-device">
+              <div class="om-extend-display" data-extend-screen="pc">
+                <div class="om-extend-win" aria-hidden="true"><div class="om-extend-taskbar"><i></i><i></i><i></i><i></i></div></div>
+                <div class="om-extend-app"><span>OneMouse</span><button type="button" class="om-extend-toggle" aria-pressed="false">Usa come secondo monitor</button></div>
+                <div class="om-extend-doc"><button type="button" class="om-extend-titlebar">Notes.docx<i aria-hidden="true">− □</i></button><div class="om-extend-paper" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+              </div>
+            </div>
+            <div class="om-extend-device">
+              <div class="om-extend-display" data-extend-screen="tablet">
+                <div class="om-extend-android" aria-hidden="true"><small>▮▮▮ ▰</small><strong>10:08</strong><div class="om-extend-dock"><i>G</i><i>●</i><i>✉</i><i>◉</i></div></div>
+                <div class="om-extend-win" data-extend-windows hidden aria-hidden="true"><div class="om-extend-taskbar"><i></i><i></i><i></i><i></i></div></div>
+              </div>
+            </div>
+            <span class="om-extend-cursor" aria-hidden="true" hidden><svg viewBox="0 0 24 30" width="24" height="30" focusable="false"><path d="M1 1L22 19 13 18.4 17 26 13.6 28 9.3 20.3 3 27Z" fill="#fff" stroke="#142a43" stroke-width="2" stroke-linejoin="round"/></svg></span>
+          </div>
+          <div class="om-extend-controls"><button type="button" class="om-extend-move" disabled>Sposta la finestra sul tablet</button><p class="om-extend-status" role="status" aria-atomic="true">Attiva il secondo monitor nell’app per PC.</p></div>
+        </div>
+        <p class="demo-how" id="tablet-display-how">Fai clic sul pulsante sullo schermo del PC, poi trascina il documento dalla barra del titolo sull’altro schermo.</p>
+      </div>
+      <div class="example-copy">
+        <p class="demo-app-tag">Demo interattiva · Windows → Android</p>
+        <h3 id="tablet-display-title">Trasforma un tablet inutilizzato in un secondo monitor</h3>
+        <p>Modifica un documento sul computer e tieni aperto sul tablet il materiale da consultare. Ottieni spazio aggiuntivo per le finestre, senza duplicare lo stesso schermo.</p>
+        <div class="example-actions"><a href="#second-monitor-setup">Scopri come connettere un secondo monitor</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="layout overview" aria-labelledby="feature-jump">
+  <h2 id="feature-jump">Come usare le funzionalità</h2>
+  <p>Scegli cosa vuoi fare per vedere i passaggi.</p>
+  <div class="feature-list">
+    <details class="feature" id="second-monitor-setup">
+      <summary><span class="feature-name">Usa un secondo monitor</span><span class="feature-desc">Windows · Mac · Android</span></summary>
+      <div class="panel">
+        <h3>Connetti un secondo schermo da Windows o Mac</h3>
+        <p>Dispositivi supportati: trasmetti da Windows o Mac ad Android, a un altro PC Windows o a un Mac. Entrambi i dispositivi devono avere una versione di OneMouse compatibile con questa funzione.</p>
+      <ol>
+        <li>Apri OneMouse su entrambi i dispositivi e connettili sulla stessa rete.</li>
+        <li>Sul computer che condivide lo schermo, apri Gestione dispositivi e fai clic sull’icona del monitor accanto all’altro dispositivo.</li>
+        <li>Quando si apre il secondo schermo, trascinaci un documento o una finestra del browser.</li>
+      </ol>
+      <details>
+        <summary>Prima della prima connessione</summary>
+        <p>Se condividi lo schermo da Windows, il PC principale richiede un driver per lo schermo virtuale. Segui le istruzioni dell’app: alcune edizioni installano il driver direttamente, altre richiedono una configurazione separata.</p>
+        <p>Se condividi lo schermo da un Mac, consenti la registrazione dello schermo a OneMouse quando macOS lo richiede. Se lo schermo viene trasmesso ad Android, sblocca il dispositivo e lascia aperto OneMouse.</p>
+      </details>
+      </div>
+    </details>
+    <details class="feature" id="files">
+      <summary id="share-title"><span class="feature-name">Invia file o condividi gli appunti</span><span class="feature-desc">File, testo copiato e screenshot</span></summary>
+      <div class="panel">
+        <h3>Invia file</h3><p>Rilascia i file nella scheda Trasferimento o in Invio rapido (<strong>Ctrl+Alt+D</strong>) e scegli il destinatario. Puoi anche trascinare i file oltre il bordo dello schermo verso un PC Windows o un Mac supportato. Su Android, usa la scheda Trasferimento o seleziona OneMouse nel menu Condividi.</p>
+        <p class="fine" id="file-receive-folder"><strong>File ricevuti sul PC:</strong> Impostazioni → Generali → Trasferimento file → Posizione dei file ricevuti → Apri cartella.</p>
+        <div id="text-to-pc"><h3>Usa il testo copiato su un altro dispositivo</h3><p>Con le connessioni supportate, copia il testo su un dispositivo e incollalo sull’altro. Per inviare al PC il testo selezionato su Android, apri il menu di selezione e scegli Altro → <strong>OneMouse al PC</strong>.</p></div>
+        <div id="screenshots"><h3>Acquisisci solo l’area che ti serve</h3><p>Su Windows, usa <strong>Ctrl+Alt+S</strong>per acquisire un’area, poi copiala o salvala dall’anteprima. Puoi inviarla tramite una connessione Wi-Fi o LAN supportata. Incolla l’immagine ricevuta in un’app che accetta immagini.</p></div>
+        <p><a href="/it/help#sharing">Se file, copia o acquisizione non funzionano</a></p>
+      </div>
+    </details>
+    <details class="feature" id="remote">
+      <summary id="remote-title"><span class="feature-name">Apri uno schermo remoto</span><span class="feature-desc">Controlla un PC dal telefono o visualizza altri dispositivi dal PC</span></summary>
+      <div class="panel">
+        <div id="mobile-pc-remote"><h3>Apri lo schermo Windows da Android</h3><p>Nelle app supportate di entrambi i dispositivi, connettiti tramite una rete locale o il tuo account Google. Nell’elenco dei PC registrati su Android, apri <strong>Schermo remoto</strong>e accetta la richiesta su Windows se necessario. Attiva Sola visualizzazione per vedere lo schermo senza controllare il PC.</p></div>
+        <div id="windows-remote"><h3>Visualizza un dispositivo connesso da Windows</h3><p>Apri la finestra remota in Gestione dispositivi. Su Android, approva l’acquisizione dello schermo sul telefono. Per condividere lo schermo o una finestra di un Mac servono la stessa rete e l’autorizzazione alla registrazione dello schermo.</p></div>
+        <details class="subfeature" id="remote-gesture-examples"><summary>Controlli touch e del puntatore su Android</summary><p>In modalità touch, viene eseguito un clic dove tocchi. In modalità puntatore, scorri per spostare il puntatore, poi tocca. Tocca e tieni premuto, poi rilascia per fare clic con il tasto destro. Con lo zoom a 1×, usa due dita per scorrere.</p><div class="touch-cues" aria-label="Tre modi per controllare il PC dal telefono"><span><b aria-hidden="true">◎</b>Tocca per fare clic</span><span><b aria-hidden="true">↔</b>Scorri per spostare il puntatore</span><span><b aria-hidden="true">⇅</b>Scorri con due dita</span></div></details>
+        <details class="subfeature" id="remote-gamepad"><summary>Controlla il PC con un controller da Android</summary><p>Le app compatibili per Windows e Android possono usare un controller a schermo in stile Xbox o un controller fisico.</p></details>
+        <p class="fine">Bluetooth (beta) non trasmette video remoto. Nelle app compatibili, puoi regolare qualità e frequenza dei fotogrammi nel pannello di controllo.</p>
+        <p><a href="/it/help#remote">Se lo schermo remoto non appare</a></p>
+      </div>
+    </details>
+    <details class="feature" id="notifications">
+      <summary id="alert-title"><span class="feature-name">Visualizza le notifiche Android</span><span class="feature-desc">Avvisi dei messaggi e codici di verifica</span></summary>
+      <div class="panel"><p>Concedi l’accesso alle notifiche su Android e attiva <strong>Invia notifiche al PC</strong>. Scegli quali app includere e attiva le notifiche dei dispositivi su Windows. Controlla le notifiche precedenti e il periodo di conservazione nelle impostazioni di Windows.</p><p>Per le app e le notifiche supportate, puoi rispondere o copiare un codice di verifica dal PC. Le protezioni di Android possono nascondere alcune notifiche o alcuni codici.</p><p><a href="/it/help#alerts">Se mancano le notifiche</a></p></div>
+    </details>
+    <details class="feature" id="mouse-gestures"><summary><span class="feature-name">Usa i gesti del mouse</span><span class="feature-desc">Torna indietro o scorri su Android</span></summary>
+<div class="panel">
+<p><strong>Questi gesti usano il puntatore sullo schermo Android</strong>. In entrambe le app compatibili, vai in Impostazioni → Digitazione e appunti → Gesti del mouse e scegli le app. I gesti sono disattivati per impostazione predefinita.</p>
+<p>Tieni premuto il tasto destro sullo schermo Android, traccia il gesto e rilascia.</p>
+<p class="gesture-legend"><span aria-hidden="true">●</span> Il punto segna l’inizio e le frecce indicano la direzione. Per un gesto in due parti, traccia 1 → 2 senza rilasciare.</p>
+<div class="gesture-grid" aria-label="Sette gesti del mouse su Android">
+<article class="gesture-card" data-gesture="back"><svg viewBox="0 0 100 88" aria-hidden="true"><path class="gesture-edge" d="M70 44 L29 44"/><path class="gesture-head" d="M37 39L29 44L37 49"/><circle class="gesture-start" cx="70" cy="44" r="4.6"/></svg><h4>Indietro</h4><p class="gesture-dir">← Sinistra</p><p>Torna alla pagina o alla schermata precedente.</p></article>
+<article class="gesture-card" data-gesture="forward"><svg viewBox="0 0 100 88" aria-hidden="true"><path class="gesture-edge" d="M29 44 L70 44"/><path class="gesture-head" d="M62 49L70 44L62 39"/><circle class="gesture-start" cx="29" cy="44" r="4.6"/></svg><h4>Avanti</h4><p class="gesture-dir">→ Destra</p><p>Torna alla pagina che hai lasciato quando sei andato indietro.</p></article>
+<article class="gesture-card" data-gesture="scroll_up"><svg viewBox="0 0 100 88" aria-hidden="true"><path class="gesture-edge" d="M50 68 L50 22"/><path class="gesture-head" d="M55 30L50 22L45 30"/><circle class="gesture-start" cx="50" cy="68" r="4.6"/></svg><h4>Scorri verso l’alto</h4><p class="gesture-dir">↑ Su</p><p>Traccia verso l’alto e rilascia. Più lungo è il tratto, maggiore è lo scorrimento.</p></article>
+<article class="gesture-card" data-gesture="scroll_down"><svg viewBox="0 0 100 88" aria-hidden="true"><path class="gesture-edge" d="M50 22 L50 68"/><path class="gesture-head" d="M45 60L50 68L55 60"/><circle class="gesture-start" cx="50" cy="22" r="4.6"/></svg><h4>Scorri verso il basso</h4><p class="gesture-dir">↓ Giù</p><p>Traccia verso il basso e rilascia. Più lungo è il tratto, maggiore è lo scorrimento.</p></article>
+<article class="gesture-card" data-gesture="minimize"><svg viewBox="0 0 100 88" aria-hidden="true"><path class="gesture-edge" d="M30 19 L30 65 L72 65"/><path class="gesture-head" d="M64 70L72 65L64 60"/><path class="gesture-head" d="M25 40L30 48L35 40"/><text x="16" y="42">1</text><text x="54" y="79">2</text><circle class="gesture-start" cx="30" cy="19" r="4.6"/></svg><h4>Riduci a icona l’app</h4><p class="gesture-dir">↓ Giù → Destra</p><p>Torna a Home senza chiudere l’app.</p></article>
+<article class="gesture-card" data-gesture="reload"><svg viewBox="0 0 100 88" aria-hidden="true">
+  <g><rect x="4" y="4" width="42" height="80" rx="7" fill="#12213a"/><text x="25" y="19">1</text><path class="gesture-edge" d="M25 70V31"/><path class="gesture-head" d="M20 39L25 31L30 39"/><circle class="gesture-start" cx="25" cy="70" r="4.6"/></g>
+  <g transform="translate(50 0)"><rect x="4" y="4" width="42" height="80" rx="7" fill="#12213a"/><text x="25" y="19">2</text><path class="gesture-edge" d="M25 31V70"/><path class="gesture-head" d="M20 62L25 70L30 62"/><circle class="gesture-start" cx="25" cy="31" r="4.6"/></g>
+</svg><h4>Ricarica</h4><p class="gesture-dir">① Su, ② giù sulla stessa linea</p><p>Ricarica la pagina nei browser che supportano il gesto.</p></article>
+<article class="gesture-card" data-gesture="recents"><svg viewBox="0 0 100 88" aria-hidden="true"><path class="gesture-edge" d="M30 68 L30 23 L72 23"/><path class="gesture-head" d="M64 28L72 23L64 18"/><path class="gesture-head" d="M35 47L30 39L25 47"/><text x="16" y="46">1</text><text x="54" y="37">2</text><circle class="gesture-start" cx="30" cy="68" r="4.6"/></svg><h4>App recenti</h4><p class="gesture-dir">↑ Su → Destra</p><p>Apri l’elenco delle app usate di recente.</p></article>
+</div>
+<p class="gesture-legend">Per ricaricare, tieni premuto il pulsante destro del mouse, traccia verso l’alto e poi torna verso il basso sulla stessa linea, con un unico gesto.</p>
+<p>Questi gesti Android non si applicano a Windows, Mac o alle finestre di duplicazione dello schermo. <a href="/it/help#cursor">Se il puntatore non raggiunge Android</a></p>
+</div></details>
+  </div>
+  <h3 class="reference-heading">Impostazioni e scorciatoie</h3>
+  <div class="feature-list">
+    <details class="feature" id="shortcuts">
+      <summary id="keys-title"><span class="feature-name">Scorciatoie di Windows</span><span class="feature-desc">Acquisisci lo schermo, riporta il puntatore, connetti</span></summary>
+      <div class="panel">
+        <div class="key-groups">
+          <section class="key-group" aria-labelledby="shortcuts-quick"><h3 id="shortcuts-quick">Scorciatoie rapide</h3>
+            <dl class="key-list">
+              <div id="shortcut-return"><dt>Riporta il puntatore al mio PC</dt><dd><span class="key-chord key-chord--priority"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Backspace</kbd></span></dd></div>
+              <div><dt>Apri lo strumento di acquisizione</dt><dd><span class="key-chord"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd></span></dd></div>
+              <div><dt>Mostra o nascondi Invio rapido</dt><dd><span class="key-chord"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd></span></dd></div>
+              <div><dt>Copia il codice da una notifica del telefono</dt><dd><span class="key-chord"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>V</kbd></span></dd></div>
+            </dl>
+          </section>
+          <section class="key-group" aria-labelledby="shortcuts-lan"><h3 id="shortcuts-lan">Dispositivi con scorciatoie numeriche</h3>
+            <dl class="key-list">
+              <div><dt>Connetti o disconnetti l’input</dt><dd><span class="key-chord"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>1–9</kbd></span></dd></div>
+              <div><dt>Apri o porta in primo piano la finestra remota</dt><dd><span class="key-chord"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>1–9</kbd></span></dd></div>
+            </dl>
+          </section>
+        </div>
+        <p class="fine">L’acquisizione e la copia dei codici dipendono dal dispositivo e dalle relative autorizzazioni.</p>
+        <p>Modifica o disattiva le scorciatoie in Impostazioni → Scorciatoie. <a href="/it/help#cursor">Se l’input non torna al PC</a></p>
+      </div>
+    </details>
+    <details class="feature" id="permissions">
+      <summary id="perm-title"><span class="feature-name">Controlla le autorizzazioni dei dispositivi</span><span class="feature-desc">Accessibilità su Android e Mac, registrazione dello schermo</span></summary>
+      <div class="panel"><p>Per l’input su Android serve <strong>Accessibilità</strong>, mentre sul Mac serve <strong>l’autorizzazione Accessibilità</strong>. Su macOS 15 o versioni successive, controlla l’autorizzazione Rete locale se il Mac non viene trovato. Quando apri uno schermo remoto, l’acquisizione o la registrazione dello schermo richiedono un’approvazione separata.</p><p><a href="/it/compatibility">Dispositivi e connessioni supportati</a></p></div>
+    </details>
+  </div>
+</section>
+</main>
+<footer class="preview-footer official-footer"><div class="preview-frame">
+  <div class="official-footer-credit"><span>© 2026 OneMouse</span><a class="ato-badge" href="https://alternativeto.net/software/onemouse/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="OneMouse | AlternativeTo" width="171" height="55" loading="lazy"></a></div>
+  <nav class="preview-refs" aria-label="Risorse"><a href="/it/compare">Confronta le app</a><a href="/it/technical">Tecnologia e sicurezza</a><a href="/it/privacy">Informativa sulla privacy</a><a href="/it/terms">Condizioni d’uso</a><a href="/it/licenses">Licenze open source</a></nav>
+</div></footer>
+<script>
+(() => {
+  function showLinkedFeature() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target || !target.closest('main')) return;
+    let detail = target.closest('details');
+    let opened = false;
+    while (detail) {
+      if (!detail.open) { detail.open = true; opened = true; }
+      detail = detail.parentElement.closest('details');
+    }
+    if (opened) requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
+  }
+  showLinkedFeature();
+  window.addEventListener('hashchange', showLinkedFeature);
+})();
+</script>
+<script src="/js/onemouse-demos-it.js?v=locales14" defer></script>
+<script src="/js/preview-arcade-games.js?v=endless1" defer></script>
+<script src="/js/onemouse-race-it.js?v=locales14" defer></script>
+<script src="/js/preview-feature-demos.js?v=simple1" defer></script>
+<script src="/js/preview-file-demo.js?v=locales14" defer></script>
+<script defer src="/js/preview-file-mount.js?v=1"></script>
+<script src="/js/preview-android-mount.js?v=1" defer></script>
+<script src="/js/preview-tablet-gesture-mount.js?v=1" defer></script>
+<script src="/js/preview-cursor-mode.js?v=locales14" defer></script>
+<script src="/js/second-monitor-demo.js?v=7" defer></script>
+</body>
+</html>

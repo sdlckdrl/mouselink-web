@@ -2,13 +2,13 @@
 // Run with Node 22+ and Chrome. --fixture uses production English markup with the
 // target lang/script tags, for development before the static pages are rebuilt.
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),os=require('node:os'),assert=require('node:assert/strict'),{spawn}=require('node:child_process');
-const root=path.resolve(__dirname,'..'), catalog=require('../js/demo-locales.json'),langs=['pt-br','de','zh-tw','fr','id'],tags=['pt-BR','de','zh-TW','fr','id'];
+const root=path.resolve(__dirname,'..'), catalog=require('../js/demo-locales.json'),tags=['pt-BR','de','zh-TW','fr','id','ru','it','tr','vi'],langs=tags.map(tag=>tag.toLowerCase());
 const fixture=process.argv.includes('--fixture'),profile=fs.mkdtempSync(path.join(os.tmpdir(),'om-demo-qa-')),sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css','.webp':'image/webp','.svg':'image/svg+xml','.png':'image/png','.json':'application/json'};
 const server=http.createServer((req,res)=>{
  try{
   let pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
-  const m=pathname.match(/^\/(pt-br|de|zh-tw|fr|id)\/(features|guide)\.html$/);
+  const m=pathname.match(new RegExp('^/('+langs.join('|')+')/(features|guide)\\.html$'));
   let file=path.resolve(root,'.'+pathname);if(!file.startsWith(root+path.sep))throw Error('invalid path');
   if(fixture&&m){file=path.join(root,'en',m[2]+'.html');const html=fs.readFileSync(file,'utf8').replace(/<html lang="[^"]+"/i,'<html lang="'+tags[langs.indexOf(m[1])]+'"').replace(/\/js\/onemouse-(demos|race)-en\.js/g,'/js/onemouse-$1-'+m[1]+'.js');res.writeHead(200,{'content-type':types['.html']}).end(html);return;}
   const b=fs.readFileSync(file);res.writeHead(200,{'content-type':types[path.extname(file)]||'application/octet-stream'}).end(b);

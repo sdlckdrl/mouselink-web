@@ -6,7 +6,7 @@
 
 ## 저장소와 페이지 경로
 
-페이지는 템플릿에서 생성되지 않는다. 한국어는 루트, 영어·스페인어·일본어·중국어는 각각 `en/`, `es/`, `ja/`, `zh/`의 독립 HTML로 저장된다.
+14개 언어를 제공한다. 한국어는 루트, 나머지 언어는 각 언어 디렉터리에 있다. 한국어·영어·일본어·중국어 간체·스페인어 원본 HTML을 직접 수정한다. 나머지 언어의 15개 경로는 영어 HTML과 번역 사전에서 생성한다. 고객 문의는 `ru/`, `it/`, `tr/`, `vi/`에서 추가로 생성하고 기존 10개 언어에는 직접 편집하는 HTML이 있다. [번역 사전과 생성 절차](added-web-locales.md)
 
 | 구분             | 실제 파일 / 수정 범위                                                                                                      | 역할                                                                        |
 | ---------------- | -------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
@@ -15,24 +15,25 @@
 | 도움말           | [help.html](../help.html)                                                                                                  | FAQ와 연결·권한·제스처 문제 해결; 사용법의 관련 앵커로 연결                 |
 | 비교             | [compare.html](../compare.html)                                                                                            | 다른 제품과 지원 범위 비교; 기능 사실·외부 출처를 함께 확인                 |
 | 기술·보안        | [technical.html](../technical.html)                                                                                        | 플랫폼·권한·로컬 연결·전송 보호 설명                                        |
-| 요금             | [pricing.html](../pricing.html)                                                                                            | 예전 Free/Pro 설명이 남아 있으며 현재 CSS가 본문을 숨김                     |
+| 요금             | [pricing.html](../pricing.html)                                                                                            | Android 요금과 포함 기능을 안내하는 공식 스토어 링크                       |
 | 개인정보         | [privacy.html](../privacy.html)                                                                                            | 공개 개인정보처리방침                                                       |
 | 약관             | [terms.html](../terms.html)                                                                                                | 공개 이용약관                                                               |
 | 라이선스         | [licenses.html](../licenses.html)                                                                                          | 배포에 포함되는 오픈소스 고지와 라이선스 원문                               |
-| 언어별 대응 파일 | [영어 홈](../en/index.html), [스페인어 홈](../es/index.html), [일본어 홈](../ja/index.html), [중국어 홈](../zh/index.html) | 위 9종 페이지가 각 언어 디렉터리에 동일한 파일명으로 존재                   |
+| 고객 문의        | [contact.html](../contact.html), [contact-draft.js](../js/contact-draft.js)                                               | 이메일 초안과 복사. 제목, 상태 문구, 메시지 양식은 언어별 HTML에서 관리      |
+| 언어별 페이지    | [영어 홈](../en/index.html), [웹 로케일 생성기](../scripts/generate_full_web_locales.py)                                    | 언어별 대응 페이지, 메뉴, 검색 메타데이터와 사이트맵                        |
 | 기타 HTML        | [404.html](../404.html), [Google 소유권 검증](../google828538c28dc5ab5a.html)                                              | 오류 안내와 검색 사이트 소유권 검증; 제품 설명 페이지에 포함하지 않음       |
 
-HTML은 총 47개다. 9종 페이지 × 5개 언어가 45개이고, 404와 Google 검증 파일이 각각 하나다. 제품/오류 안내 페이지만 셀 때는 46개다.
+언어마다 같은 16개 경로를 제공한다. 그중 `remote`, `guide-reference`, `help-reference`는 검색 색인 대상에서 제외한다.
 
 공개 URL은 `/guide`, `/en/guide`처럼 `.html` 없이 기록되어도 저장소 파일은 `guide.html`, `en/guide.html`이다. 언어 홈은 `/en/` → `en/index.html`처럼 대응한다. 로컬 파일 검사에서는 이 대응을 적용하고, 일반 정적 HTTP 서버에서 확인할 때는 `.html` 파일 경로도 구분한다.
 
-한 기능 설명을 수정하면 동일 페이지의 5개 언어를 함께 확인한다. 파일명이 같다는 이유로 번역 페이지를 중복 파일로 삭제하지 않는다.
+한 기능 설명을 수정하면 같은 페이지의 언어별 문구와 링크를 확인한다. 생성되는 페이지의 번역은 번역 사전에서 수정한다.
 
 ## 요구별 수정 진입점
 
 | 바꾸려는 내용                                 | 먼저 볼 파일                                                                                            | 함께 확인할 내용                                                                                                  |
 | --------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| 첫 화면의 제품 설명·지원 플랫폼               | [한국어 홈](../index.html)과 4개 언어의 `index.html`                                                    | 본문, 제목, description, Open Graph, Twitter, JSON-LD, 이미지 alt; 기술·도움말·검색용 요약의 설명과 일치하는지    |
+| 첫 화면의 제품 설명·지원 플랫폼               | [한국어 홈](../index.html), [영어 홈](../en/index.html), 언어별 번역                                    | 본문, 제목, description, Open Graph, Twitter, JSON-LD, 이미지 alt; 기술·도움말·검색용 요약의 설명과 일치하는지    |
 | 화면 속 기기 배치·커서·파일 체험              | 각 `index.html` 하단 inline `<script>`                                                                  | `#desk`, `#stage`, `.dev`, `#cursor`, `#reset` DOM과 [onemouse.css](../css/onemouse.css)의 시뮬레이터 스타일      |
 | Windows 직접 다운로드                         | [downloads.js](../js/downloads.js)의 첫 IIFE                                                            | 홈의 `data-latest-windows-download`, 기본 href, `data-download-filename`; API 실패 시 fallback 주소               |
 | Mac 직접 다운로드·지원 아키텍처               | [downloads.json](../downloads.json), downloads.js의 두 번째 IIFE                                        | 홈의 `data-latest-macos-download`, 기본 href, ready label, `data-macos-download-filename`; 실제 배포 자산·해시    |
@@ -42,10 +43,10 @@ HTML은 총 47개다. 9종 페이지 × 5개 언어가 45개이고, 404와 Googl
 | 마우스 제스처 안내                            | 각 언어 `guide.html`의 `#mouse-gestures`, `help.html`의 제스처 FAQ                                      | [제스처 안내 테스트](../tests/test_mouse_gesture_help.py)의 액션 순서·방향·지원 조건과 CSS 표 너비                |
 | FAQ·문제 해결                                 | [help.html](../help.html)과 각 언어 대응 파일                                                           | `details` / `summary`, 관련 사용법 앵커, 설정/권한 명칭                                                           |
 | 공통 외형·모바일 표시                         | [onemouse.css](../css/onemouse.css)                                                                     | `header.site`, `.wrap`, `.btn`, 표·카드·시뮬레이터, 반응형·다크 테마·모션 감소 조건                               |
-| 남아 있는 요금 화면의 표시 정책               | [style.css](../css/style.css), 5개 언어 `pricing.html`                                                  | 숨김 선택자와 요금 내용이 실제 정책에 맞는지; 본문만 바꿔서는 표시가 바뀌지 않음                                  |
+| Android 요금 안내                            | 언어별 `pricing.html`                                                                                | 현재 Google Play·Galaxy Store 상품 안내와 링크가 일치하는지                                                      |
 | 화면 캡처·가이드 그림·데모 교체               | [assets 디렉터리](../assets/)와 참조 HTML                                                               | `src`, 링크 원본, alt, 크기·종횡비, 각 언어 상대 경로; README의 데모 링크도 참조 대상                             |
 | 검색 결과·공유 카드·언어별 노출               | 각 HTML의 `<head>`, [sitemap.xml](../sitemap.xml), [robots.txt](../robots.txt), [llms.txt](../llms.txt) | canonical·hreflang·JSON-LD·공유 이미지·색인 대상 경로; 기능 설명 변경은 검색용 요약에도 반영                      |
-| 공개 정책·법적 고지                           | privacy / terms / licenses의 5개 언어 파일                                                              | 앱 동작·배포 구성에 근거한 사실과 번역 일치; 라이선스 원문을 일반 중복 문구로 축약하지 않음                       |
+| 공개 정책·법적 고지                           | 언어별 `privacy.html` / `terms.html` / `licenses.html`                                               | 앱 동작·배포 구성에 근거한 사실과 번역, 라이선스 원문 및 고지 링크                                                   |
 
 ## 홈 체험 시뮬레이터
 
@@ -66,7 +67,7 @@ index.html의 #desk / #stage / .dev / #cursor
 
 ## 다운로드 버튼의 호출 흐름
 
-공통 [downloads.js](../js/downloads.js)는 5개 언어의 홈에서만 로드한다. Windows와 Mac은 서로 다른 IIFE로 처리하며 브라우저 OS를 감지해서 둘 중 하나만 고르는 구조가 아니다. 각 버튼의 `data-*` 속성이 처리 대상을 정한다.
+언어별 홈은 공통 [downloads.js](../js/downloads.js)를 로드한다. Windows와 Mac은 서로 다른 IIFE로 처리하며 각 버튼의 `data-*` 속성이 처리 대상을 정한다.
 
 ```text
 각 언어 index.html의 기본 다운로드 href
@@ -93,9 +94,9 @@ downloads.json에 SHA-256이 있어도 홈페이지 script가 브라우저에서
 
 ## CSS와 안내 전용 동작
 
-[onemouse.css](../css/onemouse.css)는 홈·가이드·도움말·비교·기술·정책·라이선스와 404가 사용하는 현행 스타일이다. [style.css](../css/style.css)는 5개 언어 요금 페이지가 계속 참조하므로 미사용 파일이 아니다.
+[onemouse.css](../css/onemouse.css)는 홈·가이드·도움말·비교·기술·정책·라이선스와 404가 사용한다. 언어별 요금 페이지는 [style.css](../css/style.css)를 참조한다.
 
-[guide-help.css](../css/guide-help.css)와 [guide-help.js](../js/guide-help.js)는 5개 언어의 가이드·도움말에서만 사용한다. 연결 방법 선택, 직접 링크로 안내·증상 항목 펼치기, 설명용 원격 조작 애니메이션과 재생·정지를 담당한다. JavaScript가 없어도 연결 절차 전체를 읽을 수 있게 HTML에 내용을 유지한다. 앱 연결이나 계정 서버를 호출하는 코드는 아니다.
+[guide-help.css](../css/guide-help.css)와 [guide-help.js](../js/guide-help.js)는 언어별 가이드와 도움말에서 연결 방법 선택, 직접 링크로 안내·증상 항목 펼치기, 원격 조작 예시의 재생과 정지를 담당한다. JavaScript가 없어도 연결 절차 전체를 읽을 수 있게 HTML에 내용을 유지한다.
 
 style.css에는 무료 운영 중 유료 요금 설명을 숨기는 블록이 남아 있다. `body:has(.pricing-hero) main`, `.paid-plan-copy`, `.pricing-hero`, `.plan-cards`, `.compare-table-wrap` 등의 표시를 막고, 단축키 표의 `.shortcut-table-wrap`은 별도로 다시 표시한다.
 
@@ -115,9 +116,7 @@ style.css에는 무료 운영 중 유료 요금 설명을 숨기는 블록이 �
 
 ## 테스트와 개발·배포 경계
 
-현재 저장소의 자동 회귀 테스트는 [test_mouse_gesture_help.py](../tests/test_mouse_gesture_help.py)다. Python 표준 라이브러리 `unittest`와 HTMLParser를 사용하므로 별도 Python 패키지 설치를 전제로 하지 않는다.
-
-테스트는 5개 언어의 7개 실제 제스처 패턴·순서, 표 접근성, 목차/FAQ 앵커, 안내 단계·지원 조건, 스크롤 양·취소 안내와 모바일 표 너비를 확인한다. 전체 사이트 링크, 다운로드 API, 브라우저 시뮬레이터, 실제 앱 제스처를 대신 검증하지 않는다.
+[웹 로케일 테스트](../tests/test_full_web_locales.py)는 페이지 구조, 언어 메뉴, 링크, 검색 메타데이터와 사이트맵을 확인한다. [제스처 안내 테스트](../tests/test_mouse_gesture_help.py)와 [데모 브라우저 테스트](../tests/test_demo_full_locales_browser.cjs)는 안내와 인터랙션을 확인한다.
 
 내용·외형을 바꾸면 변경한 페이지의 데스크톱/좁은 화면 표시와 언어별 대응을 확인한다. 다운로드 동작을 바꾸면 API/manifest 성공과 실패, 캐시, 기본 href, Mac 자산 선택 분기를 확인한다. 실행 명령과 작업 순서는 [유지보수 가이드](maintenance-guide-ko.md)의 검증 절차를 따른다.
 
