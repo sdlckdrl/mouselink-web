@@ -84,6 +84,11 @@ class FullLocaleTests(unittest.TestCase):
                     p=Page(resolve(addr(lang,page)).read_text(encoding='utf8'))
                     links={a["hreflang"]:a["href"] for a in p.tags["link"] if a.get("rel")=="alternate" and "hreflang" in a}
                     self.assertEqual(links,expected)
+                    canonical=[a['href'] for a in p.tags['link'] if a.get('rel')=='canonical']
+                    self.assertEqual(canonical,[HOST+addr(lang,page.removesuffix('-reference'))])
+                    if page=='help-reference':
+                        self.assertIn(f"location.replace('{addr(lang,'help')}' + location.search + location.hash);",
+                                      generator.source(lang,page))
                     opts=[x for x in p.tags['option'] if 'data-language-route' in x]
                     self.assertEqual({a['value']:a['data-language-route'] for a in opts},
                                      {l:addr(l,page) for l in LANGS})

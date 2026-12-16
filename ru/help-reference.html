@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="../css/onemouse.css" />
     <link rel="stylesheet" href="../css/guide-help.css" />
     <script src="../js/guide-help.js" defer></script>
-    <link rel="canonical" href="https://onemouse.pages.dev/en/help" />
+    <link rel="canonical" href="https://onemouse.pages.dev/ru/help" />
     <link rel="alternate" hreflang="ko" href="https://onemouse.pages.dev/help-reference">
 <link rel="alternate" hreflang="en" href="https://onemouse.pages.dev/en/help-reference">
 <link rel="alternate" hreflang="ja" href="https://onemouse.pages.dev/ja/help-reference">
@@ -40,7 +40,7 @@
   const faqIds = new Set(['faq', 'faq-title', 'faq-connections', 'faq-account-devices', 'connection-drops', 'firewall-help', 'faq-guest-wifi', 'faq-android-input', 'faq-mac-input', 'faq-mac-screen', 'faq-cursor-return', 'screen-sleep', 'bluetooth-help', 'device-order-faq', 'faq-sharing', 'notification-reply-faq', 'default-pc-faq', 'file-receive-folder-faq', 'screenshot-preview-faq', 'faq-gestures', 'windows-remote-gestures-faq', 'mouse-gestures-faq', 'mouse-gestures-history', 'mouse-gestures-minimize', 'mouse-gestures-scroll']);
   function forwardFAQ() {
     if (!faqIds.has(location.hash.slice(1))) return;
-    location.replace('/en/help' + location.search + location.hash);
+    location.replace('/ru/help' + location.search + location.hash);
   }
   forwardFAQ();
   window.addEventListener('hashchange', forwardFAQ);

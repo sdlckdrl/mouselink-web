@@ -136,7 +136,10 @@ def render(lang,page,catalog):
     slug=LANGS[lang][0]
     s=re.sub(r'(<html\b[^>]*\blang=["\'])en(["\'])',rf'\g<1>{lang}\2',s,count=1)
     s=re.sub(r'(?<=href=["\'])/en/(?=(?:'+ '|'.join(ROUTES[1:]+STATIC_INDEXABLE)+r')(?=[#?."\'/]|$)|[#"\'])',f'/{slug}/',s)
-    s=s.replace(f'{HOST}{addr("en",page)}"',f'{HOST}{addr(lang,page)}"')
+    canonical=page.removesuffix('-reference')
+    s=s.replace(f'{HOST}{addr("en",canonical)}"',f'{HOST}{addr(lang,canonical)}"')
+    if page=='help-reference':
+        s=s.replace("location.replace('/en/help'",f"location.replace('{addr(lang,'help')}'")
     # Keep locale value and metadata consistent on social cards.
     s=re.sub(r'(<meta\b[^>]*property="og:locale"[^>]*content=")[^"]+',lambda m:m[1]+OG_LOCALES[lang],s)
     return re.sub(r"[ \t]+$", "", s, flags=re.M)
