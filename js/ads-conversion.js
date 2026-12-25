@@ -4,14 +4,14 @@
  */
 (function () {
   'use strict';
-  const ADS_ID = 'AW-1000111068';
-  const CLICK_ACTION = 'AW-1000111068/gm3-CK3Q2dMdENz38dwD';
-  const VISIT_ACTION = 'AW-1000111068/sxFPCLvo1tMdENz38dwD';
+  const ADS_ID = 'AW-18624044019';
+  const CLICK_ACTION = 'AW-18624044019/u_xECIOwj9QdEPO30bBF';
+  const VISIT_ACTION = 'AW-18624044019/_paBCJvzi9QdEPO30bBF';
   const VISIT_KEY = 'onemouse_ads_visit_v1';
   const CONSENT_KEY = 'onemouse_ads_measurement_v1';
   const LIFETIME = 180 * 24 * 60 * 60 * 1000;
-  const validAction = /^AW-1000111068\/[A-Za-z0-9_-]+$/.test(CLICK_ACTION);
-  if (!validAction || !/^AW-1000111068\/[A-Za-z0-9_-]+$/.test(VISIT_ACTION) || !document.body) return;
+  const validAction = /^AW-18624044019\/[A-Za-z0-9_-]+$/.test(CLICK_ACTION);
+  if (!validAction || !/^AW-18624044019\/[A-Za-z0-9_-]+$/.test(VISIT_ACTION) || !document.body) return;
 
   // Keep language selection on the current site locale. Each locale has a written
   // disclosure at the privacy policy linked below.

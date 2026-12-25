@@ -6,8 +6,8 @@ const path = require('node:path');
 const vm = require('node:vm');
 const root = path.resolve(__dirname, '..');
 const code = fs.readFileSync(path.join(root, 'js/ads-conversion.js'), 'utf8');
-const CLICK = 'AW-1000111068/gm3-CK3Q2dMdENz38dwD';
-const VISIT = 'AW-1000111068/sxFPCLvo1tMdENz38dwD';
+const CLICK = 'AW-18624044019/u_xECIOwj9QdEPO30bBF';
+const VISIT = 'AW-18624044019/_paBCJvzi9QdEPO30bBF';
 
 function mockPage(local = new Map(), session = new Map()) {
   function storage(map) { return { getItem:k=>map.get(k)||null, setItem:(k,v)=>map.set(k,v) }; }
@@ -58,6 +58,8 @@ assert.equal(p.banner.hidden,false);
 p.buttons[0].click();
 assert.equal(p.tags().length,1);
 assert.equal(new URL(p.tags()[0].src).hostname,'www.googletagmanager.com');
+assert.equal(new URL(p.tags()[0].src).searchParams.get('id'),'AW-18624044019');
+assert.equal(p.calls().find(x=>x[0]==='config')[1],'AW-18624044019');
 assert.equal(p.banner.hidden,true);
 assert.deepEqual(p.sends(),[VISIT]);
 assert.equal(p.calls().find(x=>x[0]==='consent'&&x[1]==='default')[2].ad_storage,'denied');
