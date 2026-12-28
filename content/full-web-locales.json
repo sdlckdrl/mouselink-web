@@ -398,12 +398,12 @@
   "fr": "2. Ajoutez le PC sur votre téléphone",
   "id": "2. Tambahkan PC di ponsel"
  },
- "2. Add the PC on your phone: Home → Other ways to connect → Add with QR or pairing code": {
-  "pt-BR": "2. Início → Outras formas de conectar → Adicionar por código QR ou de emparelhamento",
-  "de": "2. Startseite → Weitere Verbindungsoptionen → Per QR-Code oder Kopplungscode hinzufügen",
-  "zh-TW": "2. 首頁 → 其他連線方式 → 使用 QR Code 或配對碼新增",
-  "fr": "2. Accueil → Autres modes de connexion → Ajouter par code QR ou code d’appairage",
-  "id": "2. Beranda → Cara lain untuk terhubung → Tambahkan dengan kode QR atau kode penyandingan"
+ "2. Add the PC on your phone: Home → Add with QR or pairing code": {
+  "pt-BR": "2. Início → Adicionar por código QR ou de emparelhamento",
+  "de": "2. Startseite → Per QR-Code oder Kopplungscode hinzufügen",
+  "zh-TW": "2. 首頁 → 使用 QR Code 或配對碼新增",
+  "fr": "2. Accueil → Ajouter par code QR ou code d’appairage",
+  "id": "2. Beranda → Tambahkan dengan kode QR atau kode penyandingan"
  },
  "2. Check the connection, then arrange the other PC to match its physical position.": {
   "pt-BR": "2. Verifique a conexão, em seguida, organize o outro PC para corresponder à sua posição física.",
@@ -727,12 +727,12 @@
   "fr": "Action et conditions",
   "id": "Aksi dan kondisi"
  },
- "Actual app screens captured with example devices and codes. Use the code or QR shown in your own PC app when connecting. Select an image to view it at full size.": {
-  "pt-BR": "Telas de aplicativos reais capturadas com dispositivos de exemplo e códigos. Use o código ou QR mostrados em seu próprio aplicativo PC ao conectar. Selecione uma imagem para vê-lo em tamanho completo.",
-  "de": "Tatsächliche App-Bildschirme, die mit Beispielgeräten und Codes aufgenommen wurden. Verwenden Sie den Code oder QR, der in Ihrer eigenen PC-App beim Verbinden angezeigt wird. Wählen Sie ein Bild aus, um es in voller Größe anzuzeigen.",
-  "zh-TW": "這些是實際的應用程式畫面，圖中的裝置與代碼僅供示範。連線時請使用自己電腦上的數字配對碼或 QR 碼。選取圖片即可放大查看。",
-  "fr": "Écrans d'application réels capturés avec des dispositifs et des codes d'exemple. Utilisez le code ou QR affiché dans votre propre application PC lors de la connexion. Sélectionnez une image pour la visualiser en taille réelle.",
-  "id": "Tangkapan layar ini diambil dari aplikasi dengan contoh perangkat dan kode. Saat menghubungkan, gunakan kode angka atau kode QR yang ditampilkan di PC Anda sendiri. Pilih gambar untuk melihatnya dalam ukuran penuh."
+ "These screens show example devices and codes. Use the code or QR shown in your own PC app when connecting. Select an image to view it at full size.": {
+  "pt-BR": "Os dispositivos e códigos nas imagens são exemplos. Use o código ou QR mostrados em seu próprio aplicativo PC ao conectar. Selecione uma imagem para vê-lo em tamanho completo.",
+  "de": "Die Geräte und Codes in den Abbildungen sind Beispiele. Verwenden Sie den Code oder QR, der in Ihrer eigenen PC-App beim Verbinden angezeigt wird. Wählen Sie ein Bild aus, um es in voller Größe anzuzeigen.",
+  "zh-TW": "圖中的裝置與代碼僅供示範。連線時請使用自己電腦上的數字配對碼或 QR 碼。選取圖片即可放大查看。",
+  "fr": "Les appareils et les codes illustrés sont des exemples. Utilisez le code ou QR affiché dans votre propre application PC lors de la connexion. Sélectionnez une image pour la visualiser en taille réelle.",
+  "id": "Perangkat dan kode pada gambar hanya contoh. Saat menghubungkan, gunakan kode angka atau kode QR yang ditampilkan di PC Anda sendiri. Pilih gambar untuk melihatnya dalam ukuran penuh."
  },
  "Actual app · earlier version": {
   "pt-BR": "Aplicativo real · versão anterior",
@@ -1952,12 +1952,12 @@
   "fr": "Choisissez Effacer le stockage ou Effacer les données, et non le cache.",
   "id": "Pilih Penyimpanan atau Data Hapus, bukan Cache Clear."
  },
- "Choose Home → Other ways to connect → Add with QR or pairing code. Enter the six digits in Number code and choose Connect, or use Scan QR code → Open camera to scan the PC’s QR. Choose one method.": {
-  "pt-BR": "Na tela inicial, escolha Outras formas de conectar → Adicionar por código QR ou de emparelhamento. Digite os seis dígitos em Código numérico e toque em Conectar ou abra a câmera para ler o código QR do PC. Basta usar um dos métodos.",
-  "de": "Wählen Sie Home → Andere Möglichkeiten zur Verbindung → Hinzufügen von QR- oder Pairing-Code. Geben Sie die sechs Ziffern im Zahlencode ein und wählen Sie Connect oder verwenden Sie Scan QR-Code → Öffnen Sie die Kamera, um den QR des PCs zu scannen. Wählen Sie eine Methode.",
-  "zh-TW": "選擇「首頁 → 其他連線方式 → 使用 QR Code 或配對碼新增」。您可以在「數字配對碼」輸入六位數並選擇「連線」，也可以選擇「掃描 QR Code → 開啟相機」，掃描電腦上的 QR 碼。選擇其中一種方式即可。",
-  "fr": "Choisissez Accueil → Autres façons de se connecter → Ajouter avec le QR ou le code d'appariement. Entrez les six chiffres dans le code Code numérique et choisissez Connecter, ou utilisez Scan QR code → Ouvrez la caméra pour scanner le QR PC. Choisissez une méthode.",
-  "id": "Pilih Beranda → Cara lain untuk terhubung → Tambahkan dengan QR atau kode penyandingan. Masukkan enam digit di tab Kode angka, lalu pilih Hubungkan. Anda juga bisa memilih Pindai kode QR → Buka kamera untuk memindai kode QR dari PC. Cukup gunakan satu cara."
+ "Choose Home → Add with QR or pairing code. Enter the six digits in Number code and choose Connect, or use Scan QR code → Open camera to scan the PC’s QR. Choose one method.": {
+  "pt-BR": "Na tela inicial, escolha Adicionar por código QR ou de emparelhamento. Digite os seis dígitos em Código numérico e toque em Conectar ou abra a câmera para ler o código QR do PC. Basta usar um dos métodos.",
+  "de": "Wählen Sie Startseite → Per QR-Code oder Kopplungscode hinzufügen. Geben Sie die sechs Ziffern im Zahlencode ein und wählen Sie Connect oder verwenden Sie Scan QR-Code → Öffnen Sie die Kamera, um den QR des PCs zu scannen. Wählen Sie eine Methode.",
+  "zh-TW": "選擇「首頁 → 使用 QR Code 或配對碼新增」。您可以在「數字配對碼」輸入六位數並選擇「連線」，也可以選擇「掃描 QR Code → 開啟相機」，掃描電腦上的 QR 碼。選擇其中一種方式即可。",
+  "fr": "Choisissez Accueil → Ajouter par code QR ou code d’appairage. Entrez les six chiffres dans le code Code numérique et choisissez Connecter, ou utilisez Scan QR code → Ouvrez la caméra pour scanner le QR PC. Choisissez une méthode.",
+  "id": "Pilih Beranda → Tambahkan dengan kode QR atau kode penyandingan. Masukkan enam digit di tab Kode angka, lalu pilih Hubungkan. Anda juga bisa memilih Pindai kode QR → Buka kamera untuk memindai kode QR dari PC. Cukup gunakan satu cara."
  },
  "Choose Scan QR code → Open camera and scan the PC’s QR. Use either the numeric code or QR, not both.": {
   "pt-BR": "Escolha o código de digitalização QR → Abra a câmera e escaneie o QR do PC. Use o código numérico ou QR, não ambos.",
@@ -4444,12 +4444,12 @@
   "fr": "Sommaire",
   "id": "Rumah"
  },
- "Home → Other ways to connect → Add with QR or pairing code": {
-  "pt-BR": "Início → Outras formas de conectar → Adicionar por código QR ou de emparelhamento",
-  "de": "Startseite → Weitere Verbindungsoptionen → Per QR-Code oder Kopplungscode hinzufügen",
-  "zh-TW": "首頁 → 其他連線方式 → 使用 QR Code 或配對碼新增",
-  "fr": "Accueil → Autres modes de connexion → Ajouter par code QR ou code d’appairage",
-  "id": "Beranda → Cara lain untuk terhubung → Tambahkan dengan kode QR atau kode penyandingan"
+ "Home → Add with QR or pairing code": {
+  "pt-BR": "Início → Adicionar por código QR ou de emparelhamento",
+  "de": "Startseite → Per QR-Code oder Kopplungscode hinzufügen",
+  "zh-TW": "首頁 → 使用 QR Code 或配對碼新增",
+  "fr": "Accueil → Ajouter par code QR ou code d’appairage",
+  "id": "Beranda → Tambahkan dengan kode QR atau kode penyandingan"
  },
  "How OneMouse connects Windows, Android, another Windows PC, and Apple Silicon Macs running macOS 13+, including permissions, local data flow, and support scope.": {
   "pt-BR": "Como o OneMouse conecta o Windows, Android, outro PC Windows e Macs Apple Silicon executando o macOS 13+, incluindo permissões, fluxo de dados local e escopo de suporte.",
@@ -9995,12 +9995,26 @@
   "fr": "Où puis-je démarrer une connexion Mac ?",
   "id": "Di mana saya memulai koneksi Mac?"
  },
- "Where to find “Add with QR or pairing code”": {
-  "pt-BR": "Onde fica a opção Adicionar por código QR ou de emparelhamento",
-  "de": "Wo Sie den PC per QR-Code oder Kopplungscode hinzufügen können",
-  "zh-TW": "「使用 QR Code 或配對碼新增」的位置",
-  "fr": "Où trouver « Ajouter par code QR ou code d’appairage »",
-  "id": "Letak menu Tambahkan PC dengan QR atau kode penyandingan"
+ "Android Home example · Add with QR or pairing code": {
+  "pt-BR": "Exemplo da tela inicial do Android · Adicionar por código QR ou de emparelhamento",
+  "de": "Beispiel der Android-Startseite · Per QR-Code oder Kopplungscode hinzufügen",
+  "zh-TW": "Android 首頁範例 · 使用 QR Code 或配對碼新增",
+  "fr": "Exemple de l’accueil Android · Ajouter par code QR ou code d’appairage",
+  "id": "Contoh Beranda Android · Tambahkan dengan kode QR atau kode penyandingan"
+ },
+ "Find PC (HID) · Add with QR or pairing code": {
+  "pt-BR": "Buscar PC (HID) · Adicionar por código QR ou de emparelhamento",
+  "de": "PC suchen (HID) · Per QR-Code oder Kopplungscode hinzufügen",
+  "zh-TW": "尋找電腦（HID） · 使用 QR Code 或配對碼新增",
+  "fr": "Rechercher un PC (HID) · Ajouter par code QR ou code d’appairage",
+  "id": "Cari PC (HID) · Tambahkan dengan kode QR atau kode penyandingan"
+ },
+ "Android Home example · Android 12+": {
+  "pt-BR": "Exemplo da tela inicial do Android · Android 12+",
+  "de": "Beispiel der Android-Startseite · Android 12+",
+  "zh-TW": "Android 首頁範例 · Android 12+",
+  "fr": "Exemple de l’accueil Android · Android 12+",
+  "id": "Contoh Beranda Android · Android 12+"
  },
  "Where to sign in on Windows": {
   "pt-BR": "Onde entrar no Windows",

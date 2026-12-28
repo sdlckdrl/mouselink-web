@@ -40,7 +40,7 @@ class BluetoothGuidanceTest(unittest.TestCase):
                 self.assertIn("Windows", connection)
                 self.assertIn("OneMouse", connection)
 
-    def test_hid_setup_is_optional_and_lists_the_first_supported_versions(self):
+    def test_optional_hid_setup_covers_in_app_search_and_android_fallback(self):
         for language, prefix in LANGS.items():
             with self.subTest(language=language):
                 steps = []
@@ -59,18 +59,63 @@ class BluetoothGuidanceTest(unittest.TestCase):
                         self.assertIn(label, summaries[0])
                     self.assertRegex(summaries[0].casefold(), r"beta|bêta|бета|thử nghiệm|베타|ベータ|测试功能")
                     self.assertNotIn("OneMouse Test", panel.text())
-                    for label in ("Microsoft Store", "1.8.2", "1.2.59"):
-                        self.assertIn(label, panel.text())
+                    self.assertIn("+", summaries[0])
                     steps.append([n.text() for n in panel.walk() if n.tag == "li"])
                 guide_steps, reference_steps = steps
                 self.assertEqual(guide_steps, reference_steps)
-                self.assertEqual(len(guide_steps), 3)
-                discover, enable_input, select_mode = guide_steps
-                self.assertIn("HID", discover)
+                self.assertEqual(len(guide_steps), 5)
+                discover, find, enable_input, connect, select_mode = guide_steps
                 self.assertIn("2", discover)
+                self.assertIn("Android 12", find)
+                self.assertIn("HID", find)
+                self.assertIn("Android 11", enable_input)
                 self.assertIn(INPUT_DEVICE_LABELS[language].casefold(), enable_input.casefold())
-                self.assertIn("OneMouse", select_mode)
+                self.assertIn("OneMouse", connect)
                 self.assertIn("HID", select_mode)
+
+    def test_android_home_example_is_current_and_localized(self):
+        for language, prefix in LANGS.items():
+            with self.subTest(language=language):
+                path = "/assets/preview/guide/android-home-" + language.lower() + ".webp"
+                self.assertEqual((ROOT / path.lstrip("/")).read_bytes()[8:12], b"WEBP")
+                for page in ("guide.html", "guide-reference.html"):
+                    content = (ROOT / prefix / page).read_text(encoding="utf-8")
+                    self.assertNotIn("/android-bluetooth-entry-ko.webp", content)
+                    self.assertNotIn("/pairing/android-other-", content)
+                    self.assertIn(f'href="{path}"', content)
+                    self.assertIn(f'src="{path}"', content)
+
+    def test_windows_hid_has_its_own_setup_reconnection_and_localized_capture(self):
+        for language, prefix in LANGS.items():
+            with self.subTest(language=language):
+                instructions = []
+                for page in ("guide.html", "guide-reference.html"):
+                    guide = Document(ROOT / prefix / page)
+                    panel = guide.by_id("windows-hid")
+                    self.assertEqual(panel.tag, "details")
+                    self.assertNotIn("open", panel.attrs)
+                    if page == "guide.html":
+                        self.assertNotIn(panel, guide.by_id("windows-bluetooth").walk())
+                        for name in ("windows-hid", "bluetooth-hid"):
+                            self.assertTrue(any(node.attrs.get("href") == "#" + name
+                                                for node in guide.root.walk()))
+                    instructions.append(panel.text())
+                    steps = [n.text() for n in panel.walk() if n.tag == "li"]
+                    self.assertEqual(len(steps), 4)
+                    self.assertIn("2", steps[0])
+                    self.assertIn("HID", steps[1])
+                    self.assertIn("OneMouse", steps[2])
+                    self.assertIn("HID", steps[3])
+                    intro, reconnect = [n.text() for n in panel.walk() if n.tag == "p"]
+                    self.assertIn("HID", intro)
+                    self.assertGreaterEqual(reconnect.count("HID"), 2)
+                    image, = [n for n in panel.walk() if n.tag == "img"]
+                    path = "/assets/preview/guide/windows-bluetooth-setup-" + language.lower() + ".webp"
+                    self.assertEqual(image.attrs["src"], path)
+                    self.assertEqual(image.parent.attrs["href"], path)
+                    self.assertIn("HID", image.attrs["alt"])
+                    self.assertEqual((ROOT / path.lstrip("/")).read_bytes()[8:12], b"WEBP")
+                self.assertEqual(*instructions)
 
     def test_hid_deep_link_opens_both_disclosures(self):
         for language, prefix in LANGS.items():

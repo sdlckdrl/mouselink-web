@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://onemouse.pages.dev/guide</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://onemouse.pages.dev/en/guide</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -104,7 +104,7 @@
   </url>
   <url>
     <loc>https://onemouse.pages.dev/es/guide</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -152,7 +152,7 @@
   </url>
   <url>
     <loc>https://onemouse.pages.dev/ja/guide</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -200,7 +200,7 @@
   </url>
   <url>
     <loc>https://onemouse.pages.dev/zh/guide</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -333,7 +333,7 @@
   <!-- additional-locales:start -->
   <url><loc>https://onemouse.pages.dev/pt-br/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://onemouse.pages.dev/pt-br/features</loc></url>
-  <url><loc>https://onemouse.pages.dev/pt-br/guide</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://onemouse.pages.dev/pt-br/guide</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://onemouse.pages.dev/pt-br/help</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://onemouse.pages.dev/pt-br/download</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://onemouse.pages.dev/pt-br/compatibility</loc></url>
@@ -345,7 +345,7 @@
   <url><loc>https://onemouse.pages.dev/pt-br/pricing</loc></url>
   <url><loc>https://onemouse.pages.dev/de/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://onemouse.pages.dev/de/features</loc></url>
-  <url><loc>https://onemouse.pages.dev/de/guide</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://onemouse.pages.dev/de/guide</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://onemouse.pages.dev/de/help</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://onemouse.pages.dev/de/download</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://onemouse.pages.dev/de/compatibility</loc></url>
@@ -357,7 +357,7 @@
   <url><loc>https://onemouse.pages.dev/de/pricing</loc></url>
   <url><loc>https://onemouse.pages.dev/zh-tw/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://onemouse.pages.dev/zh-tw/features</loc></url>
-  <url><loc>https://onemouse.pages.dev/zh-tw/guide</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://onemouse.pages.dev/zh-tw/guide</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://onemouse.pages.dev/zh-tw/help</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://onemouse.pages.dev/zh-tw/download</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://onemouse.pages.dev/zh-tw/compatibility</loc></url>
@@ -369,7 +369,7 @@
   <url><loc>https://onemouse.pages.dev/zh-tw/pricing</loc></url>
   <url><loc>https://onemouse.pages.dev/fr/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://onemouse.pages.dev/fr/features</loc></url>
-  <url><loc>https://onemouse.pages.dev/fr/guide</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://onemouse.pages.dev/fr/guide</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://onemouse.pages.dev/fr/help</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://onemouse.pages.dev/fr/download</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://onemouse.pages.dev/fr/compatibility</loc></url>
@@ -381,7 +381,7 @@
   <url><loc>https://onemouse.pages.dev/fr/pricing</loc></url>
   <url><loc>https://onemouse.pages.dev/id/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://onemouse.pages.dev/id/features</loc></url>
-  <url><loc>https://onemouse.pages.dev/id/guide</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://onemouse.pages.dev/id/guide</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://onemouse.pages.dev/id/help</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://onemouse.pages.dev/id/download</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://onemouse.pages.dev/id/compatibility</loc></url>
@@ -393,7 +393,7 @@
   <url><loc>https://onemouse.pages.dev/id/pricing</loc></url>
   <url><loc>https://onemouse.pages.dev/ru/</loc></url>
   <url><loc>https://onemouse.pages.dev/ru/features</loc></url>
-  <url><loc>https://onemouse.pages.dev/ru/guide</loc></url>
+  <url><loc>https://onemouse.pages.dev/ru/guide</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://onemouse.pages.dev/ru/help</loc></url>
   <url><loc>https://onemouse.pages.dev/ru/download</loc></url>
   <url><loc>https://onemouse.pages.dev/ru/compatibility</loc></url>
@@ -406,7 +406,7 @@
   <url><loc>https://onemouse.pages.dev/ru/contact</loc></url>
   <url><loc>https://onemouse.pages.dev/it/</loc></url>
   <url><loc>https://onemouse.pages.dev/it/features</loc></url>
-  <url><loc>https://onemouse.pages.dev/it/guide</loc></url>
+  <url><loc>https://onemouse.pages.dev/it/guide</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://onemouse.pages.dev/it/help</loc></url>
   <url><loc>https://onemouse.pages.dev/it/download</loc></url>
   <url><loc>https://onemouse.pages.dev/it/compatibility</loc></url>
@@ -419,7 +419,7 @@
   <url><loc>https://onemouse.pages.dev/it/contact</loc></url>
   <url><loc>https://onemouse.pages.dev/tr/</loc></url>
   <url><loc>https://onemouse.pages.dev/tr/features</loc></url>
-  <url><loc>https://onemouse.pages.dev/tr/guide</loc></url>
+  <url><loc>https://onemouse.pages.dev/tr/guide</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://onemouse.pages.dev/tr/help</loc></url>
   <url><loc>https://onemouse.pages.dev/tr/download</loc></url>
   <url><loc>https://onemouse.pages.dev/tr/compatibility</loc></url>
@@ -432,7 +432,7 @@
   <url><loc>https://onemouse.pages.dev/tr/contact</loc></url>
   <url><loc>https://onemouse.pages.dev/vi/</loc></url>
   <url><loc>https://onemouse.pages.dev/vi/features</loc></url>
-  <url><loc>https://onemouse.pages.dev/vi/guide</loc></url>
+  <url><loc>https://onemouse.pages.dev/vi/guide</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://onemouse.pages.dev/vi/help</loc></url>
   <url><loc>https://onemouse.pages.dev/vi/download</loc></url>
   <url><loc>https://onemouse.pages.dev/vi/compatibility</loc></url>

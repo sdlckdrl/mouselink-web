@@ -190,6 +190,9 @@ def migrate_extra(s,page,lang,catalog):
         new=get(phrase)+((' ' if phrase.endswith(' ') else ''))
         escaped=new.replace('\\','\\\\').replace("'",r"\'").replace('\r',r'\r').replace('\n',r'\n').replace('<',r'\u003c')
         s=s.replace("'"+phrase+"'","'"+escaped+"'")
+    if page in ('guide','guide-reference'):
+        for stem in ('windows-bluetooth-setup','android-home'):
+            s=s.replace(f'/{stem}-en.webp',f'/{stem}-{slug}.webp')
     for stem in ('onemouse-demos','onemouse-race'):
         s=s.replace('/js/'+stem+'-en.js','/js/'+stem+'-'+slug+'.js')
     shared = "guide-handoff|guide-handoff-workspace|preview-file-demo|preview-cursor-mode"

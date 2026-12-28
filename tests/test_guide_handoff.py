@@ -62,12 +62,10 @@ class GuideHandoffTest(unittest.TestCase):
                 labels.add(next(n.text() for n in step.walk() if n.tag == 'summary'))
             self.assertEqual(1,len(titles))
             self.assertEqual(1,len(labels))
-            for section, prefix in [('mac-handoff','windows-mac-layout'),
-                                     ('windows-bluetooth','windows-bluetooth-setup')]:
-                image, = [n for n in guide.by_id(section).walk() if n.tag == 'img']
-                name = f'{prefix}-{locale or "ko"}.svg'
-                self.assertTrue(image.attrs['src'].endswith('/'+name))
-                asset = ROOT / image.attrs['src'].lstrip('/')
-                svg = ElementTree.parse(asset).getroot()
-                self.assertEqual('800',svg.attrib['width'])
-                self.assertEqual('460',svg.attrib['height'])
+            image, = [n for n in guide.by_id('mac-handoff').walk() if n.tag == 'img']
+            name = f'windows-mac-layout-{locale or "ko"}.svg'
+            self.assertTrue(image.attrs['src'].endswith('/'+name))
+            asset = ROOT / image.attrs['src'].lstrip('/')
+            svg = ElementTree.parse(asset).getroot()
+            self.assertEqual('800',svg.attrib['width'])
+            self.assertEqual('460',svg.attrib['height'])

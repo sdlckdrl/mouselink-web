@@ -918,40 +918,110 @@
   "fr": "La connexion Bluetooth ne permet pas d’afficher l’écran distant.",
   "id": "Layar jarak jauh tidak dapat ditampilkan melalui Bluetooth."
  },
- "Bluetooth mouse (HID, beta) · Windows → Android": {
-  "pt-BR": "Mouse Bluetooth (HID, beta) · Windows → Android",
-  "de": "Bluetooth-Maus (HID, Beta) · Windows → Android",
-  "zh-TW": "藍牙滑鼠（HID，Beta）· Windows → Android",
-  "fr": "Souris Bluetooth (HID, bêta) · Windows → Android",
-  "id": "Mouse Bluetooth (HID, beta) · Windows → Android"
+ "HID is optional. HID lets the other device use your PC’s mouse and keyboard as Bluetooth devices. Try it for dragging, scrolling and app shortcuts. Turn on Bluetooth on both devices.": {
+  "pt-BR": "O HID é opcional. Com HID, o outro dispositivo reconhece o mouse e o teclado do PC como dispositivos Bluetooth. Experimente arrastar, rolar e usar atalhos nos apps. Ative o Bluetooth nos dois dispositivos.",
+  "de": "HID ist optional. Mit HID erkennt das andere Gerät Maus und Tastatur Ihres PCs als Bluetooth-Geräte. Das ist praktisch zum Ziehen, Scrollen und für Tastenkürzel. Schalten Sie Bluetooth auf beiden Geräten ein.",
+  "zh-TW": "HID 是選用功能。開啟 HID 後，對方裝置會將這台電腦的滑鼠和鍵盤辨識為藍牙裝置，方便拖曳、捲動及使用應用程式快速鍵。請在兩台裝置上開啟藍牙。",
+  "fr": "Le mode HID est facultatif. En mode HID, l’autre appareil reconnaît la souris et le clavier du PC comme des périphériques Bluetooth. Pratique pour le glisser-déposer, le défilement et les raccourcis. Activez le Bluetooth sur les deux appareils.",
+  "id": "HID bersifat opsional. Dengan HID, perangkat lain mengenali mouse dan keyboard PC sebagai perangkat Bluetooth. Cobalah untuk menyeret, menggulir, dan menggunakan pintasan aplikasi. Aktifkan Bluetooth di kedua perangkat."
  },
- "For this optional mode, update OneMouse to version 1.8.2 or later on Windows (Microsoft Store or website installer) and 1.2.59 or later on Android. Android handles input as it would from a physical Bluetooth mouse. Clicks and drags can vary by app. Some devices do not support HID.": {
-  "pt-BR": "Para usar este modo opcional, atualize o OneMouse para a versão 1.8.2 ou posterior no Windows (Microsoft Store ou instalador do site) e 1.2.59 ou posterior no Android. O Android processa os comandos como se você usasse um mouse Bluetooth físico. Os cliques e o arrasto podem variar conforme o app. Alguns dispositivos não são compatíveis com HID.",
-  "de": "Für diesen optionalen Modus benötigen Sie OneMouse ab Version 1.8.2 unter Windows (Microsoft Store oder Installationsprogramm von der Website) und ab Version 1.2.59 unter Android. Android verarbeitet die Eingaben wie bei einer echten Bluetooth-Maus. Wie sich Klicken und Ziehen auswirken, hängt von der App ab. Manche Geräte unterstützen HID nicht.",
-  "zh-TW": "如要使用此模式，請將 Windows 版 OneMouse（Microsoft Store 版或官網安裝版）更新至 1.8.2 以上，並將 Android 版更新至 1.2.59 以上。Android 會以與實體藍牙滑鼠相同的方式處理輸入。點按和拖曳的效果依應用程式而異。部分裝置不支援 HID。",
-  "fr": "Pour utiliser ce mode facultatif, mettez à jour OneMouse sur Windows (version 1.8.2 ou ultérieure, via le Microsoft Store ou le programme d’installation du site) et sur Android (version 1.2.59 ou ultérieure). Android traite les commandes comme celles d’une souris Bluetooth physique. Les clics et les glissements peuvent varier selon l’application. Certains appareils ne prennent pas en charge le mode HID.",
-  "id": "Untuk menggunakan mode opsional ini, perbarui OneMouse ke versi 1.8.2 atau yang lebih baru di Windows (melalui Microsoft Store atau penginstal dari situs web) dan versi 1.2.59 atau yang lebih baru di Android. Android memproses input seperti saat Anda menggunakan mouse Bluetooth fisik. Fungsi klik dan seret dapat berbeda di setiap aplikasi. Beberapa perangkat tidak mendukung HID."
+ "On the PC with the mouse, open OneMouse and select Device management → Other ways to connect → Bluetooth → Make PC discoverable for 2 min.": {
+  "pt-BR": "No PC com o mouse, abra o OneMouse e selecione Gerenciamento de dispositivos → Outras formas de conectar → Bluetooth → Deixar o PC visível por 2 min.",
+  "de": "Öffnen Sie auf dem PC mit der Maus OneMouse und wählen Sie „Geräteverwaltung → Weitere Verbindungsoptionen → Bluetooth → PC für 2 Min. sichtbar machen“.",
+  "zh-TW": "在連接滑鼠的電腦上開啟 OneMouse，依序選取「裝置管理 → 其他連線方式 → Bluetooth → 允許搜尋這台電腦 2 分鐘」。",
+  "fr": "Sur le PC équipé de la souris, ouvrez OneMouse et sélectionnez « Gestion des appareils → Autres modes de connexion → Bluetooth → Rendre le PC visible pendant 2 min ».",
+  "id": "Di PC yang terhubung ke mouse, buka OneMouse dan pilih Manajemen perangkat → Cara lain untuk terhubung → Bluetooth → Tampilkan PC selama 2 menit."
  },
- "For first-time setup only, open the Bluetooth section on the PC and select HID setup → Make PC discoverable for 2 min. Select the PC in your phone’s Bluetooth settings and confirm that the codes match on both devices.": {
-  "pt-BR": "Só na primeira configuração, na seção Bluetooth do PC, selecione Configuração de HID → Deixar o PC visível por 2 min. Escolha o PC nas configurações de Bluetooth do celular e confirme o pareamento se os códigos forem iguais nos dois dispositivos.",
-  "de": "Wählen Sie nur bei der ersten Einrichtung im Bluetooth-Bereich des PCs „HID einrichten → PC für 2 Min. sichtbar machen“. Wählen Sie den PC in den Bluetooth-Einstellungen des Smartphones aus und bestätigen Sie die Kopplung, wenn die Codes auf beiden Geräten übereinstimmen.",
-  "zh-TW": "只有第一次設定時需要在電腦的藍牙區塊選擇「HID 連線指南 → 允許搜尋這台電腦 2 分鐘」。在手機的藍牙設定中選取這台電腦，確認兩邊的配對碼相同後同意配對。",
-  "fr": "Lors de la première configuration uniquement, dans la rubrique Bluetooth du PC, choisissez Configuration HID → Rendre le PC visible pendant 2 min. Sélectionnez le PC dans les paramètres Bluetooth du téléphone et acceptez l’association si les codes affichés sur les deux appareils sont identiques.",
-  "id": "Hanya saat pertama kali menyiapkan HID, buka bagian Bluetooth di PC lalu pilih Panduan koneksi HID → Tampilkan PC selama 2 menit. Pilih PC di setelan Bluetooth ponsel dan setujui penyandingan jika kode di kedua perangkat sama."
+ "On Android 12 or later, tap Bluetooth → Find PC (HID) on OneMouse Home and allow Nearby devices. Select your PC and pair. If codes appear, approve only if they match.": {
+  "pt-BR": "No Android 12 ou posterior, toque em Bluetooth → Buscar PC (HID) na tela inicial do OneMouse e permita o acesso a dispositivos próximos. Selecione seu PC e emparelhe. Se aparecerem códigos, só confirme se forem iguais.",
+  "de": "Tippen Sie ab Android 12 auf der OneMouse-Startseite auf „Bluetooth → PC suchen (HID)“. Erlauben Sie den Zugriff auf Geräte in der Nähe und koppeln Sie Ihren PC. Bestätigen Sie angezeigte Codes nur, wenn sie übereinstimmen.",
+  "zh-TW": "在 Android 12 以上版本中，輕觸 OneMouse 首頁的「藍牙 → 尋找電腦（HID）」，並允許存取附近的裝置。選取自己的電腦進行配對。若出現配對碼，請僅在兩邊號碼相符時確認。",
+  "fr": "Sous Android 12 ou version ultérieure, touchez Bluetooth → Rechercher un PC (HID) sur l’accueil de OneMouse. Autorisez l’accès aux appareils à proximité et associez votre PC. Si des codes apparaissent, confirmez uniquement s’ils correspondent.",
+  "id": "Di Android 12 atau lebih baru, ketuk Bluetooth → Cari PC (HID) di Beranda OneMouse dan izinkan akses ke perangkat di sekitar. Pilih dan sandingkan PC Anda. Jika kode muncul, setujui hanya jika keduanya sama."
  },
- "In your phone’s Bluetooth settings, open the options for the paired PC and turn on Input device. If you only see calls and audio, check the other entry with the same name.": {
-  "pt-BR": "Nas configurações de Bluetooth do celular, abra as opções do PC pareado e ative Dispositivo de entrada. Se aparecerem apenas chamadas e áudio, confira a outra entrada com o mesmo nome.",
-  "de": "Öffnen Sie in den Bluetooth-Einstellungen des Smartphones die Optionen des gekoppelten PCs. Aktivieren Sie „Eingabegerät“. Sehen Sie nur Anrufe und Audio, prüfen Sie den anderen Eintrag mit demselben Namen.",
-  "zh-TW": "在手機的藍牙設定中，開啟已配對電腦的設定，啟用「輸入裝置」。若只有通話和音訊選項，請查看另一個同名項目。",
-  "fr": "Dans les paramètres Bluetooth du téléphone, ouvrez les options du PC associé et activez Périphérique d’entrée. Si seuls les appels et l’audio sont proposés, vérifiez l’autre entrée du même nom.",
-  "id": "Di pengaturan Bluetooth ponsel, buka opsi untuk PC yang telah disandingkan dan aktifkan Perangkat input. Jika hanya ada opsi panggilan dan audio, periksa entri lain dengan nama yang sama."
+ "If the PC isn’t listed or you use Android 11 or earlier, pair in your phone’s Bluetooth settings. Check “Input device” next to your PC. Enable Bluetooth and Accessibility for OneMouse on the phone.": {
+  "pt-BR": "Se o PC não aparecer ou você usar Android 11 ou anterior, emparelhe nos ajustes de Bluetooth do celular. Confira “Dispositivo de entrada” ao lado do PC. Ative o Bluetooth e a Acessibilidade para o OneMouse no celular.",
+  "de": "Fehlt der PC oder nutzen Sie Android 11 oder älter, koppeln Sie ihn in den Bluetooth-Einstellungen des Smartphones. Prüfen Sie dort „Eingabegerät“ beim PC. Aktivieren Sie Bluetooth und die Bedienungshilfe für OneMouse.",
+  "zh-TW": "若找不到電腦或使用 Android 11 以下版本，請在手機的藍牙設定中配對。檢查電腦名稱旁的「輸入裝置」，並為手機上的 OneMouse 開啟藍牙及無障礙服務。",
+  "fr": "Si le PC est absent ou si vous utilisez Android 11 ou une version antérieure, associez-le dans les paramètres Bluetooth du téléphone. Vérifiez « Périphérique d’entrée » à côté du PC. Activez le Bluetooth et l’accessibilité pour OneMouse sur le téléphone.",
+  "id": "Jika PC tidak muncul atau Anda memakai Android 11 atau lebih lama, sandingkan di setelan Bluetooth ponsel. Periksa “Perangkat input” di samping PC. Aktifkan Bluetooth dan Aksesibilitas untuk OneMouse di ponsel."
  },
- "Turn on Bluetooth in OneMouse on your phone, then refresh the list and connect on the PC. In your registered phone’s Bluetooth entry, select ⋯ → Mouse mode → Bluetooth mouse (HID). Move the pointer across when you see HID ready.": {
-  "pt-BR": "Ative o Bluetooth no OneMouse do celular. No PC, atualize a lista e conecte o celular. Na entrada Bluetooth do celular cadastrado, selecione ⋯ → Modo do mouse → Mouse Bluetooth (HID). Quando aparecer HID pronto, mova o cursor para o celular.",
-  "de": "Aktivieren Sie Bluetooth in OneMouse auf dem Smartphone. Aktualisieren Sie die Liste auf dem PC und stellen Sie die Verbindung her. Wählen Sie beim Bluetooth-Eintrag des registrierten Smartphones „⋯ → Mausmodus → Bluetooth-Maus (HID)“. Sobald „HID bereit“ erscheint, bewegen Sie den Mauszeiger auf das Smartphone.",
-  "zh-TW": "在手機的 OneMouse 開啟藍牙，再到電腦重新整理清單並連線。在已登錄手機的藍牙項目中選擇「⋯ → 滑鼠模式 → 藍牙滑鼠 (HID)」。看到「HID 已就緒」後，就能將游標移到手機上。",
-  "fr": "Activez le Bluetooth dans OneMouse sur le téléphone. Sur le PC, actualisez la liste et connectez le téléphone. Dans l’entrée Bluetooth du téléphone enregistré, choisissez ⋯ → Mode de la souris → Souris Bluetooth (HID). Dès que la mention HID prêt apparaît, déplacez le pointeur vers le téléphone.",
-  "id": "Aktifkan Bluetooth di OneMouse pada ponsel, lalu segarkan daftar di PC dan hubungkan ponsel. Pada entri Bluetooth ponsel yang terdaftar, pilih ⋯ → Mode mouse → Mouse Bluetooth (HID). Saat HID siap muncul, gerakkan kursor ke ponsel."
+ "If OneMouse doesn’t connect automatically on the sending PC, refresh its Bluetooth list and switch on the connection next to the other device.": {
+  "pt-BR": "Se o OneMouse não se conectar automaticamente no PC de origem, atualize a lista de Bluetooth e ative a chave ao lado do outro dispositivo.",
+  "de": "Verbindet sich OneMouse auf dem sendenden PC nicht automatisch, aktualisieren Sie die Bluetooth-Liste und schalten Sie die Verbindung zum anderen Gerät ein.",
+  "zh-TW": "若傳送端電腦的 OneMouse 未自動連線，請重新整理藍牙清單，開啟對方裝置旁的連線開關。",
+  "fr": "Si OneMouse ne se connecte pas automatiquement sur le PC émetteur, actualisez la liste Bluetooth et activez la connexion à côté de l’autre appareil.",
+  "id": "Jika OneMouse di PC pengirim tidak terhubung otomatis, segarkan daftar Bluetooth dan aktifkan sakelar di samping perangkat lain."
+ },
+ "Under Registered devices, enable the mouse, keyboard or both for that device. Approve your PC’s request on the other device. Move the pointer across when you see “HID ready”.": {
+  "pt-BR": "Em “Dispositivos registrados”, ative o mouse, o teclado ou ambos ao lado do dispositivo. Autorize a solicitação do seu PC no outro dispositivo. Quando aparecer “HID pronto”, mova o ponteiro para lá.",
+  "de": "Aktivieren Sie unter „Registrierte Geräte“ Maus, Tastatur oder beides beim Zielgerät. Bestätigen Sie dort die Anfrage Ihres PCs. Bewegen Sie den Zeiger bei „HID bereit“ über den Bildschirmrand.",
+  "zh-TW": "在「已註冊的裝置」中，開啟對方裝置旁的滑鼠、鍵盤或兩者。在對方裝置上允許自己電腦的要求，看到「HID 已就緒」後再移入游標。",
+  "fr": "Dans « Appareils enregistrés », activez la souris, le clavier ou les deux pour cet appareil. Acceptez la demande de votre PC sur l’autre appareil. Déplacez le pointeur vers lui quand « HID prêt » apparaît.",
+  "id": "Di “Perangkat terdaftar”, aktifkan mouse, keyboard, atau keduanya untuk perangkat tersebut. Setujui permintaan PC Anda di perangkat lain. Saat “HID siap” muncul, pindahkan penunjuk ke sana."
+ },
+ "Still seeing “Preparing HID”? Keep the pairing. Check “Input device” on the phone and the Bluetooth connection in both apps.": {
+  "pt-BR": "Ainda aparece “Preparando HID”? Mantenha o emparelhamento. Confira “Dispositivo de entrada” no celular e a conexão Bluetooth nos dois apps.",
+  "de": "Bleibt „HID wird vorbereitet“ stehen? Behalten Sie die Kopplung bei. Prüfen Sie „Eingabegerät“ auf dem Smartphone und die Bluetooth-Verbindung in beiden Apps.",
+  "zh-TW": "持續顯示「正在準備 HID」？請保留配對，檢查手機的「輸入裝置」以及兩端應用程式的藍牙連線。",
+  "fr": "« Préparation du mode HID » reste affiché ? Gardez l’association. Vérifiez « Périphérique d’entrée » sur le téléphone et la connexion Bluetooth dans les deux applications.",
+  "id": "Masih melihat “Menyiapkan HID”? Pertahankan penyandingan. Periksa “Perangkat input” di ponsel dan koneksi Bluetooth di kedua aplikasi."
+ },
+ "If the mouse and keyboard buttons are missing, update OneMouse on both devices. Some devices do not support HID.": {
+  "pt-BR": "Se não vir os botões do mouse e do teclado, atualize o OneMouse nos dois dispositivos. Alguns dispositivos não são compatíveis com HID.",
+  "de": "Fehlen die Tasten für Maus und Tastatur, aktualisieren Sie OneMouse auf beiden Geräten. Einige Geräte unterstützen HID nicht.",
+  "zh-TW": "若沒有滑鼠和鍵盤按鈕，請更新兩端的 OneMouse。部分裝置不支援 HID。",
+  "fr": "Si les boutons de la souris et du clavier sont absents, mettez OneMouse à jour sur les deux appareils. Certains appareils ne prennent pas en charge le mode HID.",
+  "id": "Jika tombol mouse dan keyboard tidak ada, perbarui OneMouse di kedua perangkat. Sebagian perangkat tidak mendukung HID."
+ },
+ "On the receiving PC, open the same menu and enable “Receive Bluetooth input on this PC”. Select Find PC (HID), choose the sending PC and click Pair. If codes appear, approve only if they match.": {
+  "pt-BR": "No PC receptor, ative “Receber comandos via Bluetooth neste PC” no mesmo menu. Selecione “Buscar PC (HID)”, escolha o PC de origem e clique em “Emparelhar”. Se aparecerem códigos, só confirme se forem iguais.",
+  "de": "Aktivieren Sie auf dem empfangenden PC im selben Menü „Auf diesem PC Bluetooth-Eingaben empfangen“. Wählen Sie „PC suchen (HID)“, den sendenden PC und „Koppeln“. Bestätigen Sie angezeigte Codes nur, wenn sie übereinstimmen.",
+  "zh-TW": "在接收端電腦的相同選單中開啟「在這台電腦上接收藍牙輸入」。按一下「尋找電腦（HID）」，選取傳送端電腦，再按「配對」。若出現配對碼，請僅在兩邊號碼相符時確認。",
+  "fr": "Sur le PC récepteur, activez « Recevoir les entrées Bluetooth sur ce PC » dans le même menu. Cliquez sur « Rechercher un PC (HID) », choisissez le PC émetteur, puis « Associer ». Si des codes apparaissent, confirmez uniquement s’ils correspondent.",
+  "id": "Di PC penerima, aktifkan “Terima input Bluetooth di PC ini” di menu yang sama. Pilih “Cari PC (HID)”, PC pengirim, lalu “Sandingkan”. Jika kode muncul, setujui hanya jika keduanya sama."
+ },
+ "Already paired but still seeing “Preparing HID”? Keep the pairing. On the receiving PC, select Find PC (HID) → the sending PC → Reconnect.": {
+  "pt-BR": "Já emparelhou e ainda aparece “Preparando HID”? Não remova o emparelhamento. No PC receptor, selecione Buscar PC (HID) → PC de origem → Reconectar.",
+  "de": "Schon gekoppelt, aber es steht weiter „HID wird vorbereitet“ da? Behalten Sie die Kopplung bei und wählen Sie auf dem empfangenden PC „PC suchen (HID) → sendender PC → Erneut verbinden“.",
+  "zh-TW": "已配對但持續顯示「正在準備 HID」？請保留配對。在接收端電腦上選取「尋找電腦（HID） → 傳送端電腦 → 重新連線」。",
+  "fr": "Déjà associés, mais « Préparation du mode HID » reste affiché ? Gardez l’association. Sur le PC récepteur, sélectionnez Rechercher un PC (HID) → PC émetteur → Se reconnecter.",
+  "id": "Sudah disandingkan tetapi masih melihat “Menyiapkan HID”? Jangan hapus penyandingan. Di PC penerima, pilih Cari PC (HID) → PC pengirim → Hubungkan lagi."
+ },
+ "Example on the receiving PC. If “Find PC (HID)” is missing, update both apps or pair in Windows Bluetooth settings.": {
+  "pt-BR": "Exemplo no PC receptor. Se “Buscar PC (HID)” não aparecer, atualize os dois apps ou emparelhe nas configurações de Bluetooth do Windows.",
+  "de": "Beispiel auf dem empfangenden PC. Fehlt „PC suchen (HID)“, aktualisieren Sie beide Apps oder koppeln Sie die PCs in den Bluetooth-Einstellungen von Windows.",
+  "zh-TW": "接收端電腦畫面範例。若沒有「尋找電腦（HID）」，請更新兩端應用程式，或在 Windows 藍牙設定中配對。",
+  "fr": "Exemple sur le PC récepteur. Si « Rechercher un PC (HID) » est absent, mettez les deux applications à jour ou associez les PC dans les paramètres Bluetooth de Windows.",
+  "id": "Contoh di PC penerima. Jika “Cari PC (HID)” tidak ada, perbarui kedua aplikasi atau sandingkan lewat pengaturan Bluetooth Windows."
+ },
+ "Bluetooth mouse + keyboard (HID, beta) · Windows → Android": {
+  "pt-BR": "Mouse + teclado Bluetooth (HID, beta) · Windows → Android",
+  "de": "Bluetooth-Maus + Tastatur (HID, Beta) · Windows → Android",
+  "zh-TW": "藍牙滑鼠 + 鍵盤（HID，Beta）· Windows → Android",
+  "fr": "Souris + clavier Bluetooth (HID, bêta) · Windows → Android",
+  "id": "Mouse + keyboard Bluetooth (HID, beta) · Windows → Android"
+ },
+ "Bluetooth mouse + keyboard (HID, beta) · Windows → Windows": {
+  "pt-BR": "Mouse + teclado Bluetooth (HID, beta) · Windows → Windows",
+  "de": "Bluetooth-Maus + Tastatur (HID, Beta) · Windows → Windows",
+  "zh-TW": "藍牙滑鼠 + 鍵盤（HID，Beta）· Windows → Windows",
+  "fr": "Souris + clavier Bluetooth (HID, bêta) · Windows → Windows",
+  "id": "Mouse + keyboard Bluetooth (HID, beta) · Windows → Windows"
+ },
+ "Find PC (HID) · Receive Bluetooth input on this PC": {
+  "pt-BR": "Buscar PC (HID) · Receber comandos via Bluetooth neste PC",
+  "de": "PC suchen (HID) · Auf diesem PC Bluetooth-Eingaben empfangen",
+  "zh-TW": "尋找電腦（HID） · 在這台電腦上接收藍牙輸入",
+  "fr": "Rechercher un PC (HID) · Recevoir les entrées Bluetooth sur ce PC",
+  "id": "Cari PC (HID) · Terima input Bluetooth di PC ini"
+ },
+ "Bluetooth mouse + keyboard (HID)": {
+  "pt-BR": "Mouse + teclado Bluetooth (HID)",
+  "de": "Bluetooth-Maus + Tastatur (HID)",
+  "zh-TW": "藍牙滑鼠 + 鍵盤 (HID)",
+  "fr": "Souris + clavier Bluetooth (HID)",
+  "id": "Mouse + keyboard Bluetooth (HID)"
  },
  "Why isn’t my paired phone listed in OneMouse? (Bluetooth beta)": {
   "pt-BR": "Por que meu celular emparelhado não aparece no OneMouse? (Bluetooth beta)",
