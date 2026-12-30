@@ -66,7 +66,7 @@ assert.equal(p.calls().find(x=>x[0]==='consent'&&x[1]==='default')[2].ad_storage
 assert.equal(p.calls().find(x=>x[0]==='consent'&&x[1]==='update')[2].ad_personalization,'denied');
 assert.equal(p.calls().find(x=>x[0]==='config')[2].send_page_view,false);
 const valid=[
-  'https://github.com/sdlckdrl/mouselink-web/releases/download/v1.8.4/OneMouse-Setup-1.8.4-x64.exe',
+  'https://github.com/sdlckdrl/mouselink-web/releases/download/v1.8.5/OneMouse-Setup-1.8.5-x64.exe',
   'https://github.com/sdlckdrl/mouselink-web/releases/download/mac-v1.6.11/OneMouse-macOS-1.6.11-Apple-Silicon.dmg',
   'https://apps.microsoft.com/detail/9MZHT0262V7Q?cid=onemouse_homepage',
   'https://play.google.com/store/apps/details?id=com.mouselink.app',
